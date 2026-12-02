@@ -1,0 +1,2340 @@
+{
+  "schema_version": "input-final-static-review-0.2",
+  "date": "2026-11-20",
+  "run_at_utc": "2026-11-20T09:43:41.678Z",
+  "status": "final_static_review_performed; complete_runtime_schema_not_frozen",
+  "provenance": {
+    "command": "node scripts/review-input-final.cjs",
+    "script_sha256": "03e8f6bc4770ad0733db0bc199bbfa560ec6c3a45696bd3583d74c1a2455d222",
+    "revision": "c0845f33d381402dfcb18ce324c20a94f18af075",
+    "format": "gen4ou",
+    "inputs": [
+      {
+        "path": "docs/validation/2026-11-18-move-review.json",
+        "sha256": "1765447552ba9c46b67444dcd29e83d360159272baf2799a3bc00ce928a965ef"
+      },
+      {
+        "path": "docs/validation/2026-11-20-input-integration-review.json",
+        "sha256": "f6ff38b67873218af706b34c5112ced10f31e288532af8c3823c4aabddbdc9bc"
+      },
+      {
+        "path": "docs/input-contract-review.json",
+        "sha256": "fe72380ddc40d6b570e898c76c1548014ca05ee6470a2fe8bc075be9c489d316"
+      },
+      {
+        "path": "work/move-review/engine.json",
+        "sha256": "648888664392052b1c0b2ddaad00862a07814991db4c92f24a6de44b408a7511"
+      }
+    ],
+    "contract": {
+      "path": "docs/input-contract-v0.2.json",
+      "sha256": "4317cba75e2bc498eb7b892c45bbf6b0dd981e21f15547bf6b9c9a6b172e2bd8"
+    },
+    "runtime": {
+      "node": "v24.15.0",
+      "platform": "win32",
+      "arch": "x64"
+    }
+  },
+  "counts": {
+    "teams": 16,
+    "sets": 96,
+    "slots": 384,
+    "moves": 83,
+    "abilities": 21,
+    "items": 17,
+    "d2_objects_with_selected_component": 21,
+    "dictionaries": 10
+  },
+  "checks": {
+    "pinned_revision_and_format": true,
+    "engine_tracked_files_clean": true,
+    "all_preserved_source_hashes_match": true,
+    "83_unique_move_entries": true,
+    "384_slots_resolve": true,
+    "16_teams_96_sets": true,
+    "83_move_correspondence_checks": true,
+    "three_flags_and_order": true,
+    "eight_record_kinds_in_five_groups": true,
+    "dictionaries_unique_and_dense": true,
+    "common_numeric_field_once": true,
+    "old_field_orders_preserved": true,
+    "existing_scales_preserved": true,
+    "four_numeric_bindings": true,
+    "state_padding_legality_distinct": true,
+    "no_runtime_freeze_or_learning_success_claim": true,
+    "new_binding_and_reference_fixtures": true
+  },
+  "fixtures": [
+    {
+      "name": "secondary_factor_targets_effect",
+      "pass": true
+    },
+    {
+      "name": "reject_secondary_factor_targeting_move",
+      "pass": true
+    },
+    {
+      "name": "reject_damage_factor_in_pp_add",
+      "pass": true
+    },
+    {
+      "name": "pp_base_and_increment_same_scale",
+      "pass": true
+    },
+    {
+      "name": "pp_above_one_retained",
+      "pass": true
+    },
+    {
+      "name": "reject_nonfinite_numeric_argument",
+      "pass": true
+    },
+    {
+      "name": "known_effect_zero_resolves",
+      "pass": true
+    },
+    {
+      "name": "not_applicable_zero_does_not_resolve",
+      "pass": true
+    },
+    {
+      "name": "reject_other_decision",
+      "pass": true
+    },
+    {
+      "name": "reject_wrong_owner",
+      "pass": true
+    },
+    {
+      "name": "reject_missing_target",
+      "pass": true
+    },
+    {
+      "name": "reject_wrong_target_kind",
+      "pass": true
+    }
+  ],
+  "hash_checks": {
+    "engine_sources": {
+      "count": 32,
+      "mismatches": []
+    },
+    "compiled_engine": {
+      "count": 32,
+      "mismatches": []
+    },
+    "team_sources": {
+      "count": 16,
+      "mismatches": []
+    },
+    "team_catalogs": {
+      "count": 2,
+      "mismatches": []
+    }
+  },
+  "coverage": [
+    {
+      "id_for_audit_only": "agility",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "STAT"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "aquajet",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "BASE_ATTRIBUTE"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "aquatail",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "bodyslam",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "STATUS"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "bravebird",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "HP"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "brickbreak",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [],
+      "manual_recipe": [
+        "REMOVE_OPPOSING_SCREENS_BEFORE_DAMAGE"
+      ],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "bulletpunch",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "BASE_ATTRIBUTE"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "calmmind",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "STAT"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "closecombat",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "STAT"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "crunch",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "STAT"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "dracometeor",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "STAT"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "dragondance",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "STAT"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "dragonpulse",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "drillpeck",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "earthpower",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "STAT"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "earthquake",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "explosion",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "HP",
+        "DAMAGE_RULE"
+      ],
+      "manual_recipe": [
+        "SELF_FAINT_WITHOUT_REQUIRING_DAMAGE_SUCCESS",
+        "GEN4_DEFENSE_FACTOR_ONE_HALF"
+      ],
+      "bound_numeric_rules": [
+        "DEFENSE_FOR_DAMAGE_MODIFIER"
+      ],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "extremespeed",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "BASE_ATTRIBUTE"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "fireblast",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "STATUS"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "firefang",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "STATUS",
+        "CURRENT_OR_APPLIED_EFFECT"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "firepunch",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "STATUS"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "flamethrower",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "STATUS"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "flashcannon",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "STAT"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "focusblast",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "STAT"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "grassknot",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "CONDITIONAL_POWER"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "gyroball",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "CONDITIONAL_POWER"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "haze",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [],
+      "manual_recipe": [
+        "RESET_ALL_ACTIVE_STAGES",
+        "REMOVE_FOCUS_ENERGY_GEN4"
+      ],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "healbell",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [],
+      "manual_recipe": [
+        "CURE_OWN_TEAM_MAJOR_STATUSES"
+      ],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "heatwave",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "STATUS"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "hiddenpowerfire",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "OWN_KNOWN_HIDDEN_POWER"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "hiddenpowergrass",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "OWN_KNOWN_HIDDEN_POWER"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "hiddenpowerground",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "OWN_KNOWN_HIDDEN_POWER"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "hiddenpowerice",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "OWN_KNOWN_HIDDEN_POWER"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "icebeam",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "STATUS"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "icefang",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "STATUS",
+        "CURRENT_OR_APPLIED_EFFECT"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "icepunch",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "STATUS"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "icywind",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "STAT"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "ironhead",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "CURRENT_OR_APPLIED_EFFECT"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "knockoff",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "ITEM_CHANGE"
+      ],
+      "manual_recipe": [
+        "REMOVE_TARGET_ITEM",
+        "BLOCK_LATER_ITEM_ACQUISITION_GEN4"
+      ],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "lavaplume",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "STATUS"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "leechseed",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "CURRENT_OR_APPLIED_EFFECT",
+        "LINKED_HP",
+        "CURRENT_EFFECT"
+      ],
+      "manual_recipe": [
+        "APPLY_RESIDUAL_HP_EFFECT",
+        "LINK_DAMAGE_TO_OWN_SIDE_SLOT_HEAL"
+      ],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "magnetrise",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "CURRENT_OR_APPLIED_EFFECT",
+        "IMMUNITY",
+        "TIME"
+      ],
+      "manual_recipe": [
+        "GRANT_GROUND_IMMUNITY",
+        "PUBLIC_CURRENT_EFFECT_AND_TIME"
+      ],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "meteormash",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "STAT"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "outrage",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "CURRENT_OR_APPLIED_EFFECT",
+        "ACTION_LOCK",
+        "RELATED_STATUS"
+      ],
+      "manual_recipe": [
+        "LOCK_MOVE_REFERENCE",
+        "CONDITIONAL_END_CONFUSION"
+      ],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "overheat",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "STAT"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "payback",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "CONDITIONAL_POWER"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "protect",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "CURRENT_OR_APPLIED_EFFECT",
+        "BASE_ATTRIBUTE",
+        "BLOCK",
+        "D4"
+      ],
+      "manual_recipe": [
+        "BLOCK_PROTECT_FLAGGED_MOVES",
+        "HISTORY_DEPENDENT_SUCCESS_WITHOUT_EXTRA_CALCULATOR"
+      ],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "psychic",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "STAT"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "pursuit",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "SWITCH_INTERCEPTION",
+        "CONDITIONAL_POWER"
+      ],
+      "manual_recipe": [
+        "INTERCEPT_SWITCH_BEFORE_DEPARTURE",
+        "CONDITIONAL_POWER_AND_ACCURACY"
+      ],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "rapidspin",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "REMOVE_SIDE_EFFECT",
+        "REMOVE_EFFECT",
+        "RELATED_EFFECTS"
+      ],
+      "manual_recipe": [
+        "DAMAGE_THEN_REMOVE_OWN_HAZARDS_SEED_AND_PARTIAL_TRAP"
+      ],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "recover",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "HP"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "reflect",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "SIDE_EFFECT",
+        "DAMAGE_SCREEN",
+        "TIME"
+      ],
+      "manual_recipe": [
+        "PHYSICAL_DAMAGE_SCREEN",
+        "TIME_RULE_WITH_PUBLIC_ITEM_CONDITION"
+      ],
+      "bound_numeric_rules": [
+        "DAMAGE_MODIFIER"
+      ],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "refresh",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [],
+      "manual_recipe": [
+        "CURE_SELF_BRN_PAR_PSN_TOX"
+      ],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "rest",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "HP",
+        "STATUS"
+      ],
+      "manual_recipe": [
+        "REPLACE_SELF_STATUS_WITH_SLEEP",
+        "FULL_HEAL_REQUIRES_STATUS_APPLICATION_SUCCESS"
+      ],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "roar",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "SWITCH",
+        "BASE_ATTRIBUTE"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "rockslide",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "CURRENT_OR_APPLIED_EFFECT"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "roost",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "HP",
+        "CURRENT_OR_APPLIED_EFFECT",
+        "TYPE_CHANGE"
+      ],
+      "manual_recipe": [
+        "HALF_MAX_HP_HEAL",
+        "TEMPORARY_FLYING_TYPE_REMOVAL"
+      ],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "seedflare",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "STAT"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "seismictoss",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "FIXED_DAMAGE"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "shadowball",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "STAT"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "slackoff",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "HP"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "sleeptalk",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "MOVE_CALL",
+        "CONDITION"
+      ],
+      "manual_recipe": [
+        "REQUIRES_SLEEP",
+        "CALL_ELIGIBLE_OWN_MOVE_UNIFORMLY"
+      ],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "sludgebomb",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "STATUS"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "softboiled",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "HP"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "spikes",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "SIDE_EFFECT"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "stealthrock",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "SIDE_EFFECT"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "stoneedge",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "BASE_ATTRIBUTE"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "substitute",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "CURRENT_OR_APPLIED_EFFECT",
+        "HP",
+        "D3"
+      ],
+      "manual_recipe": [
+        "QUARTER_MAX_HP_COST",
+        "CREATE_AND_OBSERVE_SUBSTITUTE",
+        "CORE_INTERCEPTION_WITHOUT_HP_TRACKER"
+      ],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "superpower",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "STAT"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "surf",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "swordsdance",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "STAT"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "taunt",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "CURRENT_OR_APPLIED_EFFECT",
+        "ACTION_RESTRICTION",
+        "TIME"
+      ],
+      "manual_recipe": [
+        "RESTRICT_STATUS_MOVE_SELECTION",
+        "PREVENT_STATUS_MOVE_EXECUTION"
+      ],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "thunderbolt",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "STATUS"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "thunderwave",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "STATUS"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "toxic",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "STATUS"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "toxicspikes",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "SIDE_EFFECT"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "trick",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "ITEM_CHANGE"
+      ],
+      "manual_recipe": [
+        "SWAP_ITEM_SLOTS"
+      ],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "uturn",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "SWITCH"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "waterfall",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "CURRENT_OR_APPLIED_EFFECT"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "whirlwind",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "SWITCH",
+        "BASE_ATTRIBUTE"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "willowisp",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "STATUS"
+      ],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "wingattack",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [],
+      "manual_recipe": [],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    },
+    {
+      "id_for_audit_only": "wish",
+      "checks": {
+        "source_fields_match": true,
+        "selected_flags_match": true,
+        "all_move_categories_registered": true,
+        "effect_records_accounted": true,
+        "tags_accounted": true,
+        "previous_semantic_checks_pass": true,
+        "single_hit_scope": true
+      },
+      "correspondence_families": [
+        "PENDING_EFFECT",
+        "SLOT_REF"
+      ],
+      "manual_recipe": [
+        "CREATE_PENDING_SIDE_SLOT_EFFECT",
+        "HEAL_AT_NEXT_TURN_END_USING_RECIPIENT_BASIS"
+      ],
+      "bound_numeric_rules": [],
+      "encoding_completeness": "semantic_correspondence_only; not serialized_effect_or_condition_records",
+      "runtime_verified": false
+    }
+  ],
+  "d2_component_scope_inventory": [
+    {
+      "kind": "ability",
+      "name_for_audit_only": "Blaze",
+      "id_for_audit_only": "blaze",
+      "core_correspondence_draft": [],
+      "scope": "no additional core rule proposed in this review; full mechanics omitted",
+      "resolved_callback_names_for_audit": [
+        "onBasePower"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "ability",
+      "name_for_audit_only": "Clear Body",
+      "id_for_audit_only": "clearbody",
+      "core_correspondence_draft": [
+        "BLOCK_EXTERNAL_NEGATIVE_STAT_CHANGES"
+      ],
+      "scope": "selected related component correspondence; not complete object mechanics",
+      "resolved_callback_names_for_audit": [
+        "onTryBoost"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "ability",
+      "name_for_audit_only": "Flash Fire",
+      "id_for_audit_only": "flashfire",
+      "core_correspondence_draft": [
+        "FIRE_MOVE_IMMUNITY"
+      ],
+      "scope": "selected related component correspondence; not complete object mechanics",
+      "resolved_callback_names_for_audit": [
+        "onEnd",
+        "onTryHit"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "ability",
+      "name_for_audit_only": "Hyper Cutter",
+      "id_for_audit_only": "hypercutter",
+      "core_correspondence_draft": [
+        "BLOCK_EXTERNAL_ATK_DROP"
+      ],
+      "scope": "selected related component correspondence; not complete object mechanics",
+      "resolved_callback_names_for_audit": [
+        "onTryBoost"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "ability",
+      "name_for_audit_only": "Inner Focus",
+      "id_for_audit_only": "innerfocus",
+      "core_correspondence_draft": [
+        "BLOCK_FLINCH"
+      ],
+      "scope": "selected related component correspondence; not complete object mechanics",
+      "resolved_callback_names_for_audit": [
+        "onTryAddVolatile"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "ability",
+      "name_for_audit_only": "Intimidate",
+      "id_for_audit_only": "intimidate",
+      "core_correspondence_draft": [
+        "ENTRY_TO_OPPONENT_ATK_MINUS_1"
+      ],
+      "scope": "selected related component correspondence; not complete object mechanics",
+      "resolved_callback_names_for_audit": [
+        "onStart"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "ability",
+      "name_for_audit_only": "Keen Eye",
+      "id_for_audit_only": "keeneye",
+      "core_correspondence_draft": [
+        "BLOCK_EXTERNAL_ACCURACY_DROP"
+      ],
+      "scope": "selected related component correspondence; not complete object mechanics",
+      "resolved_callback_names_for_audit": [
+        "onTryBoost"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "ability",
+      "name_for_audit_only": "Levitate",
+      "id_for_audit_only": "levitate",
+      "core_correspondence_draft": [
+        "GROUND_IMMUNITY_SUBJECT_TO_GROUNDED_CONDITIONS"
+      ],
+      "scope": "selected related component correspondence; not complete object mechanics",
+      "resolved_callback_names_for_audit": [],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "ability",
+      "name_for_audit_only": "Liquid Ooze",
+      "id_for_audit_only": "liquidooze",
+      "core_correspondence_draft": [
+        "LINKED_DRAIN_HEAL_TO_HP_LOSS"
+      ],
+      "scope": "selected related component correspondence; not complete object mechanics",
+      "resolved_callback_names_for_audit": [
+        "onSourceTryHeal"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "ability",
+      "name_for_audit_only": "Magic Guard",
+      "id_for_audit_only": "magicguard",
+      "core_correspondence_draft": [
+        "NON_MOVE_DAMAGE_BLOCK",
+        "GEN4_TOXIC_SPIKES_STATUS_BLOCK"
+      ],
+      "scope": "selected related component correspondence; not complete object mechanics",
+      "resolved_callback_names_for_audit": [
+        "onDamage",
+        "onSetStatus"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "ability",
+      "name_for_audit_only": "Magnet Pull",
+      "id_for_audit_only": "magnetpull",
+      "core_correspondence_draft": [
+        "STEEL_TARGET_SWITCH_RESTRICTION"
+      ],
+      "scope": "selected related component correspondence; not complete object mechanics",
+      "resolved_callback_names_for_audit": [
+        "onFoeMaybeTrapPokemon",
+        "onFoeTrapPokemon"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "ability",
+      "name_for_audit_only": "Marvel Scale",
+      "id_for_audit_only": "marvelscale",
+      "core_correspondence_draft": [],
+      "scope": "no additional core rule proposed in this review; full mechanics omitted",
+      "resolved_callback_names_for_audit": [
+        "onModifyDef"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "ability",
+      "name_for_audit_only": "Natural Cure",
+      "id_for_audit_only": "naturalcure",
+      "core_correspondence_draft": [
+        "SWITCH_OUT_TO_MAJOR_STATUS_CURE"
+      ],
+      "scope": "selected related component correspondence; not complete object mechanics",
+      "resolved_callback_names_for_audit": [
+        "onSwitchOut"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "ability",
+      "name_for_audit_only": "Poison Point",
+      "id_for_audit_only": "poisonpoint",
+      "core_correspondence_draft": [
+        "CONTACT_DAMAGE_EVENT_TO_NOMINAL_POISON_0_3"
+      ],
+      "scope": "selected related component correspondence; not complete object mechanics",
+      "resolved_callback_names_for_audit": [
+        "onDamagingHit"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "ability",
+      "name_for_audit_only": "Pressure",
+      "id_for_audit_only": "pressure",
+      "core_correspondence_draft": [
+        "TARGETED_MOVE_ADDITIONAL_PP_COST"
+      ],
+      "scope": "selected related component correspondence; not complete object mechanics",
+      "resolved_callback_names_for_audit": [
+        "onDeductPP",
+        "onStart"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "ability",
+      "name_for_audit_only": "Sand Stream",
+      "id_for_audit_only": "sandstream",
+      "core_correspondence_draft": [],
+      "scope": "no additional core rule proposed in this review; full mechanics omitted",
+      "resolved_callback_names_for_audit": [
+        "onStart"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "ability",
+      "name_for_audit_only": "Serene Grace",
+      "id_for_audit_only": "serenegrace",
+      "core_correspondence_draft": [
+        "SECONDARY_NOMINAL_CHANCE_MULTIPLIER_2"
+      ],
+      "scope": "selected related component correspondence; not complete object mechanics",
+      "resolved_callback_names_for_audit": [
+        "onModifyMove"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "ability",
+      "name_for_audit_only": "Solid Rock",
+      "id_for_audit_only": "solidrock",
+      "core_correspondence_draft": [],
+      "scope": "no additional core rule proposed in this review; full mechanics omitted",
+      "resolved_callback_names_for_audit": [
+        "onSourceModifyDamage"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "ability",
+      "name_for_audit_only": "Sturdy",
+      "id_for_audit_only": "sturdy",
+      "core_correspondence_draft": [],
+      "scope": "no additional core rule proposed in this review; full mechanics omitted",
+      "resolved_callback_names_for_audit": [
+        "onTryHit"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "ability",
+      "name_for_audit_only": "Technician",
+      "id_for_audit_only": "technician",
+      "core_correspondence_draft": [],
+      "scope": "no additional core rule proposed in this review; full mechanics omitted",
+      "resolved_callback_names_for_audit": [
+        "onBasePower"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "ability",
+      "name_for_audit_only": "Torrent",
+      "id_for_audit_only": "torrent",
+      "core_correspondence_draft": [],
+      "scope": "no additional core rule proposed in this review; full mechanics omitted",
+      "resolved_callback_names_for_audit": [
+        "onBasePower"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "item",
+      "name_for_audit_only": "Black Sludge",
+      "id_for_audit_only": "blacksludge",
+      "core_correspondence_draft": [
+        "POISON_TYPE_HEAL_ONE_SIXTEENTH_ELSE_DAMAGE_ONE_EIGHTH"
+      ],
+      "scope": "selected related component correspondence; not complete object mechanics",
+      "resolved_callback_names_for_audit": [
+        "onResidual"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "item",
+      "name_for_audit_only": "Choice Band",
+      "id_for_audit_only": "choiceband",
+      "core_correspondence_draft": [
+        "MOVE_CHOICE_LOCK"
+      ],
+      "scope": "selected related component correspondence; not complete object mechanics",
+      "resolved_callback_names_for_audit": [
+        "onAfterMove",
+        "onModifyAtk"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "item",
+      "name_for_audit_only": "Choice Scarf",
+      "id_for_audit_only": "choicescarf",
+      "core_correspondence_draft": [
+        "MOVE_CHOICE_LOCK"
+      ],
+      "scope": "selected related component correspondence; not complete object mechanics",
+      "resolved_callback_names_for_audit": [
+        "onAfterMove",
+        "onModifySpe"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "item",
+      "name_for_audit_only": "Choice Specs",
+      "id_for_audit_only": "choicespecs",
+      "core_correspondence_draft": [
+        "MOVE_CHOICE_LOCK"
+      ],
+      "scope": "selected related component correspondence; not complete object mechanics",
+      "resolved_callback_names_for_audit": [
+        "onAfterMove",
+        "onModifySpA"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "item",
+      "name_for_audit_only": "Chople Berry",
+      "id_for_audit_only": "chopleberry",
+      "core_correspondence_draft": [],
+      "scope": "no additional core rule proposed in this review; full mechanics omitted",
+      "resolved_callback_names_for_audit": [
+        "onEat",
+        "onSourceModifyDamage"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "item",
+      "name_for_audit_only": "Custap Berry",
+      "id_for_audit_only": "custapberry",
+      "core_correspondence_draft": [],
+      "scope": "no additional core rule proposed in this review; full mechanics omitted",
+      "resolved_callback_names_for_audit": [
+        "onBeforeTurn",
+        "onCustap",
+        "onEat"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "item",
+      "name_for_audit_only": "Expert Belt",
+      "id_for_audit_only": "expertbelt",
+      "core_correspondence_draft": [],
+      "scope": "no additional core rule proposed in this review; full mechanics omitted",
+      "resolved_callback_names_for_audit": [
+        "onModifyDamage"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "item",
+      "name_for_audit_only": "Focus Sash",
+      "id_for_audit_only": "focussash",
+      "core_correspondence_draft": [],
+      "scope": "no additional core rule proposed in this review; full mechanics omitted",
+      "resolved_callback_names_for_audit": [
+        "onTryHit"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "item",
+      "name_for_audit_only": "Iron Ball",
+      "id_for_audit_only": "ironball",
+      "core_correspondence_draft": [],
+      "scope": "no additional core rule proposed in this review; full mechanics omitted",
+      "resolved_callback_names_for_audit": [
+        "onModifySpe"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "item",
+      "name_for_audit_only": "Leftovers",
+      "id_for_audit_only": "leftovers",
+      "core_correspondence_draft": [
+        "TURN_END_HEAL_ONE_SIXTEENTH_MAX_HP"
+      ],
+      "scope": "selected related component correspondence; not complete object mechanics",
+      "resolved_callback_names_for_audit": [
+        "onResidual"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "item",
+      "name_for_audit_only": "Life Orb",
+      "id_for_audit_only": "lifeorb",
+      "core_correspondence_draft": [
+        "GEN4_CONDITIONAL_POST_MOVE_HP_LOSS_ONE_TENTH"
+      ],
+      "scope": "selected related component correspondence; not complete object mechanics",
+      "resolved_callback_names_for_audit": [
+        "onBasePower",
+        "onModifyDamagePhase2"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "item",
+      "name_for_audit_only": "Lum Berry",
+      "id_for_audit_only": "lumberry",
+      "core_correspondence_draft": [
+        "STATUS_OR_CONFUSION_TO_CONSUME_AND_CURE"
+      ],
+      "scope": "selected related component correspondence; not complete object mechanics",
+      "resolved_callback_names_for_audit": [
+        "onAfterSetStatus",
+        "onEat",
+        "onUpdate"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "item",
+      "name_for_audit_only": "Occa Berry",
+      "id_for_audit_only": "occaberry",
+      "core_correspondence_draft": [],
+      "scope": "no additional core rule proposed in this review; full mechanics omitted",
+      "resolved_callback_names_for_audit": [
+        "onEat",
+        "onSourceModifyDamage"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "item",
+      "name_for_audit_only": "Sea Incense",
+      "id_for_audit_only": "seaincense",
+      "core_correspondence_draft": [],
+      "scope": "no additional core rule proposed in this review; full mechanics omitted",
+      "resolved_callback_names_for_audit": [
+        "onBasePower"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "item",
+      "name_for_audit_only": "Shuca Berry",
+      "id_for_audit_only": "shucaberry",
+      "core_correspondence_draft": [],
+      "scope": "no additional core rule proposed in this review; full mechanics omitted",
+      "resolved_callback_names_for_audit": [
+        "onEat",
+        "onSourceModifyDamage"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "item",
+      "name_for_audit_only": "Wacan Berry",
+      "id_for_audit_only": "wacanberry",
+      "core_correspondence_draft": [],
+      "scope": "no additional core rule proposed in this review; full mechanics omitted",
+      "resolved_callback_names_for_audit": [
+        "onEat",
+        "onSourceModifyDamage"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    },
+    {
+      "kind": "item",
+      "name_for_audit_only": "Yache Berry",
+      "id_for_audit_only": "yacheberry",
+      "core_correspondence_draft": [],
+      "scope": "no additional core rule proposed in this review; full mechanics omitted",
+      "resolved_callback_names_for_audit": [
+        "onEat",
+        "onSourceModifyDamage"
+      ],
+      "model_requires_current_public_or_own_evidence": true,
+      "binding_status": "scope inventory only; not complete parameter/condition serialization"
+    }
+  ],
+  "findings": [
+    {
+      "id": "OLD_PENDING_CHOICES",
+      "status": "resolved_in_semantic_v0.2",
+      "detail": "Adopted order, marker, references, OOV and numeric bindings consolidated; prior files remain historical."
+    },
+    {
+      "id": "EFFECT_DICTIONARY_NOT_COMPLETE",
+      "status": "runtime_schema_work_remaining",
+      "detail": "Correspondence family/recipe for all 83 is not a complete effect/condition/relation enum and argument dictionary; do not claim full vocabulary frozen."
+    },
+    {
+      "id": "ENTITY_NUMERIC_TRANSFORMS",
+      "status": "III-B_to_IV_detail",
+      "detail": "Non-move entity statistics/level scales remain unassigned; no arbitrary /100 or /250 applied."
+    },
+    {
+      "id": "ACTION_REQUEST_MAPPING",
+      "status": "III-C_next",
+      "detail": "Normal 4+5 axis is not a complete mapping for forced switch, wait, Struggle, or called moves."
+    },
+    {
+      "id": "VISIBILITY_AND_EXTRACTOR",
+      "status": "implementation_validation_required",
+      "detail": "Current records are audit observations, not NN encoder; exact own max PP, pending states, public ability evidence and runtime refs/masks need extraction/validation."
+    },
+    {
+      "id": "D2_SCOPE_LIMIT",
+      "status": "retained_limit",
+      "detail": "38 item/ability objects inventoried; only selected core components recorded, not all mechanics. No missing core template silently treated as complete support."
+    }
+  ],
+  "unverified": [
+    "runtime_input_extraction",
+    "full_condition_argument_encoding",
+    "no_information_leakage_at_runtime",
+    "model_relation_learning",
+    "combat_performance",
+    "inference_latency",
+    "training_cost"
+  ]
+}

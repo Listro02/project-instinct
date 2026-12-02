@@ -1,0 +1,78 @@
+{
+  "version": "research-run-1",
+  "purpose": "research_plan_only",
+  "seed": {
+    "root": 20261124,
+    "algorithm": "sha256-json-v1",
+    "status": "P1 engineering reproducibility seed; not evidence of multiple-training-seed robustness"
+  },
+  "teacher": {
+    "alias": "simple_heuristics",
+    "package": "poke-env",
+    "version": "0.16.1",
+    "class": "poke_env.player.baselines.SimpleHeuristicsPlayer"
+  },
+  "components": {
+    "teams": {
+      "path": "config/research/teams-v1.json",
+      "sha256": "03d3e9732708ff71fdcff44ff312c9528742e20c1ca623e94b7fcf794dff7f58",
+      "version_key": "version",
+      "version": "research-teams-1"
+    },
+    "method": {
+      "path": "config/research/method-v1.json",
+      "sha256": "2eb311d94d8dd38c063a9e5f8656538b10a3c63bc2bc046d3e0d7f388afcf49a",
+      "version_key": "version",
+      "version": "research-method-1"
+    },
+    "input": {
+      "path": "docs/input-contract-v0.5.json",
+      "sha256": "6ff7b3f863ec498b43fdb2b9bcdd77625af4604f9e9409659b2e1a29acd3cd80",
+      "version_key": "schema_version",
+      "version": "input-contract-0.5"
+    },
+    "effect_schema": {
+      "path": "docs/input-effects-schema-v0.5.json",
+      "sha256": "a770b2ac47e9cfbe6db5fb1f2bee88992fd08a000ea2dbcbc202b723f067fb2a",
+      "version_key": "schema_version",
+      "version": "input-effects-0.5"
+    },
+    "effects": {
+      "path": "docs/input-effect-definitions-v0.5.json",
+      "sha256": "d052a9dc4cc53dceaf1fa4a73512599b4b2652596340ff0b7bfacd5d506fe960",
+      "version_key": "schema_version",
+      "version": "input-effects-0.5"
+    },
+    "vectorization": {
+      "path": "docs/record-vectorization-v1.1.json",
+      "sha256": "f64643dbf89ab3ce89fe1d18626aa8c5bb71d089b98508cced2376dbb6e732d4",
+      "version_key": "version",
+      "version": "record-vectorization-1.1"
+    },
+    "encoder": {
+      "path": "docs/encoder-config-v1.json",
+      "sha256": "21aea80bedaade89505b193f725add4e271acbd7a3450a3b2449e1ebbddf5a6f",
+      "version_key": "version",
+      "version": "encoder-1"
+    },
+    "runtime": {
+      "path": "config/research/input-runtime-v1.json",
+      "sha256": "8dd1d61df3eb51f2794d3035ecf1dbd6864820aa0c518db1bfc555e24a472408",
+      "version_key": "version",
+      "version": "input-runtime-1"
+    }
+  },
+  "design_authority": [
+    "docs/decisions.md",
+    "docs/research-plan.md",
+    "docs/iv-implementation-validation-plan.md"
+  ],
+  "pending": [
+    "P3 public-observation model boundary implemented; trained-model execution and learning remain P4/P5",
+    "Weather representation deferred by user; existing fields retained in P3",
+    "P4 BC/PPO/evaluation/checkpoint and budget enforcement",
+    "P5 small integration/resource measurements",
+    "V final evaluation schedule and independent training repetitions; no final-team jobs generated",
+    "Selected raw teams remain in ignored work paths; restore exact bytes for another environment"
+  ]
+}

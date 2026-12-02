@@ -1,0 +1,14 @@
+{
+  "original_and_public_files_verified": 51,
+  "changed_files": 9,
+  "public_inventory_sha256": "da5e5892d6981d6a4cc2aaef55365b9713621179a03464815f4cfeb32b4d8e8d",
+  "states_identical": 24,
+  "policy_actions_identical": 72,
+  "model_weight_sha256": {
+    "bc": "38ed249cb80b8252f984bf024b7566ffec7c18b9809f055dd27a115ace41dfd6",
+    "bc_rl": "38233fa899e12e3cd0717ee617ea3e528588273414f973e683b1041d8cafcf54"
+  },
+  "scheduled_jobs_identical": 397,
+  "path_scan_passed": true,
+  "live_battles_executed": 0
+}

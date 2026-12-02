@@ -1,0 +1,2863 @@
+{
+  "version": "input-runtime-1",
+  "date": "2026-11-24",
+  "scope": "existing adopted fields only; weather deferred by user",
+  "source_sha256": {
+    "docs/record-vectorization-v1.1.json": "f64643dbf89ab3ce89fe1d18626aa8c5bb71d089b98508cced2376dbb6e732d4",
+    "docs/input-contract-v0.5.json": "6ff7b3f863ec498b43fdb2b9bcdd77625af4604f9e9409659b2e1a29acd3cd80",
+    "docs/input-effects-schema-v0.5.json": "a770b2ac47e9cfbe6db5fb1f2bee88992fd08a000ea2dbcbc202b723f067fb2a",
+    "docs/input-effect-definitions-v0.5.json": "d052a9dc4cc53dceaf1fa4a73512599b4b2652596340ff0b7bfacd5d506fe960",
+    "docs/encoder-config-v1.json": "21aea80bedaade89505b193f725add4e271acbd7a3450a3b2449e1ebbddf5a6f",
+    "docs/validation/2026-11-18-move-review.json": "1765447552ba9c46b67444dcd29e83d360159272baf2799a3bc00ce928a965ef",
+    "docs/validation/2026-11-20-input-integration-review.json": "f6ff38b67873218af706b34c5112ced10f31e288532af8c3823c4aabddbdc9bc",
+    "scripts/build_input_runtime.py": "b4c9ddb4ee01e8bc266a8a2dcdb42166f4b47d041608950249829ec26af7aea5"
+  },
+  "vectorization_errata": [
+    {
+      "record": "MOVE",
+      "field": "current_nominal_power_upper",
+      "serialized_divisor": 40,
+      "effective_divisor": 250,
+      "reason": "Historical generator used includes('pp'), which also matches 'upper'; adopted power unit is /250."
+    }
+  ],
+  "reference_capacities": {
+    "CONTEXT": 1,
+    "ENTITY": 12,
+    "CURRENT_EFFECT": 254,
+    "ACTION": 9,
+    "MOVE": 61,
+    "SIDE": 2,
+    "BATTLE_SLOT": 2,
+    "EFFECT": 3729,
+    "CONDITION": 3729,
+    "RELATION": 4407,
+    "SET": 1017
+  },
+  "max_records": 12202,
+  "capacity_basis": {
+    "entities": 12,
+    "moves": 61,
+    "current_effects": 254,
+    "fragments_max": 339,
+    "rule": "per-fragment maximum times conservative host counts; no truncation, modulo reuse or evaluation-time growth",
+    "memory_note": "semantic bound, not a claim that a maximal padded training batch fits memory"
+  },
+  "public_moves": {
+    "agility": {
+      "raw": {
+        "type": "Psychic",
+        "category": "Status",
+        "basePower": 0,
+        "accuracy": true,
+        "pp": 30,
+        "priority": 0,
+        "target": "self",
+        "critRatio": 1,
+        "flags": {
+          "snatch": 1,
+          "metronome": 1
+        },
+        "boosts": {
+          "spe": 2
+        },
+        "ignoreImmunity": true
+      },
+      "categories": {
+        "move_type": "PSYCHIC",
+        "category": "STATUS",
+        "damage_mode": "NO_DIRECT_DAMAGE",
+        "power_rule": "NOT_APPLICABLE",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "BYPASS_STANDARD_CHECK",
+        "move_target": "self",
+        "critical_mode": "NOT_APPLICABLE"
+      }
+    },
+    "aquajet": {
+      "raw": {
+        "type": "Water",
+        "category": "Physical",
+        "basePower": 40,
+        "accuracy": 100,
+        "pp": 20,
+        "priority": 1,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "contact": 1,
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1
+        },
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "WATER",
+        "category": "PHYSICAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "aquatail": {
+      "raw": {
+        "type": "Water",
+        "category": "Physical",
+        "basePower": 90,
+        "accuracy": 90,
+        "pp": 10,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "contact": 1,
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1
+        },
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "WATER",
+        "category": "PHYSICAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "bodyslam": {
+      "raw": {
+        "type": "Normal",
+        "category": "Physical",
+        "basePower": 85,
+        "accuracy": 100,
+        "pp": 15,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "contact": 1,
+          "protect": 1,
+          "mirror": 1,
+          "nonsky": 1,
+          "metronome": 1
+        },
+        "secondary": {
+          "chance": 30,
+          "status": "par"
+        },
+        "secondaries": [
+          {
+            "chance": 30,
+            "status": "par"
+          }
+        ],
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "NORMAL",
+        "category": "PHYSICAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "bravebird": {
+      "raw": {
+        "type": "Flying",
+        "category": "Physical",
+        "basePower": 120,
+        "accuracy": 100,
+        "pp": 15,
+        "priority": 0,
+        "target": "any",
+        "critRatio": 1,
+        "flags": {
+          "contact": 1,
+          "protect": 1,
+          "mirror": 1,
+          "distance": 1,
+          "metronome": 1
+        },
+        "recoil": [
+          1,
+          3
+        ],
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "FLYING",
+        "category": "PHYSICAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "any",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "brickbreak": {
+      "raw": {
+        "type": "Fighting",
+        "category": "Physical",
+        "basePower": 75,
+        "accuracy": 100,
+        "pp": 15,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "contact": 1,
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1
+        },
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "FIGHTING",
+        "category": "PHYSICAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "bulletpunch": {
+      "raw": {
+        "type": "Steel",
+        "category": "Physical",
+        "basePower": 40,
+        "accuracy": 100,
+        "pp": 30,
+        "priority": 1,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "contact": 1,
+          "protect": 1,
+          "mirror": 1,
+          "punch": 1,
+          "metronome": 1
+        },
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "STEEL",
+        "category": "PHYSICAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "calmmind": {
+      "raw": {
+        "type": "Psychic",
+        "category": "Status",
+        "basePower": 0,
+        "accuracy": true,
+        "pp": 20,
+        "priority": 0,
+        "target": "self",
+        "critRatio": 1,
+        "flags": {
+          "snatch": 1,
+          "metronome": 1
+        },
+        "boosts": {
+          "spa": 1,
+          "spd": 1
+        },
+        "ignoreImmunity": true
+      },
+      "categories": {
+        "move_type": "PSYCHIC",
+        "category": "STATUS",
+        "damage_mode": "NO_DIRECT_DAMAGE",
+        "power_rule": "NOT_APPLICABLE",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "BYPASS_STANDARD_CHECK",
+        "move_target": "self",
+        "critical_mode": "NOT_APPLICABLE"
+      }
+    },
+    "closecombat": {
+      "raw": {
+        "type": "Fighting",
+        "category": "Physical",
+        "basePower": 120,
+        "accuracy": 100,
+        "pp": 5,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "contact": 1,
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1
+        },
+        "self": {
+          "boosts": {
+            "def": -1,
+            "spd": -1
+          }
+        },
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "FIGHTING",
+        "category": "PHYSICAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "crunch": {
+      "raw": {
+        "type": "Dark",
+        "category": "Physical",
+        "basePower": 80,
+        "accuracy": 100,
+        "pp": 15,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "contact": 1,
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1,
+          "bite": 1
+        },
+        "secondary": {
+          "chance": 20,
+          "boosts": {
+            "def": -1
+          }
+        },
+        "secondaries": [
+          {
+            "chance": 20,
+            "boosts": {
+              "def": -1
+            }
+          }
+        ],
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "DARK",
+        "category": "PHYSICAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "dracometeor": {
+      "raw": {
+        "type": "Dragon",
+        "category": "Special",
+        "basePower": 140,
+        "accuracy": 90,
+        "pp": 5,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1
+        },
+        "self": {
+          "boosts": {
+            "spa": -2
+          }
+        },
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "DRAGON",
+        "category": "SPECIAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "dragondance": {
+      "raw": {
+        "type": "Dragon",
+        "category": "Status",
+        "basePower": 0,
+        "accuracy": true,
+        "pp": 20,
+        "priority": 0,
+        "target": "self",
+        "critRatio": 1,
+        "flags": {
+          "snatch": 1,
+          "dance": 1,
+          "metronome": 1
+        },
+        "boosts": {
+          "atk": 1,
+          "spe": 1
+        },
+        "ignoreImmunity": true
+      },
+      "categories": {
+        "move_type": "DRAGON",
+        "category": "STATUS",
+        "damage_mode": "NO_DIRECT_DAMAGE",
+        "power_rule": "NOT_APPLICABLE",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "BYPASS_STANDARD_CHECK",
+        "move_target": "self",
+        "critical_mode": "NOT_APPLICABLE"
+      }
+    },
+    "dragonpulse": {
+      "raw": {
+        "type": "Dragon",
+        "category": "Special",
+        "basePower": 90,
+        "accuracy": 100,
+        "pp": 10,
+        "priority": 0,
+        "target": "any",
+        "critRatio": 1,
+        "flags": {
+          "protect": 1,
+          "mirror": 1,
+          "distance": 1,
+          "metronome": 1,
+          "pulse": 1
+        },
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "DRAGON",
+        "category": "SPECIAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "any",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "drillpeck": {
+      "raw": {
+        "type": "Flying",
+        "category": "Physical",
+        "basePower": 80,
+        "accuracy": 100,
+        "pp": 20,
+        "priority": 0,
+        "target": "any",
+        "critRatio": 1,
+        "flags": {
+          "contact": 1,
+          "protect": 1,
+          "mirror": 1,
+          "distance": 1,
+          "metronome": 1
+        },
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "FLYING",
+        "category": "PHYSICAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "any",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "earthpower": {
+      "raw": {
+        "type": "Ground",
+        "category": "Special",
+        "basePower": 90,
+        "accuracy": 100,
+        "pp": 10,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "protect": 1,
+          "mirror": 1,
+          "nonsky": 1,
+          "metronome": 1
+        },
+        "secondary": {
+          "chance": 10,
+          "boosts": {
+            "spd": -1
+          }
+        },
+        "secondaries": [
+          {
+            "chance": 10,
+            "boosts": {
+              "spd": -1
+            }
+          }
+        ],
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "GROUND",
+        "category": "SPECIAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "earthquake": {
+      "raw": {
+        "type": "Ground",
+        "category": "Physical",
+        "basePower": 100,
+        "accuracy": 100,
+        "pp": 10,
+        "priority": 0,
+        "target": "allAdjacent",
+        "critRatio": 1,
+        "flags": {
+          "protect": 1,
+          "mirror": 1,
+          "nonsky": 1,
+          "metronome": 1
+        },
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "GROUND",
+        "category": "PHYSICAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "allAdjacent",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "explosion": {
+      "raw": {
+        "type": "Normal",
+        "category": "Physical",
+        "basePower": 250,
+        "accuracy": 100,
+        "pp": 5,
+        "priority": 0,
+        "target": "allAdjacent",
+        "critRatio": 1,
+        "flags": {
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1,
+          "noparentalbond": 1
+        },
+        "selfdestruct": "always",
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "NORMAL",
+        "category": "PHYSICAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "allAdjacent",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "extremespeed": {
+      "raw": {
+        "type": "Normal",
+        "category": "Physical",
+        "basePower": 80,
+        "accuracy": 100,
+        "pp": 5,
+        "priority": 1,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "contact": 1,
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1
+        },
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "NORMAL",
+        "category": "PHYSICAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "fireblast": {
+      "raw": {
+        "type": "Fire",
+        "category": "Special",
+        "basePower": 120,
+        "accuracy": 85,
+        "pp": 5,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1
+        },
+        "secondary": {
+          "chance": 10,
+          "status": "brn"
+        },
+        "secondaries": [
+          {
+            "chance": 10,
+            "status": "brn"
+          }
+        ],
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "FIRE",
+        "category": "SPECIAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "firefang": {
+      "raw": {
+        "type": "Fire",
+        "category": "Physical",
+        "basePower": 65,
+        "accuracy": 95,
+        "pp": 15,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "contact": 1,
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1,
+          "bite": 1
+        },
+        "secondaries": [
+          {
+            "chance": 10,
+            "status": "brn"
+          },
+          {
+            "chance": 10,
+            "volatileStatus": "flinch"
+          }
+        ],
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "FIRE",
+        "category": "PHYSICAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "firepunch": {
+      "raw": {
+        "type": "Fire",
+        "category": "Physical",
+        "basePower": 75,
+        "accuracy": 100,
+        "pp": 15,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "contact": 1,
+          "protect": 1,
+          "mirror": 1,
+          "punch": 1,
+          "metronome": 1
+        },
+        "secondary": {
+          "chance": 10,
+          "status": "brn"
+        },
+        "secondaries": [
+          {
+            "chance": 10,
+            "status": "brn"
+          }
+        ],
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "FIRE",
+        "category": "PHYSICAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "flamethrower": {
+      "raw": {
+        "type": "Fire",
+        "category": "Special",
+        "basePower": 95,
+        "accuracy": 100,
+        "pp": 15,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1
+        },
+        "secondary": {
+          "chance": 10,
+          "status": "brn"
+        },
+        "secondaries": [
+          {
+            "chance": 10,
+            "status": "brn"
+          }
+        ],
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "FIRE",
+        "category": "SPECIAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "flashcannon": {
+      "raw": {
+        "type": "Steel",
+        "category": "Special",
+        "basePower": 80,
+        "accuracy": 100,
+        "pp": 10,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1
+        },
+        "secondary": {
+          "chance": 10,
+          "boosts": {
+            "spd": -1
+          }
+        },
+        "secondaries": [
+          {
+            "chance": 10,
+            "boosts": {
+              "spd": -1
+            }
+          }
+        ],
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "STEEL",
+        "category": "SPECIAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "focusblast": {
+      "raw": {
+        "type": "Fighting",
+        "category": "Special",
+        "basePower": 120,
+        "accuracy": 70,
+        "pp": 5,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1,
+          "bullet": 1
+        },
+        "secondary": {
+          "chance": 10,
+          "boosts": {
+            "spd": -1
+          }
+        },
+        "secondaries": [
+          {
+            "chance": 10,
+            "boosts": {
+              "spd": -1
+            }
+          }
+        ],
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "FIGHTING",
+        "category": "SPECIAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "grassknot": {
+      "raw": {
+        "type": "Grass",
+        "category": "Special",
+        "basePower": 0,
+        "accuracy": 100,
+        "pp": 20,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "contact": 1,
+          "protect": 1,
+          "mirror": 1,
+          "nonsky": 1,
+          "metronome": 1
+        },
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "GRASS",
+        "category": "SPECIAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "TARGET_WEIGHT",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "gyroball": {
+      "raw": {
+        "type": "Steel",
+        "category": "Physical",
+        "basePower": 0,
+        "accuracy": 100,
+        "pp": 5,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "contact": 1,
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1,
+          "bullet": 1
+        },
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "STEEL",
+        "category": "PHYSICAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "SPEED_RATIO",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "haze": {
+      "raw": {
+        "type": "Ice",
+        "category": "Status",
+        "basePower": 0,
+        "accuracy": true,
+        "pp": 30,
+        "priority": 0,
+        "target": "all",
+        "critRatio": 1,
+        "flags": {
+          "bypasssub": 1,
+          "metronome": 1
+        },
+        "ignoreImmunity": true
+      },
+      "categories": {
+        "move_type": "ICE",
+        "category": "STATUS",
+        "damage_mode": "NO_DIRECT_DAMAGE",
+        "power_rule": "NOT_APPLICABLE",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "BYPASS_STANDARD_CHECK",
+        "move_target": "all",
+        "critical_mode": "NOT_APPLICABLE"
+      }
+    },
+    "healbell": {
+      "raw": {
+        "type": "Normal",
+        "category": "Status",
+        "basePower": 0,
+        "accuracy": true,
+        "pp": 5,
+        "priority": 0,
+        "target": "allyTeam",
+        "critRatio": 1,
+        "flags": {
+          "snatch": 1,
+          "sound": 1,
+          "metronome": 1
+        },
+        "ignoreImmunity": true
+      },
+      "categories": {
+        "move_type": "NORMAL",
+        "category": "STATUS",
+        "damage_mode": "NO_DIRECT_DAMAGE",
+        "power_rule": "NOT_APPLICABLE",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "BYPASS_STANDARD_CHECK",
+        "move_target": "allyTeam",
+        "critical_mode": "NOT_APPLICABLE"
+      }
+    },
+    "heatwave": {
+      "raw": {
+        "type": "Fire",
+        "category": "Special",
+        "basePower": 100,
+        "accuracy": 90,
+        "pp": 10,
+        "priority": 0,
+        "target": "allAdjacentFoes",
+        "critRatio": 1,
+        "flags": {
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1,
+          "wind": 1
+        },
+        "secondary": {
+          "chance": 10,
+          "status": "brn"
+        },
+        "secondaries": [
+          {
+            "chance": 10,
+            "status": "brn"
+          }
+        ],
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "FIRE",
+        "category": "SPECIAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "allAdjacentFoes",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "hiddenpowerfire": {
+      "raw": {
+        "type": "Fire",
+        "category": "Special",
+        "basePower": 70,
+        "accuracy": 100,
+        "pp": 15,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "protect": 1,
+          "mirror": 1
+        },
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "FIRE",
+        "category": "SPECIAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "hiddenpowergrass": {
+      "raw": {
+        "type": "Grass",
+        "category": "Special",
+        "basePower": 70,
+        "accuracy": 100,
+        "pp": 15,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "protect": 1,
+          "mirror": 1
+        },
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "GRASS",
+        "category": "SPECIAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "hiddenpowerground": {
+      "raw": {
+        "type": "Ground",
+        "category": "Special",
+        "basePower": 70,
+        "accuracy": 100,
+        "pp": 15,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "protect": 1,
+          "mirror": 1
+        },
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "GROUND",
+        "category": "SPECIAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "hiddenpowerice": {
+      "raw": {
+        "type": "Ice",
+        "category": "Special",
+        "basePower": 70,
+        "accuracy": 100,
+        "pp": 15,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "protect": 1,
+          "mirror": 1
+        },
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "ICE",
+        "category": "SPECIAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "icebeam": {
+      "raw": {
+        "type": "Ice",
+        "category": "Special",
+        "basePower": 95,
+        "accuracy": 100,
+        "pp": 10,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1
+        },
+        "secondary": {
+          "chance": 10,
+          "status": "frz"
+        },
+        "secondaries": [
+          {
+            "chance": 10,
+            "status": "frz"
+          }
+        ],
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "ICE",
+        "category": "SPECIAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "icefang": {
+      "raw": {
+        "type": "Ice",
+        "category": "Physical",
+        "basePower": 65,
+        "accuracy": 95,
+        "pp": 15,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "contact": 1,
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1,
+          "bite": 1
+        },
+        "secondaries": [
+          {
+            "chance": 10,
+            "status": "frz"
+          },
+          {
+            "chance": 10,
+            "volatileStatus": "flinch"
+          }
+        ],
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "ICE",
+        "category": "PHYSICAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "icepunch": {
+      "raw": {
+        "type": "Ice",
+        "category": "Physical",
+        "basePower": 75,
+        "accuracy": 100,
+        "pp": 15,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "contact": 1,
+          "protect": 1,
+          "mirror": 1,
+          "punch": 1,
+          "metronome": 1
+        },
+        "secondary": {
+          "chance": 10,
+          "status": "frz"
+        },
+        "secondaries": [
+          {
+            "chance": 10,
+            "status": "frz"
+          }
+        ],
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "ICE",
+        "category": "PHYSICAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "icywind": {
+      "raw": {
+        "type": "Ice",
+        "category": "Special",
+        "basePower": 55,
+        "accuracy": 95,
+        "pp": 15,
+        "priority": 0,
+        "target": "allAdjacentFoes",
+        "critRatio": 1,
+        "flags": {
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1,
+          "wind": 1
+        },
+        "secondary": {
+          "chance": 100,
+          "boosts": {
+            "spe": -1
+          }
+        },
+        "secondaries": [
+          {
+            "chance": 100,
+            "boosts": {
+              "spe": -1
+            }
+          }
+        ],
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "ICE",
+        "category": "SPECIAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "allAdjacentFoes",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "ironhead": {
+      "raw": {
+        "type": "Steel",
+        "category": "Physical",
+        "basePower": 80,
+        "accuracy": 100,
+        "pp": 15,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "contact": 1,
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1
+        },
+        "secondary": {
+          "chance": 30,
+          "volatileStatus": "flinch"
+        },
+        "secondaries": [
+          {
+            "chance": 30,
+            "volatileStatus": "flinch"
+          }
+        ],
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "STEEL",
+        "category": "PHYSICAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "knockoff": {
+      "raw": {
+        "type": "Dark",
+        "category": "Physical",
+        "basePower": 20,
+        "accuracy": 100,
+        "pp": 20,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "contact": 1,
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1
+        },
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "DARK",
+        "category": "PHYSICAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "lavaplume": {
+      "raw": {
+        "type": "Fire",
+        "category": "Special",
+        "basePower": 80,
+        "accuracy": 100,
+        "pp": 15,
+        "priority": 0,
+        "target": "allAdjacent",
+        "critRatio": 1,
+        "flags": {
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1
+        },
+        "secondary": {
+          "chance": 30,
+          "status": "brn"
+        },
+        "secondaries": [
+          {
+            "chance": 30,
+            "status": "brn"
+          }
+        ],
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "FIRE",
+        "category": "SPECIAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "allAdjacent",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "leechseed": {
+      "raw": {
+        "type": "Grass",
+        "category": "Status",
+        "basePower": 0,
+        "accuracy": 90,
+        "pp": 10,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "protect": 1,
+          "reflectable": 1,
+          "mirror": 1,
+          "metronome": 1
+        },
+        "volatileStatus": "leechseed",
+        "ignoreImmunity": true,
+        "condition": {
+          "onResidualOrder": 10,
+          "onResidualSubOrder": 5
+        }
+      },
+      "categories": {
+        "move_type": "GRASS",
+        "category": "STATUS",
+        "damage_mode": "NO_DIRECT_DAMAGE",
+        "power_rule": "NOT_APPLICABLE",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NOT_APPLICABLE"
+      }
+    },
+    "magnetrise": {
+      "raw": {
+        "type": "Electric",
+        "category": "Status",
+        "basePower": 0,
+        "accuracy": true,
+        "pp": 10,
+        "priority": 0,
+        "target": "self",
+        "critRatio": 1,
+        "flags": {
+          "gravity": 1,
+          "metronome": 1
+        },
+        "volatileStatus": "magnetrise",
+        "ignoreImmunity": true,
+        "condition": {
+          "duration": 5,
+          "onResidualOrder": 10,
+          "onResidualSubOrder": 16
+        }
+      },
+      "categories": {
+        "move_type": "ELECTRIC",
+        "category": "STATUS",
+        "damage_mode": "NO_DIRECT_DAMAGE",
+        "power_rule": "NOT_APPLICABLE",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "BYPASS_STANDARD_CHECK",
+        "move_target": "self",
+        "critical_mode": "NOT_APPLICABLE"
+      }
+    },
+    "meteormash": {
+      "raw": {
+        "type": "Steel",
+        "category": "Physical",
+        "basePower": 100,
+        "accuracy": 85,
+        "pp": 10,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "contact": 1,
+          "protect": 1,
+          "mirror": 1,
+          "punch": 1,
+          "metronome": 1
+        },
+        "secondary": {
+          "chance": 20,
+          "self": {
+            "boosts": {
+              "atk": 1
+            }
+          }
+        },
+        "secondaries": [
+          {
+            "chance": 20,
+            "self": {
+              "boosts": {
+                "atk": 1
+              }
+            }
+          }
+        ],
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "STEEL",
+        "category": "PHYSICAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "outrage": {
+      "raw": {
+        "type": "Dragon",
+        "category": "Physical",
+        "basePower": 120,
+        "accuracy": 100,
+        "pp": 15,
+        "priority": 0,
+        "target": "randomNormal",
+        "critRatio": 1,
+        "flags": {
+          "contact": 1,
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1,
+          "failinstruct": 1
+        },
+        "self": {
+          "volatileStatus": "lockedmove"
+        },
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "DRAGON",
+        "category": "PHYSICAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "randomNormal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "overheat": {
+      "raw": {
+        "type": "Fire",
+        "category": "Special",
+        "basePower": 140,
+        "accuracy": 90,
+        "pp": 5,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1
+        },
+        "self": {
+          "boosts": {
+            "spa": -2
+          }
+        },
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "FIRE",
+        "category": "SPECIAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "payback": {
+      "raw": {
+        "type": "Dark",
+        "category": "Physical",
+        "basePower": 50,
+        "accuracy": 100,
+        "pp": 10,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "contact": 1,
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1
+        },
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "DARK",
+        "category": "PHYSICAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "ACTION_ORDER",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "protect": {
+      "raw": {
+        "type": "Normal",
+        "category": "Status",
+        "basePower": 0,
+        "accuracy": true,
+        "pp": 10,
+        "priority": 3,
+        "target": "self",
+        "critRatio": 1,
+        "flags": {
+          "noassist": 1,
+          "failcopycat": 1
+        },
+        "volatileStatus": "protect",
+        "ignoreImmunity": true,
+        "condition": {
+          "duration": 1,
+          "onTryHitPriority": 3
+        }
+      },
+      "categories": {
+        "move_type": "NORMAL",
+        "category": "STATUS",
+        "damage_mode": "NO_DIRECT_DAMAGE",
+        "power_rule": "NOT_APPLICABLE",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "BYPASS_STANDARD_CHECK",
+        "move_target": "self",
+        "critical_mode": "NOT_APPLICABLE"
+      }
+    },
+    "psychic": {
+      "raw": {
+        "type": "Psychic",
+        "category": "Special",
+        "basePower": 90,
+        "accuracy": 100,
+        "pp": 10,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1
+        },
+        "secondary": {
+          "chance": 10,
+          "boosts": {
+            "spd": -1
+          }
+        },
+        "secondaries": [
+          {
+            "chance": 10,
+            "boosts": {
+              "spd": -1
+            }
+          }
+        ],
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "PSYCHIC",
+        "category": "SPECIAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "pursuit": {
+      "raw": {
+        "type": "Dark",
+        "category": "Physical",
+        "basePower": 40,
+        "accuracy": 100,
+        "pp": 20,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "contact": 1,
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1
+        },
+        "ignoreImmunity": false,
+        "condition": {
+          "duration": 1
+        }
+      },
+      "categories": {
+        "move_type": "DARK",
+        "category": "PHYSICAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "TARGET_SWITCH",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "rapidspin": {
+      "raw": {
+        "type": "Normal",
+        "category": "Physical",
+        "basePower": 20,
+        "accuracy": 100,
+        "pp": 40,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "contact": 1,
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1
+        },
+        "self": {},
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "NORMAL",
+        "category": "PHYSICAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "recover": {
+      "raw": {
+        "type": "Normal",
+        "category": "Status",
+        "basePower": 0,
+        "accuracy": true,
+        "pp": 10,
+        "priority": 0,
+        "target": "self",
+        "critRatio": 1,
+        "flags": {
+          "snatch": 1,
+          "heal": 1,
+          "metronome": 1
+        },
+        "heal": [
+          1,
+          2
+        ],
+        "ignoreImmunity": true
+      },
+      "categories": {
+        "move_type": "NORMAL",
+        "category": "STATUS",
+        "damage_mode": "NO_DIRECT_DAMAGE",
+        "power_rule": "NOT_APPLICABLE",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "BYPASS_STANDARD_CHECK",
+        "move_target": "self",
+        "critical_mode": "NOT_APPLICABLE"
+      }
+    },
+    "reflect": {
+      "raw": {
+        "type": "Psychic",
+        "category": "Status",
+        "basePower": 0,
+        "accuracy": true,
+        "pp": 20,
+        "priority": 0,
+        "target": "allySide",
+        "critRatio": 1,
+        "flags": {
+          "snatch": 1,
+          "metronome": 1
+        },
+        "sideCondition": "reflect",
+        "ignoreImmunity": true,
+        "condition": {
+          "duration": 5,
+          "onSideResidualOrder": 1
+        }
+      },
+      "categories": {
+        "move_type": "PSYCHIC",
+        "category": "STATUS",
+        "damage_mode": "NO_DIRECT_DAMAGE",
+        "power_rule": "NOT_APPLICABLE",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "BYPASS_STANDARD_CHECK",
+        "move_target": "allySide",
+        "critical_mode": "NOT_APPLICABLE"
+      }
+    },
+    "refresh": {
+      "raw": {
+        "type": "Normal",
+        "category": "Status",
+        "basePower": 0,
+        "accuracy": true,
+        "pp": 20,
+        "priority": 0,
+        "target": "self",
+        "critRatio": 1,
+        "flags": {
+          "snatch": 1,
+          "metronome": 1
+        },
+        "ignoreImmunity": true
+      },
+      "categories": {
+        "move_type": "NORMAL",
+        "category": "STATUS",
+        "damage_mode": "NO_DIRECT_DAMAGE",
+        "power_rule": "NOT_APPLICABLE",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "BYPASS_STANDARD_CHECK",
+        "move_target": "self",
+        "critical_mode": "NOT_APPLICABLE"
+      }
+    },
+    "rest": {
+      "raw": {
+        "type": "Psychic",
+        "category": "Status",
+        "basePower": 0,
+        "accuracy": true,
+        "pp": 10,
+        "priority": 0,
+        "target": "self",
+        "critRatio": 1,
+        "flags": {
+          "snatch": 1,
+          "heal": 1,
+          "metronome": 1
+        },
+        "ignoreImmunity": true
+      },
+      "categories": {
+        "move_type": "PSYCHIC",
+        "category": "STATUS",
+        "damage_mode": "NO_DIRECT_DAMAGE",
+        "power_rule": "NOT_APPLICABLE",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "BYPASS_STANDARD_CHECK",
+        "move_target": "self",
+        "critical_mode": "NOT_APPLICABLE"
+      }
+    },
+    "roar": {
+      "raw": {
+        "type": "Normal",
+        "category": "Status",
+        "basePower": 0,
+        "accuracy": 100,
+        "pp": 20,
+        "priority": -6,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "protect": 1,
+          "mirror": 1,
+          "sound": 1,
+          "bypasssub": 1,
+          "metronome": 1
+        },
+        "forceSwitch": true,
+        "ignoreImmunity": true
+      },
+      "categories": {
+        "move_type": "NORMAL",
+        "category": "STATUS",
+        "damage_mode": "NO_DIRECT_DAMAGE",
+        "power_rule": "NOT_APPLICABLE",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NOT_APPLICABLE"
+      }
+    },
+    "rockslide": {
+      "raw": {
+        "type": "Rock",
+        "category": "Physical",
+        "basePower": 75,
+        "accuracy": 90,
+        "pp": 10,
+        "priority": 0,
+        "target": "allAdjacentFoes",
+        "critRatio": 1,
+        "flags": {
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1
+        },
+        "secondary": {
+          "chance": 30,
+          "volatileStatus": "flinch"
+        },
+        "secondaries": [
+          {
+            "chance": 30,
+            "volatileStatus": "flinch"
+          }
+        ],
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "ROCK",
+        "category": "PHYSICAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "allAdjacentFoes",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "roost": {
+      "raw": {
+        "type": "Flying",
+        "category": "Status",
+        "basePower": 0,
+        "accuracy": true,
+        "pp": 10,
+        "priority": 0,
+        "target": "self",
+        "critRatio": 1,
+        "flags": {
+          "snatch": 1,
+          "heal": 1,
+          "metronome": 1
+        },
+        "self": {
+          "volatileStatus": "roost"
+        },
+        "heal": [
+          1,
+          2
+        ],
+        "ignoreImmunity": true,
+        "condition": {
+          "duration": 1,
+          "onResidualOrder": 25,
+          "onTypePriority": -1
+        }
+      },
+      "categories": {
+        "move_type": "FLYING",
+        "category": "STATUS",
+        "damage_mode": "NO_DIRECT_DAMAGE",
+        "power_rule": "NOT_APPLICABLE",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "BYPASS_STANDARD_CHECK",
+        "move_target": "self",
+        "critical_mode": "NOT_APPLICABLE"
+      }
+    },
+    "seedflare": {
+      "raw": {
+        "type": "Grass",
+        "category": "Special",
+        "basePower": 120,
+        "accuracy": 85,
+        "pp": 5,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1
+        },
+        "secondary": {
+          "chance": 40,
+          "boosts": {
+            "spd": -2
+          }
+        },
+        "secondaries": [
+          {
+            "chance": 40,
+            "boosts": {
+              "spd": -2
+            }
+          }
+        ],
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "GRASS",
+        "category": "SPECIAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "seismictoss": {
+      "raw": {
+        "type": "Fighting",
+        "category": "Physical",
+        "basePower": 0,
+        "accuracy": 100,
+        "pp": 20,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "contact": 1,
+          "protect": 1,
+          "mirror": 1,
+          "nonsky": 1,
+          "metronome": 1
+        },
+        "damage": "level",
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "FIGHTING",
+        "category": "PHYSICAL",
+        "damage_mode": "FIXED_DAMAGE",
+        "power_rule": "NOT_APPLICABLE",
+        "fixed_damage_rule": "USER_LEVEL",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NOT_APPLICABLE"
+      }
+    },
+    "shadowball": {
+      "raw": {
+        "type": "Ghost",
+        "category": "Special",
+        "basePower": 80,
+        "accuracy": 100,
+        "pp": 15,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1,
+          "bullet": 1
+        },
+        "secondary": {
+          "chance": 20,
+          "boosts": {
+            "spd": -1
+          }
+        },
+        "secondaries": [
+          {
+            "chance": 20,
+            "boosts": {
+              "spd": -1
+            }
+          }
+        ],
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "GHOST",
+        "category": "SPECIAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "slackoff": {
+      "raw": {
+        "type": "Normal",
+        "category": "Status",
+        "basePower": 0,
+        "accuracy": true,
+        "pp": 10,
+        "priority": 0,
+        "target": "self",
+        "critRatio": 1,
+        "flags": {
+          "snatch": 1,
+          "heal": 1,
+          "metronome": 1
+        },
+        "heal": [
+          1,
+          2
+        ],
+        "ignoreImmunity": true
+      },
+      "categories": {
+        "move_type": "NORMAL",
+        "category": "STATUS",
+        "damage_mode": "NO_DIRECT_DAMAGE",
+        "power_rule": "NOT_APPLICABLE",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "BYPASS_STANDARD_CHECK",
+        "move_target": "self",
+        "critical_mode": "NOT_APPLICABLE"
+      }
+    },
+    "sleeptalk": {
+      "raw": {
+        "type": "Normal",
+        "category": "Status",
+        "basePower": 0,
+        "accuracy": true,
+        "pp": 10,
+        "priority": 0,
+        "target": "self",
+        "critRatio": 1,
+        "flags": {
+          "nosleeptalk": 1,
+          "noassist": 1,
+          "failcopycat": 1
+        },
+        "sleepUsable": true,
+        "callsMove": true,
+        "ignoreImmunity": true
+      },
+      "categories": {
+        "move_type": "NORMAL",
+        "category": "STATUS",
+        "damage_mode": "NO_DIRECT_DAMAGE",
+        "power_rule": "NOT_APPLICABLE",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "BYPASS_STANDARD_CHECK",
+        "move_target": "self",
+        "critical_mode": "NOT_APPLICABLE"
+      }
+    },
+    "sludgebomb": {
+      "raw": {
+        "type": "Poison",
+        "category": "Special",
+        "basePower": 90,
+        "accuracy": 100,
+        "pp": 10,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1,
+          "bullet": 1
+        },
+        "secondary": {
+          "chance": 30,
+          "status": "psn"
+        },
+        "secondaries": [
+          {
+            "chance": 30,
+            "status": "psn"
+          }
+        ],
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "POISON",
+        "category": "SPECIAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "softboiled": {
+      "raw": {
+        "type": "Normal",
+        "category": "Status",
+        "basePower": 0,
+        "accuracy": true,
+        "pp": 10,
+        "priority": 0,
+        "target": "self",
+        "critRatio": 1,
+        "flags": {
+          "snatch": 1,
+          "heal": 1,
+          "metronome": 1
+        },
+        "heal": [
+          1,
+          2
+        ],
+        "ignoreImmunity": true
+      },
+      "categories": {
+        "move_type": "NORMAL",
+        "category": "STATUS",
+        "damage_mode": "NO_DIRECT_DAMAGE",
+        "power_rule": "NOT_APPLICABLE",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "BYPASS_STANDARD_CHECK",
+        "move_target": "self",
+        "critical_mode": "NOT_APPLICABLE"
+      }
+    },
+    "spikes": {
+      "raw": {
+        "type": "Ground",
+        "category": "Status",
+        "basePower": 0,
+        "accuracy": true,
+        "pp": 20,
+        "priority": 0,
+        "target": "foeSide",
+        "critRatio": 1,
+        "flags": {
+          "metronome": 1,
+          "mustpressure": 1
+        },
+        "sideCondition": "spikes",
+        "ignoreImmunity": true,
+        "condition": {
+          "onEntryHazardPriority": 2
+        }
+      },
+      "categories": {
+        "move_type": "GROUND",
+        "category": "STATUS",
+        "damage_mode": "NO_DIRECT_DAMAGE",
+        "power_rule": "NOT_APPLICABLE",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "BYPASS_STANDARD_CHECK",
+        "move_target": "foeSide",
+        "critical_mode": "NOT_APPLICABLE"
+      }
+    },
+    "stealthrock": {
+      "raw": {
+        "type": "Rock",
+        "category": "Status",
+        "basePower": 0,
+        "accuracy": true,
+        "pp": 20,
+        "priority": 0,
+        "target": "foeSide",
+        "critRatio": 1,
+        "flags": {
+          "metronome": 1,
+          "mustpressure": 1
+        },
+        "sideCondition": "stealthrock",
+        "ignoreImmunity": true,
+        "condition": {
+          "onEntryHazardPriority": 1
+        }
+      },
+      "categories": {
+        "move_type": "ROCK",
+        "category": "STATUS",
+        "damage_mode": "NO_DIRECT_DAMAGE",
+        "power_rule": "NOT_APPLICABLE",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "BYPASS_STANDARD_CHECK",
+        "move_target": "foeSide",
+        "critical_mode": "NOT_APPLICABLE"
+      }
+    },
+    "stoneedge": {
+      "raw": {
+        "type": "Rock",
+        "category": "Physical",
+        "basePower": 100,
+        "accuracy": 80,
+        "pp": 5,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 2,
+        "flags": {
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1
+        },
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "ROCK",
+        "category": "PHYSICAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "HIGH"
+      }
+    },
+    "substitute": {
+      "raw": {
+        "type": "Normal",
+        "category": "Status",
+        "basePower": 0,
+        "accuracy": true,
+        "pp": 10,
+        "priority": 0,
+        "target": "self",
+        "critRatio": 1,
+        "flags": {
+          "snatch": 1,
+          "nonsky": 1,
+          "metronome": 1
+        },
+        "volatileStatus": "substitute",
+        "ignoreImmunity": true,
+        "condition": {
+          "onTryPrimaryHitPriority": -1
+        }
+      },
+      "categories": {
+        "move_type": "NORMAL",
+        "category": "STATUS",
+        "damage_mode": "NO_DIRECT_DAMAGE",
+        "power_rule": "NOT_APPLICABLE",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "BYPASS_STANDARD_CHECK",
+        "move_target": "self",
+        "critical_mode": "NOT_APPLICABLE"
+      }
+    },
+    "superpower": {
+      "raw": {
+        "type": "Fighting",
+        "category": "Physical",
+        "basePower": 120,
+        "accuracy": 100,
+        "pp": 5,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "contact": 1,
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1
+        },
+        "self": {
+          "boosts": {
+            "atk": -1,
+            "def": -1
+          }
+        },
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "FIGHTING",
+        "category": "PHYSICAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "surf": {
+      "raw": {
+        "type": "Water",
+        "category": "Special",
+        "basePower": 95,
+        "accuracy": 100,
+        "pp": 15,
+        "priority": 0,
+        "target": "allAdjacent",
+        "critRatio": 1,
+        "flags": {
+          "protect": 1,
+          "mirror": 1,
+          "nonsky": 1,
+          "metronome": 1
+        },
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "WATER",
+        "category": "SPECIAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "allAdjacent",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "swordsdance": {
+      "raw": {
+        "type": "Normal",
+        "category": "Status",
+        "basePower": 0,
+        "accuracy": true,
+        "pp": 30,
+        "priority": 0,
+        "target": "self",
+        "critRatio": 1,
+        "flags": {
+          "snatch": 1,
+          "dance": 1,
+          "metronome": 1
+        },
+        "boosts": {
+          "atk": 2
+        },
+        "ignoreImmunity": true
+      },
+      "categories": {
+        "move_type": "NORMAL",
+        "category": "STATUS",
+        "damage_mode": "NO_DIRECT_DAMAGE",
+        "power_rule": "NOT_APPLICABLE",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "BYPASS_STANDARD_CHECK",
+        "move_target": "self",
+        "critical_mode": "NOT_APPLICABLE"
+      }
+    },
+    "taunt": {
+      "raw": {
+        "type": "Dark",
+        "category": "Status",
+        "basePower": 0,
+        "accuracy": 100,
+        "pp": 20,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "protect": 1,
+          "mirror": 1,
+          "bypasssub": 1,
+          "metronome": 1
+        },
+        "volatileStatus": "taunt",
+        "ignoreImmunity": true,
+        "condition": {
+          "onResidualOrder": 10,
+          "onBeforeMovePriority": 5,
+          "onResidualSubOrder": 15
+        }
+      },
+      "categories": {
+        "move_type": "DARK",
+        "category": "STATUS",
+        "damage_mode": "NO_DIRECT_DAMAGE",
+        "power_rule": "NOT_APPLICABLE",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NOT_APPLICABLE"
+      }
+    },
+    "thunderbolt": {
+      "raw": {
+        "type": "Electric",
+        "category": "Special",
+        "basePower": 95,
+        "accuracy": 100,
+        "pp": 15,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1
+        },
+        "secondary": {
+          "chance": 10,
+          "status": "par"
+        },
+        "secondaries": [
+          {
+            "chance": 10,
+            "status": "par"
+          }
+        ],
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "ELECTRIC",
+        "category": "SPECIAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "thunderwave": {
+      "raw": {
+        "type": "Electric",
+        "category": "Status",
+        "basePower": 0,
+        "accuracy": 100,
+        "pp": 20,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "protect": 1,
+          "reflectable": 1,
+          "mirror": 1,
+          "metronome": 1
+        },
+        "status": "par",
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "ELECTRIC",
+        "category": "STATUS",
+        "damage_mode": "NO_DIRECT_DAMAGE",
+        "power_rule": "NOT_APPLICABLE",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NOT_APPLICABLE"
+      }
+    },
+    "toxic": {
+      "raw": {
+        "type": "Poison",
+        "category": "Status",
+        "basePower": 0,
+        "accuracy": 85,
+        "pp": 10,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "protect": 1,
+          "reflectable": 1,
+          "mirror": 1,
+          "metronome": 1
+        },
+        "status": "tox",
+        "ignoreImmunity": true,
+        "condition": {
+          "noCopy": true,
+          "duration": 1,
+          "onSourceInvulnerabilityPriority": 1
+        }
+      },
+      "categories": {
+        "move_type": "POISON",
+        "category": "STATUS",
+        "damage_mode": "NO_DIRECT_DAMAGE",
+        "power_rule": "NOT_APPLICABLE",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NOT_APPLICABLE"
+      }
+    },
+    "toxicspikes": {
+      "raw": {
+        "type": "Poison",
+        "category": "Status",
+        "basePower": 0,
+        "accuracy": true,
+        "pp": 20,
+        "priority": 0,
+        "target": "foeSide",
+        "critRatio": 1,
+        "flags": {
+          "metronome": 1,
+          "mustpressure": 1
+        },
+        "sideCondition": "toxicspikes",
+        "ignoreImmunity": true,
+        "condition": {
+          "onEntryHazardPriority": 3
+        }
+      },
+      "categories": {
+        "move_type": "POISON",
+        "category": "STATUS",
+        "damage_mode": "NO_DIRECT_DAMAGE",
+        "power_rule": "NOT_APPLICABLE",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "BYPASS_STANDARD_CHECK",
+        "move_target": "foeSide",
+        "critical_mode": "NOT_APPLICABLE"
+      }
+    },
+    "trick": {
+      "raw": {
+        "type": "Psychic",
+        "category": "Status",
+        "basePower": 0,
+        "accuracy": 100,
+        "pp": 10,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "protect": 1,
+          "mirror": 1,
+          "allyanim": 1,
+          "noassist": 1,
+          "failcopycat": 1
+        },
+        "ignoreImmunity": true
+      },
+      "categories": {
+        "move_type": "PSYCHIC",
+        "category": "STATUS",
+        "damage_mode": "NO_DIRECT_DAMAGE",
+        "power_rule": "NOT_APPLICABLE",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NOT_APPLICABLE"
+      }
+    },
+    "uturn": {
+      "raw": {
+        "type": "Bug",
+        "category": "Physical",
+        "basePower": 70,
+        "accuracy": 100,
+        "pp": 20,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "contact": 1,
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1
+        },
+        "selfSwitch": true,
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "BUG",
+        "category": "PHYSICAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "waterfall": {
+      "raw": {
+        "type": "Water",
+        "category": "Physical",
+        "basePower": 80,
+        "accuracy": 100,
+        "pp": 15,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "contact": 1,
+          "protect": 1,
+          "mirror": 1,
+          "metronome": 1
+        },
+        "secondary": {
+          "chance": 20,
+          "volatileStatus": "flinch"
+        },
+        "secondaries": [
+          {
+            "chance": 20,
+            "volatileStatus": "flinch"
+          }
+        ],
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "WATER",
+        "category": "PHYSICAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "whirlwind": {
+      "raw": {
+        "type": "Normal",
+        "category": "Status",
+        "basePower": 0,
+        "accuracy": 100,
+        "pp": 20,
+        "priority": -6,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "protect": 1,
+          "mirror": 1,
+          "bypasssub": 1,
+          "metronome": 1
+        },
+        "forceSwitch": true,
+        "ignoreImmunity": true
+      },
+      "categories": {
+        "move_type": "NORMAL",
+        "category": "STATUS",
+        "damage_mode": "NO_DIRECT_DAMAGE",
+        "power_rule": "NOT_APPLICABLE",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NOT_APPLICABLE"
+      }
+    },
+    "willowisp": {
+      "raw": {
+        "type": "Fire",
+        "category": "Status",
+        "basePower": 0,
+        "accuracy": 75,
+        "pp": 15,
+        "priority": 0,
+        "target": "normal",
+        "critRatio": 1,
+        "flags": {
+          "protect": 1,
+          "reflectable": 1,
+          "mirror": 1,
+          "metronome": 1
+        },
+        "status": "brn",
+        "ignoreImmunity": true
+      },
+      "categories": {
+        "move_type": "FIRE",
+        "category": "STATUS",
+        "damage_mode": "NO_DIRECT_DAMAGE",
+        "power_rule": "NOT_APPLICABLE",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "normal",
+        "critical_mode": "NOT_APPLICABLE"
+      }
+    },
+    "wingattack": {
+      "raw": {
+        "type": "Flying",
+        "category": "Physical",
+        "basePower": 60,
+        "accuracy": 100,
+        "pp": 35,
+        "priority": 0,
+        "target": "any",
+        "critRatio": 1,
+        "flags": {
+          "contact": 1,
+          "protect": 1,
+          "mirror": 1,
+          "distance": 1,
+          "metronome": 1
+        },
+        "ignoreImmunity": false
+      },
+      "categories": {
+        "move_type": "FLYING",
+        "category": "PHYSICAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "NUMBER_CHECK",
+        "move_target": "any",
+        "critical_mode": "NORMAL"
+      }
+    },
+    "wish": {
+      "raw": {
+        "type": "Normal",
+        "category": "Status",
+        "basePower": 0,
+        "accuracy": true,
+        "pp": 10,
+        "priority": 0,
+        "target": "self",
+        "critRatio": 1,
+        "flags": {
+          "heal": 1,
+          "metronome": 1
+        },
+        "slotCondition": "Wish",
+        "ignoreImmunity": true,
+        "condition": {
+          "duration": 2,
+          "onResidualOrder": 7
+        }
+      },
+      "categories": {
+        "move_type": "NORMAL",
+        "category": "STATUS",
+        "damage_mode": "NO_DIRECT_DAMAGE",
+        "power_rule": "NOT_APPLICABLE",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "BYPASS_STANDARD_CHECK",
+        "move_target": "self",
+        "critical_mode": "NOT_APPLICABLE"
+      }
+    },
+    "struggle": {
+      "raw": {
+        "basePower": 50,
+        "pp": 1,
+        "accuracy": true,
+        "priority": 0,
+        "type": "Normal",
+        "category": "Physical",
+        "target": "randomNormal",
+        "flags": {
+          "contact": 1,
+          "protect": 1
+        }
+      },
+      "categories": {
+        "move_type": "TYPELESS",
+        "category": "PHYSICAL",
+        "damage_mode": "NORMAL_FORMULA",
+        "power_rule": "FIXED",
+        "fixed_damage_rule": "NOT_APPLICABLE",
+        "accuracy_mode": "BYPASS_STANDARD_CHECK",
+        "move_target": "randomNormal",
+        "critical_mode": "NORMAL"
+      }
+    }
+  },
+  "deferred": [
+    "weather representation: no existing field/category; user explicitly deferred discussion"
+  ]
+}

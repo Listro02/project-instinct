@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-23",
+  "status": "PROPOSED_CONFIGURATION_INSTANTIATED_COUNT_ONLY",
+  "torch_version": "2.14.1+xpu",
+  "execution_device": "cpu",
+  "configuration": {
+    "d_model": 128,
+    "num_layers": 3,
+    "nhead": 4,
+    "dim_feedforward": 512,
+    "activation": "relu",
+    "dropout": 0.1,
+    "layer_norm_eps": 0.00001,
+    "norm_first": true,
+    "batch_first": true,
+    "bias": true,
+    "final_layer_norm": true
+  },
+  "per_layer_parameters": [198272, 198272, 198272],
+  "final_norm_parameters": 256,
+  "total_encoder_parameters": 595072,
+  "execution_scope": "독립적으로 생성한3개 TransformerEncoderLayer와 마지막LayerNorm의 파라미터 수만 확인. forward·학습·대전·XPU 실행·지연 측정을 수행하지 않음.",
+  "excludes": "입력 임베딩/종류별 투영/종류 임베딩/후보 점수층/critic",
+  "initialization_in_count_run": "라이브러리 기본 초기값. 제안한Xavier 재초기화 실행 검증이 아니며 파라미터 수에는 영향을 주지 않음.",
+  "reproduction": {
+    "runner": "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python",
+    "python": [
+      "import torch",
+      "from torch import nn",
+      "layers=nn.ModuleList([nn.TransformerEncoderLayer(d_model=128,nhead=4,dim_feedforward=512,dropout=0.1,activation='relu',layer_norm_eps=1e-5,batch_first=True,norm_first=True,bias=True) for _ in range(3)])",
+      "final_norm=nn.LayerNorm(128,eps=1e-5)",
+      "print(torch.__version__,[sum(p.numel() for p in layer.parameters()) for layer in layers],sum(p.numel() for p in final_norm.parameters()),sum(p.numel() for p in layers.parameters())+sum(p.numel() for p in final_norm.parameters()))"
+    ]
+  }
+}

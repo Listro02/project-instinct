@@ -1,0 +1,3310 @@
+{
+  "schema_version": "input-effects-0.5",
+  "status": "selected_static_contract_with_generated_struggle; not_complete_live_encoder",
+  "base_contract": {
+    "path": "docs/input-contract-v0.3.json",
+    "sha256": "300d096f9a62dd04806bcd88fc1d4ee0bd6c2c359e7c9aa6b8d1cfef5cad578d"
+  },
+  "format": "gen4ou",
+  "revision": "c0845f33d381402dfcb18ce324c20a94f18af075",
+  "scope": "Only selected meanings from tasks 1-6 and adopted choices 1-4; no extra game mechanics inferred from arbitrary callbacks.",
+  "dictionaries": {
+    "effect_kind": [
+      {
+        "id": 0,
+        "value": "ACTION_RESTRICTION",
+        "description": "선택/실행/교체 제한"
+      },
+      {
+        "id": 1,
+        "value": "BLOCK",
+        "description": "조건에 해당하는 기술/효과 경로 차단"
+      },
+      {
+        "id": 2,
+        "value": "DAMAGE_MODIFIER",
+        "description": "선정 피해 경로의 배율"
+      },
+      {
+        "id": 3,
+        "value": "DAMAGE_RECEIVER",
+        "description": "피해 수용체를 관련 대타 상태로 전환"
+      },
+      {
+        "id": 4,
+        "value": "DEFENSE_FOR_DAMAGE_MODIFIER",
+        "description": "연결한 기술의 피해 계산용 방어 배율"
+      },
+      {
+        "id": 5,
+        "value": "DURATION_RULE",
+        "description": "기본 지속 규칙의 조건부 대안"
+      },
+      {
+        "id": 6,
+        "value": "EFFECT_CONTROL",
+        "description": "효과 부여 거절 또는 관련 현재 상태 해제"
+      },
+      {
+        "id": 7,
+        "value": "HP",
+        "description": "HP 회복·피해·반동·비용·기절"
+      },
+      {
+        "id": 8,
+        "value": "ITEM_CHANGE",
+        "description": "도구 교환·제거·획득 차단·소모"
+      },
+      {
+        "id": 9,
+        "value": "MOVE_ATTRIBUTE",
+        "description": "조건부 기술 속성 변경; 현재 범위는 명중 판정 방식 SET"
+      },
+      {
+        "id": 10,
+        "value": "MOVE_CALL",
+        "description": "자기 호출 가능 집합에서 기술 호출"
+      },
+      {
+        "id": 11,
+        "value": "MOVE_LOCK",
+        "description": "연결된 기술 선택 구속"
+      },
+      {
+        "id": 12,
+        "value": "PP_COST",
+        "description": "해당 사용의 PP 비용 기준/증가분"
+      },
+      {
+        "id": 13,
+        "value": "SECONDARY_PROBABILITY_MODIFIER",
+        "description": "연결한 부가효과의 명목 확률 배율"
+      },
+      {
+        "id": 14,
+        "value": "SIDE_EFFECT",
+        "description": "진영 또는 슬롯 상태의 설치·겹수 추가·제거"
+      },
+      {
+        "id": 15,
+        "value": "STATUS",
+        "description": "주요/일시 상태의 부여·치료·교체·제거"
+      },
+      {
+        "id": 16,
+        "value": "STAT_STAGE",
+        "description": "능력치 단계 변화/초기화/변화 차단"
+      },
+      {
+        "id": 17,
+        "value": "SWITCH",
+        "description": "교체 요청 또는 교체 전 가로채기"
+      },
+      {
+        "id": 18,
+        "value": "TYPE_CHANGE",
+        "description": "특정 타입 제거 등 일시적 타입 변화"
+      },
+      {
+        "id": 19,
+        "value": "TYPE_IMMUNITY",
+        "description": "특정 타입 면역"
+      }
+    ],
+    "operation": [
+      {
+        "id": 0,
+        "value": "ADD",
+        "description": "PP 사용 비용 증가"
+      },
+      {
+        "id": 1,
+        "value": "ADD_LAYER",
+        "description": "겹수 증가"
+      },
+      {
+        "id": 2,
+        "value": "ADD_STAGES",
+        "description": "단계 증감"
+      },
+      {
+        "id": 3,
+        "value": "APPLY",
+        "description": "상태 부여"
+      },
+      {
+        "id": 4,
+        "value": "BLOCK",
+        "description": "관련 경로 차단"
+      },
+      {
+        "id": 5,
+        "value": "BLOCK_ACQUISITION",
+        "description": "이후 도구 획득 차단"
+      },
+      {
+        "id": 6,
+        "value": "CALL",
+        "description": "기술 호출"
+      },
+      {
+        "id": 7,
+        "value": "CONSUME",
+        "description": "도구 소모"
+      },
+      {
+        "id": 8,
+        "value": "CURE",
+        "description": "주요 상태 치료"
+      },
+      {
+        "id": 9,
+        "value": "DAMAGE",
+        "description": "HP 손실"
+      },
+      {
+        "id": 10,
+        "value": "DISABLE_SELECTION",
+        "description": "기술 선택 제한"
+      },
+      {
+        "id": 11,
+        "value": "FAINT",
+        "description": "HP 비용과 구별되는 사용자 기절"
+      },
+      {
+        "id": 12,
+        "value": "GRANT",
+        "description": "면역 부여"
+      },
+      {
+        "id": 13,
+        "value": "HEAL",
+        "description": "회복"
+      },
+      {
+        "id": 14,
+        "value": "HP_COST",
+        "description": "사용자 HP 비용"
+      },
+      {
+        "id": 15,
+        "value": "INTERCEPT",
+        "description": "교체 이탈 전 처리"
+      },
+      {
+        "id": 16,
+        "value": "LOCK",
+        "description": "연결된 기술 선택 유지"
+      },
+      {
+        "id": 17,
+        "value": "MULTIPLY",
+        "description": "배율 곱하기"
+      },
+      {
+        "id": 18,
+        "value": "PREVENT_EXECUTION",
+        "description": "이미 선택된 기술의 실행 방지"
+      },
+      {
+        "id": 19,
+        "value": "PREVENT_SWITCH",
+        "description": "교체 제한"
+      },
+      {
+        "id": 20,
+        "value": "RECOIL",
+        "description": "반동 HP 손실. 비율의 기준은 basis_ref/basis_measure로 구별"
+      },
+      {
+        "id": 21,
+        "value": "REDIRECT_DAMAGE",
+        "description": "피해 수용체 전환"
+      },
+      {
+        "id": 22,
+        "value": "REJECT_APPLICATION",
+        "description": "이번 효과 부여 시도 거절; 기존 상태 삭제 아님"
+      },
+      {
+        "id": 23,
+        "value": "REMOVE",
+        "description": "선정 상태/도구/타입 제거"
+      },
+      {
+        "id": 24,
+        "value": "REMOVE_EFFECT",
+        "description": "관련 현재 상태 해제"
+      },
+      {
+        "id": 25,
+        "value": "REPLACE",
+        "description": "기존 상태/효과 경로 교체"
+      },
+      {
+        "id": 26,
+        "value": "RESET_STAGES",
+        "description": "선정 단계 초기화"
+      },
+      {
+        "id": 27,
+        "value": "SET",
+        "description": "PP 비용/지속 규칙의 기준 설정; 현재 PP 대입 아님"
+      },
+      {
+        "id": 28,
+        "value": "SET_PRESENT",
+        "description": "진영/슬롯 효과 생성"
+      },
+      {
+        "id": 29,
+        "value": "SWAP",
+        "description": "두 대상의 도구 슬롯 교환"
+      },
+      {
+        "id": 30,
+        "value": "SWITCH",
+        "description": "교체 요청"
+      }
+    ],
+    "target_scope": [
+      {
+        "id": 0,
+        "value": "ALL_ACTIVE",
+        "description": "출전 개체의 집합"
+      },
+      {
+        "id": 1,
+        "value": "EVENT_ATTACKER",
+        "description": "피격 사건의 공격자 역할"
+      },
+      {
+        "id": 2,
+        "value": "EVENT_DAMAGE_RECIPIENT",
+        "description": "해당 피해 사건의 수혜/피격 역할"
+      },
+      {
+        "id": 3,
+        "value": "EVENT_ENTRANT",
+        "description": "진입 사건의 아직 특정하지 않은 개체"
+      },
+      {
+        "id": 4,
+        "value": "EVENT_HEAL_RECIPIENT",
+        "description": "해당 회복 사건의 수혜 역할"
+      },
+      {
+        "id": 5,
+        "value": "EVENT_INCOMING_EFFECT",
+        "description": "유입 효과 역할"
+      },
+      {
+        "id": 6,
+        "value": "EVENT_INCOMING_MOVE",
+        "description": "유입 기술 역할"
+      },
+      {
+        "id": 7,
+        "value": "EVENT_PP_PAYER_MOVE",
+        "description": "해당 사건에서 PP를 지불하는 기술 역할"
+      },
+      {
+        "id": 8,
+        "value": "EVENT_SECONDARY_EFFECT",
+        "description": "관련 기술의 개별 부가효과 역할"
+      },
+      {
+        "id": 9,
+        "value": "OPPONENT",
+        "description": "현재 상대 개체"
+      },
+      {
+        "id": 10,
+        "value": "OPPONENT_SIDE",
+        "description": "상대 진영"
+      },
+      {
+        "id": 11,
+        "value": "OWN_SIDE",
+        "description": "자기 진영"
+      },
+      {
+        "id": 12,
+        "value": "OWN_SLOT",
+        "description": "자기 전투 슬롯의 현재/해소 시점 수혜자"
+      },
+      {
+        "id": 13,
+        "value": "OWN_TEAM",
+        "description": "자기 팀 전체"
+      },
+      {
+        "id": 14,
+        "value": "RELATED_EFFECT",
+        "description": "참조한 효과 정의/명목 속성"
+      },
+      {
+        "id": 15,
+        "value": "RELATED_MOVE",
+        "description": "연결된 구체 기술 인스턴스"
+      },
+      {
+        "id": 16,
+        "value": "RELATED_STATE",
+        "description": "참조 정의에 대응하는 현재 상태"
+      },
+      {
+        "id": 17,
+        "value": "USER",
+        "description": "사용자 개체"
+      }
+    ],
+    "trigger": [
+      {
+        "id": 0,
+        "value": "ADDITIONAL_PP_CONSUMPTION",
+        "description": "엔진이 추가 PP 비용을 처리할 때"
+      },
+      {
+        "id": 1,
+        "value": "AFTER_HIT",
+        "description": "타격 후 처리"
+      },
+      {
+        "id": 2,
+        "value": "AFTER_HIT_OR_SUB_DAMAGE",
+        "description": "타격 후 또는 대타 피해 후의 후속 처리; 원소스의 경로별 생존 조건은 표현 경계에 기록"
+      },
+      {
+        "id": 3,
+        "value": "AFTER_MOVE",
+        "description": "기술 처리 후"
+      },
+      {
+        "id": 4,
+        "value": "AFTER_STATUS",
+        "description": "상태 부여/갱신 후 도구 반응"
+      },
+      {
+        "id": 5,
+        "value": "AFTER_SUBSTITUTE_DAMAGE",
+        "description": "대타 피해 후 처리; Rapid Spin의 사용자 생존 조건과 별도 연결"
+      },
+      {
+        "id": 6,
+        "value": "ATTACK_SECONDARY",
+        "description": "공격의 부가효과 경로"
+      },
+      {
+        "id": 7,
+        "value": "ATTACK_SELF_EFFECT",
+        "description": "공격의 자기 효과 경로"
+      },
+      {
+        "id": 8,
+        "value": "BASE_PP_CONSUMPTION",
+        "description": "엔진이 기본 PP를 차감하는 경로에 도달했을 때"
+      },
+      {
+        "id": 9,
+        "value": "BEFORE_MOVE_EXECUTION",
+        "description": "이미 고른 기술 실행 전"
+      },
+      {
+        "id": 10,
+        "value": "DAMAGE_CALCULATION",
+        "description": "피해 계산"
+      },
+      {
+        "id": 11,
+        "value": "DAMAGE_MODIFICATION",
+        "description": "피해 수정"
+      },
+      {
+        "id": 12,
+        "value": "DAMAGING_CONTACT",
+        "description": "피해를 수반한 접촉 사건"
+      },
+      {
+        "id": 13,
+        "value": "DURATION_EXPIRY",
+        "description": "지속 규칙 만료"
+      },
+      {
+        "id": 14,
+        "value": "ENTRY",
+        "description": "진입 사건"
+      },
+      {
+        "id": 15,
+        "value": "FIELD_EFFECT_START",
+        "description": "필드 효과 시작"
+      },
+      {
+        "id": 16,
+        "value": "HOLDER_SWITCH_OUT",
+        "description": "관련 상태 보유자 교체 이탈"
+      },
+      {
+        "id": 17,
+        "value": "IMMUNITY_CHECK",
+        "description": "면역 판정 경로"
+      },
+      {
+        "id": 18,
+        "value": "ITEM_CONSUMPTION",
+        "description": "도구 소모 성공"
+      },
+      {
+        "id": 19,
+        "value": "MOVE_MODIFICATION",
+        "description": "기술 속성 수정"
+      },
+      {
+        "id": 20,
+        "value": "MOVE_SELECTION",
+        "description": "행동 선택 제약 구성"
+      },
+      {
+        "id": 21,
+        "value": "MOVE_USE",
+        "description": "기술 사용 처리"
+      },
+      {
+        "id": 22,
+        "value": "PRIMARY",
+        "description": "주효과 경로"
+      },
+      {
+        "id": 23,
+        "value": "STATE_END",
+        "description": "상태 종료"
+      },
+      {
+        "id": 24,
+        "value": "STATE_START",
+        "description": "상태 시작"
+      },
+      {
+        "id": 25,
+        "value": "TRY_APPLY",
+        "description": "효과 부여 시도"
+      },
+      {
+        "id": 26,
+        "value": "TRY_HEAL",
+        "description": "회복 시도"
+      },
+      {
+        "id": 27,
+        "value": "TRY_HIT",
+        "description": "타격 시도 처리"
+      },
+      {
+        "id": 28,
+        "value": "TRY_STAT_CHANGE",
+        "description": "단계 변화 시도"
+      },
+      {
+        "id": 29,
+        "value": "TURN_END",
+        "description": "턴 종료 처리"
+      }
+    ],
+    "timing": [
+      {
+        "id": 0,
+        "value": "AFTER_DAMAGE_PATH",
+        "description": "타격/피해 경로 이후; 반드시 양수 HP 피해를 뜻하지 않음"
+      },
+      {
+        "id": 1,
+        "value": "AFTER_MOVE",
+        "description": "기술 처리 후"
+      },
+      {
+        "id": 2,
+        "value": "AFTER_PREDECESSOR",
+        "description": "관계로 지정한 선행 효과 이후"
+      },
+      {
+        "id": 3,
+        "value": "AT_EVENT",
+        "description": "지정 사건의 처리 단계"
+      },
+      {
+        "id": 4,
+        "value": "BEFORE_DAMAGE",
+        "description": "피해 처리 전"
+      },
+      {
+        "id": 5,
+        "value": "BEFORE_SWITCH",
+        "description": "교체 이탈 전"
+      },
+      {
+        "id": 6,
+        "value": "NEXT_TURN_END",
+        "description": "다음 턴 종료"
+      },
+      {
+        "id": 7,
+        "value": "ON_ENTRY",
+        "description": "진입 시"
+      },
+      {
+        "id": 8,
+        "value": "ON_EXECUTION",
+        "description": "실행 시"
+      },
+      {
+        "id": 9,
+        "value": "TURN_END",
+        "description": "턴 종료 단계"
+      }
+    ],
+    "lifecycle_phase": [
+      {
+        "id": 0,
+        "value": "ACTIVE",
+        "description": "부여된 상태/확인된 반응 규칙의 활성 단계"
+      },
+      {
+        "id": 1,
+        "value": "APPLICATION",
+        "description": "새 효과의 부여 시도"
+      }
+    ],
+    "selection_rule": [
+      {
+        "id": 0,
+        "value": "ENGINE_RANDOM",
+        "description": "엔진이 교체 대상 선택"
+      },
+      {
+        "id": 1,
+        "value": "KEEP_LINKED_MOVE",
+        "description": "연결 기술 선택 구속"
+      },
+      {
+        "id": 2,
+        "value": "UNIFORM_ELIGIBLE_OWN_MOVES",
+        "description": "적격 자기 기술 집합에서 균등 호출"
+      },
+      {
+        "id": 3,
+        "value": "USER_POLICY",
+        "description": "사용자 정책이 후속 교체 대상 선택"
+      }
+    ],
+    "hp_effect_kind": [
+      {
+        "id": 0,
+        "value": "FAINT",
+        "description": "hp_effect_kind에서 구별하는 FAINT 범주"
+      },
+      {
+        "id": 1,
+        "value": "HEAL",
+        "description": "hp_effect_kind에서 구별하는 HEAL 범주"
+      },
+      {
+        "id": 2,
+        "value": "HP_COST",
+        "description": "hp_effect_kind에서 구별하는 HP_COST 범주"
+      },
+      {
+        "id": 3,
+        "value": "RECOIL",
+        "description": "hp_effect_kind에서 구별하는 RECOIL 범주"
+      },
+      {
+        "id": 4,
+        "value": "REPLACE_HEAL_WITH_DAMAGE",
+        "description": "hp_effect_kind에서 구별하는 REPLACE_HEAL_WITH_DAMAGE 범주"
+      },
+      {
+        "id": 5,
+        "value": "RESIDUAL_DAMAGE",
+        "description": "hp_effect_kind에서 구별하는 RESIDUAL_DAMAGE 범주"
+      }
+    ],
+    "basis_ref": [
+      {
+        "id": 0,
+        "value": "EFFECT_RECIPIENT",
+        "description": "실제 효과 수혜자의 기준량; Wish는 해소 시점 슬롯 수혜자"
+      },
+      {
+        "id": 1,
+        "value": "EVENT_ENTRANT",
+        "description": "진입 사건 개체의 기준량"
+      },
+      {
+        "id": 2,
+        "value": "EVENT_HEAL_RECIPIENT",
+        "description": "회복 사건 수혜자의 기준량"
+      },
+      {
+        "id": 3,
+        "value": "LINKED_DAMAGE_EVENT",
+        "description": "관계로 연결한 피해 효과의 실제량"
+      },
+      {
+        "id": 4,
+        "value": "OPPONENT",
+        "description": "상대의 기준량"
+      },
+      {
+        "id": 5,
+        "value": "REQUESTED_HEAL_AMOUNT",
+        "description": "회복 요청량"
+      },
+      {
+        "id": 6,
+        "value": "THIS_MOVE_DAMAGE_EVENT",
+        "description": "해당 기술의 실제 피해량"
+      },
+      {
+        "id": 7,
+        "value": "USER",
+        "description": "사용자의 기준량"
+      }
+    ],
+    "basis_measure": [
+      {
+        "id": 0,
+        "value": "ACTUAL_DAMAGE_HP",
+        "description": "실제 피해 HP량"
+      },
+      {
+        "id": 1,
+        "value": "MAX_HP",
+        "description": "기준 대상의 최대 HP; 실제 소스 baseMaxhp 경로는 감사 자료에 보존"
+      },
+      {
+        "id": 2,
+        "value": "REQUESTED_HP",
+        "description": "요청된 HP량"
+      }
+    ],
+    "ratio_rule": [
+      {
+        "id": 0,
+        "value": "FIXED_RATIO",
+        "description": "지정 기준량에 고정 비율 적용"
+      },
+      {
+        "id": 1,
+        "value": "TYPE_SCALED_RATIO",
+        "description": "기본 HP 비율에 type_filter의 공개 타입 상성 배율 결합"
+      }
+    ],
+    "status_scope": [
+      {
+        "id": 0,
+        "value": "MAJOR",
+        "description": "주요 상태"
+      },
+      {
+        "id": 1,
+        "value": "VOLATILE",
+        "description": "개체의 일시 상태"
+      }
+    ],
+    "status_kind": [
+      {
+        "id": 0,
+        "value": "BRN",
+        "description": "status_kind에서 구별하는 BRN 범주"
+      },
+      {
+        "id": 1,
+        "value": "CHOICE_LOCK",
+        "description": "status_kind에서 구별하는 CHOICE_LOCK 범주"
+      },
+      {
+        "id": 2,
+        "value": "CONFUSION",
+        "description": "status_kind에서 구별하는 CONFUSION 범주"
+      },
+      {
+        "id": 3,
+        "value": "ENCORE",
+        "description": "status_kind에서 구별하는 ENCORE 범주"
+      },
+      {
+        "id": 4,
+        "value": "FLINCH",
+        "description": "status_kind에서 구별하는 FLINCH 범주"
+      },
+      {
+        "id": 5,
+        "value": "FOCUS_ENERGY",
+        "description": "status_kind에서 구별하는 FOCUS_ENERGY 범주"
+      },
+      {
+        "id": 6,
+        "value": "FRZ",
+        "description": "status_kind에서 구별하는 FRZ 범주"
+      },
+      {
+        "id": 7,
+        "value": "INGRAIN",
+        "description": "status_kind에서 구별하는 INGRAIN 범주"
+      },
+      {
+        "id": 8,
+        "value": "LEECH_SEED",
+        "description": "status_kind에서 구별하는 LEECH_SEED 범주"
+      },
+      {
+        "id": 9,
+        "value": "MAGNET_RISE",
+        "description": "status_kind에서 구별하는 MAGNET_RISE 범주"
+      },
+      {
+        "id": 10,
+        "value": "MOVE_LOCK",
+        "description": "status_kind에서 구별하는 MOVE_LOCK 범주"
+      },
+      {
+        "id": 11,
+        "value": "PAR",
+        "description": "status_kind에서 구별하는 PAR 범주"
+      },
+      {
+        "id": 12,
+        "value": "PARTIAL_TRAP",
+        "description": "status_kind에서 구별하는 PARTIAL_TRAP 범주"
+      },
+      {
+        "id": 13,
+        "value": "PROTECT",
+        "description": "status_kind에서 구별하는 PROTECT 범주"
+      },
+      {
+        "id": 14,
+        "value": "PSN",
+        "description": "status_kind에서 구별하는 PSN 범주"
+      },
+      {
+        "id": 15,
+        "value": "ROOST",
+        "description": "status_kind에서 구별하는 ROOST 범주"
+      },
+      {
+        "id": 16,
+        "value": "SLP",
+        "description": "status_kind에서 구별하는 SLP 범주"
+      },
+      {
+        "id": 17,
+        "value": "SUBSTITUTE",
+        "description": "status_kind에서 구별하는 SUBSTITUTE 범주"
+      },
+      {
+        "id": 18,
+        "value": "TAUNT",
+        "description": "status_kind에서 구별하는 TAUNT 범주"
+      },
+      {
+        "id": 19,
+        "value": "TOX",
+        "description": "status_kind에서 구별하는 TOX 범주"
+      }
+    ],
+    "side_effect_kind": [
+      {
+        "id": 0,
+        "value": "LIGHT_SCREEN",
+        "description": "side_effect_kind에서 구별하는 LIGHT_SCREEN 범주"
+      },
+      {
+        "id": 1,
+        "value": "REFLECT",
+        "description": "side_effect_kind에서 구별하는 REFLECT 범주"
+      },
+      {
+        "id": 2,
+        "value": "SPIKES",
+        "description": "side_effect_kind에서 구별하는 SPIKES 범주"
+      },
+      {
+        "id": 3,
+        "value": "STEALTH_ROCK",
+        "description": "side_effect_kind에서 구별하는 STEALTH_ROCK 범주"
+      },
+      {
+        "id": 4,
+        "value": "TOXIC_SPIKES",
+        "description": "side_effect_kind에서 구별하는 TOXIC_SPIKES 범주"
+      },
+      {
+        "id": 5,
+        "value": "WISH",
+        "description": "side_effect_kind에서 구별하는 WISH 범주"
+      }
+    ],
+    "duration_rule": [
+      {
+        "id": 0,
+        "value": "CURRENT_TURN_END",
+        "description": "효과를 사용하는 현재 턴 종료"
+      },
+      {
+        "id": 1,
+        "value": "INTERNAL_COUNTER_RANGE",
+        "description": "정의에 기재한 내부 카운터 범위; 남은 선택 기회 수가 아님"
+      },
+      {
+        "id": 2,
+        "value": "NEXT_TURN_END",
+        "description": "다음 턴 종료 예약"
+      },
+      {
+        "id": 3,
+        "value": "TURN_LIMIT",
+        "description": "턴 단위 명목 지속 길이"
+      },
+      {
+        "id": 4,
+        "value": "UNTIL_REMOVED",
+        "description": "별도 제거 사건까지; 고정 턴 수 없음"
+      }
+    ],
+    "expiry_phase": [
+      {
+        "id": 0,
+        "value": "ON_SWITCH_OUT",
+        "description": "expiry_phase에서 구별하는 ON_SWITCH_OUT 범주"
+      },
+      {
+        "id": 1,
+        "value": "STATE_END",
+        "description": "expiry_phase에서 구별하는 STATE_END 범주"
+      },
+      {
+        "id": 2,
+        "value": "TURN_END",
+        "description": "expiry_phase에서 구별하는 TURN_END 범주"
+      }
+    ],
+    "condition_kind": [
+      {
+        "id": 0,
+        "value": "ALL_OF",
+        "description": "AND_MEMBER로 연결한 모든 조건"
+      },
+      {
+        "id": 1,
+        "value": "ANY_OF",
+        "description": "OR_MEMBER로 연결한 하나 이상의 조건"
+      },
+      {
+        "id": 2,
+        "value": "ATOM",
+        "description": "주체·속성·비교·요구 값의 원자 조건"
+      }
+    ],
+    "subject_role": [
+      {
+        "id": 0,
+        "value": "AFFECTED_SIDE",
+        "description": "subject_role에서 구별하는 AFFECTED_SIDE 범주"
+      },
+      {
+        "id": 1,
+        "value": "EVENT_ATTACKER",
+        "description": "subject_role에서 구별하는 EVENT_ATTACKER 범주"
+      },
+      {
+        "id": 2,
+        "value": "EVENT_ENTRANT",
+        "description": "subject_role에서 구별하는 EVENT_ENTRANT 범주"
+      },
+      {
+        "id": 3,
+        "value": "EVENT_HEAL",
+        "description": "subject_role에서 구별하는 EVENT_HEAL 범주"
+      },
+      {
+        "id": 4,
+        "value": "EVENT_INCOMING_EFFECT",
+        "description": "subject_role에서 구별하는 EVENT_INCOMING_EFFECT 범주"
+      },
+      {
+        "id": 5,
+        "value": "EVENT_MOVE",
+        "description": "subject_role에서 구별하는 EVENT_MOVE 범주"
+      },
+      {
+        "id": 6,
+        "value": "EVENT_RECIPIENT",
+        "description": "subject_role에서 구별하는 EVENT_RECIPIENT 범주"
+      },
+      {
+        "id": 7,
+        "value": "EVENT_STAT_CHANGE",
+        "description": "subject_role에서 구별하는 EVENT_STAT_CHANGE 범주"
+      },
+      {
+        "id": 8,
+        "value": "FIELD",
+        "description": "subject_role에서 구별하는 FIELD 범주"
+      },
+      {
+        "id": 9,
+        "value": "OPPONENT",
+        "description": "subject_role에서 구별하는 OPPONENT 범주"
+      },
+      {
+        "id": 10,
+        "value": "PP_PAYER",
+        "description": "subject_role에서 구별하는 PP_PAYER 범주"
+      },
+      {
+        "id": 11,
+        "value": "STATE_DEFINITION",
+        "description": "subject_role에서 구별하는 STATE_DEFINITION 범주"
+      },
+      {
+        "id": 12,
+        "value": "STATE_HOLDER",
+        "description": "subject_role에서 구별하는 STATE_HOLDER 범주"
+      },
+      {
+        "id": 13,
+        "value": "USER",
+        "description": "subject_role에서 구별하는 USER 범주"
+      }
+    ],
+    "comparator": [
+      {
+        "id": 0,
+        "value": "EQ",
+        "description": "같음"
+      },
+      {
+        "id": 1,
+        "value": "GE",
+        "description": "이상"
+      },
+      {
+        "id": 2,
+        "value": "GT",
+        "description": "초과"
+      },
+      {
+        "id": 3,
+        "value": "HAS",
+        "description": "타입/속성/상태 집합에 포함"
+      },
+      {
+        "id": 4,
+        "value": "LE",
+        "description": "이하"
+      },
+      {
+        "id": 5,
+        "value": "LT",
+        "description": "미만"
+      },
+      {
+        "id": 6,
+        "value": "NE",
+        "description": "다름"
+      },
+      {
+        "id": 7,
+        "value": "NOT_HAS",
+        "description": "타입/속성/상태 집합에 포함되지 않음"
+      }
+    ],
+    "relation_kind": [
+      {
+        "id": 0,
+        "value": "AND_MEMBER",
+        "description": "AND 조건 집합 원소"
+      },
+      {
+        "id": 1,
+        "value": "APPLICATION_GUARD_OF",
+        "description": "해당 상태 부여 시도에 대한 거절 규칙"
+      },
+      {
+        "id": 2,
+        "value": "ARGUMENT_MEMBER",
+        "description": "관련 객체 집합의 원소"
+      },
+      {
+        "id": 3,
+        "value": "BEFORE_DAMAGE_OF",
+        "description": "해당 기술의 피해 처리보다 먼저 수행"
+      },
+      {
+        "id": 4,
+        "value": "CALL_POOL_MEMBER",
+        "description": "호출 가능한 자기 기술 집합 원소"
+      },
+      {
+        "id": 5,
+        "value": "ON_END_OF",
+        "description": "도착 상태 종료에 연결되는 출발 효과"
+      },
+      {
+        "id": 6,
+        "value": "OR_MEMBER",
+        "description": "OR 조건 집합 원소"
+      },
+      {
+        "id": 7,
+        "value": "OVERRIDES_DEFAULT",
+        "description": "조건을 만족하면 기본 규칙의 대안으로 적용"
+      },
+      {
+        "id": 8,
+        "value": "REQUIRES_SUCCESS_OF",
+        "description": "출발 효과는 도착 효과 성공 뒤 수행"
+      },
+      {
+        "id": 9,
+        "value": "RULE_OF",
+        "description": "정의된 상태가 활성인 동안의 작동 규칙"
+      },
+      {
+        "id": 10,
+        "value": "USES_ACTUAL_AMOUNT_OF",
+        "description": "도착 효과의 실제량을 출발 효과의 계산 기준으로 사용"
+      }
+    ],
+    "predicate_property": [
+      {
+        "id": 0,
+        "value": "ABILITY_GROUND_IMMUNITY",
+        "description": "전자부유 부여를 거절하는 부유 특성의 면역 경로; 숨은 보유 사실은 제공하지 않음"
+      },
+      {
+        "id": 1,
+        "value": "ACTION_REMAINS",
+        "description": "방어 기술의 준비 단계에서 해당 턴 남은 행동이 있는지"
+      },
+      {
+        "id": 2,
+        "value": "ACTUAL_DAMAGE_POSITIVE",
+        "description": "사건의 실제 피해가 양수인지"
+      },
+      {
+        "id": 3,
+        "value": "ATTACK_PATH_SUCCEEDED",
+        "description": "공격 후 효과를 처리하는 경로에 도달했는지; 양수 HP 피해와 다름"
+      },
+      {
+        "id": 4,
+        "value": "CALL_POOL_NONEMPTY",
+        "description": "현재 자기 기술로 계산한 합법 호출 집합이 비어 있지 않음"
+      },
+      {
+        "id": 5,
+        "value": "CHOICE_ITEM_ACTIVE",
+        "description": "해당 사건에서 구속을 유지하는 선택 도구 조건"
+      },
+      {
+        "id": 6,
+        "value": "CRITICAL_HIT",
+        "description": "해당 피해 사건의 급소 여부"
+      },
+      {
+        "id": 7,
+        "value": "DRAIN_OR_SEED_HEAL",
+        "description": "흡수/씨뿌리기 회복 경로"
+      },
+      {
+        "id": 8,
+        "value": "DURATION_EXPIRED",
+        "description": "상태의 만료 사건"
+      },
+      {
+        "id": 9,
+        "value": "EXTERNAL_SOURCE",
+        "description": "주체가 아닌 외부 출처의 사건"
+      },
+      {
+        "id": 10,
+        "value": "GRAVITY_ACTIVE",
+        "description": "중력의 현재/사건 시점 활성"
+      },
+      {
+        "id": 11,
+        "value": "GROUNDED",
+        "description": "사건 진입 개체의 접지 여부"
+      },
+      {
+        "id": 12,
+        "value": "HAS_TYPE",
+        "description": "주체가 해당 타입을 가지는지"
+      },
+      {
+        "id": 13,
+        "value": "HISTORY_DEPENDENT_SUCCESS",
+        "description": "연속 사용 등 이력 의존 통과 경로; 정확 확률/평가값은 입력하지 않음"
+      },
+      {
+        "id": 14,
+        "value": "HOLDER_ALIVE",
+        "description": "효과 보유자의 생존"
+      },
+      {
+        "id": 15,
+        "value": "HP_COST_PAYABLE",
+        "description": "해당 비용 규칙의 지불 조건; 실제 실행 전 공개 HP와 규칙에 의해 결정"
+      },
+      {
+        "id": 16,
+        "value": "HP_FULL",
+        "description": "주체 HP가 최대치인지"
+      },
+      {
+        "id": 17,
+        "value": "INDIRECT_DAMAGE",
+        "description": "Move 직접 피해가 아닌 피해 원인"
+      },
+      {
+        "id": 18,
+        "value": "ITEM_PRESENT",
+        "description": "해당 보유자의 도구 존재"
+      },
+      {
+        "id": 19,
+        "value": "ITEM_TRANSFER_ALLOWED",
+        "description": "고정 엔진이 정한 도구 이동 허용 경로; 전체 예외를 새로 열거하지 않음"
+      },
+      {
+        "id": 20,
+        "value": "LAYERS",
+        "description": "연결한 진영 효과의 겹수"
+      },
+      {
+        "id": 21,
+        "value": "MAJOR_STATUS_PRESENT",
+        "description": "기절을 제외한 주요 상태 존재"
+      },
+      {
+        "id": 22,
+        "value": "MOVE_CATEGORY",
+        "description": "사건 기술의 분류"
+      },
+      {
+        "id": 23,
+        "value": "MOVE_FLAG",
+        "description": "선정한 기술 속성의 존재"
+      },
+      {
+        "id": 24,
+        "value": "MOVE_TYPE",
+        "description": "사건 기술의 타입"
+      },
+      {
+        "id": 25,
+        "value": "NEGATIVE_STAT_CHANGE",
+        "description": "사건에 음수 단계 변화가 포함됨"
+      },
+      {
+        "id": 26,
+        "value": "POST_MOVE_RECOIL_ELIGIBLE",
+        "description": "선정한 생명의구슬의 대타/피해 처리 경로에서 부착되는 반동 표지; 실제 표지 값은 제공하지 않음"
+      },
+      {
+        "id": 27,
+        "value": "PRESSURE_TARGET_PATH",
+        "description": "압박 대상/실제 PP 지불 기술을 정한 엔진 경로"
+      },
+      {
+        "id": 28,
+        "value": "RELATED_STATE_PRESENT",
+        "description": "참조한 정의에 해당하는 현재 상태의 존재"
+      },
+      {
+        "id": 29,
+        "value": "SCREEN_BYPASSED",
+        "description": "해당 사건에서 장벽을 우회하는 경로"
+      },
+      {
+        "id": 30,
+        "value": "SCREEN_DURATION_EXTENDED",
+        "description": "장벽 지속 연장의 도구 조건; 현재 적용 여부와 규칙 자체를 구별"
+      },
+      {
+        "id": 31,
+        "value": "SECONDARY_CHANCE_PRESENT",
+        "description": "관련 기술에 보정할 부가효과 명목 확률이 존재"
+      },
+      {
+        "id": 32,
+        "value": "SOURCE_IS_TOXIC_SPIKES",
+        "description": "상태 부여 원인이 독압정인지"
+      },
+      {
+        "id": 33,
+        "value": "STATE_COUNTER",
+        "description": "정의한 상태의 내부 카운터 비교 요구 값; 숨은 현재 카운터는 입력하지 않음"
+      },
+      {
+        "id": 34,
+        "value": "STATUS_IS",
+        "description": "주요 상태 종류"
+      },
+      {
+        "id": 35,
+        "value": "SWITCHING",
+        "description": "해당 사건에서 상대가 교체하는 경로; 미래 선택 사실은 제공하지 않음"
+      },
+      {
+        "id": 36,
+        "value": "SWITCH_AVAILABLE",
+        "description": "해당 주체의 교체 가능 경로"
+      },
+      {
+        "id": 37,
+        "value": "VOLATILE_PRESENT",
+        "description": "지정한 일시 상태의 존재"
+      }
+    ],
+    "expected_category": [
+      {
+        "id": 0,
+        "value": "CATEGORY_PHYSICAL",
+        "description": "expected_category에서 구별하는 CATEGORY_PHYSICAL 범주"
+      },
+      {
+        "id": 1,
+        "value": "CATEGORY_STATUS",
+        "description": "expected_category에서 구별하는 CATEGORY_STATUS 범주"
+      },
+      {
+        "id": 2,
+        "value": "FLAG_BYPASSES_SUBSTITUTE",
+        "description": "expected_category에서 구별하는 FLAG_BYPASSES_SUBSTITUTE 범주"
+      },
+      {
+        "id": 3,
+        "value": "FLAG_MAKES_CONTACT",
+        "description": "expected_category에서 구별하는 FLAG_MAKES_CONTACT 범주"
+      },
+      {
+        "id": 4,
+        "value": "FLAG_PROTECT_BLOCKABLE",
+        "description": "expected_category에서 구별하는 FLAG_PROTECT_BLOCKABLE 범주"
+      },
+      {
+        "id": 5,
+        "value": "STATE_CHOICE_LOCK",
+        "description": "expected_category에서 구별하는 STATE_CHOICE_LOCK 범주"
+      },
+      {
+        "id": 6,
+        "value": "STATE_CONFUSION",
+        "description": "expected_category에서 구별하는 STATE_CONFUSION 범주"
+      },
+      {
+        "id": 7,
+        "value": "STATE_ENCORE",
+        "description": "expected_category에서 구별하는 STATE_ENCORE 범주"
+      },
+      {
+        "id": 8,
+        "value": "STATE_INGRAIN",
+        "description": "expected_category에서 구별하는 STATE_INGRAIN 범주"
+      },
+      {
+        "id": 9,
+        "value": "STATE_SUBSTITUTE",
+        "description": "expected_category에서 구별하는 STATE_SUBSTITUTE 범주"
+      },
+      {
+        "id": 10,
+        "value": "STATUS_BRN",
+        "description": "expected_category에서 구별하는 STATUS_BRN 범주"
+      },
+      {
+        "id": 11,
+        "value": "STATUS_FRZ",
+        "description": "expected_category에서 구별하는 STATUS_FRZ 범주"
+      },
+      {
+        "id": 12,
+        "value": "STATUS_PAR",
+        "description": "expected_category에서 구별하는 STATUS_PAR 범주"
+      },
+      {
+        "id": 13,
+        "value": "STATUS_PSN",
+        "description": "expected_category에서 구별하는 STATUS_PSN 범주"
+      },
+      {
+        "id": 14,
+        "value": "STATUS_SLP",
+        "description": "expected_category에서 구별하는 STATUS_SLP 범주"
+      },
+      {
+        "id": 15,
+        "value": "STATUS_TOX",
+        "description": "expected_category에서 구별하는 STATUS_TOX 범주"
+      },
+      {
+        "id": 16,
+        "value": "TYPE_FIRE",
+        "description": "expected_category에서 구별하는 TYPE_FIRE 범주"
+      },
+      {
+        "id": 17,
+        "value": "TYPE_FLYING",
+        "description": "expected_category에서 구별하는 TYPE_FLYING 범주"
+      },
+      {
+        "id": 18,
+        "value": "TYPE_GRASS",
+        "description": "expected_category에서 구별하는 TYPE_GRASS 범주"
+      },
+      {
+        "id": 19,
+        "value": "TYPE_GROUND",
+        "description": "expected_category에서 구별하는 TYPE_GROUND 범주"
+      },
+      {
+        "id": 20,
+        "value": "TYPE_POISON",
+        "description": "expected_category에서 구별하는 TYPE_POISON 범주"
+      },
+      {
+        "id": 21,
+        "value": "TYPE_STEEL",
+        "description": "expected_category에서 구별하는 TYPE_STEEL 범주"
+      }
+    ],
+    "category": [
+      {
+        "id": 0,
+        "value": "PHYSICAL",
+        "description": "category에서 구별하는 PHYSICAL 범주"
+      },
+      {
+        "id": 1,
+        "value": "SPECIAL",
+        "description": "category에서 구별하는 SPECIAL 범주"
+      },
+      {
+        "id": 2,
+        "value": "STATUS",
+        "description": "category에서 구별하는 STATUS 범주"
+      }
+    ],
+    "move_type": [
+      {
+        "id": 0,
+        "value": "BUG",
+        "description": "move_type에서 구별하는 BUG 범주"
+      },
+      {
+        "id": 1,
+        "value": "DARK",
+        "description": "move_type에서 구별하는 DARK 범주"
+      },
+      {
+        "id": 2,
+        "value": "DRAGON",
+        "description": "move_type에서 구별하는 DRAGON 범주"
+      },
+      {
+        "id": 3,
+        "value": "ELECTRIC",
+        "description": "move_type에서 구별하는 ELECTRIC 범주"
+      },
+      {
+        "id": 4,
+        "value": "FIGHTING",
+        "description": "move_type에서 구별하는 FIGHTING 범주"
+      },
+      {
+        "id": 5,
+        "value": "FIRE",
+        "description": "move_type에서 구별하는 FIRE 범주"
+      },
+      {
+        "id": 6,
+        "value": "FLYING",
+        "description": "move_type에서 구별하는 FLYING 범주"
+      },
+      {
+        "id": 7,
+        "value": "GHOST",
+        "description": "move_type에서 구별하는 GHOST 범주"
+      },
+      {
+        "id": 8,
+        "value": "GRASS",
+        "description": "move_type에서 구별하는 GRASS 범주"
+      },
+      {
+        "id": 9,
+        "value": "GROUND",
+        "description": "move_type에서 구별하는 GROUND 범주"
+      },
+      {
+        "id": 10,
+        "value": "ICE",
+        "description": "move_type에서 구별하는 ICE 범주"
+      },
+      {
+        "id": 11,
+        "value": "NORMAL",
+        "description": "move_type에서 구별하는 NORMAL 범주"
+      },
+      {
+        "id": 12,
+        "value": "POISON",
+        "description": "move_type에서 구별하는 POISON 범주"
+      },
+      {
+        "id": 13,
+        "value": "PSYCHIC",
+        "description": "move_type에서 구별하는 PSYCHIC 범주"
+      },
+      {
+        "id": 14,
+        "value": "ROCK",
+        "description": "move_type에서 구별하는 ROCK 범주"
+      },
+      {
+        "id": 15,
+        "value": "STEEL",
+        "description": "move_type에서 구별하는 STEEL 범주"
+      },
+      {
+        "id": 16,
+        "value": "WATER",
+        "description": "move_type에서 구별하는 WATER 범주"
+      },
+      {
+        "id": 17,
+        "value": "TYPELESS",
+        "description": "알려진 무타입 공격. 미관측/비해당 또는 노말 타입과 다름"
+      }
+    ],
+    "accuracy_mode": [
+      {
+        "id": 0,
+        "value": "BYPASS_STANDARD_CHECK",
+        "description": "accuracy_mode에서 구별하는 BYPASS_STANDARD_CHECK 범주"
+      },
+      {
+        "id": 1,
+        "value": "NUMBER_CHECK",
+        "description": "accuracy_mode에서 구별하는 NUMBER_CHECK 범주"
+      }
+    ],
+    "selected_flag": [
+      {
+        "id": 0,
+        "value": "protect_blockable",
+        "description": "방어 차단 대상 속성"
+      },
+      {
+        "id": 1,
+        "value": "bypasses_substitute",
+        "description": "대타 우회 속성"
+      },
+      {
+        "id": 2,
+        "value": "makes_contact",
+        "description": "접촉 속성"
+      }
+    ],
+    "reference_namespace": [
+      {
+        "id": 0,
+        "value": "CONTEXT",
+        "description": "reference_namespace에서 구별하는 CONTEXT 범주"
+      },
+      {
+        "id": 1,
+        "value": "ENTITY",
+        "description": "reference_namespace에서 구별하는 ENTITY 범주"
+      },
+      {
+        "id": 2,
+        "value": "CURRENT_EFFECT",
+        "description": "reference_namespace에서 구별하는 CURRENT_EFFECT 범주"
+      },
+      {
+        "id": 3,
+        "value": "ACTION",
+        "description": "reference_namespace에서 구별하는 ACTION 범주"
+      },
+      {
+        "id": 4,
+        "value": "MOVE",
+        "description": "reference_namespace에서 구별하는 MOVE 범주"
+      },
+      {
+        "id": 5,
+        "value": "EFFECT",
+        "description": "reference_namespace에서 구별하는 EFFECT 범주"
+      },
+      {
+        "id": 6,
+        "value": "CONDITION",
+        "description": "reference_namespace에서 구별하는 CONDITION 범주"
+      },
+      {
+        "id": 7,
+        "value": "RELATION",
+        "description": "reference_namespace에서 구별하는 RELATION 범주"
+      },
+      {
+        "id": 8,
+        "value": "SIDE",
+        "description": "reference_namespace에서 구별하는 SIDE 범주"
+      },
+      {
+        "id": 9,
+        "value": "BATTLE_SLOT",
+        "description": "reference_namespace에서 구별하는 BATTLE_SLOT 범주"
+      },
+      {
+        "id": 10,
+        "value": "SET",
+        "description": "reference_namespace에서 구별하는 SET 범주"
+      }
+    ],
+    "hp_damage_route": [
+      {
+        "id": 0,
+        "value": "STANDARD_DAMAGE",
+        "description": "battle.damage 경로: 통상 피해 이벤트/방어 반응 적용"
+      },
+      {
+        "id": 1,
+        "value": "DIRECT_DAMAGE",
+        "description": "battle.directDamage 경로: 통상 Damage 이벤트를 거치지 않는 직접 HP 피해"
+      }
+    ]
+  },
+  "record_envelope": [
+    "record_kind",
+    "self_ref",
+    "owner_ref",
+    "values",
+    "states",
+    "reasons"
+  ],
+  "layouts": {
+    "EFFECT": [
+      {
+        "name": "effect_kind",
+        "type": "category",
+        "dictionary": "effect_kind",
+        "description": "효과의 공통 작동 종류"
+      },
+      {
+        "name": "operation",
+        "type": "category",
+        "dictionary": "operation",
+        "description": "유일한 연산 필드"
+      },
+      {
+        "name": "source_ref",
+        "type": "reference",
+        "description": "출처 또는 규칙 보유자"
+      },
+      {
+        "name": "target_ref",
+        "type": "reference",
+        "description": "현재 특정할 수 있는 대상; 사건 역할이면 비해당"
+      },
+      {
+        "name": "target_scope",
+        "type": "category",
+        "dictionary": "target_scope",
+        "description": "대상 범위/사건 역할"
+      },
+      {
+        "name": "trigger",
+        "type": "category",
+        "dictionary": "trigger",
+        "description": "발동 사건"
+      },
+      {
+        "name": "timing",
+        "type": "category",
+        "dictionary": "timing",
+        "description": "처리 단계"
+      },
+      {
+        "name": "lifecycle_phase",
+        "type": "category",
+        "dictionary": "lifecycle_phase",
+        "description": "부여/활성 생애 단계"
+      },
+      {
+        "name": "nominal_probability",
+        "type": "number",
+        "divisor": 1,
+        "unit": "probability",
+        "description": "해당 발동 경로의 명목 확률"
+      },
+      {
+        "name": "numeric_value",
+        "type": "number",
+        "divisor": "by_effect_kind",
+        "unit": "by_effect_kind",
+        "description": "선정 계수/PP 비용"
+      },
+      {
+        "name": "condition_ref",
+        "type": "reference",
+        "description": "원자 조건 또는 조건 묶음"
+      },
+      {
+        "name": "argument_refs",
+        "type": "reference",
+        "description": "가변 참조 집합 SET"
+      },
+      {
+        "name": "selection_rule",
+        "type": "category",
+        "dictionary": "selection_rule",
+        "description": "호출/교체/구속 선택 규칙"
+      },
+      {
+        "name": "stage_delta",
+        "type": "vector",
+        "columns": [
+          "atk",
+          "def",
+          "spa",
+          "spd",
+          "spe",
+          "accuracy",
+          "evasion"
+        ],
+        "divisor": 6,
+        "unit": "stages",
+        "description": "명목 단계 변화"
+      },
+      {
+        "name": "stat_filter",
+        "type": "vector",
+        "columns": [
+          "atk",
+          "def",
+          "spa",
+          "spd",
+          "spe",
+          "accuracy",
+          "evasion"
+        ],
+        "divisor": 1,
+        "unit": "boolean",
+        "description": "제한/초기화할 단계 종류"
+      },
+      {
+        "name": "hp_effect_kind",
+        "type": "category",
+        "dictionary": "hp_effect_kind",
+        "description": "회복/반동/비용/기절 구별"
+      },
+      {
+        "name": "basis_ref",
+        "type": "category",
+        "dictionary": "basis_ref",
+        "description": "HP 계산 기준 역할; 직접 객체 번호가 아님"
+      },
+      {
+        "name": "basis_measure",
+        "type": "category",
+        "dictionary": "basis_measure",
+        "description": "기준 수치 종류"
+      },
+      {
+        "name": "ratio_rule",
+        "type": "category",
+        "dictionary": "ratio_rule",
+        "description": "고정 비율/공개 타입 상성 배율 결합"
+      },
+      {
+        "name": "ratio",
+        "type": "number",
+        "divisor": 1,
+        "unit": "ratio",
+        "description": "HP 비율"
+      },
+      {
+        "name": "nominal_hp_amount",
+        "type": "number",
+        "divisor": 100,
+        "unit": "HP",
+        "description": "규칙상 HP량"
+      },
+      {
+        "name": "current_hp_limited_heal",
+        "type": "number",
+        "divisor": 100,
+        "unit": "HP",
+        "description": "현재 결손 HP 한도만 반영한 회복량"
+      },
+      {
+        "name": "status_scope",
+        "type": "category",
+        "dictionary": "status_scope",
+        "description": "주요 상태/일시 상태"
+      },
+      {
+        "name": "status_kind",
+        "type": "category",
+        "dictionary": "status_kind",
+        "description": "부여/제거할 상태 종류"
+      },
+      {
+        "name": "cure_set",
+        "type": "vector",
+        "columns": [
+          "BRN",
+          "PAR",
+          "PSN",
+          "TOX",
+          "SLP",
+          "FRZ"
+        ],
+        "divisor": 1,
+        "unit": "boolean",
+        "description": "주요 상태 치료 집합"
+      },
+      {
+        "name": "side_effect_kind",
+        "type": "category",
+        "dictionary": "side_effect_kind",
+        "description": "진영/슬롯 효과 종류"
+      },
+      {
+        "name": "layer_delta",
+        "type": "number",
+        "divisor": 3,
+        "unit": "layers",
+        "description": "요청 겹수 증가"
+      },
+      {
+        "name": "layer_count",
+        "type": "number",
+        "divisor": 3,
+        "unit": "layers",
+        "description": "규칙의 겹수 기준"
+      },
+      {
+        "name": "layer_cap",
+        "type": "number",
+        "divisor": 3,
+        "unit": "layers",
+        "description": "최대 겹수"
+      },
+      {
+        "name": "duration_rule",
+        "type": "category",
+        "dictionary": "duration_rule",
+        "description": "지속/예약 수치의 의미"
+      },
+      {
+        "name": "duration_lower",
+        "type": "number",
+        "divisor": 5,
+        "unit": "duration_rule_dependent",
+        "description": "명목 지속/카운터 하한"
+      },
+      {
+        "name": "duration_upper",
+        "type": "number",
+        "divisor": 5,
+        "unit": "duration_rule_dependent",
+        "description": "명목 지속/카운터 상한"
+      },
+      {
+        "name": "expiry_turn_offset",
+        "type": "number",
+        "divisor": 5,
+        "unit": "turns",
+        "description": "현재 기준 예정 해소 차이"
+      },
+      {
+        "name": "expiry_lower",
+        "type": "number",
+        "divisor": 5,
+        "unit": "turns",
+        "description": "예정 해소 차이 하한"
+      },
+      {
+        "name": "expiry_upper",
+        "type": "number",
+        "divisor": 5,
+        "unit": "turns",
+        "description": "예정 해소 차이 상한"
+      },
+      {
+        "name": "expiry_phase",
+        "type": "category",
+        "dictionary": "expiry_phase",
+        "description": "해소 단계"
+      },
+      {
+        "name": "move_category_filter",
+        "type": "category",
+        "dictionary": "category",
+        "description": "기술 분류 조건"
+      },
+      {
+        "name": "type_filter",
+        "type": "category",
+        "dictionary": "move_type",
+        "description": "타입 조건/변경/면역"
+      },
+      {
+        "name": "flag_filter",
+        "type": "category",
+        "dictionary": "selected_flag",
+        "description": "선정 기술 속성 조건"
+      },
+      {
+        "name": "accuracy_mode",
+        "type": "category",
+        "dictionary": "accuracy_mode",
+        "description": "조건부로 변경되는 기술의 명중 판정 방식; 명목 명중률과 구별"
+      },
+      {
+        "name": "hp_damage_route",
+        "type": "category",
+        "dictionary": "hp_damage_route",
+        "description": "HP의 DAMAGE/RECOIL/REPLACE 손실 경로. HEAL/HP_COST/FAINT 및 비HP 효과는 비해당"
+      }
+    ],
+    "CONDITION": [
+      {
+        "name": "condition_kind",
+        "type": "category",
+        "dictionary": "condition_kind",
+        "description": "원자/AND/OR 구별"
+      },
+      {
+        "name": "subject_role",
+        "type": "category",
+        "dictionary": "subject_role",
+        "description": "검사 주체 역할"
+      },
+      {
+        "name": "subject_ref",
+        "type": "reference",
+        "description": "현재 특정할 수 있는 주체/규칙 정의"
+      },
+      {
+        "name": "property",
+        "type": "category",
+        "dictionary": "predicate_property",
+        "description": "검사 속성"
+      },
+      {
+        "name": "comparator",
+        "type": "category",
+        "dictionary": "comparator",
+        "description": "비교 연산"
+      },
+      {
+        "name": "expected_category",
+        "type": "category",
+        "dictionary": "expected_category",
+        "description": "범주 요구 값"
+      },
+      {
+        "name": "expected_numeric",
+        "type": "number",
+        "divisor": "by_property",
+        "unit": "by_property",
+        "description": "수치/boolean 요구 값"
+      },
+      {
+        "name": "argument_refs",
+        "type": "reference",
+        "description": "AND/OR의 조건 집합 SET"
+      }
+    ],
+    "RELATION": [
+      {
+        "name": "relation_kind",
+        "type": "category",
+        "dictionary": "relation_kind",
+        "description": "방향과 연결 의미"
+      },
+      {
+        "name": "source_ref",
+        "type": "reference",
+        "description": "출발 대상"
+      },
+      {
+        "name": "target_ref",
+        "type": "reference",
+        "description": "도착 대상"
+      }
+    ]
+  },
+  "field_state_ids": [
+    {
+      "id": 0,
+      "value": "KNOWN"
+    },
+    {
+      "id": 1,
+      "value": "UNKNOWN"
+    },
+    {
+      "id": 2,
+      "value": "NOT_APPLICABLE"
+    }
+  ],
+  "unknown_reason_order": [
+    "missing_required_observation",
+    "unresolved_execution_branch"
+  ],
+  "mechanisms": {
+    "STAT_STAGE": {
+      "operations": [
+        "ADD_STAGES",
+        "RESET_STAGES",
+        "BLOCK"
+      ],
+      "fields": [
+        "stage_delta",
+        "stat_filter"
+      ],
+      "allowed_fields": [
+        "effect_kind",
+        "operation",
+        "source_ref",
+        "target_ref",
+        "target_scope",
+        "trigger",
+        "timing",
+        "lifecycle_phase",
+        "condition_ref",
+        "argument_refs",
+        "nominal_probability",
+        "stage_delta",
+        "stat_filter"
+      ]
+    },
+    "HP": {
+      "operations": [
+        "HEAL",
+        "DAMAGE",
+        "RECOIL",
+        "HP_COST",
+        "FAINT",
+        "REPLACE"
+      ],
+      "fields": [
+        "hp_effect_kind",
+        "basis_ref",
+        "basis_measure",
+        "ratio_rule",
+        "ratio",
+        "nominal_hp_amount",
+        "current_hp_limited_heal",
+        "type_filter",
+        "hp_damage_route"
+      ],
+      "allowed_fields": [
+        "effect_kind",
+        "operation",
+        "source_ref",
+        "target_ref",
+        "target_scope",
+        "trigger",
+        "timing",
+        "lifecycle_phase",
+        "condition_ref",
+        "argument_refs",
+        "nominal_probability",
+        "hp_effect_kind",
+        "basis_ref",
+        "basis_measure",
+        "ratio_rule",
+        "ratio",
+        "nominal_hp_amount",
+        "current_hp_limited_heal",
+        "type_filter",
+        "hp_damage_route"
+      ]
+    },
+    "STATUS": {
+      "operations": [
+        "APPLY",
+        "CURE",
+        "REPLACE",
+        "REMOVE"
+      ],
+      "fields": [
+        "status_scope",
+        "status_kind",
+        "cure_set",
+        "duration_rule",
+        "duration_lower",
+        "duration_upper",
+        "expiry_turn_offset",
+        "expiry_lower",
+        "expiry_upper",
+        "expiry_phase"
+      ],
+      "allowed_fields": [
+        "effect_kind",
+        "operation",
+        "source_ref",
+        "target_ref",
+        "target_scope",
+        "trigger",
+        "timing",
+        "lifecycle_phase",
+        "condition_ref",
+        "argument_refs",
+        "nominal_probability",
+        "status_scope",
+        "status_kind",
+        "cure_set",
+        "duration_rule",
+        "duration_lower",
+        "duration_upper",
+        "expiry_turn_offset",
+        "expiry_lower",
+        "expiry_upper",
+        "expiry_phase"
+      ]
+    },
+    "SIDE_EFFECT": {
+      "operations": [
+        "ADD_LAYER",
+        "SET_PRESENT",
+        "REMOVE"
+      ],
+      "fields": [
+        "side_effect_kind",
+        "layer_delta",
+        "layer_count",
+        "layer_cap",
+        "duration_rule",
+        "duration_lower",
+        "duration_upper",
+        "expiry_turn_offset",
+        "expiry_lower",
+        "expiry_upper",
+        "expiry_phase"
+      ],
+      "allowed_fields": [
+        "effect_kind",
+        "operation",
+        "source_ref",
+        "target_ref",
+        "target_scope",
+        "trigger",
+        "timing",
+        "lifecycle_phase",
+        "condition_ref",
+        "argument_refs",
+        "nominal_probability",
+        "side_effect_kind",
+        "layer_delta",
+        "layer_count",
+        "layer_cap",
+        "duration_rule",
+        "duration_lower",
+        "duration_upper",
+        "expiry_turn_offset",
+        "expiry_lower",
+        "expiry_upper",
+        "expiry_phase"
+      ]
+    },
+    "BLOCK": {
+      "operations": [
+        "BLOCK"
+      ],
+      "fields": [
+        "flag_filter",
+        "status_scope",
+        "status_kind"
+      ],
+      "allowed_fields": [
+        "effect_kind",
+        "operation",
+        "source_ref",
+        "target_ref",
+        "target_scope",
+        "trigger",
+        "timing",
+        "lifecycle_phase",
+        "condition_ref",
+        "argument_refs",
+        "nominal_probability",
+        "flag_filter",
+        "status_scope",
+        "status_kind"
+      ]
+    },
+    "DAMAGE_RECEIVER": {
+      "operations": [
+        "REDIRECT_DAMAGE"
+      ],
+      "fields": [
+        "status_scope",
+        "status_kind"
+      ],
+      "allowed_fields": [
+        "effect_kind",
+        "operation",
+        "source_ref",
+        "target_ref",
+        "target_scope",
+        "trigger",
+        "timing",
+        "lifecycle_phase",
+        "condition_ref",
+        "argument_refs",
+        "nominal_probability",
+        "status_scope",
+        "status_kind"
+      ]
+    },
+    "ACTION_RESTRICTION": {
+      "operations": [
+        "DISABLE_SELECTION",
+        "PREVENT_EXECUTION",
+        "PREVENT_SWITCH"
+      ],
+      "fields": [
+        "move_category_filter",
+        "type_filter"
+      ],
+      "allowed_fields": [
+        "effect_kind",
+        "operation",
+        "source_ref",
+        "target_ref",
+        "target_scope",
+        "trigger",
+        "timing",
+        "lifecycle_phase",
+        "condition_ref",
+        "argument_refs",
+        "nominal_probability",
+        "move_category_filter",
+        "type_filter"
+      ]
+    },
+    "TYPE_IMMUNITY": {
+      "operations": [
+        "GRANT"
+      ],
+      "fields": [
+        "type_filter"
+      ],
+      "allowed_fields": [
+        "effect_kind",
+        "operation",
+        "source_ref",
+        "target_ref",
+        "target_scope",
+        "trigger",
+        "timing",
+        "lifecycle_phase",
+        "condition_ref",
+        "argument_refs",
+        "nominal_probability",
+        "type_filter"
+      ]
+    },
+    "TYPE_CHANGE": {
+      "operations": [
+        "REMOVE"
+      ],
+      "fields": [
+        "type_filter",
+        "duration_rule",
+        "duration_lower",
+        "duration_upper",
+        "expiry_turn_offset",
+        "expiry_lower",
+        "expiry_upper",
+        "expiry_phase"
+      ],
+      "allowed_fields": [
+        "effect_kind",
+        "operation",
+        "source_ref",
+        "target_ref",
+        "target_scope",
+        "trigger",
+        "timing",
+        "lifecycle_phase",
+        "condition_ref",
+        "argument_refs",
+        "nominal_probability",
+        "type_filter",
+        "duration_rule",
+        "duration_lower",
+        "duration_upper",
+        "expiry_turn_offset",
+        "expiry_lower",
+        "expiry_upper",
+        "expiry_phase"
+      ]
+    },
+    "MOVE_LOCK": {
+      "operations": [
+        "LOCK"
+      ],
+      "fields": [
+        "selection_rule",
+        "duration_rule",
+        "duration_lower",
+        "duration_upper",
+        "expiry_turn_offset",
+        "expiry_lower",
+        "expiry_upper",
+        "expiry_phase"
+      ],
+      "allowed_fields": [
+        "effect_kind",
+        "operation",
+        "source_ref",
+        "target_ref",
+        "target_scope",
+        "trigger",
+        "timing",
+        "lifecycle_phase",
+        "condition_ref",
+        "argument_refs",
+        "nominal_probability",
+        "selection_rule",
+        "duration_rule",
+        "duration_lower",
+        "duration_upper",
+        "expiry_turn_offset",
+        "expiry_lower",
+        "expiry_upper",
+        "expiry_phase"
+      ]
+    },
+    "ITEM_CHANGE": {
+      "operations": [
+        "SWAP",
+        "REMOVE",
+        "BLOCK_ACQUISITION",
+        "CONSUME"
+      ],
+      "fields": [],
+      "allowed_fields": [
+        "effect_kind",
+        "operation",
+        "source_ref",
+        "target_ref",
+        "target_scope",
+        "trigger",
+        "timing",
+        "lifecycle_phase",
+        "condition_ref",
+        "argument_refs",
+        "nominal_probability"
+      ]
+    },
+    "MOVE_CALL": {
+      "operations": [
+        "CALL"
+      ],
+      "fields": [
+        "selection_rule"
+      ],
+      "allowed_fields": [
+        "effect_kind",
+        "operation",
+        "source_ref",
+        "target_ref",
+        "target_scope",
+        "trigger",
+        "timing",
+        "lifecycle_phase",
+        "condition_ref",
+        "argument_refs",
+        "nominal_probability",
+        "selection_rule"
+      ]
+    },
+    "SWITCH": {
+      "operations": [
+        "SWITCH",
+        "INTERCEPT"
+      ],
+      "fields": [
+        "selection_rule"
+      ],
+      "allowed_fields": [
+        "effect_kind",
+        "operation",
+        "source_ref",
+        "target_ref",
+        "target_scope",
+        "trigger",
+        "timing",
+        "lifecycle_phase",
+        "condition_ref",
+        "argument_refs",
+        "nominal_probability",
+        "selection_rule"
+      ]
+    },
+    "MOVE_ATTRIBUTE": {
+      "operations": [
+        "SET"
+      ],
+      "fields": [
+        "accuracy_mode"
+      ],
+      "allowed_fields": [
+        "effect_kind",
+        "operation",
+        "source_ref",
+        "target_ref",
+        "target_scope",
+        "trigger",
+        "timing",
+        "lifecycle_phase",
+        "condition_ref",
+        "argument_refs",
+        "nominal_probability",
+        "accuracy_mode"
+      ]
+    },
+    "EFFECT_CONTROL": {
+      "operations": [
+        "REJECT_APPLICATION",
+        "REMOVE_EFFECT"
+      ],
+      "fields": [],
+      "allowed_fields": [
+        "effect_kind",
+        "operation",
+        "source_ref",
+        "target_ref",
+        "target_scope",
+        "trigger",
+        "timing",
+        "lifecycle_phase",
+        "condition_ref",
+        "argument_refs",
+        "nominal_probability"
+      ]
+    },
+    "SECONDARY_PROBABILITY_MODIFIER": {
+      "operations": [
+        "MULTIPLY"
+      ],
+      "fields": [
+        "numeric_value"
+      ],
+      "numeric": {
+        "unit": "dimensionless",
+        "divisor": 1
+      },
+      "allowed_fields": [
+        "effect_kind",
+        "operation",
+        "source_ref",
+        "target_ref",
+        "target_scope",
+        "trigger",
+        "timing",
+        "lifecycle_phase",
+        "condition_ref",
+        "argument_refs",
+        "nominal_probability",
+        "numeric_value"
+      ]
+    },
+    "DAMAGE_MODIFIER": {
+      "operations": [
+        "MULTIPLY"
+      ],
+      "fields": [
+        "numeric_value",
+        "move_category_filter"
+      ],
+      "numeric": {
+        "unit": "dimensionless",
+        "divisor": 1
+      },
+      "allowed_fields": [
+        "effect_kind",
+        "operation",
+        "source_ref",
+        "target_ref",
+        "target_scope",
+        "trigger",
+        "timing",
+        "lifecycle_phase",
+        "condition_ref",
+        "argument_refs",
+        "nominal_probability",
+        "numeric_value",
+        "move_category_filter"
+      ]
+    },
+    "DEFENSE_FOR_DAMAGE_MODIFIER": {
+      "operations": [
+        "MULTIPLY"
+      ],
+      "fields": [
+        "numeric_value"
+      ],
+      "numeric": {
+        "unit": "dimensionless",
+        "divisor": 1
+      },
+      "allowed_fields": [
+        "effect_kind",
+        "operation",
+        "source_ref",
+        "target_ref",
+        "target_scope",
+        "trigger",
+        "timing",
+        "lifecycle_phase",
+        "condition_ref",
+        "argument_refs",
+        "nominal_probability",
+        "numeric_value"
+      ]
+    },
+    "PP_COST": {
+      "operations": [
+        "SET",
+        "ADD"
+      ],
+      "fields": [
+        "numeric_value"
+      ],
+      "numeric": {
+        "unit": "PP",
+        "divisor": 40
+      },
+      "allowed_fields": [
+        "effect_kind",
+        "operation",
+        "source_ref",
+        "target_ref",
+        "target_scope",
+        "trigger",
+        "timing",
+        "lifecycle_phase",
+        "condition_ref",
+        "argument_refs",
+        "nominal_probability",
+        "numeric_value"
+      ]
+    },
+    "DURATION_RULE": {
+      "operations": [
+        "SET"
+      ],
+      "fields": [
+        "duration_rule",
+        "duration_lower",
+        "duration_upper",
+        "expiry_turn_offset",
+        "expiry_lower",
+        "expiry_upper",
+        "expiry_phase"
+      ],
+      "allowed_fields": [
+        "effect_kind",
+        "operation",
+        "source_ref",
+        "target_ref",
+        "target_scope",
+        "trigger",
+        "timing",
+        "lifecycle_phase",
+        "condition_ref",
+        "argument_refs",
+        "nominal_probability",
+        "duration_rule",
+        "duration_lower",
+        "duration_upper",
+        "expiry_turn_offset",
+        "expiry_lower",
+        "expiry_upper",
+        "expiry_phase"
+      ]
+    }
+  },
+  "predicates": {
+    "GROUNDED": {
+      "type": "number",
+      "unit": "boolean",
+      "divisor": 1,
+      "description": "사건 진입 개체의 접지 여부"
+    },
+    "LAYERS": {
+      "type": "number",
+      "unit": "layers",
+      "divisor": 3,
+      "description": "연결한 진영 효과의 겹수"
+    },
+    "HAS_TYPE": {
+      "type": "category",
+      "values": [
+        "TYPE_POISON",
+        "TYPE_GRASS",
+        "TYPE_STEEL",
+        "TYPE_FLYING"
+      ],
+      "description": "주체가 해당 타입을 가지는지"
+    },
+    "MOVE_CATEGORY": {
+      "type": "category",
+      "values": [
+        "CATEGORY_PHYSICAL",
+        "CATEGORY_STATUS"
+      ],
+      "description": "사건 기술의 분류"
+    },
+    "MOVE_TYPE": {
+      "type": "category",
+      "values": [
+        "TYPE_FIRE",
+        "TYPE_GROUND"
+      ],
+      "description": "사건 기술의 타입"
+    },
+    "MOVE_FLAG": {
+      "type": "category",
+      "values": [
+        "FLAG_PROTECT_BLOCKABLE",
+        "FLAG_BYPASSES_SUBSTITUTE",
+        "FLAG_MAKES_CONTACT"
+      ],
+      "description": "선정한 기술 속성의 존재"
+    },
+    "STATUS_IS": {
+      "type": "category",
+      "values": [
+        "STATUS_BRN",
+        "STATUS_PAR",
+        "STATUS_PSN",
+        "STATUS_TOX",
+        "STATUS_SLP",
+        "STATUS_FRZ"
+      ],
+      "description": "주요 상태 종류"
+    },
+    "VOLATILE_PRESENT": {
+      "type": "category",
+      "values": [
+        "STATE_SUBSTITUTE",
+        "STATE_CONFUSION",
+        "STATE_CHOICE_LOCK",
+        "STATE_ENCORE",
+        "STATE_INGRAIN"
+      ],
+      "description": "지정한 일시 상태의 존재"
+    },
+    "RELATED_STATE_PRESENT": {
+      "type": "number",
+      "unit": "boolean",
+      "divisor": 1,
+      "description": "참조한 정의에 해당하는 현재 상태의 존재"
+    },
+    "CRITICAL_HIT": {
+      "type": "number",
+      "unit": "boolean",
+      "divisor": 1,
+      "description": "해당 피해 사건의 급소 여부"
+    },
+    "SCREEN_BYPASSED": {
+      "type": "number",
+      "unit": "boolean",
+      "divisor": 1,
+      "description": "해당 사건에서 장벽을 우회하는 경로"
+    },
+    "HOLDER_ALIVE": {
+      "type": "number",
+      "unit": "boolean",
+      "divisor": 1,
+      "description": "효과 보유자의 생존"
+    },
+    "SWITCH_AVAILABLE": {
+      "type": "number",
+      "unit": "boolean",
+      "divisor": 1,
+      "description": "해당 주체의 교체 가능 경로"
+    },
+    "ATTACK_PATH_SUCCEEDED": {
+      "type": "number",
+      "unit": "boolean",
+      "divisor": 1,
+      "description": "공격 후 효과를 처리하는 경로에 도달했는지; 양수 HP 피해와 다름"
+    },
+    "ACTUAL_DAMAGE_POSITIVE": {
+      "type": "number",
+      "unit": "boolean",
+      "divisor": 1,
+      "description": "사건의 실제 피해가 양수인지"
+    },
+    "HP_COST_PAYABLE": {
+      "type": "number",
+      "unit": "boolean",
+      "divisor": 1,
+      "description": "해당 비용 규칙의 지불 조건; 실제 실행 전 공개 HP와 규칙에 의해 결정"
+    },
+    "HP_FULL": {
+      "type": "number",
+      "unit": "boolean",
+      "divisor": 1,
+      "description": "주체 HP가 최대치인지"
+    },
+    "GRAVITY_ACTIVE": {
+      "type": "number",
+      "unit": "boolean",
+      "divisor": 1,
+      "description": "중력의 현재/사건 시점 활성"
+    },
+    "ABILITY_GROUND_IMMUNITY": {
+      "type": "number",
+      "unit": "boolean",
+      "divisor": 1,
+      "description": "전자부유 부여를 거절하는 부유 특성의 면역 경로; 숨은 보유 사실은 제공하지 않음"
+    },
+    "SCREEN_DURATION_EXTENDED": {
+      "type": "number",
+      "unit": "boolean",
+      "divisor": 1,
+      "description": "장벽 지속 연장의 도구 조건; 현재 적용 여부와 규칙 자체를 구별"
+    },
+    "DURATION_EXPIRED": {
+      "type": "number",
+      "unit": "boolean",
+      "divisor": 1,
+      "description": "상태의 만료 사건"
+    },
+    "HISTORY_DEPENDENT_SUCCESS": {
+      "type": "number",
+      "unit": "boolean",
+      "divisor": 1,
+      "description": "연속 사용 등 이력 의존 통과 경로; 정확 확률/평가값은 입력하지 않음"
+    },
+    "ACTION_REMAINS": {
+      "type": "number",
+      "unit": "boolean",
+      "divisor": 1,
+      "description": "방어 기술의 준비 단계에서 해당 턴 남은 행동이 있는지"
+    },
+    "ITEM_TRANSFER_ALLOWED": {
+      "type": "number",
+      "unit": "boolean",
+      "divisor": 1,
+      "description": "고정 엔진이 정한 도구 이동 허용 경로; 전체 예외를 새로 열거하지 않음"
+    },
+    "ITEM_PRESENT": {
+      "type": "number",
+      "unit": "boolean",
+      "divisor": 1,
+      "description": "해당 보유자의 도구 존재"
+    },
+    "CALL_POOL_NONEMPTY": {
+      "type": "number",
+      "unit": "boolean",
+      "divisor": 1,
+      "description": "현재 자기 기술로 계산한 합법 호출 집합이 비어 있지 않음"
+    },
+    "EXTERNAL_SOURCE": {
+      "type": "number",
+      "unit": "boolean",
+      "divisor": 1,
+      "description": "주체가 아닌 외부 출처의 사건"
+    },
+    "NEGATIVE_STAT_CHANGE": {
+      "type": "number",
+      "unit": "boolean",
+      "divisor": 1,
+      "description": "사건에 음수 단계 변화가 포함됨"
+    },
+    "MAJOR_STATUS_PRESENT": {
+      "type": "number",
+      "unit": "boolean",
+      "divisor": 1,
+      "description": "기절을 제외한 주요 상태 존재"
+    },
+    "INDIRECT_DAMAGE": {
+      "type": "number",
+      "unit": "boolean",
+      "divisor": 1,
+      "description": "Move 직접 피해가 아닌 피해 원인"
+    },
+    "SOURCE_IS_TOXIC_SPIKES": {
+      "type": "number",
+      "unit": "boolean",
+      "divisor": 1,
+      "description": "상태 부여 원인이 독압정인지"
+    },
+    "DRAIN_OR_SEED_HEAL": {
+      "type": "number",
+      "unit": "boolean",
+      "divisor": 1,
+      "description": "흡수/씨뿌리기 회복 경로"
+    },
+    "PRESSURE_TARGET_PATH": {
+      "type": "number",
+      "unit": "boolean",
+      "divisor": 1,
+      "description": "압박 대상/실제 PP 지불 기술을 정한 엔진 경로"
+    },
+    "SECONDARY_CHANCE_PRESENT": {
+      "type": "number",
+      "unit": "boolean",
+      "divisor": 1,
+      "description": "관련 기술에 보정할 부가효과 명목 확률이 존재"
+    },
+    "POST_MOVE_RECOIL_ELIGIBLE": {
+      "type": "number",
+      "unit": "boolean",
+      "divisor": 1,
+      "description": "선정한 생명의구슬의 대타/피해 처리 경로에서 부착되는 반동 표지; 실제 표지 값은 제공하지 않음"
+    },
+    "STATE_COUNTER": {
+      "type": "number",
+      "unit": "internal_counter",
+      "divisor": 5,
+      "description": "정의한 상태의 내부 카운터 비교 요구 값; 숨은 현재 카운터는 입력하지 않음"
+    },
+    "CHOICE_ITEM_ACTIVE": {
+      "type": "number",
+      "unit": "boolean",
+      "divisor": 1,
+      "description": "해당 사건에서 구속을 유지하는 선택 도구 조건"
+    },
+    "SWITCHING": {
+      "type": "number",
+      "unit": "boolean",
+      "divisor": 1,
+      "description": "해당 사건에서 상대가 교체하는 경로; 미래 선택 사실은 제공하지 않음"
+    }
+  },
+  "relations": {
+    "RULE_OF": {
+      "source": [
+        "EFFECT"
+      ],
+      "target": [
+        "EFFECT"
+      ],
+      "meaning": "정의된 상태가 활성인 동안의 작동 규칙"
+    },
+    "APPLICATION_GUARD_OF": {
+      "source": [
+        "EFFECT"
+      ],
+      "target": [
+        "EFFECT"
+      ],
+      "meaning": "해당 상태 부여 시도에 대한 거절 규칙"
+    },
+    "REQUIRES_SUCCESS_OF": {
+      "source": [
+        "EFFECT"
+      ],
+      "target": [
+        "EFFECT"
+      ],
+      "meaning": "출발 효과는 도착 효과 성공 뒤 수행"
+    },
+    "USES_ACTUAL_AMOUNT_OF": {
+      "source": [
+        "EFFECT"
+      ],
+      "target": [
+        "EFFECT"
+      ],
+      "meaning": "도착 효과의 실제량을 출발 효과의 계산 기준으로 사용"
+    },
+    "ON_END_OF": {
+      "source": [
+        "EFFECT"
+      ],
+      "target": [
+        "EFFECT"
+      ],
+      "meaning": "도착 상태 종료에 연결되는 출발 효과"
+    },
+    "BEFORE_DAMAGE_OF": {
+      "source": [
+        "EFFECT"
+      ],
+      "target": [
+        "MOVE"
+      ],
+      "meaning": "해당 기술의 피해 처리보다 먼저 수행"
+    },
+    "OVERRIDES_DEFAULT": {
+      "source": [
+        "EFFECT"
+      ],
+      "target": [
+        "EFFECT"
+      ],
+      "meaning": "조건을 만족하면 기본 규칙의 대안으로 적용"
+    },
+    "AND_MEMBER": {
+      "source": [
+        "CONDITION"
+      ],
+      "target": [
+        "SET"
+      ],
+      "meaning": "AND 조건 집합 원소"
+    },
+    "OR_MEMBER": {
+      "source": [
+        "CONDITION"
+      ],
+      "target": [
+        "SET"
+      ],
+      "meaning": "OR 조건 집합 원소"
+    },
+    "CALL_POOL_MEMBER": {
+      "source": [
+        "MOVE"
+      ],
+      "target": [
+        "SET"
+      ],
+      "meaning": "호출 가능한 자기 기술 집합 원소"
+    },
+    "ARGUMENT_MEMBER": {
+      "source": [
+        "ENTITY",
+        "MOVE",
+        "EFFECT",
+        "CONDITION",
+        "SIDE",
+        "BATTLE_SLOT"
+      ],
+      "target": [
+        "SET"
+      ],
+      "meaning": "관련 객체 집합의 원소"
+    }
+  },
+  "reference_fields": {
+    "condition_ref": [
+      "CONDITION"
+    ],
+    "argument_refs": [
+      "SET"
+    ],
+    "subject_ref": [
+      "CONTEXT",
+      "ENTITY",
+      "CURRENT_EFFECT",
+      "MOVE",
+      "EFFECT",
+      "SIDE",
+      "BATTLE_SLOT"
+    ],
+    "source_ref": [
+      "CONTEXT",
+      "ENTITY",
+      "CURRENT_EFFECT",
+      "ACTION",
+      "MOVE",
+      "EFFECT",
+      "CONDITION",
+      "RELATION",
+      "SIDE",
+      "BATTLE_SLOT",
+      "SET"
+    ],
+    "target_ref": [
+      "CONTEXT",
+      "ENTITY",
+      "CURRENT_EFFECT",
+      "ACTION",
+      "MOVE",
+      "EFFECT",
+      "CONDITION",
+      "RELATION",
+      "SIDE",
+      "BATTLE_SLOT",
+      "SET"
+    ]
+  },
+  "role_bound_scopes": [
+    "EVENT_ENTRANT",
+    "EVENT_ATTACKER",
+    "EVENT_DAMAGE_RECIPIENT",
+    "EVENT_HEAL_RECIPIENT",
+    "EVENT_PP_PAYER_MOVE",
+    "EVENT_SECONDARY_EFFECT",
+    "EVENT_INCOMING_EFFECT",
+    "EVENT_INCOMING_MOVE"
+  ],
+  "target_namespaces_by_scope": {
+    "USER": [
+      "ENTITY"
+    ],
+    "OPPONENT": [
+      "ENTITY"
+    ],
+    "OWN_SIDE": [
+      "SIDE"
+    ],
+    "OPPONENT_SIDE": [
+      "SIDE"
+    ],
+    "OWN_TEAM": [
+      "SIDE"
+    ],
+    "ALL_ACTIVE": [
+      "SET"
+    ],
+    "OWN_SLOT": [
+      "BATTLE_SLOT"
+    ],
+    "RELATED_EFFECT": [
+      "EFFECT"
+    ],
+    "RELATED_STATE": [
+      "EFFECT",
+      "CURRENT_EFFECT"
+    ],
+    "RELATED_MOVE": [
+      "MOVE"
+    ]
+  },
+  "resolved_event_role_namespaces": {
+    "EVENT_ENTRANT": [
+      "ENTITY"
+    ],
+    "EVENT_ATTACKER": [
+      "ENTITY"
+    ],
+    "EVENT_DAMAGE_RECIPIENT": [
+      "ENTITY"
+    ],
+    "EVENT_HEAL_RECIPIENT": [
+      "ENTITY"
+    ],
+    "EVENT_PP_PAYER_MOVE": [
+      "MOVE"
+    ],
+    "EVENT_SECONDARY_EFFECT": [
+      "EFFECT"
+    ],
+    "EVENT_INCOMING_EFFECT": [
+      "EFFECT"
+    ],
+    "EVENT_INCOMING_MOVE": [
+      "MOVE"
+    ]
+  },
+  "effect_target_scopes": {
+    "STAT_STAGE": [
+      "USER",
+      "OPPONENT",
+      "ALL_ACTIVE"
+    ],
+    "HP": [
+      "USER",
+      "OPPONENT",
+      "OWN_SLOT",
+      "EVENT_ENTRANT",
+      "EVENT_HEAL_RECIPIENT",
+      "EVENT_DAMAGE_RECIPIENT"
+    ],
+    "STATUS": [
+      "USER",
+      "OPPONENT",
+      "OWN_TEAM",
+      "ALL_ACTIVE",
+      "EVENT_ENTRANT",
+      "EVENT_ATTACKER"
+    ],
+    "SIDE_EFFECT": [
+      "OWN_SIDE",
+      "OPPONENT_SIDE",
+      "OWN_SLOT"
+    ],
+    "BLOCK": [
+      "USER",
+      "OPPONENT"
+    ],
+    "DAMAGE_RECEIVER": [
+      "RELATED_STATE"
+    ],
+    "ACTION_RESTRICTION": [
+      "USER",
+      "OPPONENT"
+    ],
+    "TYPE_IMMUNITY": [
+      "USER",
+      "OPPONENT"
+    ],
+    "TYPE_CHANGE": [
+      "USER",
+      "OPPONENT"
+    ],
+    "MOVE_LOCK": [
+      "USER"
+    ],
+    "ITEM_CHANGE": [
+      "USER",
+      "OPPONENT"
+    ],
+    "MOVE_CALL": [
+      "USER"
+    ],
+    "SWITCH": [
+      "USER",
+      "OPPONENT"
+    ],
+    "EFFECT_CONTROL": [
+      "RELATED_EFFECT",
+      "RELATED_STATE"
+    ],
+    "SECONDARY_PROBABILITY_MODIFIER": [
+      "RELATED_EFFECT",
+      "EVENT_SECONDARY_EFFECT"
+    ],
+    "DAMAGE_MODIFIER": [
+      "OWN_SIDE",
+      "OPPONENT_SIDE"
+    ],
+    "DEFENSE_FOR_DAMAGE_MODIFIER": [
+      "USER",
+      "OPPONENT"
+    ],
+    "PP_COST": [
+      "RELATED_MOVE",
+      "EVENT_PP_PAYER_MOVE"
+    ],
+    "DURATION_RULE": [
+      "RELATED_EFFECT"
+    ],
+    "MOVE_ATTRIBUTE": [
+      "RELATED_MOVE"
+    ]
+  },
+  "role_binding_rule": "For event-bound scopes, target_ref is NOT_APPLICABLE and scope declares the future participant role. No future entity/move identity is fabricated. Concrete references are used when a current known effect/move is bound.",
+  "set_rule": "One fixed SET reference per argument_refs field; membership is encoded by typed RELATION records, not a variable-width list inside one record vector.",
+  "condition_rule": "ATOM compares the declared property and expected value. ALL_OF/ANY_OF use AND_MEMBER/OR_MEMBER links to a SET. No pre-evaluated condition truth value is introduced.",
+  "normalization": {
+    "move_power": 250,
+    "hp_amount": 100,
+    "priority": 7,
+    "stat_stage_delta": 6,
+    "layers": 3,
+    "time_turns": 5,
+    "own_pp": 40,
+    "percentage": 100,
+    "additional_pp_cost": 40,
+    "multiplicative_factor": 1
+  },
+  "clipping": false,
+  "numeric_value_rule": "Only mechanisms with numeric metadata use numeric_value. PP cost /40, multipliers unchanged. Existing HP/stage/time fields stay separate.",
+  "applicability_rule": "Each kind has fixed layout. Inapplicable fields have zero placeholder, NOT_APPLICABLE state and reason00. Applicable unavailable quantities are UNKNOWN with registered reason.",
+  "duration_units": {
+    "TURN_LIMIT": "turns",
+    "INTERNAL_COUNTER_RANGE": "internal_counter",
+    "CURRENT_TURN_END": "same_turn_phase",
+    "NEXT_TURN_END": "next_turn_offset",
+    "UNTIL_REMOVED": "no_numeric_duration"
+  },
+  "live_binding_requirements": [
+    "current_allowed_observations",
+    "public_evidence_gate_for_opponent_rules",
+    "current_pending_state_tracker",
+    "III-C_action_mapping",
+    "IV_dimensions_reference_capacity_tensor_dtypes"
+  ],
+  "limitations": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "explosion_floor_and_minimum_omitted",
+    "no_guarantee_of_relation_or_arithmetic_learning"
+  ],
+  "required_fields_by_operation": {
+    "STAT_STAGE": {
+      "ADD_STAGES": [
+        "stage_delta"
+      ],
+      "RESET_STAGES": [
+        "stat_filter"
+      ],
+      "BLOCK": [
+        "stat_filter"
+      ]
+    },
+    "STATUS": {
+      "APPLY": [
+        "status_scope",
+        "status_kind"
+      ],
+      "REPLACE": [
+        "status_scope",
+        "status_kind"
+      ],
+      "CURE": [
+        "status_scope"
+      ],
+      "REMOVE": [
+        "status_scope",
+        "status_kind"
+      ]
+    },
+    "SIDE_EFFECT": {
+      "ADD_LAYER": [
+        "side_effect_kind",
+        "layer_delta",
+        "layer_cap"
+      ],
+      "SET_PRESENT": [
+        "side_effect_kind"
+      ],
+      "REMOVE": [
+        "side_effect_kind"
+      ]
+    },
+    "DAMAGE_RECEIVER": {
+      "REDIRECT_DAMAGE": [
+        "status_scope",
+        "status_kind"
+      ]
+    },
+    "MOVE_ATTRIBUTE": {
+      "SET": [
+        "accuracy_mode"
+      ]
+    },
+    "TYPE_IMMUNITY": {
+      "GRANT": [
+        "type_filter"
+      ]
+    },
+    "TYPE_CHANGE": {
+      "REMOVE": [
+        "type_filter",
+        "duration_rule"
+      ]
+    },
+    "MOVE_LOCK": {
+      "LOCK": [
+        "argument_refs",
+        "selection_rule"
+      ]
+    },
+    "MOVE_CALL": {
+      "CALL": [
+        "argument_refs",
+        "selection_rule"
+      ]
+    },
+    "SWITCH": {
+      "SWITCH": [
+        "selection_rule"
+      ],
+      "INTERCEPT": [
+        "condition_ref"
+      ]
+    },
+    "SECONDARY_PROBABILITY_MODIFIER": {
+      "MULTIPLY": [
+        "numeric_value"
+      ]
+    },
+    "DAMAGE_MODIFIER": {
+      "MULTIPLY": [
+        "numeric_value"
+      ]
+    },
+    "DEFENSE_FOR_DAMAGE_MODIFIER": {
+      "MULTIPLY": [
+        "numeric_value"
+      ]
+    },
+    "PP_COST": {
+      "SET": [
+        "numeric_value"
+      ],
+      "ADD": [
+        "numeric_value"
+      ]
+    },
+    "DURATION_RULE": {
+      "SET": [
+        "duration_rule",
+        "duration_lower",
+        "duration_upper"
+      ]
+    },
+    "HP": {
+      "DAMAGE": [
+        "hp_damage_route"
+      ],
+      "RECOIL": [
+        "hp_damage_route"
+      ],
+      "REPLACE": [
+        "hp_damage_route"
+      ]
+    }
+  },
+  "previous_schema": {
+    "path": "docs/input-effects-schema-v0.4.json",
+    "sha256": "3fe8058a76327f1ab7c1a1418f584b408d0c2276517fd335aab3e360cad07ba0"
+  },
+  "extension_scope": {
+    "owned_move_entries": 83,
+    "generated_move_entries": 1,
+    "generated_move_audit_ids": [
+      "struggle"
+    ]
+  },
+  "hp_damage_route_applicability": {
+    "effect_kind": "HP",
+    "operations": [
+      "DAMAGE",
+      "RECOIL",
+      "REPLACE"
+    ],
+    "other_operations": "NOT_APPLICABLE",
+    "not_a_new_effect_kind": true
+  },
+  "generated_move_binding": {
+    "struggle": {
+      "move_type": "TYPELESS",
+      "own_current_pp": "NOT_APPLICABLE",
+      "own_max_pp": "NOT_APPLICABLE",
+      "original_owned_slot": "NOT_APPLICABLE; audit_mapping_only",
+      "pp_consumption": 0,
+      "pressure": "No owned PP payer exists; PRESSURE_TARGET_PATH must require an actual PP-paying move slot.",
+      "nominal_hp_amount": "max(1, Math.floor(known_user_base_max_hp / 4)) / 100",
+      "recoil_guard": "actual move damage is positive, including damage to a substitute; not unconditional on use",
+      "rounding": "exact pinned formula in preprocessing/audit; no extra rounding DSL"
+    }
+  }
+}

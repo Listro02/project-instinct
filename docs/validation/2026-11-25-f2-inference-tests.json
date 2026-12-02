@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-25",
+  "status": "passed_162_tests_including_four_inference_checks",
+  "command": "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python -m unittest discover -s tests -v",
+  "passed": 162,
+  "seconds": 97.26,
+  "log": "work\\research\\f2-inference-tests-20261125.log",
+  "log_sha256": "815adf39eee80d352d39f2b8dd30f8e62aa0b75cef4a299c0d1005dd049e77db",
+  "f2_result_path": "docs/validation/2026-11-25-f2-inference-check.json",
+  "f2_result_sha256": "c8fedab7a1c2e8eb364d359e0432505eb2cbf1448b5a0ce68c333f40f930a91e",
+  "source_sha256": {
+    "instinct/evaluation_inference.py": "f70aa9edc5a79d311abe7fc228d5165c620c518965993d31cec97c3e984fed51",
+    "scripts/check_evaluation_inference.py": "1b5a4e69fc95ae52fb88c6f799c7b03ef91158bc1d5169766d3418064b9be5d1",
+    "tests/test_evaluation_inference.py": "ac5891cfdeb8df1afc7a44dc9f6cdb2d0833c04a19970026aeaa16baf0f870a0"
+  },
+  "scope": "Inference checks use existing diagnostic weights and synthetic selection metadata; no new battles/main training. Existing regression tests include isolated fixture optimizer updates, not research training. Recorded integration tests explicitly skip if local evidence is absent."
+}

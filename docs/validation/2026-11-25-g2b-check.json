@@ -1,0 +1,911 @@
+{
+  "_publication": {
+    "scope": "public_reading_copy",
+    "original_file_sha256": "e39b94fe263f8fa29f2760fe7f71523cc953dfee9eabbd4fefb6285bb8c0f811",
+    "path_token": "<PROJECT_ROOT>",
+    "note": "작성 환경의 프로젝트 절대경로를 자리표지로 바꿨다. 본문에 인용한 해시는 당시 기록을 가리킨다."
+  },
+  "checked_at": "2026-11-25T20:24:58.667916+09:00",
+  "status": "batch32_relu_branch_tolerance_review_before_training",
+  "main_environment_preserved": true,
+  "preserved_file_hashes": {
+    "pyproject.toml": "d74715e45c6ad6a58e586888f95e39c4fb29a473da5a23a7b751761bf7d7f027",
+    "uv.lock": "2b85cdd1ecd4539fe810e194a2491b6417cba15ca953a92fb16e2491a308fb5b",
+    "instinct/candidate_model.py": "303ce0728f29ac96212cdb91d0a494ef12347de62360d28f7d24ee1485a317d3",
+    "instinct/learning.py": "4ee2df1f3a7a4488a8228400d1ab4b9622ef5a7d66335cdf5a0fd1b29f0fd7f0",
+    "instinct/learning_run.py": "6550d82b0bf1125fea4cd8bf185e72d823ecb1db1c244f87678ba7f7dd607697",
+    ".venv/pyvenv.cfg": "cfc9a3c8e0badbc3062b17059020b6d3d55316fad2be472634d50fc9a98e7aca"
+  },
+  "main_package_metadata_count": 46,
+  "driver_unchanged": "32.0.101.8626",
+  "isolated_environment": "work/accelerator-envs/b",
+  "torch": "2.11.0+xpu",
+  "added_project_requirements_sha256": "73737fdeed1d28a231f4f794b64e62eb3bc8b9f54473e781af414bb3d737936e",
+  "scope": {
+    "optimizer_steps": 0,
+    "checkpoint_resume_tested": false,
+    "new_battles": 0,
+    "manuscript_accessed": false,
+    "production_source_changed": false
+  },
+  "scripts": {
+    "scripts/check_gpu_bc_b2110.py": "b8f4a1a10308e2e032b8852d738fa0bddc9edcdd9e5e480a1b509a1366e96534",
+    "scripts/audit_b2110_relu.py": "336a8a170f3b0911db16507b2bfd7c99fd50b6e052b90531acd8d1e2f6911405"
+  },
+  "runs": {
+    "correctness": {
+      "report": {
+        "case": "correctness",
+        "status": "failed",
+        "torch": "2.11.0+xpu",
+        "script_sha256": "820ad2a1d71e2fdf2f680aa7f5fed1c42f7025ee5a58db52ffd6849a1c24c3f0",
+        "source_sha256": {
+          "config/research/run-v2.json": "41b21739c55c395d81ff5329dda2a87c08a926cad5af41b96ad44dda60ac1312",
+          "config/showdown.json": "8a9336e1c58b890fd2faf59b19a35ad32e56f480a4b7f8c45c3af1a0472a32fd",
+          "config/research/teams-v1.json": "03d3e9732708ff71fdcff44ff312c9528742e20c1ca623e94b7fcf794dff7f58",
+          "config/research/method-v2.json": "448704d3ee82be049bba7cecfc468185092cf732047a91a5f7153a5440712348",
+          "docs/input-contract-v0.6.json": "55ef354c36a24fe69b0539866e5f14fb83456db91106c585bcfab34603243cc1",
+          "docs/input-effects-schema-v0.6.json": "d64fab792dd64581ab029c5b2fc13296b58d28f984b16ece006060e5268c7643",
+          "docs/input-effect-definitions-v0.6.json": "0ba7c0bc0e91eca930843cb886b0985a4d9a585ae21a032122dfa48d6eed17db",
+          "docs/record-vectorization-v1.2.json": "c1030d024d38c5c5feb7961df4c7cf317f52c750b8d9fad8df6a452ae1cd028c",
+          "docs/encoder-config-v1.1.json": "95c423778fed336c9a078c8da12ffefa6e67caa7edd9e0d506208d373bbab821",
+          "config/research/input-runtime-v2.json": "df12a258abe05ec0f89aa02ad613a2024db807cc48dcc0083ef8c41197331605",
+          "work/team-review/2026-11-18/a-original.txt": "1f72af0ac1b51e49af820983bd34fc90c44e9d9461acfb0de8dd2ba426040367",
+          "docs/validation/2026-11-18-team-catalog.json": "546956248145eaff879da401c999822a9d6f87b04b619af799848805dc65c0b6",
+          "work/team-review/2026-11-18/additional/t26-excal-balance.txt": "87d4252c3f54ed0f3b485df637c5b2442d050e3f8b49aa73d4158d614149eb4c",
+          "docs/validation/2026-11-18-additional-team-candidates.json": "ac55fa60c63df41cbb1714b286b836bc5a960a796097fb431cc0c4767dd8f937",
+          "work/team-review/2026-11-18/expanded/10-nidomilo.txt": "a2e561b7f722ae397835873c68d86c7a6daf4c2dd7b87ce3e92c7137c97b765b",
+          "work/team-review/2026-11-18/expanded/18-blue-heaven.txt": "a39b608dcb4312522ffed5c95c0d74a59414c5cb31309db2034fc3395d209d3b",
+          "work/team-review/2026-11-18/c-original.txt": "cc577dea484c9d1374c2a652023b137ed59344baa1507eb41ee569b553dc3860",
+          "work/team-review/2026-11-18/expanded/15-sd-scizor.txt": "e2a3f0afba284650b8c7d7b63e245dfdd6c39182c94904d78f90525aeda6afd0",
+          "work/team-review/2026-11-18/expanded/11-i-crawled.txt": "dc9a09ca129a5cf77f8f996bd242c20dfee5b08538d9e81118e0f56c806b491a",
+          "work/team-review/2026-11-18/additional/t27-withering-away.txt": "febe7f238496a6c85cdc7522b304570da410e0850cc7671524951454f3d958d6",
+          "work/team-review/2026-11-18/expanded/09-uxie-zapmie.txt": "4350f88b79baada308fe0cad95bd0818ba21e84e5bc52854b43364657c1670d9",
+          "work/team-review/2026-11-18/additional/t29-hippowdon-milotic-gengar.txt": "8ec634af167a27dac6c15943ef41efc74f9f3a4ba7a9da92985e158f063d9003",
+          "work/team-review/2026-11-18/expanded/16-zapdos-ho.txt": "f2e136e8235c94ee2eb441a664cbad927d0566eed2dd163e48f7d6bc35a9dc4b",
+          "work/team-review/2026-11-18/d-original.txt": "269da048c6e54ab33cb1fb82941618c7978d07652889ab6e1605d944d3815fc2",
+          "work/team-review/2026-11-18/additional/t22-forretress-zapdos.txt": "828e5a417e7486922a7004817ec7da3090296f8cdb064b322f3f96612f9694bf",
+          "work/team-review/2026-11-18/b-original.txt": "8fbb9e957d1bdab31afc92bbc9102041f9e829c7aaf822281845910329c395c4",
+          "work/team-review/2026-11-18/expanded/19-dragonite-boom.txt": "219bd24501f98b13a387a901b4808d83345c3a58f5b795e6bb802c77ce1a9f74",
+          "work/team-review/2026-11-18/expanded/08-double-water.txt": "0360489fa6e98b9b8a4cea2554b065c9f4077a71e15a1d04a707d3309eb8b3b3",
+          "instinct/__init__.py": "ff49ee2a8dcf6766fd4b6c4dccd438b3363a96d3f7c7683d600465c096b1c69e",
+          "instinct/arena.py": "9d6e19a932951c82cb0c9a258251fdb1002979ad28685328a42c986f5b722ae3",
+          "instinct/bc_storage.py": "63bb2fef375470fe0b507be82ccbdfdb3ffa9e3bbe80067c47f88375cda51f3f",
+          "instinct/candidate_model.py": "303ce0728f29ac96212cdb91d0a494ef12347de62360d28f7d24ee1485a317d3",
+          "instinct/checkpoint_storage.py": "391853de81c87df82d9870f3d54b431465d0672bb1fd51e8b51f654d143e8d61",
+          "instinct/control.py": "4e7471ae5c0d91b7b532a8b042dc949c187a25664e9e598e0363ee1881b0e713",
+          "instinct/doctor.py": "fbde5b83c2e7d26a5c25d74ce69efae5358e895894420eb026f30836465270da",
+          "instinct/evidence_cache.py": "90dd0fc1a338d65897261e84beff9228abc877cd28d027569e3787fde0d223e8",
+          "instinct/fixed_data.py": "a3a5f0ab9b88e0f9aef81a0b9e3157d06ad534d742195d9aa7cf0cff328ef73a",
+          "instinct/learning.py": "4ee2df1f3a7a4488a8228400d1ab4b9622ef5a7d66335cdf5a0fd1b29f0fd7f0",
+          "instinct/learning_data.py": "bc36f461259ef5e4bbab13cd32f1a8cefefbcea8f7bc52337ed8e7b072c96920",
+          "instinct/learning_resources.py": "b4641298acb9ee3372b5e3eae826bf102807d2532684256ef17581c9a62a2037",
+          "instinct/learning_run.py": "6550d82b0bf1125fea4cd8bf185e72d823ecb1db1c244f87678ba7f7dd607697",
+          "instinct/lifecycle.py": "c81d01c33870e6dbf273400cc1dc1351a177596a66510691b51e2f869e5f2b50",
+          "instinct/model_input.py": "4b3a1b54be527aaba2450214a1c255d42fac07379d28ea9422af1721ed912b18",
+          "instinct/observation_input.py": "cd1141fc9e3e481bbf758cfd17e7ebf4b825040b729d71c9b6b2d9b144ae82a0",
+          "instinct/prepared_input.py": "6c33f2448ee933331f1b6e3b5531c5b11c0cb0e06ff55d660d76f734c7ca8c2d",
+          "instinct/public_state.py": "1319531d9d4af4a1513e0626d9902d705621d9a287f860d3d7719acca285973a",
+          "instinct/records.py": "66d289c33f8fb4eeb3ef71263ceb25999018699f391c10098190a60dcfb646f7",
+          "instinct/repro.py": "0b2397ecd8c1d74c2107d9c2203b4572c2a34223a36340320d0afb97c3cc10e6",
+          "instinct/research.py": "7e12c2960a9f321c5fcabb10249a2f6698986ed5dccd00271c3f3aee0dcb7de2",
+          "instinct/research_run.py": "3ae1f122d1aec9b883ada90012a69250be9b8f50c25da5de0c36e7b51d601594",
+          "instinct/seeded-server.cjs": "74020a959fac8ca08288bbe8be2a6141ea5b67603083e41b400542212f2910f4",
+          "instinct/server.py": "23d138817e942fcbcf61a1414014eea7c79f3f4168cd7ff755dc5049fe3ca171",
+          "instinct/smoke.py": "e16f47ab281f2e6d900758a1718416d4cd986ef40e91cb6fb32b661b996dd638",
+          "instinct/teacher.py": "22b3ced4996a7583eff1dcfb455b38234011ea431224a6699398fb5bfe245a40",
+          "instinct/visibility.py": "8ae777d10e86c944682e240eaf34d72d4fb617c622db26de084447241bb0a62a",
+          "tests/test_bc_storage.py": "2b35b28f3d5464c9c52ad9f4f187c804a1422652ff749393bb0e37163b580e47",
+          "tests/test_checkpoint_storage.py": "60961cc6752decdefb5feb535fea00ddb1f524756060a68085b2822022fc5186",
+          "tests/test_control.py": "bd48ed05b73d5199f758940e7dfe1be9dc035c33a5e222f7043ea4d8cc326363",
+          "tests/test_device_bc.py": "af93a05d2bfff0d3bf5eb6247efd1ab3a3b2d46a614863d5fee7cde75aa5d475",
+          "tests/test_fixed_data.py": "fb73fad37aa84aa77bf1c08d82dfb7ae2911e2669a08fb79bf40045099658105",
+          "tests/test_input_preparation.py": "06fa10f0b788c8d5671fb92c077d5e59118bab3a82e5400c3a8ac6e81521768a",
+          "tests/test_input_v2.py": "9b314dd17435e9045cf07ca527be4f8660610b453408f217c34122def43bef2a",
+          "tests/test_learning.py": "805e0143a86179223895c664b35f2491b6136c096b78a6c6f97664982c21e78b",
+          "tests/test_lifecycle.py": "5537aaeb44da5a9722c9b6d3182368bf6936f8e1f52294c0f78cf7486dd6af46",
+          "tests/test_model_pipeline.py": "59b4133554e2b3fd45ea1958495706346bf8fcd3f395952d176c9feae67b349b",
+          "tests/test_research.py": "f46df8c4a5ca9d00c333b4b50c2db8d924f13ff6952dcdd10cff3db4ce1c8a1d",
+          "tests/test_reuse.py": "1cd6a18586958f8c80b79685fb6d52d9f41505c8d37d0f39d4dfa2ee0df545b1",
+          "tests/test_teacher.py": "311584816e23f81e7be523941733b885119ce3e5195ab633b58499523ea1fbf5",
+          "tests/test_visibility.py": "0677ae507de632ed5c0f208521de612556af69ef3c6b841693ad1bf03e1ae31d",
+          "pyproject.toml": "d74715e45c6ad6a58e586888f95e39c4fb29a473da5a23a7b751761bf7d7f027",
+          "uv.lock": "2b85cdd1ecd4539fe810e194a2491b6417cba15ca953a92fb16e2491a308fb5b",
+          "config/showdown-local.cjs": "a229d1af454325b41592da0c66eb5be946a9ac6a5215901d7a53f7a300fb87fc",
+          "docs/decisions.md": "2253163215fcd999d655468957e74359ddc8c89d12d11bf8547e6d42e412a494",
+          "docs/research-plan.md": "9badb368ff51e9e09563e7b239c5a65e317e9ef339d9fb29e0f2cd91a55d40c6",
+          "docs/action-selection-proposal.md": "0d59877ccc0fdd6440509bfd69b75c222411da8b37fe4d8744bf284d1d34fd98",
+          "docs/iv-implementation-validation-plan.md": "1004d6c6c2e2cf55f85570deba6e57bdda31225457069cda1bfa13484f6ae63d",
+          "docs/imitation-policy-discussion.md": "50373c922a46ba60be4227600342933f5fbea9a853ce879d71fa60892e9797fd",
+          "docs/rl-training-procedure-proposal.md": "f878021d1eb42f25c80458155a8d9cf55eff74827f9d1f2dc2ca96913bbfd6d7"
+        },
+        "input_fingerprint": "539bd1b3499afa980a10e2d53ee97b1c6817602d2cb2c1efa43c6c2d935c2da6",
+        "events": [
+          {
+            "stage": "load",
+            "seconds": 0.052167999965604395,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 29168,
+              "measured": true,
+              "process_rss_bytes": 492900352,
+              "process_peak_rss_bytes": 493666304,
+              "available_system_bytes": 10055860224,
+              "total_system_bytes": 33834049536,
+              "warnings": [],
+              "memory_targets_are_guidance": true
+            }
+          },
+          {
+            "stage": "embedding_matrix",
+            "seconds": 0.3798166000051424,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 29168,
+              "measured": true,
+              "process_rss_bytes": 861822976,
+              "process_peak_rss_bytes": 861822976,
+              "available_system_bytes": 9688064000,
+              "total_system_bytes": 33834049536,
+              "warnings": [],
+              "memory_targets_are_guidance": true,
+              "xpu": {
+                "allocated": 0,
+                "reserved": 0,
+                "peak_allocated": 0,
+                "peak_reserved": 0
+              }
+            }
+          },
+          {
+            "stage": "actual_inputs",
+            "seconds": 1.3374019999755546,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 29168,
+              "measured": true,
+              "process_rss_bytes": 1498738688,
+              "process_peak_rss_bytes": 1498738688,
+              "available_system_bytes": 9046028288,
+              "total_system_bytes": 33834049536,
+              "warnings": [],
+              "memory_targets_are_guidance": true,
+              "xpu": {
+                "allocated": 7680,
+                "reserved": 2097152,
+                "peak_allocated": 14336,
+                "peak_reserved": 2097152
+              }
+            }
+          },
+          {
+            "stage": "actual_forward_backward",
+            "seconds": 3.376494499971159,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 29168,
+              "measured": true,
+              "process_rss_bytes": 1605398528,
+              "process_peak_rss_bytes": 1626075136,
+              "available_system_bytes": 9009741824,
+              "total_system_bytes": 33834049536,
+              "warnings": [],
+              "memory_targets_are_guidance": true,
+              "xpu": {
+                "allocated": 6198272,
+                "reserved": 6291456,
+                "peak_allocated": 6198272,
+                "peak_reserved": 6291456
+              }
+            },
+            "batch": 1
+          },
+          {
+            "stage": "actual_forward_backward",
+            "seconds": 5.6705188999767415,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 29168,
+              "measured": true,
+              "process_rss_bytes": 2345938944,
+              "process_peak_rss_bytes": 2348560384,
+              "available_system_bytes": 7807758336,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true,
+              "xpu": {
+                "allocated": 6198784,
+                "reserved": 14680064,
+                "peak_allocated": 13588992,
+                "peak_reserved": 14680064
+              }
+            },
+            "batch": 2
+          },
+          {
+            "stage": "actual_forward_backward",
+            "seconds": 7.893426099966746,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 29168,
+              "measured": true,
+              "process_rss_bytes": 2434465792,
+              "process_peak_rss_bytes": 2471612416,
+              "available_system_bytes": 7430651904,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true,
+              "xpu": {
+                "allocated": 6200320,
+                "reserved": 65011712,
+                "peak_allocated": 38657024,
+                "peak_reserved": 65011712
+              }
+            },
+            "batch": 32
+          }
+        ],
+        "origin": {
+          "path": "work\\learning-runs\\input-prep-20261125\\after-bc\\latest.pt",
+          "sha256": "f1e9150ddad2a50b880e30902dc0907ae21a66b4494cc8fc1f7524ff0b7a2502",
+          "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+          "mode": "weights-only diagnostic start; fresh optimizer/progress/RNG, not a main training resume"
+        },
+        "embedding_checks": [
+          {
+            "width": 4,
+            "length": 1,
+            "noncontiguous_ids": false
+          },
+          {
+            "width": 4,
+            "length": 1,
+            "noncontiguous_ids": true
+          },
+          {
+            "width": 4,
+            "length": 8,
+            "noncontiguous_ids": false
+          },
+          {
+            "width": 4,
+            "length": 8,
+            "noncontiguous_ids": true
+          },
+          {
+            "width": 4,
+            "length": 9,
+            "noncontiguous_ids": false
+          },
+          {
+            "width": 4,
+            "length": 9,
+            "noncontiguous_ids": true
+          },
+          {
+            "width": 4,
+            "length": 12,
+            "noncontiguous_ids": false
+          },
+          {
+            "width": 4,
+            "length": 12,
+            "noncontiguous_ids": true
+          },
+          {
+            "width": 4,
+            "length": 31,
+            "noncontiguous_ids": false
+          },
+          {
+            "width": 4,
+            "length": 31,
+            "noncontiguous_ids": true
+          },
+          {
+            "width": 4,
+            "length": 32,
+            "noncontiguous_ids": false
+          },
+          {
+            "width": 4,
+            "length": 32,
+            "noncontiguous_ids": true
+          },
+          {
+            "width": 4,
+            "length": 33,
+            "noncontiguous_ids": false
+          },
+          {
+            "width": 4,
+            "length": 33,
+            "noncontiguous_ids": true
+          },
+          {
+            "width": 32,
+            "length": 1,
+            "noncontiguous_ids": false
+          },
+          {
+            "width": 32,
+            "length": 1,
+            "noncontiguous_ids": true
+          },
+          {
+            "width": 32,
+            "length": 8,
+            "noncontiguous_ids": false
+          },
+          {
+            "width": 32,
+            "length": 8,
+            "noncontiguous_ids": true
+          },
+          {
+            "width": 32,
+            "length": 9,
+            "noncontiguous_ids": false
+          },
+          {
+            "width": 32,
+            "length": 9,
+            "noncontiguous_ids": true
+          },
+          {
+            "width": 32,
+            "length": 12,
+            "noncontiguous_ids": false
+          },
+          {
+            "width": 32,
+            "length": 12,
+            "noncontiguous_ids": true
+          },
+          {
+            "width": 32,
+            "length": 31,
+            "noncontiguous_ids": false
+          },
+          {
+            "width": 32,
+            "length": 31,
+            "noncontiguous_ids": true
+          },
+          {
+            "width": 32,
+            "length": 32,
+            "noncontiguous_ids": false
+          },
+          {
+            "width": 32,
+            "length": 32,
+            "noncontiguous_ids": true
+          },
+          {
+            "width": 32,
+            "length": 33,
+            "noncontiguous_ids": false
+          },
+          {
+            "width": 32,
+            "length": 33,
+            "noncontiguous_ids": true
+          }
+        ],
+        "actual_checks": [
+          {
+            "batch": 1,
+            "lengths": [
+              145
+            ],
+            "compared_gradient_tensors": 237,
+            "max_gradient_error": 8.642673492431641e-07
+          },
+          {
+            "batch": 2,
+            "lengths": [
+              145,
+              323
+            ],
+            "compared_gradient_tensors": 240,
+            "max_gradient_error": 6.407499313354492e-07
+          }
+        ],
+        "failed_stage": "actual_forward_backward",
+        "error_type": "AssertionError",
+        "error": "layers.2.linear1.weight: Tensor-likes are not close!\n\nMismatched elements: 59 / 65536 (0.1%)\nGreatest absolute difference: 0.00012760283425450325 at index (264, 7) (up to 3e-05 allowed)\nGreatest relative difference: 1.392966866493225 at index (264, 46) (up to 0.0003 allowed)",
+        "traceback": "Traceback (most recent call last):\n  File \"<PROJECT_ROOT>\\scripts\\check_gpu_bc_b2110.py\", line 104, in worker\n    torch.testing.assert_close(p.grad,q.grad.cpu(),atol=3e-5,rtol=3e-4,msg=lambda msg:n+': '+msg)\n  File \"<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Lib\\site-packages\\torch\\testing\\_comparison.py\", line 1600, in assert_close\n    raise error_metas[0].to_error(msg)\nAssertionError: layers.2.linear1.weight: Tensor-likes are not close!\n\nMismatched elements: 59 / 65536 (0.1%)\nGreatest absolute difference: 0.00012760283425450325 at index (264, 7) (up to 3e-05 allowed)\nGreatest relative difference: 1.392966866493225 at index (264, 46) (up to 0.0003 allowed)\n"
+      },
+      "sha256": "3599ff9e07b796f614113f9866a9d68d6b4298ebff0b86df0bf7b2633e91c801",
+      "launcher": {
+        "command": [
+          "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Scripts\\python.exe",
+          "<PROJECT_ROOT>\\scripts\\check_gpu_bc_b2110.py",
+          "--worker",
+          "correctness"
+        ],
+        "returncode": 1,
+        "timeout": false,
+        "wall_seconds": 23.734361000009812
+      }
+    },
+    "correctness-teacher": {
+      "report": {
+        "case": "correctness-teacher",
+        "status": "failed",
+        "torch": "2.11.0+xpu",
+        "script_sha256": "b8f4a1a10308e2e032b8852d738fa0bddc9edcdd9e5e480a1b509a1366e96534",
+        "source_sha256": {
+          "config/research/run-v2.json": "41b21739c55c395d81ff5329dda2a87c08a926cad5af41b96ad44dda60ac1312",
+          "config/showdown.json": "8a9336e1c58b890fd2faf59b19a35ad32e56f480a4b7f8c45c3af1a0472a32fd",
+          "config/research/teams-v1.json": "03d3e9732708ff71fdcff44ff312c9528742e20c1ca623e94b7fcf794dff7f58",
+          "config/research/method-v2.json": "448704d3ee82be049bba7cecfc468185092cf732047a91a5f7153a5440712348",
+          "docs/input-contract-v0.6.json": "55ef354c36a24fe69b0539866e5f14fb83456db91106c585bcfab34603243cc1",
+          "docs/input-effects-schema-v0.6.json": "d64fab792dd64581ab029c5b2fc13296b58d28f984b16ece006060e5268c7643",
+          "docs/input-effect-definitions-v0.6.json": "0ba7c0bc0e91eca930843cb886b0985a4d9a585ae21a032122dfa48d6eed17db",
+          "docs/record-vectorization-v1.2.json": "c1030d024d38c5c5feb7961df4c7cf317f52c750b8d9fad8df6a452ae1cd028c",
+          "docs/encoder-config-v1.1.json": "95c423778fed336c9a078c8da12ffefa6e67caa7edd9e0d506208d373bbab821",
+          "config/research/input-runtime-v2.json": "df12a258abe05ec0f89aa02ad613a2024db807cc48dcc0083ef8c41197331605",
+          "work/team-review/2026-11-18/a-original.txt": "1f72af0ac1b51e49af820983bd34fc90c44e9d9461acfb0de8dd2ba426040367",
+          "docs/validation/2026-11-18-team-catalog.json": "546956248145eaff879da401c999822a9d6f87b04b619af799848805dc65c0b6",
+          "work/team-review/2026-11-18/additional/t26-excal-balance.txt": "87d4252c3f54ed0f3b485df637c5b2442d050e3f8b49aa73d4158d614149eb4c",
+          "docs/validation/2026-11-18-additional-team-candidates.json": "ac55fa60c63df41cbb1714b286b836bc5a960a796097fb431cc0c4767dd8f937",
+          "work/team-review/2026-11-18/expanded/10-nidomilo.txt": "a2e561b7f722ae397835873c68d86c7a6daf4c2dd7b87ce3e92c7137c97b765b",
+          "work/team-review/2026-11-18/expanded/18-blue-heaven.txt": "a39b608dcb4312522ffed5c95c0d74a59414c5cb31309db2034fc3395d209d3b",
+          "work/team-review/2026-11-18/c-original.txt": "cc577dea484c9d1374c2a652023b137ed59344baa1507eb41ee569b553dc3860",
+          "work/team-review/2026-11-18/expanded/15-sd-scizor.txt": "e2a3f0afba284650b8c7d7b63e245dfdd6c39182c94904d78f90525aeda6afd0",
+          "work/team-review/2026-11-18/expanded/11-i-crawled.txt": "dc9a09ca129a5cf77f8f996bd242c20dfee5b08538d9e81118e0f56c806b491a",
+          "work/team-review/2026-11-18/additional/t27-withering-away.txt": "febe7f238496a6c85cdc7522b304570da410e0850cc7671524951454f3d958d6",
+          "work/team-review/2026-11-18/expanded/09-uxie-zapmie.txt": "4350f88b79baada308fe0cad95bd0818ba21e84e5bc52854b43364657c1670d9",
+          "work/team-review/2026-11-18/additional/t29-hippowdon-milotic-gengar.txt": "8ec634af167a27dac6c15943ef41efc74f9f3a4ba7a9da92985e158f063d9003",
+          "work/team-review/2026-11-18/expanded/16-zapdos-ho.txt": "f2e136e8235c94ee2eb441a664cbad927d0566eed2dd163e48f7d6bc35a9dc4b",
+          "work/team-review/2026-11-18/d-original.txt": "269da048c6e54ab33cb1fb82941618c7978d07652889ab6e1605d944d3815fc2",
+          "work/team-review/2026-11-18/additional/t22-forretress-zapdos.txt": "828e5a417e7486922a7004817ec7da3090296f8cdb064b322f3f96612f9694bf",
+          "work/team-review/2026-11-18/b-original.txt": "8fbb9e957d1bdab31afc92bbc9102041f9e829c7aaf822281845910329c395c4",
+          "work/team-review/2026-11-18/expanded/19-dragonite-boom.txt": "219bd24501f98b13a387a901b4808d83345c3a58f5b795e6bb802c77ce1a9f74",
+          "work/team-review/2026-11-18/expanded/08-double-water.txt": "0360489fa6e98b9b8a4cea2554b065c9f4077a71e15a1d04a707d3309eb8b3b3",
+          "instinct/__init__.py": "ff49ee2a8dcf6766fd4b6c4dccd438b3363a96d3f7c7683d600465c096b1c69e",
+          "instinct/arena.py": "9d6e19a932951c82cb0c9a258251fdb1002979ad28685328a42c986f5b722ae3",
+          "instinct/bc_storage.py": "63bb2fef375470fe0b507be82ccbdfdb3ffa9e3bbe80067c47f88375cda51f3f",
+          "instinct/candidate_model.py": "303ce0728f29ac96212cdb91d0a494ef12347de62360d28f7d24ee1485a317d3",
+          "instinct/checkpoint_storage.py": "391853de81c87df82d9870f3d54b431465d0672bb1fd51e8b51f654d143e8d61",
+          "instinct/control.py": "4e7471ae5c0d91b7b532a8b042dc949c187a25664e9e598e0363ee1881b0e713",
+          "instinct/doctor.py": "fbde5b83c2e7d26a5c25d74ce69efae5358e895894420eb026f30836465270da",
+          "instinct/evidence_cache.py": "90dd0fc1a338d65897261e84beff9228abc877cd28d027569e3787fde0d223e8",
+          "instinct/fixed_data.py": "a3a5f0ab9b88e0f9aef81a0b9e3157d06ad534d742195d9aa7cf0cff328ef73a",
+          "instinct/learning.py": "4ee2df1f3a7a4488a8228400d1ab4b9622ef5a7d66335cdf5a0fd1b29f0fd7f0",
+          "instinct/learning_data.py": "bc36f461259ef5e4bbab13cd32f1a8cefefbcea8f7bc52337ed8e7b072c96920",
+          "instinct/learning_resources.py": "b4641298acb9ee3372b5e3eae826bf102807d2532684256ef17581c9a62a2037",
+          "instinct/learning_run.py": "6550d82b0bf1125fea4cd8bf185e72d823ecb1db1c244f87678ba7f7dd607697",
+          "instinct/lifecycle.py": "c81d01c33870e6dbf273400cc1dc1351a177596a66510691b51e2f869e5f2b50",
+          "instinct/model_input.py": "4b3a1b54be527aaba2450214a1c255d42fac07379d28ea9422af1721ed912b18",
+          "instinct/observation_input.py": "cd1141fc9e3e481bbf758cfd17e7ebf4b825040b729d71c9b6b2d9b144ae82a0",
+          "instinct/prepared_input.py": "6c33f2448ee933331f1b6e3b5531c5b11c0cb0e06ff55d660d76f734c7ca8c2d",
+          "instinct/public_state.py": "1319531d9d4af4a1513e0626d9902d705621d9a287f860d3d7719acca285973a",
+          "instinct/records.py": "66d289c33f8fb4eeb3ef71263ceb25999018699f391c10098190a60dcfb646f7",
+          "instinct/repro.py": "0b2397ecd8c1d74c2107d9c2203b4572c2a34223a36340320d0afb97c3cc10e6",
+          "instinct/research.py": "7e12c2960a9f321c5fcabb10249a2f6698986ed5dccd00271c3f3aee0dcb7de2",
+          "instinct/research_run.py": "3ae1f122d1aec9b883ada90012a69250be9b8f50c25da5de0c36e7b51d601594",
+          "instinct/seeded-server.cjs": "74020a959fac8ca08288bbe8be2a6141ea5b67603083e41b400542212f2910f4",
+          "instinct/server.py": "23d138817e942fcbcf61a1414014eea7c79f3f4168cd7ff755dc5049fe3ca171",
+          "instinct/smoke.py": "e16f47ab281f2e6d900758a1718416d4cd986ef40e91cb6fb32b661b996dd638",
+          "instinct/teacher.py": "22b3ced4996a7583eff1dcfb455b38234011ea431224a6699398fb5bfe245a40",
+          "instinct/visibility.py": "8ae777d10e86c944682e240eaf34d72d4fb617c622db26de084447241bb0a62a",
+          "tests/test_bc_storage.py": "2b35b28f3d5464c9c52ad9f4f187c804a1422652ff749393bb0e37163b580e47",
+          "tests/test_checkpoint_storage.py": "60961cc6752decdefb5feb535fea00ddb1f524756060a68085b2822022fc5186",
+          "tests/test_control.py": "bd48ed05b73d5199f758940e7dfe1be9dc035c33a5e222f7043ea4d8cc326363",
+          "tests/test_device_bc.py": "af93a05d2bfff0d3bf5eb6247efd1ab3a3b2d46a614863d5fee7cde75aa5d475",
+          "tests/test_fixed_data.py": "fb73fad37aa84aa77bf1c08d82dfb7ae2911e2669a08fb79bf40045099658105",
+          "tests/test_input_preparation.py": "06fa10f0b788c8d5671fb92c077d5e59118bab3a82e5400c3a8ac6e81521768a",
+          "tests/test_input_v2.py": "9b314dd17435e9045cf07ca527be4f8660610b453408f217c34122def43bef2a",
+          "tests/test_learning.py": "805e0143a86179223895c664b35f2491b6136c096b78a6c6f97664982c21e78b",
+          "tests/test_lifecycle.py": "5537aaeb44da5a9722c9b6d3182368bf6936f8e1f52294c0f78cf7486dd6af46",
+          "tests/test_model_pipeline.py": "59b4133554e2b3fd45ea1958495706346bf8fcd3f395952d176c9feae67b349b",
+          "tests/test_research.py": "f46df8c4a5ca9d00c333b4b50c2db8d924f13ff6952dcdd10cff3db4ce1c8a1d",
+          "tests/test_reuse.py": "1cd6a18586958f8c80b79685fb6d52d9f41505c8d37d0f39d4dfa2ee0df545b1",
+          "tests/test_teacher.py": "311584816e23f81e7be523941733b885119ce3e5195ab633b58499523ea1fbf5",
+          "tests/test_visibility.py": "0677ae507de632ed5c0f208521de612556af69ef3c6b841693ad1bf03e1ae31d",
+          "pyproject.toml": "d74715e45c6ad6a58e586888f95e39c4fb29a473da5a23a7b751761bf7d7f027",
+          "uv.lock": "2b85cdd1ecd4539fe810e194a2491b6417cba15ca953a92fb16e2491a308fb5b",
+          "config/showdown-local.cjs": "a229d1af454325b41592da0c66eb5be946a9ac6a5215901d7a53f7a300fb87fc",
+          "docs/imitation-policy-discussion.md": "50373c922a46ba60be4227600342933f5fbea9a853ce879d71fa60892e9797fd",
+          "docs/research-plan.md": "9badb368ff51e9e09563e7b239c5a65e317e9ef339d9fb29e0f2cd91a55d40c6",
+          "docs/decisions.md": "2253163215fcd999d655468957e74359ddc8c89d12d11bf8547e6d42e412a494",
+          "docs/action-selection-proposal.md": "0d59877ccc0fdd6440509bfd69b75c222411da8b37fe4d8744bf284d1d34fd98",
+          "docs/iv-implementation-validation-plan.md": "1004d6c6c2e2cf55f85570deba6e57bdda31225457069cda1bfa13484f6ae63d",
+          "docs/rl-training-procedure-proposal.md": "f878021d1eb42f25c80458155a8d9cf55eff74827f9d1f2dc2ca96913bbfd6d7"
+        },
+        "input_fingerprint": "539bd1b3499afa980a10e2d53ee97b1c6817602d2cb2c1efa43c6c2d935c2da6",
+        "events": [
+          {
+            "stage": "load",
+            "seconds": 0.05078300001332536,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 47512,
+              "measured": true,
+              "process_rss_bytes": 492482560,
+              "process_peak_rss_bytes": 493215744,
+              "available_system_bytes": 9530695680,
+              "total_system_bytes": 33834049536,
+              "warnings": [],
+              "memory_targets_are_guidance": true
+            }
+          },
+          {
+            "stage": "embedding_matrix",
+            "seconds": 0.262576800014358,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 47512,
+              "measured": true,
+              "process_rss_bytes": 860475392,
+              "process_peak_rss_bytes": 860475392,
+              "available_system_bytes": 9176772608,
+              "total_system_bytes": 33834049536,
+              "warnings": [],
+              "memory_targets_are_guidance": true,
+              "xpu": {
+                "allocated": 0,
+                "reserved": 0,
+                "peak_allocated": 0,
+                "peak_reserved": 0
+              }
+            }
+          },
+          {
+            "stage": "actual_inputs",
+            "seconds": 1.0491199999814853,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 47512,
+              "measured": true,
+              "process_rss_bytes": 1498095616,
+              "process_peak_rss_bytes": 1498095616,
+              "available_system_bytes": 8525443072,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true,
+              "xpu": {
+                "allocated": 7680,
+                "reserved": 2097152,
+                "peak_allocated": 14336,
+                "peak_reserved": 2097152
+              }
+            }
+          },
+          {
+            "stage": "actual_forward_backward",
+            "seconds": 2.901354599976912,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 47512,
+              "measured": true,
+              "process_rss_bytes": 1604386816,
+              "process_peak_rss_bytes": 1625063424,
+              "available_system_bytes": 8408317952,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true,
+              "xpu": {
+                "allocated": 6198272,
+                "reserved": 6291456,
+                "peak_allocated": 6198272,
+                "peak_reserved": 6291456
+              }
+            },
+            "batch": 1
+          },
+          {
+            "stage": "actual_forward_backward",
+            "seconds": 3.93058819998987,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 47512,
+              "measured": true,
+              "process_rss_bytes": 2374995968,
+              "process_peak_rss_bytes": 2377908224,
+              "available_system_bytes": 7651840000,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true,
+              "xpu": {
+                "allocated": 6198784,
+                "reserved": 14680064,
+                "peak_allocated": 13588992,
+                "peak_reserved": 14680064
+              }
+            },
+            "batch": 2
+          },
+          {
+            "stage": "actual_forward_backward",
+            "seconds": 4.578235399967525,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 47512,
+              "measured": true,
+              "process_rss_bytes": 2461773824,
+              "process_peak_rss_bytes": 2477309952,
+              "available_system_bytes": 7550558208,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true,
+              "xpu": {
+                "allocated": 6200320,
+                "reserved": 65011712,
+                "peak_allocated": 38657024,
+                "peak_reserved": 65011712
+              }
+            },
+            "batch": 32
+          }
+        ],
+        "origin": {
+          "path": "work\\learning-runs\\input-prep-20261125\\after-bc\\latest.pt",
+          "sha256": "f1e9150ddad2a50b880e30902dc0907ae21a66b4494cc8fc1f7524ff0b7a2502",
+          "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+          "mode": "weights-only diagnostic start; fresh optimizer/progress/RNG, not a main training resume"
+        },
+        "embedding_checks": [
+          {
+            "width": 4,
+            "length": 1,
+            "noncontiguous_ids": false
+          },
+          {
+            "width": 4,
+            "length": 1,
+            "noncontiguous_ids": true
+          },
+          {
+            "width": 4,
+            "length": 8,
+            "noncontiguous_ids": false
+          },
+          {
+            "width": 4,
+            "length": 8,
+            "noncontiguous_ids": true
+          },
+          {
+            "width": 4,
+            "length": 9,
+            "noncontiguous_ids": false
+          },
+          {
+            "width": 4,
+            "length": 9,
+            "noncontiguous_ids": true
+          },
+          {
+            "width": 4,
+            "length": 12,
+            "noncontiguous_ids": false
+          },
+          {
+            "width": 4,
+            "length": 12,
+            "noncontiguous_ids": true
+          },
+          {
+            "width": 4,
+            "length": 31,
+            "noncontiguous_ids": false
+          },
+          {
+            "width": 4,
+            "length": 31,
+            "noncontiguous_ids": true
+          },
+          {
+            "width": 4,
+            "length": 32,
+            "noncontiguous_ids": false
+          },
+          {
+            "width": 4,
+            "length": 32,
+            "noncontiguous_ids": true
+          },
+          {
+            "width": 4,
+            "length": 33,
+            "noncontiguous_ids": false
+          },
+          {
+            "width": 4,
+            "length": 33,
+            "noncontiguous_ids": true
+          },
+          {
+            "width": 32,
+            "length": 1,
+            "noncontiguous_ids": false
+          },
+          {
+            "width": 32,
+            "length": 1,
+            "noncontiguous_ids": true
+          },
+          {
+            "width": 32,
+            "length": 8,
+            "noncontiguous_ids": false
+          },
+          {
+            "width": 32,
+            "length": 8,
+            "noncontiguous_ids": true
+          },
+          {
+            "width": 32,
+            "length": 9,
+            "noncontiguous_ids": false
+          },
+          {
+            "width": 32,
+            "length": 9,
+            "noncontiguous_ids": true
+          },
+          {
+            "width": 32,
+            "length": 12,
+            "noncontiguous_ids": false
+          },
+          {
+            "width": 32,
+            "length": 12,
+            "noncontiguous_ids": true
+          },
+          {
+            "width": 32,
+            "length": 31,
+            "noncontiguous_ids": false
+          },
+          {
+            "width": 32,
+            "length": 31,
+            "noncontiguous_ids": true
+          },
+          {
+            "width": 32,
+            "length": 32,
+            "noncontiguous_ids": false
+          },
+          {
+            "width": 32,
+            "length": 32,
+            "noncontiguous_ids": true
+          },
+          {
+            "width": 32,
+            "length": 33,
+            "noncontiguous_ids": false
+          },
+          {
+            "width": 32,
+            "length": 33,
+            "noncontiguous_ids": true
+          }
+        ],
+        "actual_checks": [
+          {
+            "batch": 1,
+            "lengths": [
+              145
+            ],
+            "compared_gradient_tensors": 237,
+            "max_gradient_error": 1.2069940567016602e-06
+          },
+          {
+            "batch": 2,
+            "lengths": [
+              145,
+              323
+            ],
+            "compared_gradient_tensors": 240,
+            "max_gradient_error": 8.754432201385498e-07
+          }
+        ],
+        "failed_stage": "actual_forward_backward",
+        "error_type": "AssertionError",
+        "error": "layers.2.linear1.weight: Tensor-likes are not close!\n\nMismatched elements: 59 / 65536 (0.1%)\nGreatest absolute difference: 0.00012760248500853777 at index (264, 7) (up to 3e-05 allowed)\nGreatest relative difference: 2.996212959289551 at index (264, 38) (up to 0.0003 allowed)",
+        "traceback": "Traceback (most recent call last):\n  File \"<PROJECT_ROOT>\\scripts\\check_gpu_bc_b2110.py\", line 104, in worker\n    torch.testing.assert_close(p.grad,q.grad.cpu(),atol=3e-5,rtol=3e-4,msg=lambda msg:n+': '+msg)\n  File \"<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Lib\\site-packages\\torch\\testing\\_comparison.py\", line 1600, in assert_close\n    raise error_metas[0].to_error(msg)\nAssertionError: layers.2.linear1.weight: Tensor-likes are not close!\n\nMismatched elements: 59 / 65536 (0.1%)\nGreatest absolute difference: 0.00012760248500853777 at index (264, 7) (up to 3e-05 allowed)\nGreatest relative difference: 2.996212959289551 at index (264, 38) (up to 0.0003 allowed)\n"
+      },
+      "sha256": "f56791668b0340e8471f59048657a90e3f1c9d9febd784b6dcd3866c6d8626fb",
+      "launcher": {
+        "command": [
+          "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Scripts\\python.exe",
+          "<PROJECT_ROOT>\\scripts\\check_gpu_bc_b2110.py",
+          "--worker",
+          "correctness-teacher"
+        ],
+        "returncode": 1,
+        "timeout": false,
+        "wall_seconds": 9.36248459998751
+      }
+    }
+  },
+  "relu_audit": {
+    "original_mismatches": {
+      "layers.2.linear1.weight": {
+        "max_error": 0.00012760283425450325
+      },
+      "layers.2.linear1.bias": {
+        "max_error": 4.575232742354274e-05
+      }
+    },
+    "crossings": [
+      {
+        "layer": 0,
+        "count": 1,
+        "cpu_values": [
+          -1.885928213596344e-08
+        ],
+        "gpu_values": [
+          1.293665263801813e-07
+        ],
+        "coordinates": [
+          [
+            10,
+            99,
+            352
+          ]
+        ]
+      },
+      {
+        "layer": 1,
+        "count": 0,
+        "cpu_values": [],
+        "gpu_values": [],
+        "coordinates": []
+      },
+      {
+        "layer": 2,
+        "count": 2,
+        "cpu_values": [
+          -5.753245204687119e-07,
+          3.7175777833908796e-07
+        ],
+        "gpu_values": [
+          8.789356797933578e-08,
+          -9.20554157346487e-08
+        ],
+        "coordinates": [
+          [
+            1,
+            106,
+            371
+          ],
+          [
+            8,
+            13,
+            264
+          ]
+        ]
+      }
+    ],
+    "fixed_cpu_branch_mismatches": {}
+  },
+  "resource_snapshots": {
+    "max_recorded_process_peak_rss": 2477309952,
+    "min_recorded_available_system_memory": 7550558208,
+    "max_recorded_xpu_peak_allocated": 38657024
+  },
+  "interpretation": "Single/pair gradients pass. Batch32 has small FP32 near-zero ReLU sign crossings; enforcing CPU branches only for diagnosis removes all gradient mismatches. Strict original per-element gate remains failed, not relabeled passed.",
+  "next_discussion": "Consider branch-aware gradient equivalence plus same-XPU repeat/resume checks without globally increasing tolerances. No validation criterion change adopted."
+}

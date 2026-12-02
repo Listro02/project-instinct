@@ -1,0 +1,431 @@
+{
+  "_publication": {
+    "scope": "public_reading_copy",
+    "original_file_sha256": "7766c2404d6e8391a80ff502b3a04f74a6e78e7d5f5e2f60ba3be1bd431e9a3c",
+    "path_token": "<PROJECT_ROOT>",
+    "note": "작성 환경의 프로젝트 절대경로를 자리표지로 바꿨다. 본문에 인용한 해시는 당시 기록을 가리킨다."
+  },
+  "date": "2026-11-27",
+  "status": "prepared_not_executed",
+  "run_directory": "<PROJECT_ROOT>\\work\\research-runs\\final-main-v7-20261127",
+  "run_id": "9fc24a2aa6ca439a826c5c9d0abf1f75",
+  "plan_sha256": "2a031de14f52011877459095e1832779bc9b846598f06836ca3c9852b2136ae4",
+  "plan_file_sha256": "6860cd09dbd8864071e14f59754bf2db08cb70b88b90b7e5a6f136c56f4690ae",
+  "manifest_sha256": "016d6bcb1635295ea93f51c929c40a2fb929f8dbcd373a1fc84ba5bdea371b58",
+  "entrypoint": {
+    "path": "<PROJECT_ROOT>\\scripts\\final_evaluation.py",
+    "sha256": "f885ca02dafc3e6cad6c812cee5fbe814e7d0a7849b7eea45ba38675155b6c38"
+  },
+  "tests": {
+    "returncode": 0,
+    "seconds": 10.030999999959022
+  },
+  "strict_validation": {
+    "command": [
+      "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "scripts/final_evaluation.py",
+      "validate"
+    ],
+    "returncode": 0,
+    "wall_seconds": 18.57799999997951
+  },
+  "models": {
+    "bc": {
+      "path": "<PROJECT_ROOT>\\work\\learning-runs\\final-inference-v7-20261127\\evaluation-bc-ed3921d11c9136576279f1020ff97282b9e0b74b03949d8a92039eac28972ded.pt",
+      "sha256": "7cc5756d16f6c85e99f7609ec8db1ff3d80f180976665f36d831ee4f398bd484",
+      "method": "bc",
+      "scope": "selected",
+      "model_version": "38ed249cb80b8252f984bf024b7566ffec7c18b9809f055dd27a115ace41dfd6",
+      "source_checkpoint": "fb3fbe1ba6408222d62db7c5f4175b9324a2a9ce4ded27987390242ffaa314b9",
+      "bytes": 6199575,
+      "mib": 5.912375450134277,
+      "source_checkpoint_path": "<PROJECT_ROOT>\\work\\learning-runs\\bc-main-v7-20261126\\bc-selected-pressure-repair-20261126.pt",
+      "weights_sha256": "38ed249cb80b8252f984bf024b7566ffec7c18b9809f055dd27a115ace41dfd6"
+    },
+    "bc_rl": {
+      "path": "<PROJECT_ROOT>\\work\\learning-runs\\final-inference-v7-20261127\\evaluation-bc_rl-68402362de6abee2ff81fc843d617a2dda5c03e3c60aed420a6a4dc772590b94.pt",
+      "sha256": "2d3ba41503d638fc6d62359bbea9df08273c86ccfa9d08a9174eac731e7d0ac5",
+      "method": "bc_rl",
+      "scope": "selected",
+      "model_version": "38233fa899e12e3cd0717ee617ea3e528588273414f973e683b1041d8cafcf54",
+      "source_checkpoint": "2ebf813927ed8567242a2c9aae9bd8646f67a01264067e85114ba59b14424cc1",
+      "bytes": 6199639,
+      "mib": 5.912436485290527,
+      "source_checkpoint_path": "<PROJECT_ROOT>\\work\\learning-runs\\rl-main-v7-20261126\\rl-selected-pressure-repair-20261126.pt",
+      "weights_sha256": "38233fa899e12e3cd0717ee617ea3e528588273414f973e683b1041d8cafcf54"
+    }
+  },
+  "samples": {
+    "file": "<PROJECT_ROOT>\\work\\research-runs\\final-main-v7-20261127\\samples.json",
+    "sha256": "b256ae71759027ed2e7caf42518415c2287add4d32617ac395d1d7e6c8e8c557",
+    "actual": 24,
+    "roles": 12,
+    "each_role": 2,
+    "candidates_min": 3,
+    "candidates_max": 9,
+    "records_min": 152,
+    "records_max": 297,
+    "provenance_difference_count": 97,
+    "items": [
+      {
+        "state_id": "ba401a77901644638f035a0987ba6647a1f5858e7f086ff830620146d932836f",
+        "condition_id": "bc_development/c0/T09-T29/r1",
+        "player": "p1",
+        "role": [
+          "T09",
+          "T29"
+        ],
+        "decision_id": "p1-000001",
+        "canonical_input_sha256": "a5d8c7c310efe6516e769d5ee94c81b6b0cd72b22ad76df67d19a46eea28f08a",
+        "public_observation_sha256": "e11a0609923831f90f7036f6c809486f13c5338c8c20c374cb08fa83f29c3a1f",
+        "candidates": 9,
+        "records": 225
+      },
+      {
+        "state_id": "7f61e333c17d7eb1877181e5ef5850e468f7e11137af631e0184854fa3c8d337",
+        "condition_id": "bc_development/c0/T09-T29/r1",
+        "player": "p1",
+        "role": [
+          "T09",
+          "T29"
+        ],
+        "decision_id": "p1-000022",
+        "canonical_input_sha256": "7572d0e20ecbcf87bfbab081d7c65357edb6b5671e90aa9de7f5e0e0ceb3e5d4",
+        "public_observation_sha256": "1cc5f238af738bd3e9ca733b523c8051954f18be1f17284812c4fea8a1229b73",
+        "candidates": 8,
+        "records": 248
+      },
+      {
+        "state_id": "81cf67a304c6883cd503dc9e324f48fa19cc7d4db9d36f05eda04c60098b185f",
+        "condition_id": "bc_development/c0/T09-T29/r1",
+        "player": "p2",
+        "role": [
+          "T29",
+          "T09"
+        ],
+        "decision_id": "p2-000001",
+        "canonical_input_sha256": "d5824a0946ba224b2962408213d200018cdd39ed1217d032915ed6942cba6a9a",
+        "public_observation_sha256": "6ee15d935c9d970e38a1a27c2bd53fd43ad8ee09df09eb897f4663a028ceb9ef",
+        "candidates": 9,
+        "records": 193
+      },
+      {
+        "state_id": "580c2bd271c4a4037b281f05f0915f79b1d6fe9bd41c95f4eaa4792076ee4842",
+        "condition_id": "bc_development/c0/T09-T29/r1",
+        "player": "p2",
+        "role": [
+          "T29",
+          "T09"
+        ],
+        "decision_id": "p2-000022",
+        "canonical_input_sha256": "e3d3190226b90f2289f6d1796a7019bfbc54636601caef960e81be0b4978d840",
+        "public_observation_sha256": "ff8bd70190934501da527827a98c7acc7a2716f12305f154e19c618c61c1046c",
+        "candidates": 8,
+        "records": 237
+      },
+      {
+        "state_id": "6c833124aa491f7998bb997df9af416cd13d10f3a7f8f62f5680d3160cfc6e6a",
+        "condition_id": "bc_development/c0/T09-T16/r1",
+        "player": "p1",
+        "role": [
+          "T09",
+          "T16"
+        ],
+        "decision_id": "p1-000001",
+        "canonical_input_sha256": "e24b5fc7096ec72f5de1698208926dfb37c8789f6e34e674847157b6785f91b8",
+        "public_observation_sha256": "73f1e75a6278b120c53146c57c9c1f02fe307ae0b4f604adf8d71ff92bc96dd6",
+        "candidates": 9,
+        "records": 207
+      },
+      {
+        "state_id": "7e23b2e552aaec99d2fd3515f8365c537c01ab0c1aee3ce5a9cdef5029d8b2db",
+        "condition_id": "bc_development/c0/T09-T16/r1",
+        "player": "p1",
+        "role": [
+          "T09",
+          "T16"
+        ],
+        "decision_id": "p1-000010",
+        "canonical_input_sha256": "555211fae1f722a8ed49ca61b5c6e5c8a030b8fb601cc8cf77e81013e0b97dcc",
+        "public_observation_sha256": "ab2f049cd759c9fba38cd35d2df6f5078c34cdbe2347448539ac2bd18feb167e",
+        "candidates": 5,
+        "records": 262
+      },
+      {
+        "state_id": "3831b9d5ba77ed36cf20648afac702dd040348bfd37235a7a489e6ff30c28c67",
+        "condition_id": "bc_development/c0/T09-T16/r1",
+        "player": "p2",
+        "role": [
+          "T16",
+          "T09"
+        ],
+        "decision_id": "p2-000001",
+        "canonical_input_sha256": "d1f88424ee069d09f3222940fd375763b2cfb526b98f8ca6c5fe24ec74fb03a8",
+        "public_observation_sha256": "a4a1be4c3c679900591056faaaddc8d4be433a2b035790c1b43cd889ec3e9128",
+        "candidates": 9,
+        "records": 152
+      },
+      {
+        "state_id": "77f2ba6ef7e6b6da69ab798399a5a8fa8804633e3df4264a315e2d2746d2e450",
+        "condition_id": "bc_development/c0/T09-T16/r1",
+        "player": "p2",
+        "role": [
+          "T16",
+          "T09"
+        ],
+        "decision_id": "p2-000010",
+        "canonical_input_sha256": "94e1c82ddf24e24e51a9a5ad3aa4cf84271f8e1ca6afdd649dfceeceed344603",
+        "public_observation_sha256": "e73937c1adf2886078290b49cf1d3e55ac07ca4c69c01186601718aa1a3498d5",
+        "candidates": 3,
+        "records": 197
+      },
+      {
+        "state_id": "c89c78202b034a721e1b7ecbda734c6ffc496cbd8b45e900c048c0168fff8580",
+        "condition_id": "bc_development/c0/T09-T04/r1",
+        "player": "p1",
+        "role": [
+          "T09",
+          "T04"
+        ],
+        "decision_id": "p1-000001",
+        "canonical_input_sha256": "2768de0f6fdd5ba46dca467447406c491981df2b69526b0039535b5b3caa1609",
+        "public_observation_sha256": "26952b702d59a56b8076903acd4cffdd4a0eba5fc0dd7ec30328767eae2c643a",
+        "candidates": 9,
+        "records": 207
+      },
+      {
+        "state_id": "2f28bf3990b992dbfe646a744cefea075e0e256b5ab4c607c5fdce353868e341",
+        "condition_id": "bc_development/c0/T09-T04/r1",
+        "player": "p1",
+        "role": [
+          "T09",
+          "T04"
+        ],
+        "decision_id": "p1-000019",
+        "canonical_input_sha256": "2a05ed2a17a469660a5f9d461b366e3529931a89b04c0428d76eb19391821647",
+        "public_observation_sha256": "10d450327d4577d8eab2ad50048ab962f24486780496fe1013753975a98d96be",
+        "candidates": 6,
+        "records": 277
+      },
+      {
+        "state_id": "60b5c585a60c047ad292115164f914393a8b892bbfd4c2a703e676bd206e7903",
+        "condition_id": "bc_development/c0/T09-T04/r1",
+        "player": "p2",
+        "role": [
+          "T04",
+          "T09"
+        ],
+        "decision_id": "p2-000001",
+        "canonical_input_sha256": "c6a4cea905c20946635816a6546c7ecf8cecb0b96562c6619842671b2ec17a83",
+        "public_observation_sha256": "230f33f374e03e7b7a284368fe36035cdb63b050ad54d64f7a877da0e908c1ad",
+        "candidates": 9,
+        "records": 218
+      },
+      {
+        "state_id": "300689f0db75707056e2dce51c779888b4599b4bdbe729d147efe2aa8578df2e",
+        "condition_id": "bc_development/c0/T09-T04/r1",
+        "player": "p2",
+        "role": [
+          "T04",
+          "T09"
+        ],
+        "decision_id": "p2-000020",
+        "canonical_input_sha256": "f07eb71dab7878cd258a03053d420b9d25bcdd5bf8dfe18e21deb71a45c9d477",
+        "public_observation_sha256": "f69732a7ca25e1585528ee2a4e34a192b9e2f626d5bc08b9d70d5512c68d19ca",
+        "candidates": 9,
+        "records": 263
+      },
+      {
+        "state_id": "feb59b833c0df68f17cb13a6940bed0eb0112f36276ad8d092c96164fdf32a06",
+        "condition_id": "bc_development/c0/T29-T16/r1",
+        "player": "p1",
+        "role": [
+          "T29",
+          "T16"
+        ],
+        "decision_id": "p1-000001",
+        "canonical_input_sha256": "97d15b2542f331525094b7b943a0a859de4a5b3eb6cdc876271f88960fce26df",
+        "public_observation_sha256": "6219fc7aa6370a197dd44ff78b06f135b1288fcf5688822fc094eb615e2f4a6f",
+        "candidates": 9,
+        "records": 193
+      },
+      {
+        "state_id": "d992215af9db5463b9757315b07bd260317ff3fd25a18fbdd4698dc4169b2934",
+        "condition_id": "bc_development/c0/T29-T16/r1",
+        "player": "p1",
+        "role": [
+          "T29",
+          "T16"
+        ],
+        "decision_id": "p1-000010",
+        "canonical_input_sha256": "4f0760d0e29b4f5f5aea01d6f522540c80d797d4cc8857d8c7d1f59027c712a3",
+        "public_observation_sha256": "feb96c977c2dd5f2b163e2268c2be1d456cd9ddea2afcf429d4f6b7cbf29dcea",
+        "candidates": 3,
+        "records": 233
+      },
+      {
+        "state_id": "215a345feecd36f75dfa4f5d33c84cb0c97afc9f29f4a9f3de60b485b49f263d",
+        "condition_id": "bc_development/c0/T29-T16/r1",
+        "player": "p2",
+        "role": [
+          "T16",
+          "T29"
+        ],
+        "decision_id": "p2-000001",
+        "canonical_input_sha256": "e8bc1c4fa23b4f374ad7644d7feb3481ea108843d03deb4c13adeb00cb20f82c",
+        "public_observation_sha256": "fcb6157e389ef082107909677bfc1f04387dd215f60b2676812ce0564137ed1b",
+        "candidates": 9,
+        "records": 170
+      },
+      {
+        "state_id": "d886bb2ef035fbe4b0494ff78155ac34bd1acb393c04f58d64147a169e4f7cc1",
+        "condition_id": "bc_development/c0/T29-T16/r1",
+        "player": "p2",
+        "role": [
+          "T16",
+          "T29"
+        ],
+        "decision_id": "p2-000010",
+        "canonical_input_sha256": "48e6a20a3d05ca864299847e03379535c04fd28c44566c8bc5b4c3852e046efc",
+        "public_observation_sha256": "fb22c0cbe9d24163463e2adc91cfbcbb7199af8b90c89e6ce108801635f8865b",
+        "candidates": 7,
+        "records": 192
+      },
+      {
+        "state_id": "4f68b3403cff58ee7cc92776c16e497ceaf442df3ba78b8cde362ea5df1614c3",
+        "condition_id": "bc_development/c0/T29-T04/r1",
+        "player": "p1",
+        "role": [
+          "T29",
+          "T04"
+        ],
+        "decision_id": "p1-000001",
+        "canonical_input_sha256": "92b4098e389d9bbad2fca3ca848c981861044d7656630adfef204d1991c5a5c9",
+        "public_observation_sha256": "7c8d57559db7cb52ee7d87f970466463aac893dbd1ef653a40bc3e5d9a4a53eb",
+        "candidates": 9,
+        "records": 193
+      },
+      {
+        "state_id": "ffb8cc566f69628918c70e9eb37bec78b07b2a8f70ba53721850c6fbd34b92ac",
+        "condition_id": "bc_development/c0/T29-T04/r1",
+        "player": "p1",
+        "role": [
+          "T29",
+          "T04"
+        ],
+        "decision_id": "p1-000013",
+        "canonical_input_sha256": "f0ca8bfd15d8c0e4e88a7c11a48a89d2a7c10778e9112d9b8944d2715e57e2fe",
+        "public_observation_sha256": "f5536cacc0176fb69e528ca3c241e25c17f3af9b9d0b115e25856733b1cd9eae",
+        "candidates": 5,
+        "records": 268
+      },
+      {
+        "state_id": "b60b8b6b44690a0bdafeef4c2832dbc23b7a9e03f30691b52347e372e6ebc65a",
+        "condition_id": "bc_development/c0/T29-T04/r1",
+        "player": "p2",
+        "role": [
+          "T04",
+          "T29"
+        ],
+        "decision_id": "p2-000001",
+        "canonical_input_sha256": "b0e5d96e5eb0c6dcc0ec59116953d9f3e3ed12137963238135d4ebf931feee85",
+        "public_observation_sha256": "73c3294e040358cdaa414ff7b3163452d669b066542ae71fd53e30b9f8387ec4",
+        "candidates": 9,
+        "records": 236
+      },
+      {
+        "state_id": "5a00d017da734cb3e255eb0ef3fde64f62a6ea392380245e3eda4406d52b0794",
+        "condition_id": "bc_development/c0/T29-T04/r1",
+        "player": "p2",
+        "role": [
+          "T04",
+          "T29"
+        ],
+        "decision_id": "p2-000013",
+        "canonical_input_sha256": "d9f9bb697f44ccdd5abae9486e2ba7b635487535cede127ffb49e14ed0c0c344",
+        "public_observation_sha256": "817cfa23f486ee98d578a1a27800114f5d1444c6ef36f3499c9bff5acadf4072",
+        "candidates": 4,
+        "records": 286
+      },
+      {
+        "state_id": "dfe5ace054b489cb1527c3eb8aaa6271587cc149d5d5302e0058804ef1df289c",
+        "condition_id": "bc_development/c0/T16-T04/r1",
+        "player": "p1",
+        "role": [
+          "T16",
+          "T04"
+        ],
+        "decision_id": "p1-000001",
+        "canonical_input_sha256": "139e802bff56d320d06a67d5f07791fc1e62b73e059ad80c99312e2baec73b9c",
+        "public_observation_sha256": "bbb277db4854576a36d1379d21d407a1098d67d444a4c10fde6148f09fc46aaa",
+        "candidates": 9,
+        "records": 152
+      },
+      {
+        "state_id": "022d94bd603bc38f225377d28ad44c6c35d48082ecdc4ba1c3fef856a3102c5d",
+        "condition_id": "bc_development/c0/T16-T04/r1",
+        "player": "p1",
+        "role": [
+          "T16",
+          "T04"
+        ],
+        "decision_id": "p1-000009",
+        "canonical_input_sha256": "1a66e902fdce1529d694e0b6ae1b6439af6261d1b423f583bf8b7426fd68f6a8",
+        "public_observation_sha256": "dc3b12855849e645e88fb53c48c60671ac24b7880ed7b40132383dfba31e82af",
+        "candidates": 7,
+        "records": 247
+      },
+      {
+        "state_id": "fed607149d94a7eb74d8676146ca202769497fbf06ac35dc0b39ee5a9d71f154",
+        "condition_id": "bc_development/c0/T16-T04/r1",
+        "player": "p2",
+        "role": [
+          "T04",
+          "T16"
+        ],
+        "decision_id": "p2-000001",
+        "canonical_input_sha256": "2213493f1c687055138def7bd03a12c5562febaf58d66b558e6ca586319aba93",
+        "public_observation_sha256": "50d93c9fb035e8182fc431631b45cc04c4776b7d7cae2db83ed29f8e8892572a",
+        "candidates": 9,
+        "records": 218
+      },
+      {
+        "state_id": "e779b736df8d37443371287be9b9f95dfff2399c08fe8a3b81ec5cdb2433459c",
+        "condition_id": "bc_development/c0/T16-T04/r1",
+        "player": "p2",
+        "role": [
+          "T04",
+          "T16"
+        ],
+        "decision_id": "p2-000008",
+        "canonical_input_sha256": "56e7e0e00c97e34a9721462aba0068b35c45593eb0e531db77f60448289a6e95",
+        "public_observation_sha256": "857064e41cea4bdb0dbdc6984d9bc8579b0a10455c61f36c28339632b46efe2e",
+        "candidates": 5,
+        "records": 297
+      }
+    ],
+    "original_replayed_canonical_equal_count": 24,
+    "canonical_check_evidence": "work/diagnostics/formal-preparation-20261127/original-canonical-check.json"
+  },
+  "jobs": {
+    "total": 397,
+    "combat": 108,
+    "latency": 288,
+    "report": 1,
+    "completed": 0
+  },
+  "budget": {
+    "limit": 3600,
+    "saved_consumed_seconds": 77.17199999996228,
+    "remaining_at_saved_boundary": 3522.8280000000377,
+    "journal": "<PROJECT_ROOT>\\work\\research-runs\\final-main-v7-20261127\\state.json"
+  },
+  "source_pin_count": 176,
+  "protected_files_unchanged": 49,
+  "handoff": "<PROJECT_ROOT>\\work\\research-runs\\final-main-v7-20261127\\handoff.json",
+  "pending": [
+    "No current-harness server probe/live evaluation performed",
+    "No actual 108 games or latency measurement performed",
+    "OS force-stop recovery and full-scale resource adequacy remain conditional"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-25",
+  "status": "passed_final_shared_3600_second_specification",
+  "adopted": {
+    "final_cumulative_seconds": 3600,
+    "included": [
+      "final_checkpoint_load_and_setup",
+      "public_state_replay_and_sample_freezing",
+      "final_combat",
+      "latency_preparation_and_measurement",
+      "aggregation_and_storage",
+      "resume_setup"
+    ],
+    "no_reset_on_stage_change_or_resume": true,
+    "ongoing_battle": "retain_original_600s_deadline_then_preserve_state"
+  },
+  "tests": {
+    "passed": 151,
+    "seconds": 43.979,
+    "command": "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python -m unittest discover -s tests -v",
+    "log": "work\\research\\final-budget-v7-tests-20261125.log",
+    "sha256": "7d113a61da290db2ecc08ee8b6738dab38dae2da35965033496c4a1e3258d7d7"
+  },
+  "checks": {
+    "all_schedules_seeds_metrics_and_training_settings_equal_v6": true,
+    "shared_phase_budget_selection": true,
+    "cumulative_resume_and_retry_boundary": true,
+    "active_battle_deadline_preserved_when_total_expires": true
+  },
+  "manifest": {
+    "path": "work\\research\\final-budget-v7-manifest-20261125.json",
+    "sha256": "4dcf3776aa678589a52d0686329d6ee476eabe975124aaf07e0f7432bf1f35cf",
+    "manifest_sha256": "c526c3239e915703e80e72aab8eb136f739f22259f7fc942743ab6e97f0dae05"
+  },
+  "scope": {
+    "budget_spec_and_helper_connected": true,
+    "full_final_runner_implemented": false,
+    "F1_to_F5_implemented": false,
+    "new_battles": 0,
+    "main_training_started": false,
+    "manuscript_read_or_modified": false,
+    "environment_driver_changed": false
+  },
+  "implementation_plan": "docs/final-execution-implementation-plan.md",
+  "sources_sha256": {
+    "config/research/method-v7.json": "0f3d31053724200de3d8a72fa72a638005dd874b3768bbeb9f9a720e41c3ef40",
+    "config/research/run-v7.json": "43563e63aad9ee6478c2d6edb08271c906a37ccf6e7744623024be89a880c076",
+    "instinct/research.py": "e300623ba6a1fa307f7e51f581f5d1670f7d1a05176dea2efec96affa591f37e",
+    "instinct/research_run.py": "0712f7921fefc6206189019256ff6605e23c85c9b40ed9a86140142b73eb7fbc",
+    "instinct/learning_run.py": "018008252b855c34198d657822c92a9752472419b690f317ffbe0c5860c28947",
+    "tests/test_final_stage_budget.py": "8cd24de96a96956f4b86eca5bee8325045ffec6d6abadcadfc789111452615cb",
+    "tests/test_evaluation_protocol.py": "954d7626c3c2190aece6535b87826d98c36baf00691a5fc12812e56068113593",
+    "tests/test_evaluation_schedule.py": "9aad8f46a102900c820b0fd763bd72ad55fdc9160010e738dd7d1b92948143ef"
+  }
+}

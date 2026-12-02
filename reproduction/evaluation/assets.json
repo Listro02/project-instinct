@@ -1,0 +1,267 @@
+{
+  "version": 1,
+  "original_plan_sha256": "39ec1ded40cf46cdf1ba812a64c887dd48f4b65955f5aab21941421a62d0111b",
+  "original_manifest_sha256": "58d4fbdfe8996cd411790b235282faa384ae7cab7b676ac433853c22fdff3ae3",
+  "execution_sources": {
+    "scripts/final_evaluation.py": "17a1c639e32b8520d43b0a968a1209a751ebd9b836bb88f7d4cb538ca22c940c",
+    "scripts/final_team_delivery.py": "6dd728bd999528b6697211cd9861886a48bedcc2cd4de2286aee96b89b714ed0"
+  },
+  "files": {
+    "manifest.json": {
+      "source": "work/research-runs/final-main-v7-healbellfix-20261127/manifest.json",
+      "sha256": "c2643416d85de863933c9b1cd9c6ce87ec57c00cc9d12371b6639c5919ffa06d"
+    },
+    "samples.json": {
+      "source": "work/research-runs/final-main-v7-20261127/samples.json",
+      "sha256": "b256ae71759027ed2e7caf42518415c2287add4d32617ac395d1d7e6c8e8c557"
+    },
+    "models/bc.pt": {
+      "source": "work/learning-runs/final-inference-healbellfix-20261127/evaluation-bc-c81b9a878104db342731dd11d9b5771871f79273dfc419afef779db99aec2b32.pt",
+      "sha256": "bd67c2887a8a92e5996953304bb2e43565b1dcd6b6916251b482d662ac8c15ff"
+    },
+    "models/bc_rl.pt": {
+      "source": "work/learning-runs/final-inference-healbellfix-20261127/evaluation-bc_rl-e7c819cc18e1c5aa6b7b50ec1f252ebf7ca4235bad9a4ce1833c9c02876c9053.pt",
+      "sha256": "5dc7c045f0b888277933d4d336bc24540930562a011d5d1072903b05ad56313b"
+    },
+    "teams/T22.txt": {
+      "source": "work/team-review/2026-11-18/additional/t22-forretress-zapdos.txt",
+      "sha256": "828e5a417e7486922a7004817ec7da3090296f8cdb064b322f3f96612f9694bf"
+    },
+    "teams/T02.txt": {
+      "source": "work/team-review/2026-11-18/b-original.txt",
+      "sha256": "8fbb9e957d1bdab31afc92bbc9102041f9e829c7aaf822281845910329c395c4"
+    },
+    "teams/T19.txt": {
+      "source": "work/team-review/2026-11-18/expanded/19-dragonite-boom.txt",
+      "sha256": "219bd24501f98b13a387a901b4808d83345c3a58f5b795e6bb802c77ce1a9f74"
+    },
+    "teams/T08.txt": {
+      "source": "work/team-review/2026-11-18/expanded/08-double-water.txt",
+      "sha256": "0360489fa6e98b9b8a4cea2554b065c9f4077a71e15a1d04a707d3309eb8b3b3"
+    },
+    "teams/T19-delivery.txt": {
+      "source": "work/diagnostics/final-team-repair-20261127/T19-hp-grass-explicit-ivs.txt",
+      "sha256": "f4c3523ec85b84ec6e34fbafa32390a3cb19b11daab7050170de0840518295ba"
+    },
+    "replay/01/episode/protocol-p1.jsonl": {
+      "source": "work/learning-runs/p5-20261125/teacher/20261125-123613-7741c790/episode-0001-attempt-1/protocol-p1.jsonl",
+      "sha256": "0a964588551ea92e8a528f0f4bb6d44f8efa9932b167011e2093f8e59f2b8c3b"
+    },
+    "replay/01/episode/protocol-p2.jsonl": {
+      "source": "work/learning-runs/p5-20261125/teacher/20261125-123613-7741c790/episode-0001-attempt-1/protocol-p2.jsonl",
+      "sha256": "904a7dcf57fd81ef0db655a2ef48d20efcb4b98f67d27c404b2eecbd9e5bdca6"
+    },
+    "replay/01/episode/config.resolved.json": {
+      "source": "work/learning-runs/p5-20261125/teacher/20261125-123613-7741c790/episode-0001-attempt-1/config.resolved.json",
+      "sha256": "25d680a0f32b7a1cc0b13cf76f2bc243e8291139c43bb6daad41bd6a039b501c"
+    },
+    "replay/01/episode/observations.jsonl": {
+      "source": "work/learning-runs/p5-20261125/teacher/20261125-123613-7741c790/episode-0001-attempt-1/observations.jsonl",
+      "sha256": "8d6d03627c438aea478d72e6dac17e592a3ab372b0fe17098e0497092d116166"
+    },
+    "replay/01/episode/decisions.jsonl": {
+      "source": "work/learning-runs/p5-20261125/teacher/20261125-123613-7741c790/episode-0001-attempt-1/decisions.jsonl",
+      "sha256": "5cc7fd7023881a8f160656115fa43c50fdfac4c7994cfb60a5e4a43c92ec8a92"
+    },
+    "replay/01/episode/audit.json": {
+      "source": "work/learning-runs/p5-20261125/teacher/20261125-123613-7741c790/episode-0001-attempt-1/audit.json",
+      "sha256": "8b0800089a1f37aa7acaac2e7fcd9d7a0c115a90c96f731a200a472c19097f12"
+    },
+    "replay/01/research-manifest.json": {
+      "source": "work/learning-runs/p5-20261125/teacher/20261125-123613-7741c790/research-manifest.json",
+      "sha256": "6d44810716bc14d8f5f83768e196605fa2456b13f27eacc801995465ff4a8a0a"
+    },
+    "replay/02/episode/protocol-p1.jsonl": {
+      "source": "work/research-runs/bc-formal-v2-20261125/collected/027/20261125-233909-9c12f092/episode-0001-attempt-1/protocol-p1.jsonl",
+      "sha256": "d9d613a3da8ce7bdcd4353ac77ce125833f8a18c6c1d731c7a221f7eb3ede3a4"
+    },
+    "replay/02/episode/protocol-p2.jsonl": {
+      "source": "work/research-runs/bc-formal-v2-20261125/collected/027/20261125-233909-9c12f092/episode-0001-attempt-1/protocol-p2.jsonl",
+      "sha256": "828c88ef390ae56fa6201d6b85ae51606fb72e3e81c93ee5f7ae3e4fdb3eb023"
+    },
+    "replay/02/episode/config.resolved.json": {
+      "source": "work/research-runs/bc-formal-v2-20261125/collected/027/20261125-233909-9c12f092/episode-0001-attempt-1/config.resolved.json",
+      "sha256": "493d2c895997122f0861159f0f12b866042553f336eff7dd4450d824b2184ffb"
+    },
+    "replay/02/episode/observations.jsonl": {
+      "source": "work/research-runs/bc-formal-v2-20261125/collected/027/20261125-233909-9c12f092/episode-0001-attempt-1/observations.jsonl",
+      "sha256": "c33118262799eccc4e754a0627b475a3e233b56c19d9c748dd30ee747382d1af"
+    },
+    "replay/02/episode/decisions.jsonl": {
+      "source": "work/research-runs/bc-formal-v2-20261125/collected/027/20261125-233909-9c12f092/episode-0001-attempt-1/decisions.jsonl",
+      "sha256": "5cbfc9a8689991a0fb60ff8e22a3fc1491e0da07f3604f0cd7dc68a9b5091ff4"
+    },
+    "replay/02/episode/audit.json": {
+      "source": "work/research-runs/bc-formal-v2-20261125/collected/027/20261125-233909-9c12f092/episode-0001-attempt-1/audit.json",
+      "sha256": "09bf6348a5c8a27c66b0d725fe4be737ffef012542a200e27e506d0c5288aecc"
+    },
+    "replay/02/research-manifest.json": {
+      "source": "work/research-runs/bc-formal-v2-20261125/collected/027/20261125-233909-9c12f092/research-manifest.json",
+      "sha256": "6e643a350a9641a9e38a189ab37882056a246b4ee9141147450ca111f1761191"
+    },
+    "replay/03/episode/protocol-p1.jsonl": {
+      "source": "work/research-runs/bc-formal-v2-20261125/collected/028/20261125-233921-706c86d7/episode-0001-attempt-1/protocol-p1.jsonl",
+      "sha256": "4d510414d827573bd0419884a960af100c3834186b13517d0724d433172bbdae"
+    },
+    "replay/03/episode/protocol-p2.jsonl": {
+      "source": "work/research-runs/bc-formal-v2-20261125/collected/028/20261125-233921-706c86d7/episode-0001-attempt-1/protocol-p2.jsonl",
+      "sha256": "58b052a015fadc074a4a67aa97a0ce2bc420b5eaac3b049a8e8f8cdbf7304b6e"
+    },
+    "replay/03/episode/config.resolved.json": {
+      "source": "work/research-runs/bc-formal-v2-20261125/collected/028/20261125-233921-706c86d7/episode-0001-attempt-1/config.resolved.json",
+      "sha256": "17b0871704d560871e66662cb02298c1dd77776ab52d085eb7f4729e73dbc7e5"
+    },
+    "replay/03/episode/observations.jsonl": {
+      "source": "work/research-runs/bc-formal-v2-20261125/collected/028/20261125-233921-706c86d7/episode-0001-attempt-1/observations.jsonl",
+      "sha256": "cdff8c9611f2b30b5b0615621f61f3620f71ebba9c4d0aae7a1943034e217c27"
+    },
+    "replay/03/episode/decisions.jsonl": {
+      "source": "work/research-runs/bc-formal-v2-20261125/collected/028/20261125-233921-706c86d7/episode-0001-attempt-1/decisions.jsonl",
+      "sha256": "ca83af98949fffb6b0a2d9e14b38d825d938b6cfa8783c167b12c9f2387e000a"
+    },
+    "replay/03/episode/audit.json": {
+      "source": "work/research-runs/bc-formal-v2-20261125/collected/028/20261125-233921-706c86d7/episode-0001-attempt-1/audit.json",
+      "sha256": "61f0e01f63648ae3ef36c838a59460544a632368dab363f867ee899743233394"
+    },
+    "replay/03/research-manifest.json": {
+      "source": "work/research-runs/bc-formal-v2-20261125/collected/028/20261125-233921-706c86d7/research-manifest.json",
+      "sha256": "6e643a350a9641a9e38a189ab37882056a246b4ee9141147450ca111f1761191"
+    },
+    "replay/04/episode/protocol-p1.jsonl": {
+      "source": "work/research-runs/bc-formal-v2-20261125/collected/029/20261125-233934-d669d057/episode-0001-attempt-1/protocol-p1.jsonl",
+      "sha256": "8f4defff8d5fa6cdb29b9ee0a6863723f914e2e5776bca7b4002489cbc9fa429"
+    },
+    "replay/04/episode/protocol-p2.jsonl": {
+      "source": "work/research-runs/bc-formal-v2-20261125/collected/029/20261125-233934-d669d057/episode-0001-attempt-1/protocol-p2.jsonl",
+      "sha256": "9deff719294eda85404189a81c0a7964b877ad7dfdb2eff2868d006d220cf098"
+    },
+    "replay/04/episode/config.resolved.json": {
+      "source": "work/research-runs/bc-formal-v2-20261125/collected/029/20261125-233934-d669d057/episode-0001-attempt-1/config.resolved.json",
+      "sha256": "feb0c00f8c322c1166da9519821a755e7e026b0500cb01958ecbec24ea8eb019"
+    },
+    "replay/04/episode/observations.jsonl": {
+      "source": "work/research-runs/bc-formal-v2-20261125/collected/029/20261125-233934-d669d057/episode-0001-attempt-1/observations.jsonl",
+      "sha256": "0d31f659ceed80526a1b230bd5d5796b5fcff2b6f573804620d906334e9c091d"
+    },
+    "replay/04/episode/decisions.jsonl": {
+      "source": "work/research-runs/bc-formal-v2-20261125/collected/029/20261125-233934-d669d057/episode-0001-attempt-1/decisions.jsonl",
+      "sha256": "a4a3aecc6e55a220620cde6ec38a4945bf832b5ec32aa9316b62ea56cfbace1d"
+    },
+    "replay/04/episode/audit.json": {
+      "source": "work/research-runs/bc-formal-v2-20261125/collected/029/20261125-233934-d669d057/episode-0001-attempt-1/audit.json",
+      "sha256": "8110848e413f480f04b71632f0102cd2fb88c94e509a7cfef3c16318cd6987fc"
+    },
+    "replay/04/research-manifest.json": {
+      "source": "work/research-runs/bc-formal-v2-20261125/collected/029/20261125-233934-d669d057/research-manifest.json",
+      "sha256": "6e643a350a9641a9e38a189ab37882056a246b4ee9141147450ca111f1761191"
+    },
+    "replay/05/episode/protocol-p1.jsonl": {
+      "source": "work/research-runs/bc-formal-v2-20261125/collected/030/20261125-233945-1c987ed0/episode-0001-attempt-1/protocol-p1.jsonl",
+      "sha256": "1b8f2a0cf5e00feba416f896314a7070bc05d20409057554a7fd3ceb3d4f860f"
+    },
+    "replay/05/episode/protocol-p2.jsonl": {
+      "source": "work/research-runs/bc-formal-v2-20261125/collected/030/20261125-233945-1c987ed0/episode-0001-attempt-1/protocol-p2.jsonl",
+      "sha256": "5ef8c96a468ba07fcbc4617c2492ce5f79b3e7d06511f8a94a3acce210494959"
+    },
+    "replay/05/episode/config.resolved.json": {
+      "source": "work/research-runs/bc-formal-v2-20261125/collected/030/20261125-233945-1c987ed0/episode-0001-attempt-1/config.resolved.json",
+      "sha256": "d79b2c0346c0b44422d57bb0e47a3b256744c4542f328ee82948a0a434d788fa"
+    },
+    "replay/05/episode/observations.jsonl": {
+      "source": "work/research-runs/bc-formal-v2-20261125/collected/030/20261125-233945-1c987ed0/episode-0001-attempt-1/observations.jsonl",
+      "sha256": "67b264eb76d9f0dcefac48532f074a4d605d52b9306b709bd01dcf2844b7cc3b"
+    },
+    "replay/05/episode/decisions.jsonl": {
+      "source": "work/research-runs/bc-formal-v2-20261125/collected/030/20261125-233945-1c987ed0/episode-0001-attempt-1/decisions.jsonl",
+      "sha256": "cbe84ace5d2b6b202df630e720a5e7dbb194bed113bf5c32cb4eb70f0904c8dc"
+    },
+    "replay/05/episode/audit.json": {
+      "source": "work/research-runs/bc-formal-v2-20261125/collected/030/20261125-233945-1c987ed0/episode-0001-attempt-1/audit.json",
+      "sha256": "99100b9adbf696c4b6a893142f6e38fea6f82f4e218f4fe2a104ea180c2dcc83"
+    },
+    "replay/05/research-manifest.json": {
+      "source": "work/research-runs/bc-formal-v2-20261125/collected/030/20261125-233945-1c987ed0/research-manifest.json",
+      "sha256": "6e643a350a9641a9e38a189ab37882056a246b4ee9141147450ca111f1761191"
+    },
+    "replay/06/episode/protocol-p1.jsonl": {
+      "source": "work/learning-runs/p5-20261125/teacher/20261125-123613-7741c790/episode-0002-attempt-1/protocol-p1.jsonl",
+      "sha256": "f4933120a003e5d00c27f4b2b4700ebdc375df6bd8a20363b82d3e5a8b39bf53"
+    },
+    "replay/06/episode/protocol-p2.jsonl": {
+      "source": "work/learning-runs/p5-20261125/teacher/20261125-123613-7741c790/episode-0002-attempt-1/protocol-p2.jsonl",
+      "sha256": "3268c9379669a0603062a6f76dcbf6c1724610bca1d7e945e615fac8d1ac1742"
+    },
+    "replay/06/episode/config.resolved.json": {
+      "source": "work/learning-runs/p5-20261125/teacher/20261125-123613-7741c790/episode-0002-attempt-1/config.resolved.json",
+      "sha256": "95bdc9ad1b4a63b6ca121da5a205bcc091f2a50cc49ccc03dd8b75855bec2f24"
+    },
+    "replay/06/episode/observations.jsonl": {
+      "source": "work/learning-runs/p5-20261125/teacher/20261125-123613-7741c790/episode-0002-attempt-1/observations.jsonl",
+      "sha256": "eca5913af20dbcfebe066b0c5fd775fa183e78c21729e3b0296486b77f596f57"
+    },
+    "replay/06/episode/decisions.jsonl": {
+      "source": "work/learning-runs/p5-20261125/teacher/20261125-123613-7741c790/episode-0002-attempt-1/decisions.jsonl",
+      "sha256": "e7b5cf607c126359e64e855049070820fa7964fd09f582098b74534258d641c3"
+    },
+    "replay/06/episode/audit.json": {
+      "source": "work/learning-runs/p5-20261125/teacher/20261125-123613-7741c790/episode-0002-attempt-1/audit.json",
+      "sha256": "7b0c621354c927813f0e00dd4d67e4d3cef7e7deff8aab10135a22e18881bbd1"
+    },
+    "replay/06/research-manifest.json": {
+      "source": "work/learning-runs/p5-20261125/teacher/20261125-123613-7741c790/research-manifest.json",
+      "sha256": "6d44810716bc14d8f5f83768e196605fa2456b13f27eacc801995465ff4a8a0a"
+    }
+  },
+  "models": {
+    "bc": {
+      "path": "models/bc.pt",
+      "sha256": "bd67c2887a8a92e5996953304bb2e43565b1dcd6b6916251b482d662ac8c15ff",
+      "method": "bc",
+      "scope": "selected",
+      "model_version": "38ed249cb80b8252f984bf024b7566ffec7c18b9809f055dd27a115ace41dfd6"
+    },
+    "bc_rl": {
+      "path": "models/bc_rl.pt",
+      "sha256": "5dc7c045f0b888277933d4d336bc24540930562a011d5d1072903b05ad56313b",
+      "method": "bc_rl",
+      "scope": "selected",
+      "model_version": "38233fa899e12e3cd0717ee617ea3e528588273414f973e683b1041d8cafcf54"
+    }
+  },
+  "teams": {
+    "T22": "teams/T22.txt",
+    "T02": "teams/T02.txt",
+    "T19": "teams/T19.txt",
+    "T08": "teams/T08.txt"
+  },
+  "episodes": {
+    "work/learning-runs/p5-20261125/teacher/20261125-123613-7741c790/episode-0001-attempt-1": "replay/01/episode",
+    "work/research-runs/bc-formal-v2-20261125/collected/027/20261125-233909-9c12f092/episode-0001-attempt-1": "replay/02/episode",
+    "work/research-runs/bc-formal-v2-20261125/collected/028/20261125-233921-706c86d7/episode-0001-attempt-1": "replay/03/episode",
+    "work/research-runs/bc-formal-v2-20261125/collected/029/20261125-233934-d669d057/episode-0001-attempt-1": "replay/04/episode",
+    "work/research-runs/bc-formal-v2-20261125/collected/030/20261125-233945-1c987ed0/episode-0001-attempt-1": "replay/05/episode",
+    "work/learning-runs/p5-20261125/teacher/20261125-123613-7741c790/episode-0002-attempt-1": "replay/06/episode"
+  },
+  "team_delivery": {
+    "version": "final-team-delivery-1",
+    "overrides": {
+      "T19": {
+        "path": "teams/T19-delivery.txt",
+        "sha256": "f4c3523ec85b84ec6e34fbafa32390a3cb19b11daab7050170de0840518295ba",
+        "source_sha256": "219bd24501f98b13a387a901b4808d83345c3a58f5b795e6bb802c77ce1a9f74",
+        "reason": "Explicit pinned-engine default HP Grass IVs; source text unchanged"
+      }
+    },
+    "packed_sha256": {
+      "T22": "cb6801861e91642b9d99ddc112b8e0f633a1045e6e5a5a48d1d37e227971776b",
+      "T02": "e3134aa82b65fa93ee7f794d057a2fb5a828c0d33fa6f3de2b4a156fe62dec75",
+      "T19": "2c46c6019c77761509dc10c133d2028a3de63475d4e748a7ca7b9cd88562452d",
+      "T08": "9961a336c87483328b6cfd56123a46be3f8fb8390b369cf4c6bfec1a9fa3d289"
+    }
+  },
+  "smoke_cases": {
+    "final_combat/original/T22-T19/r1": "loss",
+    "final_combat/bc/T22-T19/r1": "win",
+    "final_combat/bc_rl/T19-T22/r1": "loss"
+  }
+}

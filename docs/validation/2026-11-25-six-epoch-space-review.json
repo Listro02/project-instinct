@@ -1,0 +1,33 @@
+{
+  "status": "read_only_inventory_and_unadopted_six_epoch_scenario",
+  "current_run_roots_gib": {
+    "work\\learning-runs": 5.248669640161097,
+    "work\\research-runs": 0.011008989065885544
+  },
+  "current_total_run_roots_gib": 5.259678629226983,
+  "measured_checkpoint_mib": {
+    "after-bc\\comparison.pt": 23.652976036071777,
+    "after-bc\\latest.pt": 23.822535514831543,
+    "after-bc\\middle.pt": 17.92200756072998,
+    "after-bc\\rl-start.pt": 11.97794246673584,
+    "after-bc\\selected.pt": 23.824851036071777,
+    "after-rl\\comparison.pt": 23.66789150238037,
+    "after-rl\\latest.pt": 23.83920955657959,
+    "after-rl\\middle.pt": 23.84549617767334,
+    "after-rl\\source-copy.pt": 11.99466609954834
+  },
+  "projected_new_production_with_final_gib": 14.997377682421359,
+  "projected_total_gib": 20.25705631164834,
+  "bc_epoch_cap_proposal": 6,
+  "bc_hours_by_epoch_cap": {
+    "3": 2.538579525595238,
+    "6": 5.077159051190476,
+    "10": 8.461931751984128,
+    "30": 25.38579525595238
+  },
+  "total_hours_for_six_epochs": [
+    9.468124556223923,
+    9.776290328862538
+  ],
+  "note": "Six epochs is proposal only; no setting change, training or new battles; storage is conditional, not an upper bound."
+}

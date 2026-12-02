@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-25",
+  "status": "passed_adopted_reporting_and_latency_specification",
+  "tests": {
+    "passed": 148,
+    "seconds": 42.077,
+    "command": "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python -m unittest discover -s tests -v",
+    "log": "work\\research\\evaluation-protocol-v6-tests-20261125.log",
+    "sha256": "8242b84597fe0f247152caa5b4a364ba683c95bf000d0f2d1d55fe2b7ebfda43"
+  },
+  "manifest": {
+    "path": "work\\research\\evaluation-protocol-v6-manifest-20261125.json",
+    "sha256": "7a4c031dfe9bcf0d9fb27012d272d6b552542b03541ea2bb2ed2d1f790a3ee45",
+    "manifest_sha256": "c51bfd76a5a7e46fbd46ab799469d484505ee2f61b502022bfdd77fd13aed389",
+    "counts": {
+      "teams": 16,
+      "train_teams": 8,
+      "development_teams": 4,
+      "final_teams": 4,
+      "bc_train_battles": 140,
+      "bc_development_battles": 30,
+      "rl_roles_per_cycle": 56,
+      "rl_batches": 35,
+      "rl_training_battles_max": 280,
+      "development_battles_per_round": 12,
+      "development_rounds_max": 6,
+      "development_battles_max": 72,
+      "training_lineages": 1,
+      "final_roles": 12,
+      "final_repeats_per_role": 3,
+      "final_battles_per_method": 36,
+      "final_battles_total": 108,
+      "latency_states_max": 24,
+      "latency_measured_calls_max": 216,
+      "latency_total_calls_max": 288
+    }
+  },
+  "checks": {
+    "all_schedules_and_seeds_equal_v5": true,
+    "learning_and_resource_settings_equal_v5": true,
+    "reporting_and_latency_drift_rejected": true,
+    "preparation_and_measured_call_counts_separate": true,
+    "final_one_hour_not_adopted": true
+  },
+  "scope": {
+    "configuration_and_validation_connected": true,
+    "actual_final_runner_implemented": false,
+    "public_state_latency_replay_implemented": false,
+    "actual_wilson_and_report_aggregation_implemented": false,
+    "new_battles": 0,
+    "main_training_started": false,
+    "manuscript_read_or_modified": false,
+    "environment_driver_changed": false
+  },
+  "sources_sha256": {
+    "config/research/method-v6.json": "944019eb96e290897f73566cc04d052c57a8a7554423914a4148bd26170c34cd",
+    "config/research/run-v6.json": "3214bae274cbed3dc25c7c32f9044c102e96aaa407f6b7aeef256844b301139c",
+    "instinct/research.py": "2317e9a60142d14f67525ad67051f604493fa5fa08b77e07328d18b3b8f2ab50",
+    "instinct/learning_run.py": "6a1d5d349166b8a3502f03d1307eb84583a86f6452bac68ac4fc455faa908529",
+    "tests/test_evaluation_protocol.py": "4c28e3415ef4d0578381c22da1ea719887f61a556e16bdd1f5df3cbf2ad006f6"
+  },
+  "remaining": [
+    "Final cumulative budget decision",
+    "Frozen BC/RL inference bindings and validated final execution/resume",
+    "Public state replay/original teacher equivalence, sample freezing and timers",
+    "Reporting/Wilson/latency aggregation and minimal no-update tests"
+  ]
+}

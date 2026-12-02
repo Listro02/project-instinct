@@ -1,0 +1,303 @@
+{
+  "measured_at_utc": "2026-11-25T11:48:35.990191+00:00",
+  "command": "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python scripts/review_cpu_only_budget.py",
+  "scope": "metadata sizes of explicitly listed technical directories; logical bytes, not allocated disk; no manuscript content read; no training or deletion",
+  "inventory": {
+    "work/learning-runs": {
+      "exists": true,
+      "bytes": 5635716113,
+      "files": 2350,
+      "gib": 5.248669640161097,
+      "skipped": []
+    },
+    "work/research-runs": {
+      "exists": true,
+      "bytes": 11820812,
+      "files": 76,
+      "gib": 0.011008989065885544,
+      "skipped": []
+    },
+    "work/accelerator-envs": {
+      "exists": true,
+      "bytes": 17308436218,
+      "files": 75523,
+      "gib": 16.119737381115556,
+      "skipped": [
+        "work\\accelerator-envs\\cache-b\\archive-v0\\iy-iVQvr2_WS4eO1mM7Y8\\pettingzoo\\classic\\rps\\img\\Paper.png",
+        "work\\accelerator-envs\\b\\Lib\\site-packages\\pettingzoo\\classic\\rps\\img\\Paper.png"
+      ]
+    },
+    "work/uv-cache": {
+      "exists": true,
+      "bytes": 4312640775,
+      "files": 20677,
+      "gib": 4.016459709964693,
+      "skipped": [
+        "work\\uv-cache\\archive-v0\\m4GuFTQ9cdQhPMI3JNTzT\\pettingzoo\\classic\\rps\\img\\Paper.png"
+      ]
+    },
+    "work/accelerator-g1-20261125": {
+      "exists": true,
+      "bytes": 2415708,
+      "files": 45,
+      "gib": 0.0022498033940792084,
+      "skipped": []
+    },
+    "work/accelerator-g1-remedy-20261125": {
+      "exists": true,
+      "bytes": 28469,
+      "files": 18,
+      "gib": 2.6513822376728058e-05,
+      "skipped": []
+    },
+    "work/gpu-environment-review-20261125": {
+      "exists": true,
+      "bytes": 15331,
+      "files": 2,
+      "gib": 1.4278106391429901e-05,
+      "skipped": []
+    }
+  },
+  "children": {
+    "work/learning-runs": {
+      "bc-shards-20261125": {
+        "exists": true,
+        "bytes": 158555442,
+        "files": 54,
+        "gib": 0.14766626246273518,
+        "skipped": []
+      },
+      "budget-after-shards-20261125": {
+        "exists": true,
+        "bytes": 12583247,
+        "files": 1,
+        "gib": 0.011719061993062496,
+        "skipped": []
+      },
+      "checkpoint-io-20261125": {
+        "exists": true,
+        "bytes": 686504634,
+        "files": 65,
+        "gib": 0.6393572632223368,
+        "skipped": []
+      },
+      "cost-review-20261125": {
+        "exists": true,
+        "bytes": 270655982,
+        "files": 2,
+        "gib": 0.2520680259913206,
+        "skipped": []
+      },
+      "data-artifacts": {
+        "exists": true,
+        "bytes": 337790378,
+        "files": 18,
+        "gib": 0.3145918045192957,
+        "skipped": []
+      },
+      "fixed-memory-20261125": {
+        "exists": true,
+        "bytes": 561796259,
+        "files": 26,
+        "gib": 0.5232135383412242,
+        "skipped": []
+      },
+      "gpu-bc-20261125": {
+        "exists": true,
+        "bytes": 233348,
+        "files": 8,
+        "gib": 0.00021732226014137268,
+        "skipped": []
+      },
+      "gpu-bc-b2110-20261125": {
+        "exists": true,
+        "bytes": 38026,
+        "files": 7,
+        "gib": 3.5414472222328186e-05,
+        "skipped": []
+      },
+      "gpu-bc-b2110-final-20261125": {
+        "exists": true,
+        "bytes": 118498562,
+        "files": 16,
+        "gib": 0.11036038585007191,
+        "skipped": []
+      },
+      "gpu-bc-b2110-final-v2-20261125": {
+        "exists": true,
+        "bytes": 218049708,
+        "files": 22,
+        "gib": 0.2030746154487133,
+        "skipped": []
+      },
+      "input-prep-20261125": {
+        "exists": true,
+        "bytes": 516151412,
+        "files": 68,
+        "gib": 0.4807034619152546,
+        "skipped": []
+      },
+      "p5-20261125": {
+        "exists": true,
+        "bytes": 1340861550,
+        "files": 1110,
+        "gib": 1.2487746309489012,
+        "skipped": []
+      },
+      "reuse-20261125": {
+        "exists": true,
+        "bytes": 1413995876,
+        "files": 952,
+        "gib": 1.316886279731989,
+        "skipped": []
+      },
+      "sharding-discussion-20261125": {
+        "exists": true,
+        "bytes": 1689,
+        "files": 1,
+        "gib": 1.5730038285255432e-06,
+        "skipped": []
+      }
+    },
+    "work/accelerator-envs": {
+      "a": {
+        "exists": true,
+        "bytes": 4015349002,
+        "files": 18542,
+        "gib": 3.739585170522332,
+        "skipped": []
+      },
+      "ab-20261125": {
+        "exists": true,
+        "bytes": 6845887,
+        "files": 53,
+        "gib": 0.006375729106366634,
+        "skipped": []
+      },
+      "b": {
+        "exists": true,
+        "bytes": 4666601990,
+        "files": 20593,
+        "gib": 4.3461117800325155,
+        "skipped": [
+          "work\\accelerator-envs\\b\\Lib\\site-packages\\pettingzoo\\classic\\rps\\img\\Paper.png"
+        ]
+      },
+      "cache-a": {
+        "exists": true,
+        "bytes": 3985770044,
+        "files": 17359,
+        "gib": 3.712037619203329,
+        "skipped": []
+      },
+      "cache-b": {
+        "exists": true,
+        "bytes": 4633845544,
+        "files": 18970,
+        "gib": 4.315604962408543,
+        "skipped": [
+          "work\\accelerator-envs\\cache-b\\archive-v0\\iy-iVQvr2_WS4eO1mM7Y8\\pettingzoo\\classic\\rps\\img\\Paper.png"
+        ]
+      },
+      "g2b-20261125": {
+        "exists": true,
+        "bytes": 23751,
+        "files": 6,
+        "gib": 2.211984246969223e-05,
+        "skipped": []
+      }
+    }
+  },
+  "disk_free_gib": 327.7466926574707,
+  "current_learning_and_research_runs_gib": 5.259678629226983,
+  "configured_limits_unchanged": {
+    "battle_seconds": 600,
+    "engine_turn_limit": 1000,
+    "external_early_turn_cap": null,
+    "engine_turn_limit_draw_reward": 0,
+    "transient_connection_additional_attempts": 1,
+    "retry": "same_role_model_seed; reuse_battle_spec; do_not_reset_action_rng_on_normal_reselection",
+    "timeout": "preserve_incomplete_and_review_no_blind_retry",
+    "retry_exhausted": "halt_current_collection_or_evaluation_for_review",
+    "rl_cumulative_seconds": 7200,
+    "budget_includes": [
+      "collection",
+      "updates",
+      "development_combat"
+    ],
+    "budget_boundary": "no_new_work_or_retry; ongoing_battle_keeps_original_600s_deadline; preserve_then_checkpoint",
+    "resume_resets_budget": false,
+    "bc_collection_review_seconds": 7200,
+    "bc_training_review_seconds": 7200,
+    "research_memory_target_gib": 16,
+    "system_available_memory_target_gib": 8,
+    "new_bc_rl_artifacts_limit_gib": 20,
+    "memory_targets_are_measured_guidance_not_verified_capacity": true
+  },
+  "bc_conditional": {
+    "assumed_train_decisions": 10360,
+    "assumed_dev_decisions": 1755,
+    "inputs": {
+      "update10_s": 62.080747,
+      "dev117_twice_s": 41.11,
+      "save14_s": 24.27
+    },
+    "seconds_per_epoch": 3046.295430714286,
+    "hours_for_epochs": {
+      "6": 5.077159051190476,
+      "10": 8.461931751984128,
+      "20": 16.923863503968256,
+      "30": 25.38579525595238
+    },
+    "formula": "(62.080747/2)*(10360/148)+(41.110/2)*(1755/117)+(ceil(10360/32)+2)*(24.270/14)",
+    "caveats": [
+      "linear extrapolation from small CPU run, not full experiment or upper bound",
+      "not combined with B-environment timings",
+      "file hashing and lengths may scale differently",
+      "startup/resume, direct combat validation, collection and repeat training runs excluded"
+    ]
+  },
+  "rl_conditional": {
+    "prior_cycle_minutes": {
+      "1": 48.53382220500207,
+      "2": 92.41875533833809,
+      "3": 136.3036884716741,
+      "4": 180.18862160501013,
+      "5": 224.07355473834613
+    },
+    "sensitivity_block8_s": 368.00600000000003,
+    "sensitivity_cycle_minutes": {
+      "1": 52.23181147666545,
+      "2": 99.81473388166484,
+      "3": 147.39765628666422,
+      "4": 194.98057869166362,
+      "5": 242.56350109666303
+    },
+    "caveat": "not a newly measured end-to-end block: collection timing from prior run plus later update/save timings; includes no new throughput claim"
+  },
+  "storage_conditional": {
+    "historical_baseline_gib_rounded": 4.45,
+    "historical_five_cycle_total_gib_rounded": 18.76,
+    "additional_production_gib_rounded": 14.310000000000002,
+    "current_plus_same_addition_gib": 19.569678629226985,
+    "caveats": [
+      "prior production estimate, no full 140/30/280 battles collected",
+      "extra selected checkpoints, retries, exports and temporary files excluded",
+      "accelerator environments and uv cache are outside training-artifact total"
+    ]
+  },
+  "proposals_not_adopted": {
+    "bc_cumulative_hours": 30,
+    "rl_cumulative_hours": 6,
+    "learning_and_research_runs_total_gib": 35,
+    "production_new_artifacts_planning_gib": 25,
+    "note": "one BC/RL training lineage only; inspection after first full BC epoch and RL cycle; no config change"
+  },
+  "source_sha256": {
+    "docs/validation/2026-11-25-resource-budget.json": "900c24605f985360238585fa6c0a7b0c92b945a1c9bb8348528570ab3957a643",
+    "docs/validation/2026-11-25-input-preparation-check.json": "4ed8c3d9b667d71f45832928efc1a0a3287bc518ab87a5a422d671bf7e757531",
+    "config/research/method-v2.json": "448704d3ee82be049bba7cecfc468185092cf732047a91a5f7153a5440712348",
+    "config/research/run-v2.json": "41b21739c55c395d81ff5329dda2a87c08a926cad5af41b96ad44dda60ac1312",
+    "scripts/review_cpu_only_budget.py": "32ff796194e417b21016a668336eeb4b002fe1c89ff16bf984e2bfb2afe0c8ee"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "_publication": {
+    "scope": "public_reading_copy",
+    "original_file_sha256": "3e2648c3f8ff3078caeafb5ea5b528bc5ecf607a42a8da63358e19c4f7b8ead8",
+    "note": "작성자 PC 경로를 자리표지로 바꿨다. 기록의 시드와 측정값 및 원본 해시 인용을 보존했다."
+  },
+  "date": "2026-11-27",
+  "status": "recovered_not_resumed",
+  "parent_directory": "<PROJECT_ROOT>\\work\\research-runs\\final-main-v7-hpfix-20261127",
+  "amended_directory": "<PROJECT_ROOT>\\work\\research-runs\\final-main-v7-healbellfix-20261127",
+  "run_id": "d3f3f2d9b26a446ca1b5f4c79da0fa63",
+  "plan_sha256": "39ec1ded40cf46cdf1ba812a64c887dd48f4b65955f5aab21941421a62d0111b",
+  "cause": "Instant Heal Bell activation stored in poke-env effects; missing explicit marker handling in model adapter",
+  "actor_correction": "T22 Blissey p1, not T08",
+  "source_revision": {
+    "parent_run_id": "3af55364c79b4bff886f10e8184c2634",
+    "parent_directory": "<PROJECT_ROOT>\\work\\research-runs\\final-main-v7-hpfix-20261127",
+    "parent_plan_sha256": "6364fb1ea527eae81a7eedb0d5c80df72c179b36a0f95fb848925cdc0af39e9e",
+    "parent_manifest_sha256": "016d6bcb1635295ea93f51c929c40a2fb929f8dbcd373a1fc84ba5bdea371b58",
+    "source_file": "instinct/observation_input.py",
+    "parent_source_sha256": "cd1141fc9e3e481bbf758cfd17e7ebf4b825040b729d71c9b6b2d9b144ae82a0",
+    "source_sha256": "a0f6fd5e242684e829e52d3a32fb6cf0d68f822ded1e636f0f33721c9ad9b9c6",
+    "inherited_consumed_seconds": 1148.4210000000312,
+    "retired_unsuccessful_condition": "final_combat/bc_rl/T22-T08/r1",
+    "weights_and_input_schema_unchanged": true
+  },
+  "input_impact": {
+    "observations_scanned": 2384,
+    "representative_equal": 21,
+    "repaired_markers": 2,
+    "latency_equal": 24,
+    "observed_effects": {
+      "substitute": 291,
+      "taunt": 16,
+      "struggle": 13,
+      "confusion": 97,
+      "healbell": 2
+    },
+    "scope": "all observations scanned by effect names; bounded canonical comparison, not all rows reconstructed"
+  },
+  "tests": {
+    "targeted_tests": 3,
+    "returncode": 0,
+    "strict_validation_returncode": 0,
+    "model_updates": 0,
+    "new_games": 0,
+    "latency_measurements": 0
+  },
+  "preserved": {
+    "parent_state_sha256": "a946f09be1060fc2371c156cd0ea4fbb44e4e17e1b37d21e0004dbbbbced3a85",
+    "checked_files": 60,
+    "unchanged_files": 59,
+    "explicit_source_change": [
+      "instinct/observation_input.py"
+    ],
+    "training_checkpoints_unmodified": true,
+    "all_weight_tensors_equal": true,
+    "model_version_unchanged": true,
+    "models": {
+      "bc": {
+        "path": "<PROJECT_ROOT>\\work\\learning-runs\\final-inference-healbellfix-20261127\\evaluation-bc-c81b9a878104db342731dd11d9b5771871f79273dfc419afef779db99aec2b32.pt",
+        "sha256": "bd67c2887a8a92e5996953304bb2e43565b1dcd6b6916251b482d662ac8c15ff",
+        "method": "bc",
+        "scope": "selected",
+        "model_version": "38ed249cb80b8252f984bf024b7566ffec7c18b9809f055dd27a115ace41dfd6",
+        "source_checkpoint": "fb3fbe1ba6408222d62db7c5f4175b9324a2a9ce4ded27987390242ffaa314b9"
+      },
+      "bc_rl": {
+        "path": "<PROJECT_ROOT>\\work\\learning-runs\\final-inference-healbellfix-20261127\\evaluation-bc_rl-e7c819cc18e1c5aa6b7b50ec1f252ebf7ca4235bad9a4ce1833c9c02876c9053.pt",
+        "sha256": "5dc7c045f0b888277933d4d336bc24540930562a011d5d1072903b05ad56313b",
+        "method": "bc_rl",
+        "scope": "selected",
+        "model_version": "38233fa899e12e3cd0717ee617ea3e528588273414f973e683b1041d8cafcf54",
+        "source_checkpoint": "2ebf813927ed8567242a2c9aae9bd8646f67a01264067e85114ba59b14424cc1"
+      }
+    }
+  },
+  "progress": {
+    "adopted_normal_games": 20,
+    "remaining_games": 88,
+    "completed_jobs": 20,
+    "pending": null,
+    "failures": []
+  },
+  "budget": {
+    "limit": 3600,
+    "parent_consumed_seconds": 1148.4210000000312,
+    "saved_consumed_seconds": 1359.780000000028,
+    "recovery_preparation_validation_seconds": 211.35899999999674,
+    "remaining_seconds": 2240.219999999972,
+    "development_diagnostics_not_inferred_as_human_time": true
+  },
+  "commands": {
+    "validate": [
+      "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "<PROJECT_ROOT>\\scripts\\final_evaluation.py",
+      "validate",
+      "--output",
+      "<PROJECT_ROOT>\\work\\research-runs\\final-main-v7-healbellfix-20261127"
+    ],
+    "run": [
+      "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "<PROJECT_ROOT>\\scripts\\final_evaluation.py",
+      "resume",
+      "--output",
+      "<PROJECT_ROOT>\\work\\research-runs\\final-main-v7-healbellfix-20261127"
+    ],
+    "status": [
+      "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "<PROJECT_ROOT>\\scripts\\final_evaluation.py",
+      "status",
+      "--output",
+      "<PROJECT_ROOT>\\work\\research-runs\\final-main-v7-healbellfix-20261127"
+    ],
+    "request-stop": [
+      "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "<PROJECT_ROOT>\\scripts\\final_evaluation.py",
+      "request-stop",
+      "--output",
+      "<PROJECT_ROOT>\\work\\research-runs\\final-main-v7-healbellfix-20261127"
+    ],
+    "resume": [
+      "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "<PROJECT_ROOT>\\scripts\\final_evaluation.py",
+      "resume",
+      "--output",
+      "<PROJECT_ROOT>\\work\\research-runs\\final-main-v7-healbellfix-20261127"
+    ]
+  },
+  "evidence_directory": "<PROJECT_ROOT>\\work\\diagnostics\\healbell-repair-20261127"
+}

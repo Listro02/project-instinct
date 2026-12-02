@@ -1,0 +1,1292 @@
+{
+  "_publication": {
+    "scope": "public_reading_copy",
+    "original_file_sha256": "ea87cff704aeef9e4f74a8416228bba9c6dd93823f25020f9079247f6b5e3f2e",
+    "note": "작성자 PC 경로를 자리표지로 바꿨다. 기록의 시드와 측정값 및 원본 해시 인용을 보존했다."
+  },
+  "status": "passed_three_fake_conditions_and_fresh_process_resume",
+  "scope": "diagnostic_only_no_live_final_battles",
+  "model_commands": {
+    "bc": "/choose move stealthrock",
+    "bc_rl": "/choose move stealthrock"
+  },
+  "planned_jobs": 145,
+  "completed_conditions": 3,
+  "receipt_recovered": true,
+  "seed_identity_checked": true,
+  "consumed_seconds": 8.699986902240198,
+  "run_directory": "<PROJECT_ROOT>\\work\\research-runs\\f4-diagnostic-v2-20261125",
+  "report": {
+    "scope": "diagnostic",
+    "budget": {
+      "limit_seconds": 3600,
+      "consumed_seconds": 8.699986902240198,
+      "allow_new_work": true
+    },
+    "combat": {
+      "planned": 108,
+      "reported": 3,
+      "complete": false,
+      "headline_eligible": false,
+      "plan_scope": "diagnostic_or_subset",
+      "scope": "fixed_model_fixed_schedule_exploratory_binomial_approximation",
+      "methods": {
+        "original": {
+          "planned": 36,
+          "wins": 0,
+          "losses": 0,
+          "draws": 1,
+          "normal_completed": 1,
+          "win_rate": 0.0,
+          "mean_battle_result": 0.0,
+          "complete": false,
+          "not_attempted": [
+            "final_combat/original/T22-T02/r2",
+            "final_combat/original/T22-T02/r3",
+            "final_combat/original/T22-T19/r1",
+            "final_combat/original/T22-T19/r2",
+            "final_combat/original/T22-T19/r3",
+            "final_combat/original/T22-T08/r1",
+            "final_combat/original/T22-T08/r2",
+            "final_combat/original/T22-T08/r3",
+            "final_combat/original/T02-T22/r1",
+            "final_combat/original/T02-T22/r2",
+            "final_combat/original/T02-T22/r3",
+            "final_combat/original/T02-T19/r1",
+            "final_combat/original/T02-T19/r2",
+            "final_combat/original/T02-T19/r3",
+            "final_combat/original/T02-T08/r1",
+            "final_combat/original/T02-T08/r2",
+            "final_combat/original/T02-T08/r3",
+            "final_combat/original/T19-T22/r1",
+            "final_combat/original/T19-T22/r2",
+            "final_combat/original/T19-T22/r3",
+            "final_combat/original/T19-T02/r1",
+            "final_combat/original/T19-T02/r2",
+            "final_combat/original/T19-T02/r3",
+            "final_combat/original/T19-T08/r1",
+            "final_combat/original/T19-T08/r2",
+            "final_combat/original/T19-T08/r3",
+            "final_combat/original/T08-T22/r1",
+            "final_combat/original/T08-T22/r2",
+            "final_combat/original/T08-T22/r3",
+            "final_combat/original/T08-T02/r1",
+            "final_combat/original/T08-T02/r2",
+            "final_combat/original/T08-T02/r3",
+            "final_combat/original/T08-T19/r1",
+            "final_combat/original/T08-T19/r2",
+            "final_combat/original/T08-T19/r3"
+          ],
+          "incomplete": [],
+          "win_rate_wilson95": [
+            0.0,
+            0.7934506856227626
+          ],
+          "per_role": [
+            {
+              "role": [
+                "T22",
+                "T02"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 1,
+              "normal_completed": 1,
+              "win_rate": 0.0,
+              "mean_battle_result": 0.0,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/original/T22-T02/r2",
+                "final_combat/original/T22-T02/r3"
+              ],
+              "incomplete": []
+            },
+            {
+              "role": [
+                "T22",
+                "T19"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "normal_completed": 0,
+              "win_rate": null,
+              "mean_battle_result": null,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/original/T22-T19/r1",
+                "final_combat/original/T22-T19/r2",
+                "final_combat/original/T22-T19/r3"
+              ],
+              "incomplete": []
+            },
+            {
+              "role": [
+                "T22",
+                "T08"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "normal_completed": 0,
+              "win_rate": null,
+              "mean_battle_result": null,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/original/T22-T08/r1",
+                "final_combat/original/T22-T08/r2",
+                "final_combat/original/T22-T08/r3"
+              ],
+              "incomplete": []
+            },
+            {
+              "role": [
+                "T02",
+                "T22"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "normal_completed": 0,
+              "win_rate": null,
+              "mean_battle_result": null,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/original/T02-T22/r1",
+                "final_combat/original/T02-T22/r2",
+                "final_combat/original/T02-T22/r3"
+              ],
+              "incomplete": []
+            },
+            {
+              "role": [
+                "T02",
+                "T19"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "normal_completed": 0,
+              "win_rate": null,
+              "mean_battle_result": null,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/original/T02-T19/r1",
+                "final_combat/original/T02-T19/r2",
+                "final_combat/original/T02-T19/r3"
+              ],
+              "incomplete": []
+            },
+            {
+              "role": [
+                "T02",
+                "T08"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "normal_completed": 0,
+              "win_rate": null,
+              "mean_battle_result": null,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/original/T02-T08/r1",
+                "final_combat/original/T02-T08/r2",
+                "final_combat/original/T02-T08/r3"
+              ],
+              "incomplete": []
+            },
+            {
+              "role": [
+                "T19",
+                "T22"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "normal_completed": 0,
+              "win_rate": null,
+              "mean_battle_result": null,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/original/T19-T22/r1",
+                "final_combat/original/T19-T22/r2",
+                "final_combat/original/T19-T22/r3"
+              ],
+              "incomplete": []
+            },
+            {
+              "role": [
+                "T19",
+                "T02"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "normal_completed": 0,
+              "win_rate": null,
+              "mean_battle_result": null,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/original/T19-T02/r1",
+                "final_combat/original/T19-T02/r2",
+                "final_combat/original/T19-T02/r3"
+              ],
+              "incomplete": []
+            },
+            {
+              "role": [
+                "T19",
+                "T08"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "normal_completed": 0,
+              "win_rate": null,
+              "mean_battle_result": null,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/original/T19-T08/r1",
+                "final_combat/original/T19-T08/r2",
+                "final_combat/original/T19-T08/r3"
+              ],
+              "incomplete": []
+            },
+            {
+              "role": [
+                "T08",
+                "T22"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "normal_completed": 0,
+              "win_rate": null,
+              "mean_battle_result": null,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/original/T08-T22/r1",
+                "final_combat/original/T08-T22/r2",
+                "final_combat/original/T08-T22/r3"
+              ],
+              "incomplete": []
+            },
+            {
+              "role": [
+                "T08",
+                "T02"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "normal_completed": 0,
+              "win_rate": null,
+              "mean_battle_result": null,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/original/T08-T02/r1",
+                "final_combat/original/T08-T02/r2",
+                "final_combat/original/T08-T02/r3"
+              ],
+              "incomplete": []
+            },
+            {
+              "role": [
+                "T08",
+                "T19"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "normal_completed": 0,
+              "win_rate": null,
+              "mean_battle_result": null,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/original/T08-T19/r1",
+                "final_combat/original/T08-T19/r2",
+                "final_combat/original/T08-T19/r3"
+              ],
+              "incomplete": []
+            }
+          ]
+        },
+        "bc": {
+          "planned": 36,
+          "wins": 0,
+          "losses": 0,
+          "draws": 1,
+          "normal_completed": 1,
+          "win_rate": 0.0,
+          "mean_battle_result": 0.0,
+          "complete": false,
+          "not_attempted": [
+            "final_combat/bc/T22-T02/r2",
+            "final_combat/bc/T22-T02/r3",
+            "final_combat/bc/T22-T19/r1",
+            "final_combat/bc/T22-T19/r2",
+            "final_combat/bc/T22-T19/r3",
+            "final_combat/bc/T22-T08/r1",
+            "final_combat/bc/T22-T08/r2",
+            "final_combat/bc/T22-T08/r3",
+            "final_combat/bc/T02-T22/r1",
+            "final_combat/bc/T02-T22/r2",
+            "final_combat/bc/T02-T22/r3",
+            "final_combat/bc/T02-T19/r1",
+            "final_combat/bc/T02-T19/r2",
+            "final_combat/bc/T02-T19/r3",
+            "final_combat/bc/T02-T08/r1",
+            "final_combat/bc/T02-T08/r2",
+            "final_combat/bc/T02-T08/r3",
+            "final_combat/bc/T19-T22/r1",
+            "final_combat/bc/T19-T22/r2",
+            "final_combat/bc/T19-T22/r3",
+            "final_combat/bc/T19-T02/r1",
+            "final_combat/bc/T19-T02/r2",
+            "final_combat/bc/T19-T02/r3",
+            "final_combat/bc/T19-T08/r1",
+            "final_combat/bc/T19-T08/r2",
+            "final_combat/bc/T19-T08/r3",
+            "final_combat/bc/T08-T22/r1",
+            "final_combat/bc/T08-T22/r2",
+            "final_combat/bc/T08-T22/r3",
+            "final_combat/bc/T08-T02/r1",
+            "final_combat/bc/T08-T02/r2",
+            "final_combat/bc/T08-T02/r3",
+            "final_combat/bc/T08-T19/r1",
+            "final_combat/bc/T08-T19/r2",
+            "final_combat/bc/T08-T19/r3"
+          ],
+          "incomplete": [],
+          "win_rate_wilson95": [
+            0.0,
+            0.7934506856227626
+          ],
+          "per_role": [
+            {
+              "role": [
+                "T22",
+                "T02"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 1,
+              "normal_completed": 1,
+              "win_rate": 0.0,
+              "mean_battle_result": 0.0,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/bc/T22-T02/r2",
+                "final_combat/bc/T22-T02/r3"
+              ],
+              "incomplete": []
+            },
+            {
+              "role": [
+                "T22",
+                "T19"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "normal_completed": 0,
+              "win_rate": null,
+              "mean_battle_result": null,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/bc/T22-T19/r1",
+                "final_combat/bc/T22-T19/r2",
+                "final_combat/bc/T22-T19/r3"
+              ],
+              "incomplete": []
+            },
+            {
+              "role": [
+                "T22",
+                "T08"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "normal_completed": 0,
+              "win_rate": null,
+              "mean_battle_result": null,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/bc/T22-T08/r1",
+                "final_combat/bc/T22-T08/r2",
+                "final_combat/bc/T22-T08/r3"
+              ],
+              "incomplete": []
+            },
+            {
+              "role": [
+                "T02",
+                "T22"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "normal_completed": 0,
+              "win_rate": null,
+              "mean_battle_result": null,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/bc/T02-T22/r1",
+                "final_combat/bc/T02-T22/r2",
+                "final_combat/bc/T02-T22/r3"
+              ],
+              "incomplete": []
+            },
+            {
+              "role": [
+                "T02",
+                "T19"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "normal_completed": 0,
+              "win_rate": null,
+              "mean_battle_result": null,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/bc/T02-T19/r1",
+                "final_combat/bc/T02-T19/r2",
+                "final_combat/bc/T02-T19/r3"
+              ],
+              "incomplete": []
+            },
+            {
+              "role": [
+                "T02",
+                "T08"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "normal_completed": 0,
+              "win_rate": null,
+              "mean_battle_result": null,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/bc/T02-T08/r1",
+                "final_combat/bc/T02-T08/r2",
+                "final_combat/bc/T02-T08/r3"
+              ],
+              "incomplete": []
+            },
+            {
+              "role": [
+                "T19",
+                "T22"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "normal_completed": 0,
+              "win_rate": null,
+              "mean_battle_result": null,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/bc/T19-T22/r1",
+                "final_combat/bc/T19-T22/r2",
+                "final_combat/bc/T19-T22/r3"
+              ],
+              "incomplete": []
+            },
+            {
+              "role": [
+                "T19",
+                "T02"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "normal_completed": 0,
+              "win_rate": null,
+              "mean_battle_result": null,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/bc/T19-T02/r1",
+                "final_combat/bc/T19-T02/r2",
+                "final_combat/bc/T19-T02/r3"
+              ],
+              "incomplete": []
+            },
+            {
+              "role": [
+                "T19",
+                "T08"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "normal_completed": 0,
+              "win_rate": null,
+              "mean_battle_result": null,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/bc/T19-T08/r1",
+                "final_combat/bc/T19-T08/r2",
+                "final_combat/bc/T19-T08/r3"
+              ],
+              "incomplete": []
+            },
+            {
+              "role": [
+                "T08",
+                "T22"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "normal_completed": 0,
+              "win_rate": null,
+              "mean_battle_result": null,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/bc/T08-T22/r1",
+                "final_combat/bc/T08-T22/r2",
+                "final_combat/bc/T08-T22/r3"
+              ],
+              "incomplete": []
+            },
+            {
+              "role": [
+                "T08",
+                "T02"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "normal_completed": 0,
+              "win_rate": null,
+              "mean_battle_result": null,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/bc/T08-T02/r1",
+                "final_combat/bc/T08-T02/r2",
+                "final_combat/bc/T08-T02/r3"
+              ],
+              "incomplete": []
+            },
+            {
+              "role": [
+                "T08",
+                "T19"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "normal_completed": 0,
+              "win_rate": null,
+              "mean_battle_result": null,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/bc/T08-T19/r1",
+                "final_combat/bc/T08-T19/r2",
+                "final_combat/bc/T08-T19/r3"
+              ],
+              "incomplete": []
+            }
+          ]
+        },
+        "bc_rl": {
+          "planned": 36,
+          "wins": 0,
+          "losses": 0,
+          "draws": 1,
+          "normal_completed": 1,
+          "win_rate": 0.0,
+          "mean_battle_result": 0.0,
+          "complete": false,
+          "not_attempted": [
+            "final_combat/bc_rl/T22-T02/r2",
+            "final_combat/bc_rl/T22-T02/r3",
+            "final_combat/bc_rl/T22-T19/r1",
+            "final_combat/bc_rl/T22-T19/r2",
+            "final_combat/bc_rl/T22-T19/r3",
+            "final_combat/bc_rl/T22-T08/r1",
+            "final_combat/bc_rl/T22-T08/r2",
+            "final_combat/bc_rl/T22-T08/r3",
+            "final_combat/bc_rl/T02-T22/r1",
+            "final_combat/bc_rl/T02-T22/r2",
+            "final_combat/bc_rl/T02-T22/r3",
+            "final_combat/bc_rl/T02-T19/r1",
+            "final_combat/bc_rl/T02-T19/r2",
+            "final_combat/bc_rl/T02-T19/r3",
+            "final_combat/bc_rl/T02-T08/r1",
+            "final_combat/bc_rl/T02-T08/r2",
+            "final_combat/bc_rl/T02-T08/r3",
+            "final_combat/bc_rl/T19-T22/r1",
+            "final_combat/bc_rl/T19-T22/r2",
+            "final_combat/bc_rl/T19-T22/r3",
+            "final_combat/bc_rl/T19-T02/r1",
+            "final_combat/bc_rl/T19-T02/r2",
+            "final_combat/bc_rl/T19-T02/r3",
+            "final_combat/bc_rl/T19-T08/r1",
+            "final_combat/bc_rl/T19-T08/r2",
+            "final_combat/bc_rl/T19-T08/r3",
+            "final_combat/bc_rl/T08-T22/r1",
+            "final_combat/bc_rl/T08-T22/r2",
+            "final_combat/bc_rl/T08-T22/r3",
+            "final_combat/bc_rl/T08-T02/r1",
+            "final_combat/bc_rl/T08-T02/r2",
+            "final_combat/bc_rl/T08-T02/r3",
+            "final_combat/bc_rl/T08-T19/r1",
+            "final_combat/bc_rl/T08-T19/r2",
+            "final_combat/bc_rl/T08-T19/r3"
+          ],
+          "incomplete": [],
+          "win_rate_wilson95": [
+            0.0,
+            0.7934506856227626
+          ],
+          "per_role": [
+            {
+              "role": [
+                "T22",
+                "T02"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 1,
+              "normal_completed": 1,
+              "win_rate": 0.0,
+              "mean_battle_result": 0.0,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/bc_rl/T22-T02/r2",
+                "final_combat/bc_rl/T22-T02/r3"
+              ],
+              "incomplete": []
+            },
+            {
+              "role": [
+                "T22",
+                "T19"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "normal_completed": 0,
+              "win_rate": null,
+              "mean_battle_result": null,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/bc_rl/T22-T19/r1",
+                "final_combat/bc_rl/T22-T19/r2",
+                "final_combat/bc_rl/T22-T19/r3"
+              ],
+              "incomplete": []
+            },
+            {
+              "role": [
+                "T22",
+                "T08"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "normal_completed": 0,
+              "win_rate": null,
+              "mean_battle_result": null,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/bc_rl/T22-T08/r1",
+                "final_combat/bc_rl/T22-T08/r2",
+                "final_combat/bc_rl/T22-T08/r3"
+              ],
+              "incomplete": []
+            },
+            {
+              "role": [
+                "T02",
+                "T22"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "normal_completed": 0,
+              "win_rate": null,
+              "mean_battle_result": null,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/bc_rl/T02-T22/r1",
+                "final_combat/bc_rl/T02-T22/r2",
+                "final_combat/bc_rl/T02-T22/r3"
+              ],
+              "incomplete": []
+            },
+            {
+              "role": [
+                "T02",
+                "T19"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "normal_completed": 0,
+              "win_rate": null,
+              "mean_battle_result": null,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/bc_rl/T02-T19/r1",
+                "final_combat/bc_rl/T02-T19/r2",
+                "final_combat/bc_rl/T02-T19/r3"
+              ],
+              "incomplete": []
+            },
+            {
+              "role": [
+                "T02",
+                "T08"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "normal_completed": 0,
+              "win_rate": null,
+              "mean_battle_result": null,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/bc_rl/T02-T08/r1",
+                "final_combat/bc_rl/T02-T08/r2",
+                "final_combat/bc_rl/T02-T08/r3"
+              ],
+              "incomplete": []
+            },
+            {
+              "role": [
+                "T19",
+                "T22"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "normal_completed": 0,
+              "win_rate": null,
+              "mean_battle_result": null,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/bc_rl/T19-T22/r1",
+                "final_combat/bc_rl/T19-T22/r2",
+                "final_combat/bc_rl/T19-T22/r3"
+              ],
+              "incomplete": []
+            },
+            {
+              "role": [
+                "T19",
+                "T02"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "normal_completed": 0,
+              "win_rate": null,
+              "mean_battle_result": null,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/bc_rl/T19-T02/r1",
+                "final_combat/bc_rl/T19-T02/r2",
+                "final_combat/bc_rl/T19-T02/r3"
+              ],
+              "incomplete": []
+            },
+            {
+              "role": [
+                "T19",
+                "T08"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "normal_completed": 0,
+              "win_rate": null,
+              "mean_battle_result": null,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/bc_rl/T19-T08/r1",
+                "final_combat/bc_rl/T19-T08/r2",
+                "final_combat/bc_rl/T19-T08/r3"
+              ],
+              "incomplete": []
+            },
+            {
+              "role": [
+                "T08",
+                "T22"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "normal_completed": 0,
+              "win_rate": null,
+              "mean_battle_result": null,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/bc_rl/T08-T22/r1",
+                "final_combat/bc_rl/T08-T22/r2",
+                "final_combat/bc_rl/T08-T22/r3"
+              ],
+              "incomplete": []
+            },
+            {
+              "role": [
+                "T08",
+                "T02"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "normal_completed": 0,
+              "win_rate": null,
+              "mean_battle_result": null,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/bc_rl/T08-T02/r1",
+                "final_combat/bc_rl/T08-T02/r2",
+                "final_combat/bc_rl/T08-T02/r3"
+              ],
+              "incomplete": []
+            },
+            {
+              "role": [
+                "T08",
+                "T19"
+              ],
+              "planned": 3,
+              "wins": 0,
+              "losses": 0,
+              "draws": 0,
+              "normal_completed": 0,
+              "win_rate": null,
+              "mean_battle_result": null,
+              "complete": false,
+              "not_attempted": [
+                "final_combat/bc_rl/T08-T19/r1",
+                "final_combat/bc_rl/T08-T19/r2",
+                "final_combat/bc_rl/T08-T19/r3"
+              ],
+              "incomplete": []
+            }
+          ]
+        }
+      }
+    },
+    "latency": {
+      "unit": "milliseconds",
+      "quantile": "linear",
+      "methods": {
+        "original": {
+          "planned_states": 3,
+          "complete_states": 0,
+          "actual_states": 0,
+          "measured_calls": 0,
+          "preparation_calls": 0,
+          "complete": false,
+          "missing_calls": [
+            {
+              "state_id": "p1/p1-000001",
+              "kind": "preparation",
+              "repeat": 0
+            },
+            {
+              "state_id": "p1/p1-000001",
+              "kind": "measurement",
+              "repeat": 0
+            },
+            {
+              "state_id": "p1/p1-000001",
+              "kind": "measurement",
+              "repeat": 1
+            },
+            {
+              "state_id": "p1/p1-000001",
+              "kind": "measurement",
+              "repeat": 2
+            },
+            {
+              "state_id": "p1/p1-000018",
+              "kind": "preparation",
+              "repeat": 0
+            },
+            {
+              "state_id": "p1/p1-000018",
+              "kind": "measurement",
+              "repeat": 0
+            },
+            {
+              "state_id": "p1/p1-000018",
+              "kind": "measurement",
+              "repeat": 1
+            },
+            {
+              "state_id": "p1/p1-000018",
+              "kind": "measurement",
+              "repeat": 2
+            },
+            {
+              "state_id": "p2/p2-000022",
+              "kind": "preparation",
+              "repeat": 0
+            },
+            {
+              "state_id": "p2/p2-000022",
+              "kind": "measurement",
+              "repeat": 0
+            },
+            {
+              "state_id": "p2/p2-000022",
+              "kind": "measurement",
+              "repeat": 1
+            },
+            {
+              "state_id": "p2/p2-000022",
+              "kind": "measurement",
+              "repeat": 2
+            }
+          ],
+          "decision": {
+            "primary_median_of_state_medians_ms": null,
+            "p95_all_measured_ms": null,
+            "max_all_measured_ms": null
+          },
+          "forward": null,
+          "reset_total_ms": 0.0,
+          "verification_total_ms": 0.0,
+          "preparation_decision_total_ms": 0.0,
+          "per_state": [
+            {
+              "state_id": "p1/p1-000001",
+              "measured_calls": 0,
+              "complete": false,
+              "median_ms": null
+            },
+            {
+              "state_id": "p1/p1-000018",
+              "measured_calls": 0,
+              "complete": false,
+              "median_ms": null
+            },
+            {
+              "state_id": "p2/p2-000022",
+              "measured_calls": 0,
+              "complete": false,
+              "median_ms": null
+            }
+          ]
+        },
+        "bc": {
+          "planned_states": 3,
+          "complete_states": 0,
+          "actual_states": 0,
+          "measured_calls": 0,
+          "preparation_calls": 0,
+          "complete": false,
+          "missing_calls": [
+            {
+              "state_id": "p1/p1-000001",
+              "kind": "preparation",
+              "repeat": 0
+            },
+            {
+              "state_id": "p1/p1-000001",
+              "kind": "measurement",
+              "repeat": 0
+            },
+            {
+              "state_id": "p1/p1-000001",
+              "kind": "measurement",
+              "repeat": 1
+            },
+            {
+              "state_id": "p1/p1-000001",
+              "kind": "measurement",
+              "repeat": 2
+            },
+            {
+              "state_id": "p1/p1-000018",
+              "kind": "preparation",
+              "repeat": 0
+            },
+            {
+              "state_id": "p1/p1-000018",
+              "kind": "measurement",
+              "repeat": 0
+            },
+            {
+              "state_id": "p1/p1-000018",
+              "kind": "measurement",
+              "repeat": 1
+            },
+            {
+              "state_id": "p1/p1-000018",
+              "kind": "measurement",
+              "repeat": 2
+            },
+            {
+              "state_id": "p2/p2-000022",
+              "kind": "preparation",
+              "repeat": 0
+            },
+            {
+              "state_id": "p2/p2-000022",
+              "kind": "measurement",
+              "repeat": 0
+            },
+            {
+              "state_id": "p2/p2-000022",
+              "kind": "measurement",
+              "repeat": 1
+            },
+            {
+              "state_id": "p2/p2-000022",
+              "kind": "measurement",
+              "repeat": 2
+            }
+          ],
+          "decision": {
+            "primary_median_of_state_medians_ms": null,
+            "p95_all_measured_ms": null,
+            "max_all_measured_ms": null
+          },
+          "forward": {
+            "primary_median_of_state_medians_ms": null,
+            "p95_all_measured_ms": null,
+            "max_all_measured_ms": null
+          },
+          "reset_total_ms": 0.0,
+          "verification_total_ms": 0.0,
+          "preparation_decision_total_ms": 0.0,
+          "per_state": [
+            {
+              "state_id": "p1/p1-000001",
+              "measured_calls": 0,
+              "complete": false,
+              "median_ms": null
+            },
+            {
+              "state_id": "p1/p1-000018",
+              "measured_calls": 0,
+              "complete": false,
+              "median_ms": null
+            },
+            {
+              "state_id": "p2/p2-000022",
+              "measured_calls": 0,
+              "complete": false,
+              "median_ms": null
+            }
+          ]
+        },
+        "bc_rl": {
+          "planned_states": 3,
+          "complete_states": 0,
+          "actual_states": 0,
+          "measured_calls": 0,
+          "preparation_calls": 0,
+          "complete": false,
+          "missing_calls": [
+            {
+              "state_id": "p1/p1-000001",
+              "kind": "preparation",
+              "repeat": 0
+            },
+            {
+              "state_id": "p1/p1-000001",
+              "kind": "measurement",
+              "repeat": 0
+            },
+            {
+              "state_id": "p1/p1-000001",
+              "kind": "measurement",
+              "repeat": 1
+            },
+            {
+              "state_id": "p1/p1-000001",
+              "kind": "measurement",
+              "repeat": 2
+            },
+            {
+              "state_id": "p1/p1-000018",
+              "kind": "preparation",
+              "repeat": 0
+            },
+            {
+              "state_id": "p1/p1-000018",
+              "kind": "measurement",
+              "repeat": 0
+            },
+            {
+              "state_id": "p1/p1-000018",
+              "kind": "measurement",
+              "repeat": 1
+            },
+            {
+              "state_id": "p1/p1-000018",
+              "kind": "measurement",
+              "repeat": 2
+            },
+            {
+              "state_id": "p2/p2-000022",
+              "kind": "preparation",
+              "repeat": 0
+            },
+            {
+              "state_id": "p2/p2-000022",
+              "kind": "measurement",
+              "repeat": 0
+            },
+            {
+              "state_id": "p2/p2-000022",
+              "kind": "measurement",
+              "repeat": 1
+            },
+            {
+              "state_id": "p2/p2-000022",
+              "kind": "measurement",
+              "repeat": 2
+            }
+          ],
+          "decision": {
+            "primary_median_of_state_medians_ms": null,
+            "p95_all_measured_ms": null,
+            "max_all_measured_ms": null
+          },
+          "forward": {
+            "primary_median_of_state_medians_ms": null,
+            "p95_all_measured_ms": null,
+            "max_all_measured_ms": null
+          },
+          "reset_total_ms": 0.0,
+          "verification_total_ms": 0.0,
+          "preparation_decision_total_ms": 0.0,
+          "per_state": [
+            {
+              "state_id": "p1/p1-000001",
+              "measured_calls": 0,
+              "complete": false,
+              "median_ms": null
+            },
+            {
+              "state_id": "p1/p1-000018",
+              "measured_calls": 0,
+              "complete": false,
+              "median_ms": null
+            },
+            {
+              "state_id": "p2/p2-000022",
+              "measured_calls": 0,
+              "complete": false,
+              "median_ms": null
+            }
+          ]
+        }
+      },
+      "complete": false,
+      "primary_uses_only_states_with_all_three_measured_calls": true
+    },
+    "pending": null,
+    "failures": []
+  },
+  "remaining": [
+    "Validated live supervised transport/terminal and retry adapter remains closed",
+    "F5 integration including latency/report stage callbacks",
+    "Actual selected models and formal sample catalog"
+  ],
+  "date": "2026-11-25",
+  "command": "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python scripts/check_final_execution.py",
+  "source_sha256": {
+    "instinct/final_execution.py": "38ea1816dc722d2600822b2fae1a7bc8a3a06816311b5128ff477bb9fda2d3f7",
+    "scripts/check_final_execution.py": "c42954db269d35be2afec1c87cb773c96dab5b5aa177de4662ead22de5ed817b",
+    "tests/test_final_execution.py": "3402095ce13cf61ed7498d8d1fa8a1542319b6716c88a49b46a98a7c1ba4817d"
+  },
+  "frozen_plan_sha256": "740b850239405e2b120e759387cbf8831c8ddc6b22594c9edc802792ab2f306a",
+  "plan_file_sha256": "89ce0afa40751b6a4a8c0d6ee2d0ee8dca20094a43af0a1ba2774ff4922ef5cf",
+  "state_file_sha256": "a85358757cc224e20ab4ff64446138ff74186a6f9b3ca4a018fb6b421163a76c",
+  "manifest_sha256": "1b9b46d31a0cb74dad2fb8b15cf09707ac4e0ec9a1d1b18a088d2b9ef4a1e504",
+  "runtime": {
+    "python": "3.12.11",
+    "poke_env": "0.16.1",
+    "torch": "2.14.1+xpu",
+    "node": "v24.15.0",
+    "showdown_revision": "c0845f33d381402dfcb18ce324c20a94f18af075",
+    "showdown_tracked_clean": true,
+    "original_baselines_sha256": "8e5812fa9bbb879aaeec32c706f3eee9bd8bf7de0ae102eff0be3d1c0f6a8e85",
+    "project_commit": null,
+    "project_status": [
+      "?? .gitignore",
+      "?? .python-version",
+      "?? AGENTS.md",
+      "?? LICENSES/",
+      "?? README.md",
+      "?? THIRD_PARTY.md",
+      "?? config/",
+      "?? docs/",
+      "?? fixtures/",
+      "?? instinct/",
+      "?? pyproject.toml",
+      "?? scripts/",
+      "?? tests/",
+      "?? uv.lock"
+    ],
+    "note": "Observed package versions and source hashes; not a device or model readiness check"
+  },
+  "models": {
+    "bc": {
+      "path": "<PROJECT_ROOT>\\work\\learning-runs\\f2-inference-20261125\\evaluation-bc-bd58753adadf9611acc5341c333db53962642c09c3b68b23ba9b627aa5923640.pt",
+      "sha256": "7568ab8871c32fb8a5c37f3c0c38a55bda840d8bb191bb4e625ff2882371561f",
+      "method": "bc",
+      "scope": "diagnostic",
+      "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+      "source_checkpoint": "b8cfe5dfe1094c71ddcb6cc692e776401f9cdf0c18f64043d98d935a7171ecb1"
+    },
+    "bc_rl": {
+      "path": "<PROJECT_ROOT>\\work\\learning-runs\\f2-inference-20261125\\evaluation-bc_rl-2bf9efc47fefc185d0afb154146429037f787b8cd1800e0df96bfbe0e2b58445.pt",
+      "sha256": "33b3d661b979e94ca95c5b8cac3c539c5b3d8128f1647f7f8dee2400c85f4bb4",
+      "method": "bc_rl",
+      "scope": "diagnostic",
+      "model_version": "a5e077251e0686c13d928d85e75ebec38ce4606e7c1f1014eb51dbac1f155508",
+      "source_checkpoint": "a4a01bdb4b5dd95ad3cb9f178e676ea999e752d565c82cf06b87cc65a27b4616"
+    }
+  }
+}

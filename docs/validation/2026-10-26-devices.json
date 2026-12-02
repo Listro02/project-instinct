@@ -1,0 +1,55 @@
+{
+  "checked_at": "2026-10-26T11:16:54.074083+09:00",
+  "python": "3.12.11",
+  "os": "Windows-11-10.0.26300-SP0",
+  "poke_env": "0.16.1",
+  "numpy": "2.5.4",
+  "pytorch": {
+    "version": "2.14.1+xpu",
+    "devices": {
+      "cpu": {
+        "status": "passed",
+        "loss_before": 0.6894489526748657,
+        "loss_after": 0.6287946701049805,
+        "name": "Intel64 Family 6 Model 189 Stepping 1, GenuineIntel",
+        "check": "Linear forward, backward and SGD step"
+      },
+      "xpu": {
+        "status": "passed",
+        "loss_before": 0.6894490122795105,
+        "loss_after": 0.62879478931427,
+        "name": "Intel(R) Arc(TM) 140V GPU (16GB)",
+        "check": "Linear forward, backward and SGD step"
+      }
+    }
+  },
+  "openvino": {
+    "version": "2026.4.1-22982-e213a147257-releases/2026/4",
+    "available_devices": [
+      "CPU",
+      "GPU",
+      "NPU"
+    ],
+    "devices": {
+      "CPU": {
+        "status": "passed",
+        "name": "Intel(R) Core(TM) Ultra 7 258V",
+        "max_absolute_error": 0.0,
+        "check": "Static MatMul and ReLU, explicit target, compared to NumPy"
+      },
+      "GPU": {
+        "status": "passed",
+        "name": "Intel(R) Arc(TM) 140V GPU (16GB) (iGPU)",
+        "max_absolute_error": 0.0,
+        "check": "Static MatMul and ReLU, explicit target, compared to NumPy"
+      },
+      "NPU": {
+        "status": "passed",
+        "name": "Intel(R) AI Boost",
+        "max_absolute_error": 0.0,
+        "check": "Static MatMul and ReLU, explicit target, compared to NumPy"
+      }
+    }
+  },
+  "limitations": "Tiny runtime checks only; no Transformer support, latency or power claim"
+}

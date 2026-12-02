@@ -1,0 +1,125 @@
+{
+  "date": "2026-10-30",
+  "purpose": "server starting-seed control and player-visible observation verification; no model training or performance evaluation",
+  "config": "config/battles/rules-check.json",
+  "format": "gen4ou",
+  "team_size": 6,
+  "concurrency": 1,
+  "engine_rng": "Pinned Showdown Gen5RNG, selected by four uint16 numeric seed words; distinct from battle generation",
+  "engine_seeds": [[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12]],
+  "python_seed": 42,
+  "policy_seed_rule": "python_seed + 2 * zero_based_battle_index + zero_based_player_index",
+  "unit_checks_passed": 27,
+  "commands": [
+    "uv run --all-extras --locked --cache-dir work/uv-cache python -m unittest discover -s tests -v",
+    "uv run --all-extras --locked --cache-dir work/uv-cache python -m instinct.control",
+    "uv run --all-extras --locked --cache-dir work/uv-cache python -m instinct.repro work/battles/20261030-223058-3535aa65 work/battles/20261030-223107-c5ad9b9b",
+    "uv run --all-extras --locked --cache-dir work/uv-cache python -m instinct.control --config work/rules-seed-review-alt.json",
+    "uv run --all-extras --locked --cache-dir work/uv-cache python -m instinct.control --config work/rules-alternate.json",
+    "uv run --all-extras --locked --cache-dir work/uv-cache python -m instinct.control --config work/rules-seed-review-limit.json"
+  ],
+  "final_repeat_runs": [
+    {
+      "path": "work/battles/20261030-223058-3535aa65",
+      "battles": 3,
+      "observations": 107,
+      "selections": 107,
+      "forced_switch_selections": 29,
+      "replays": 6,
+      "engine_seed_checks": 3,
+      "observation_checks": 107,
+      "audit": "passed",
+      "turns_by_seed": [11, 13, 15]
+    },
+    {
+      "path": "work/battles/20261030-223107-c5ad9b9b",
+      "battles": 3,
+      "observations": 107,
+      "selections": 107,
+      "forced_switch_selections": 29,
+      "replays": 6,
+      "engine_seed_checks": 3,
+      "observation_checks": 107,
+      "audit": "passed"
+    }
+  ],
+  "repeat_comparison": {
+    "status": "passed",
+    "differences": [],
+    "compared": ["per-player observations", "chosen actions", "public battle events", "winner", "turn count"],
+    "required_equal": ["resolved configuration", "project source hashes", "server revision", "Python, poke-env and Node versions"],
+    "excluded": ["wall-clock times", "room IDs", "generated account IDs", "network frame grouping", "request IDs", "protocol-source batch/offset identifiers"]
+  },
+  "additional_runs": [
+    {
+      "path": "work/battles/20261030-223137-ba21b927",
+      "battles": 1,
+      "engine_seeds": [[42, 43, 44, 45]],
+      "engine_seed_checks": 1,
+      "observation_checks": 32,
+      "audit": "passed",
+      "public_events_and_observations_differ_from_first_default_seed": true
+    },
+    {
+      "path": "work/battles/20261030-223147-c16dcec5",
+      "battles": 1,
+      "engine_seeds": null,
+      "ai": ["simple_heuristics", "max_base_power"],
+      "engine_seed_checks": 0,
+      "observation_checks": 30,
+      "audit": "passed",
+      "purpose": "compatibility with existing seed-omitted configuration"
+    },
+    {
+      "path": "work/battles/20261030-223157-78231cc9",
+      "battles_requested": 1,
+      "engine_seeds": [[42, 43, 44, 45]],
+      "max_turns": 1,
+      "status": "failed_as_expected",
+      "error": "turn_limit: 2 > 1",
+      "summary_preserved": true,
+      "purpose": "seeded-server interrupted-run cleanup and durable failure summary"
+    }
+  ],
+  "actual_events_first_final_run_both_client_views": {
+    "switch": 72,
+    "move": 112,
+    "damage": 116,
+    "heal": 14,
+    "end_item": 6,
+    "status": 4,
+    "unboost": 46,
+    "faint": 70,
+    "note": "Counts duplicate events seen by both clients; not counts of independent battles. Weather, hazards and boosts were not exercised in this final default run."
+  },
+  "observation_fixes": [
+    "Empty own-item strings after consumption normalize to known absence",
+    "Own current request PP takes precedence over client-tracked PP when present; locked requests may omit PP",
+    "Opponent exact PP is null; a separately labeled client estimate remains available",
+    "Last public HP, item/move evidence and inferred abilities carry provenance",
+    "Public events are applied in order within each message batch; future events cannot enter an earlier request snapshot",
+    "Checks use each client's own request and public events, never privileged engine input logs"
+  ],
+  "selected_parser_checks": [
+    "unknown versus absent versus revealed item",
+    "public HP and passive item revelation",
+    "poison status, boosts, spikes and sandstorm",
+    "trapped and forced-switch requests",
+    "disabled or zero-PP moves",
+    "public transform derived from known own moves",
+    "tampered HP, private stats, hidden item and hidden move detection",
+    "same-batch request-before-revelation ordering",
+    "engine input-start seed mismatch rejection"
+  ],
+  "upstream_integrity": "Pinned Showdown tracked-file git status was clean after validation. All adapter code lives in the project; no upstream package or tracked server source was edited.",
+  "limitations": [
+    "Limited repeated fixtures under fixed source/runtime; not a universal reproducibility guarantee",
+    "Numbers select Gen5RNG rather than the old unspecified default RNG",
+    "Adapter uses pinned internal server APIs and requires revalidation after revision changes",
+    "Only core visibility fields have full evidence checks; all effects and inference provenance are not complete",
+    "Some boundary cases are synthetic protocol/request tests through real poke-env parsing, not server battles",
+    "Privileged engine input logs include both teams and must not become policy inputs",
+    "Actual server rejection, manual interruption, network-loss and exhaustive move/item interactions remain unverified",
+    "No research team pool, evaluation split, win-rate claim, latency benchmark or learned model"
+  ]
+}

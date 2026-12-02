@@ -1,0 +1,67 @@
+{
+  "command": "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python scripts/profile_bc_shard_batch.py",
+  "script_sha256": "3630aa5ddcdb2e1517bbe5f990aa8fa98b4a8271fc929229dd5754318f1ff3e2",
+  "cold_batch_seconds": 8.150063799985219,
+  "components_seconds": {
+    "schema_validation": 1.2084580000373535,
+    "cache_byte_accounting": 2.0002476001391187,
+    "row_read_decode_freeze_prepare_total": 5.354730599792674,
+    "model_forward_tensorization": 1.6697217999608256,
+    "backward_clip_optimizer": 1.1229777000262402
+  },
+  "calls": {
+    "schema_validation": 32,
+    "cache_byte_accounting": 32,
+    "row_read_decode_freeze_prepare_total": 32,
+    "model_forward_tensorization": 1,
+    "backward_clip_optimizer": 1
+  },
+  "warm_same_batch_read_prepare_seconds": 0.00016060000052675605,
+  "result": {
+    "kind": "bc_update",
+    "step": 1,
+    "n": 32,
+    "lr": 2e-05,
+    "gradient_norm": 7.931362152099609
+  },
+  "indices": [
+    27,
+    39,
+    137,
+    141,
+    13,
+    22,
+    71,
+    17,
+    24,
+    95,
+    83,
+    69,
+    133,
+    59,
+    36,
+    87,
+    31,
+    96,
+    119,
+    45,
+    64,
+    102,
+    62,
+    55,
+    135,
+    99,
+    41,
+    116,
+    147,
+    78,
+    121,
+    80
+  ],
+  "notes": [
+    "32 actual P5 training decisions, one isolated diagnostic update; timings are not multi-run estimates.",
+    "Schema validation and cache accounting are included within row_read total and must not be added twice.",
+    "Model forward includes differentiable tensorization/embeddings/encoder/scoring; optimizer timing includes backward.",
+    "Warm replay measures input reuse only, not another optimizer step. No changed batches, learning rates or data."
+  ]
+}

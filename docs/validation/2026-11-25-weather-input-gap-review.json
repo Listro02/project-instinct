@@ -1,0 +1,297 @@
+{
+  "date": "2026-11-25",
+  "purpose": "Weather proposal and additional P3 input gap review; no schema change",
+  "command": "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python scripts/check_weather_input_gaps.py",
+  "evidence": {
+    "team_registry_sha256": "03d3e9732708ff71fdcff44ff312c9528742e20c1ca623e94b7fcf794dff7f58",
+    "team_sources": [
+      {
+        "path": "work/team-review/2026-11-18/a-original.txt",
+        "sha256": "1f72af0ac1b51e49af820983bd34fc90c44e9d9461acfb0de8dd2ba426040367"
+      },
+      {
+        "path": "work/team-review/2026-11-18/additional/t26-excal-balance.txt",
+        "sha256": "87d4252c3f54ed0f3b485df637c5b2442d050e3f8b49aa73d4158d614149eb4c"
+      },
+      {
+        "path": "work/team-review/2026-11-18/expanded/10-nidomilo.txt",
+        "sha256": "a2e561b7f722ae397835873c68d86c7a6daf4c2dd7b87ce3e92c7137c97b765b"
+      },
+      {
+        "path": "work/team-review/2026-11-18/expanded/18-blue-heaven.txt",
+        "sha256": "a39b608dcb4312522ffed5c95c0d74a59414c5cb31309db2034fc3395d209d3b"
+      },
+      {
+        "path": "work/team-review/2026-11-18/c-original.txt",
+        "sha256": "cc577dea484c9d1374c2a652023b137ed59344baa1507eb41ee569b553dc3860"
+      },
+      {
+        "path": "work/team-review/2026-11-18/expanded/15-sd-scizor.txt",
+        "sha256": "e2a3f0afba284650b8c7d7b63e245dfdd6c39182c94904d78f90525aeda6afd0"
+      },
+      {
+        "path": "work/team-review/2026-11-18/expanded/11-i-crawled.txt",
+        "sha256": "dc9a09ca129a5cf77f8f996bd242c20dfee5b08538d9e81118e0f56c806b491a"
+      },
+      {
+        "path": "work/team-review/2026-11-18/additional/t27-withering-away.txt",
+        "sha256": "febe7f238496a6c85cdc7522b304570da410e0850cc7671524951454f3d958d6"
+      },
+      {
+        "path": "work/team-review/2026-11-18/expanded/09-uxie-zapmie.txt",
+        "sha256": "4350f88b79baada308fe0cad95bd0818ba21e84e5bc52854b43364657c1670d9"
+      },
+      {
+        "path": "work/team-review/2026-11-18/additional/t29-hippowdon-milotic-gengar.txt",
+        "sha256": "8ec634af167a27dac6c15943ef41efc74f9f3a4ba7a9da92985e158f063d9003"
+      },
+      {
+        "path": "work/team-review/2026-11-18/expanded/16-zapdos-ho.txt",
+        "sha256": "f2e136e8235c94ee2eb441a664cbad927d0566eed2dd163e48f7d6bc35a9dc4b"
+      },
+      {
+        "path": "work/team-review/2026-11-18/d-original.txt",
+        "sha256": "269da048c6e54ab33cb1fb82941618c7978d07652889ab6e1605d944d3815fc2"
+      },
+      {
+        "path": "work/team-review/2026-11-18/additional/t22-forretress-zapdos.txt",
+        "sha256": "828e5a417e7486922a7004817ec7da3090296f8cdb064b322f3f96612f9694bf"
+      },
+      {
+        "path": "work/team-review/2026-11-18/b-original.txt",
+        "sha256": "8fbb9e957d1bdab31afc92bbc9102041f9e829c7aaf822281845910329c395c4"
+      },
+      {
+        "path": "work/team-review/2026-11-18/expanded/19-dragonite-boom.txt",
+        "sha256": "219bd24501f98b13a387a901b4808d83345c3a58f5b795e6bb802c77ce1a9f74"
+      },
+      {
+        "path": "work/team-review/2026-11-18/expanded/08-double-water.txt",
+        "sha256": "0360489fa6e98b9b8a4cea2554b065c9f4077a71e15a1d04a707d3309eb8b3b3"
+      }
+    ],
+    "observation_path": "work\\research-runs\\20261124-231753-69784da2\\episode-0001-attempt-1\\observations.jsonl",
+    "observation_sha256": "cf40a831053444d64e75a28b3b15ee3db75a4f742f0b5bde1ff44bbf79491d1e",
+    "adapter_sha256": "10ef94bc9fa4f00cbf42ab35ca9bf2f2391d8b249deda22b990df50d019d3ee5",
+    "schema_sha256": "24e8f7f8a1b76b275697575147e0d120cf27fcf064aa720347d9a80bb3293c71",
+    "effect_definitions_sha256": "d052a9dc4cc53dceaf1fa4a73512599b4b2652596340ff0b7bfacd5d506fe960",
+    "showdown_revision": "c0845f33d381402dfcb18ce324c20a94f18af075"
+  },
+  "inventory": {
+    "teams": 16,
+    "individuals": 96,
+    "abilities": {
+      "Blaze": 2,
+      "Clear Body": 4,
+      "Flash Fire": 4,
+      "Hyper Cutter": 2,
+      "Inner Focus": 3,
+      "Intimidate": 3,
+      "Keen Eye": 3,
+      "Levitate": 18,
+      "Liquid Ooze": 1,
+      "Magic Guard": 5,
+      "Magnet Pull": 5,
+      "Marvel Scale": 3,
+      "Natural Cure": 6,
+      "Poison Point": 2,
+      "Pressure": 6,
+      "Sand Stream": 10,
+      "Serene Grace": 8,
+      "Solid Rock": 1,
+      "Sturdy": 2,
+      "Technician": 4,
+      "Torrent": 4
+    },
+    "items": {
+      "Black Sludge": 5,
+      "Choice Band": 5,
+      "Choice Scarf": 12,
+      "Choice Specs": 2,
+      "Chople Berry": 1,
+      "Custap Berry": 2,
+      "Expert Belt": 1,
+      "Focus Sash": 4,
+      "Iron Ball": 1,
+      "Leftovers": 46,
+      "Life Orb": 4,
+      "Lum Berry": 5,
+      "Occa Berry": 2,
+      "Sea Incense": 1,
+      "Shuca Berry": 3,
+      "Wacan Berry": 1,
+      "Yache Berry": 1
+    },
+    "unique_moves": 83,
+    "moves": [
+      "Agility",
+      "Aqua Jet",
+      "Aqua Tail",
+      "Body Slam",
+      "Brave Bird",
+      "Brick Break",
+      "Bullet Punch",
+      "Calm Mind",
+      "Close Combat",
+      "Crunch",
+      "Draco Meteor",
+      "Dragon Dance",
+      "Dragon Pulse",
+      "Drill Peck",
+      "Earth Power",
+      "Earthquake",
+      "Explosion",
+      "Extreme Speed",
+      "Fire Blast",
+      "Fire Fang",
+      "Fire Punch",
+      "Flamethrower",
+      "Flash Cannon",
+      "Focus Blast",
+      "Grass Knot",
+      "Gyro Ball",
+      "Haze",
+      "Heal Bell",
+      "Heat Wave",
+      "Hidden Power [Fire]",
+      "Hidden Power [Grass]",
+      "Hidden Power [Ground]",
+      "Hidden Power [Ice]",
+      "Ice Beam",
+      "Ice Fang",
+      "Ice Punch",
+      "Icy Wind",
+      "Iron Head",
+      "Knock Off",
+      "Lava Plume",
+      "Leech Seed",
+      "Magnet Rise",
+      "Meteor Mash",
+      "Outrage",
+      "Overheat",
+      "Payback",
+      "Protect",
+      "Psychic",
+      "Pursuit",
+      "Rapid Spin",
+      "Recover",
+      "Reflect",
+      "Refresh",
+      "Rest",
+      "Roar",
+      "Rock Slide",
+      "Roost",
+      "Seed Flare",
+      "Seismic Toss",
+      "Shadow Ball",
+      "Slack Off",
+      "Sleep Talk",
+      "Sludge Bomb",
+      "Soft-Boiled",
+      "Spikes",
+      "Stealth Rock",
+      "Stone Edge",
+      "Substitute",
+      "Superpower",
+      "Surf",
+      "Swords Dance",
+      "Taunt",
+      "Thunder Wave",
+      "Thunderbolt",
+      "Toxic",
+      "Toxic Spikes",
+      "Trick",
+      "U-turn",
+      "Waterfall",
+      "Whirlwind",
+      "Will-O-Wisp",
+      "Wing Attack",
+      "Wish"
+    ],
+    "sand_stream_teams": [
+      {
+        "team": "T01",
+        "split": "train"
+      },
+      {
+        "team": "T26",
+        "split": "train"
+      },
+      {
+        "team": "T03",
+        "split": "train"
+      },
+      {
+        "team": "T15",
+        "split": "train"
+      },
+      {
+        "team": "T11",
+        "split": "train"
+      },
+      {
+        "team": "T09",
+        "split": "development"
+      },
+      {
+        "team": "T29",
+        "split": "development"
+      },
+      {
+        "team": "T16",
+        "split": "development"
+      },
+      {
+        "team": "T02",
+        "split": "final"
+      },
+      {
+        "team": "T19",
+        "split": "final"
+      }
+    ],
+    "unrepresented_ability_kinds": [
+      "Blaze",
+      "Marvel Scale",
+      "Sand Stream",
+      "Solid Rock",
+      "Sturdy",
+      "Technician",
+      "Torrent"
+    ],
+    "unrepresented_item_kinds": [
+      "Chople Berry",
+      "Custap Berry",
+      "Expert Belt",
+      "Focus Sash",
+      "Iron Ball",
+      "Occa Berry",
+      "Sea Incense",
+      "Shuca Berry",
+      "Wacan Berry",
+      "Yache Berry"
+    ]
+  },
+  "saved_observation_review": {
+    "observations": 122,
+    "weather_occurrences": {
+      "sandstorm": 122
+    },
+    "excluded_raw_effects": {
+      "flashfire": 2
+    },
+    "secondary_modifier_target_ref_states": {
+      "NOT_APPLICABLE": 61
+    }
+  },
+  "synthetic_input_comparisons": {
+    "note": "Change only stated public input on one saved observation. Compare normalized serialized records, refs and candidates; exclude sample UUID and audit metadata. These are counterfactual adapter checks, not legal generated battles or performance measurements.",
+    "weather_none_equals_sandstorm": true,
+    "weather_sandstorm_equals_rain": true,
+    "choice_band_equals_scarf_equals_specs": true,
+    "focus_sash_equals_known_empty": true,
+    "fields_none_equals_gravity": true,
+    "fields_none_equals_trick_room": true
+  },
+  "boundary": "D2 item/ability omissions are existing explicit limitations, not newly discovered engine defects. Weather is a concrete broad-scope vs schema gap. Nonweather field checks do not establish reachability in the selected 16 teams."
+}

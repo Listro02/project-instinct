@@ -1,0 +1,673 @@
+{
+  "checked_at": "2026-11-18T05:38:34.367Z",
+  "purpose": "Resolved DPP OU rules and representative team-validation checks; no performance evaluation",
+  "server_revision": "c0845f33d381402dfcb18ce324c20a94f18af075",
+  "format": "gen4ou",
+  "mod": "gen4",
+  "game_type": "singles",
+  "direct_ruleset": [
+    "Standard",
+    "Evasion Abilities Clause",
+    "Baton Pass Stat Trap Clause",
+    "Freeze Clause Mod",
+    "Sleep Moves Clause",
+    "!Sleep Clause Mod"
+  ],
+  "direct_banlist": [
+    "AG",
+    "Uber",
+    "Arena Trap",
+    "Quick Claw",
+    "Soul Dew",
+    "Swagger"
+  ],
+  "effective_rules": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "description": "The standard ruleset for all official Smogon singles tiers (Ubers, OU, etc.)",
+      "inherited_from": ""
+    },
+    {
+      "id": "standardag",
+      "name": "Standard AG",
+      "description": "The minimal ruleset for Anything Goes",
+      "inherited_from": "Standard"
+    },
+    {
+      "id": "obtainable",
+      "name": "Obtainable",
+      "description": "Makes sure the team is possible to obtain in-game",
+      "inherited_from": "Standard AG"
+    },
+    {
+      "id": "obtainablemoves",
+      "name": "Obtainable Moves",
+      "description": "Makes sure moves are learnable by the species",
+      "inherited_from": "Obtainable"
+    },
+    {
+      "id": "obtainableabilities",
+      "name": "Obtainable Abilities",
+      "description": "Makes sure abilities match the species",
+      "inherited_from": "Obtainable"
+    },
+    {
+      "id": "obtainableformes",
+      "name": "Obtainable Formes",
+      "description": "Makes sure in-battle formes only appear in-battle",
+      "inherited_from": "Obtainable"
+    },
+    {
+      "id": "evlimit",
+      "name": "EV Limit",
+      "description": "Maximum total EVs on each Pokemon",
+      "inherited_from": "Obtainable"
+    },
+    {
+      "id": "obtainablemisc",
+      "name": "Obtainable Misc",
+      "description": "Validate all obtainability things that aren't moves/abilities (Hidden Power type, gender, IVs, events, duplicate moves)",
+      "inherited_from": "Obtainable"
+    },
+    {
+      "id": "hppercentagemod",
+      "name": "HP Percentage Mod",
+      "description": "Shows the HP of Pokemon in percentages",
+      "inherited_from": "Standard AG"
+    },
+    {
+      "id": "cancelmod",
+      "name": "Cancel Mod",
+      "description": "Allows players to change their own choices before their opponents make one",
+      "inherited_from": "Standard AG"
+    },
+    {
+      "id": "beatupnicknamesmod",
+      "name": "Beat Up Nicknames Mod",
+      "description": "Prevents Beat Up from revealing the names of party members",
+      "inherited_from": "Standard AG"
+    },
+    {
+      "id": "endlessbattleclause",
+      "name": "Endless Battle Clause",
+      "description": "Prevents players from forcing a battle which their opponent cannot end except by forfeit",
+      "inherited_from": "Standard AG"
+    },
+    {
+      "id": "speciesclause",
+      "name": "Species Clause",
+      "description": "Prevents teams from having more than one Pokemon from the same species",
+      "inherited_from": "Standard"
+    },
+    {
+      "id": "nicknameclause",
+      "name": "Nickname Clause",
+      "description": "Prevents teams from having more than one Pokemon with the same nickname",
+      "inherited_from": "Standard"
+    },
+    {
+      "id": "ohkoclause",
+      "name": "OHKO Clause",
+      "description": "Bans all OHKO moves",
+      "inherited_from": "Standard"
+    },
+    {
+      "id": "evasionitemsclause",
+      "name": "Evasion Items Clause",
+      "description": "Bans items that lower the accuracy of moves used against the holder",
+      "inherited_from": "Standard"
+    },
+    {
+      "id": "evasionmovesclause",
+      "name": "Evasion Moves Clause",
+      "description": "Bans moves that can raise the user's evasiveness",
+      "inherited_from": "Standard"
+    },
+    {
+      "id": "evasionabilitiesclause",
+      "name": "Evasion Abilities Clause",
+      "description": "Bans Abilities that boost evasiveness under certain weather conditions",
+      "inherited_from": ""
+    },
+    {
+      "id": "batonpassstattrapclause",
+      "name": "Baton Pass Stat Trap Clause",
+      "description": "Stops teams from having a Pokemon with Baton Pass that has any way to boost its stats or trap Pokemon",
+      "inherited_from": ""
+    },
+    {
+      "id": "freezeclausemod",
+      "name": "Freeze Clause Mod",
+      "description": "Prevents players from freezing more than one of their opponent's Pokemon at a time",
+      "inherited_from": ""
+    },
+    {
+      "id": "sleepmovesclause",
+      "name": "Sleep Moves Clause",
+      "description": "Bans Status moves that induce drowsiness or sleep",
+      "inherited_from": ""
+    }
+  ],
+  "effective_rule_entries": [
+    [
+      "standard",
+      ""
+    ],
+    [
+      "standardag",
+      "Standard"
+    ],
+    [
+      "obtainable",
+      "Standard AG"
+    ],
+    [
+      "obtainablemoves",
+      "Obtainable"
+    ],
+    [
+      "obtainableabilities",
+      "Obtainable"
+    ],
+    [
+      "obtainableformes",
+      "Obtainable"
+    ],
+    [
+      "evlimit",
+      "Obtainable"
+    ],
+    [
+      "obtainablemisc",
+      "Obtainable"
+    ],
+    [
+      "-unreleased",
+      "Obtainable"
+    ],
+    [
+      "-tag:unobtainable",
+      "Obtainable"
+    ],
+    [
+      "-nonexistent",
+      "Obtainable"
+    ],
+    [
+      "hppercentagemod",
+      "Standard AG"
+    ],
+    [
+      "cancelmod",
+      "Standard AG"
+    ],
+    [
+      "beatupnicknamesmod",
+      "Standard AG"
+    ],
+    [
+      "endlessbattleclause",
+      "Standard AG"
+    ],
+    [
+      "speciesclause",
+      "Standard"
+    ],
+    [
+      "nicknameclause",
+      "Standard"
+    ],
+    [
+      "ohkoclause",
+      "Standard"
+    ],
+    [
+      "-move:fissure",
+      "OHKO Clause"
+    ],
+    [
+      "-move:guillotine",
+      "OHKO Clause"
+    ],
+    [
+      "-move:horndrill",
+      "OHKO Clause"
+    ],
+    [
+      "-move:sheercold",
+      "OHKO Clause"
+    ],
+    [
+      "evasionitemsclause",
+      "Standard"
+    ],
+    [
+      "-item:brightpowder",
+      "Evasion Items Clause"
+    ],
+    [
+      "-item:laxincense",
+      "Evasion Items Clause"
+    ],
+    [
+      "evasionmovesclause",
+      "Standard"
+    ],
+    [
+      "-move:acupressure",
+      "Evasion Moves Clause"
+    ],
+    [
+      "-move:minimize",
+      "Evasion Moves Clause"
+    ],
+    [
+      "-move:doubleteam",
+      "Evasion Moves Clause"
+    ],
+    [
+      "-ability:moody",
+      "Standard"
+    ],
+    [
+      "evasionabilitiesclause",
+      ""
+    ],
+    [
+      "-ability:sandveil",
+      "Evasion Abilities Clause"
+    ],
+    [
+      "-ability:snowcloak",
+      "Evasion Abilities Clause"
+    ],
+    [
+      "batonpassstattrapclause",
+      ""
+    ],
+    [
+      "freezeclausemod",
+      ""
+    ],
+    [
+      "sleepmovesclause",
+      ""
+    ],
+    [
+      "-move:darkvoid",
+      "Sleep Moves Clause"
+    ],
+    [
+      "-move:grasswhistle",
+      "Sleep Moves Clause"
+    ],
+    [
+      "-move:hypnosis",
+      "Sleep Moves Clause"
+    ],
+    [
+      "-move:lovelykiss",
+      "Sleep Moves Clause"
+    ],
+    [
+      "-move:sing",
+      "Sleep Moves Clause"
+    ],
+    [
+      "-move:sleeppowder",
+      "Sleep Moves Clause"
+    ],
+    [
+      "-move:spore",
+      "Sleep Moves Clause"
+    ],
+    [
+      "-move:yawn",
+      "Sleep Moves Clause"
+    ],
+    [
+      "-tag:ag",
+      ""
+    ],
+    [
+      "-tag:uber",
+      ""
+    ],
+    [
+      "-ability:arenatrap",
+      ""
+    ],
+    [
+      "-item:quickclaw",
+      ""
+    ],
+    [
+      "-item:souldew",
+      ""
+    ],
+    [
+      "-move:swagger",
+      ""
+    ]
+  ],
+  "value_rules": [
+    [
+      "evlimit",
+      "Auto"
+    ]
+  ],
+  "old_sleep_clause_active": false,
+  "team_preview_active": false,
+  "species_excluded_by_species_ban_rules": [
+    {
+      "name": "Arceus",
+      "tier": "AG"
+    },
+    {
+      "name": "Arceus-Bug",
+      "tier": "AG"
+    },
+    {
+      "name": "Arceus-Dark",
+      "tier": "AG"
+    },
+    {
+      "name": "Arceus-Dragon",
+      "tier": "AG"
+    },
+    {
+      "name": "Arceus-Electric",
+      "tier": "AG"
+    },
+    {
+      "name": "Arceus-Fighting",
+      "tier": "AG"
+    },
+    {
+      "name": "Arceus-Fire",
+      "tier": "AG"
+    },
+    {
+      "name": "Arceus-Flying",
+      "tier": "AG"
+    },
+    {
+      "name": "Arceus-Ghost",
+      "tier": "AG"
+    },
+    {
+      "name": "Arceus-Grass",
+      "tier": "AG"
+    },
+    {
+      "name": "Arceus-Ground",
+      "tier": "AG"
+    },
+    {
+      "name": "Arceus-Ice",
+      "tier": "AG"
+    },
+    {
+      "name": "Arceus-Poison",
+      "tier": "AG"
+    },
+    {
+      "name": "Arceus-Psychic",
+      "tier": "AG"
+    },
+    {
+      "name": "Arceus-Rock",
+      "tier": "AG"
+    },
+    {
+      "name": "Arceus-Steel",
+      "tier": "AG"
+    },
+    {
+      "name": "Arceus-Water",
+      "tier": "AG"
+    },
+    {
+      "name": "Giratina-Origin",
+      "tier": "Uber"
+    },
+    {
+      "name": "Machamp",
+      "tier": "Uber"
+    },
+    {
+      "name": "Mewtwo",
+      "tier": "Uber"
+    },
+    {
+      "name": "Mew",
+      "tier": "Uber"
+    },
+    {
+      "name": "Wobbuffet",
+      "tier": "Uber"
+    },
+    {
+      "name": "Lugia",
+      "tier": "Uber"
+    },
+    {
+      "name": "Ho-Oh",
+      "tier": "Uber"
+    },
+    {
+      "name": "Wynaut",
+      "tier": "Uber"
+    },
+    {
+      "name": "Salamence",
+      "tier": "Uber"
+    },
+    {
+      "name": "Latios",
+      "tier": "Uber"
+    },
+    {
+      "name": "Kyogre",
+      "tier": "Uber"
+    },
+    {
+      "name": "Groudon",
+      "tier": "Uber"
+    },
+    {
+      "name": "Rayquaza",
+      "tier": "Uber"
+    },
+    {
+      "name": "Deoxys",
+      "tier": "Uber"
+    },
+    {
+      "name": "Deoxys-Attack",
+      "tier": "Uber"
+    },
+    {
+      "name": "Deoxys-Defense",
+      "tier": "Uber"
+    },
+    {
+      "name": "Deoxys-Speed",
+      "tier": "Uber"
+    },
+    {
+      "name": "Garchomp",
+      "tier": "Uber"
+    },
+    {
+      "name": "Dialga",
+      "tier": "Uber"
+    },
+    {
+      "name": "Palkia",
+      "tier": "Uber"
+    },
+    {
+      "name": "Giratina",
+      "tier": "Uber"
+    },
+    {
+      "name": "Manaphy",
+      "tier": "Uber"
+    },
+    {
+      "name": "Darkrai",
+      "tier": "Uber"
+    },
+    {
+      "name": "Shaymin-Sky",
+      "tier": "Uber"
+    }
+  ],
+  "representative_usage_tier": {
+    "species": "Quagsire",
+    "tier": "PU"
+  },
+  "validation_checks": [
+    {
+      "name": "existing smoke-a is valid",
+      "expected": "accepted",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "name": "existing smoke-b including non-boosting Baton Pass is valid",
+      "expected": "accepted",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "name": "duplicate species rejected",
+      "expected": "rejected",
+      "passed": true,
+      "problems": [
+        "You are limited to one of each Pokemon by Species Clause.",
+        "(You have more than one Lucario)"
+      ]
+    },
+    {
+      "name": "sleep-inducing Spore rejected",
+      "expected": "rejected",
+      "passed": true,
+      "problems": [
+        "Breloom's move Spore is banned by Sleep Moves Clause."
+      ]
+    },
+    {
+      "name": "self-sleep Rest remains allowed",
+      "expected": "accepted",
+      "passed": true,
+      "problems": []
+    },
+    {
+      "name": "OHKO Fissure rejected",
+      "expected": "rejected",
+      "passed": true,
+      "problems": [
+        "Swampert's move Fissure is banned by OHKO Clause.",
+        "Swampert can't learn Fissure."
+      ]
+    },
+    {
+      "name": "evasion Double Team rejected",
+      "expected": "rejected",
+      "passed": true,
+      "problems": [
+        "Lucario's move Double Team is banned by Evasion Moves Clause."
+      ]
+    },
+    {
+      "name": "evasion item Bright Powder rejected",
+      "expected": "rejected",
+      "passed": true,
+      "problems": [
+        "Lucario's item Bright Powder is banned by Evasion Items Clause."
+      ]
+    },
+    {
+      "name": "evasion ability Sand Veil rejected",
+      "expected": "rejected",
+      "passed": true,
+      "problems": [
+        "Cacturne's ability Sand Veil is banned by Evasion Abilities Clause."
+      ]
+    },
+    {
+      "name": "Baton Pass plus stat-boosting Agility rejected",
+      "expected": "rejected",
+      "passed": true,
+      "problems": [
+        "Jolteon has Baton Pass and a way to boost its stats or pass trapping, which is banned by Baton Pass Stat Trap Clause."
+      ]
+    },
+    {
+      "name": "Quick Claw rejected",
+      "expected": "rejected",
+      "passed": true,
+      "problems": [
+        "Lucario's item Quick Claw is banned."
+      ]
+    },
+    {
+      "name": "Soul Dew rejected",
+      "expected": "rejected",
+      "passed": true,
+      "problems": [
+        "Lucario's item Soul Dew is banned."
+      ]
+    },
+    {
+      "name": "Swagger rejected",
+      "expected": "rejected",
+      "passed": true,
+      "problems": [
+        "Lucario's move Swagger is banned."
+      ]
+    },
+    {
+      "name": "Uber Mewtwo rejected",
+      "expected": "rejected",
+      "passed": true,
+      "problems": [
+        "Mewtwo is tagged Uber, which is banned."
+      ]
+    },
+    {
+      "name": "low-usage species Quagsire is not excluded merely by usage tier",
+      "expected": "accepted",
+      "passed": true,
+      "problems": []
+    }
+  ],
+  "status": "passed",
+  "limitations": [
+    "No full battle simulation in this check; freeze and endless-battle enforcement inspected in resolved rules/source only",
+    "Representative team cases, not an exhaustive check of move availability or all battle mechanics",
+    "Current upstream DPP OU definition compared via official web sources; no claim that all engine code matches upstream HEAD"
+  ],
+  "commands": [
+    "uv run --all-extras --locked --cache-dir work/uv-cache python -m instinct.control --check",
+    "node scripts/check-gen4ou-rules.cjs"
+  ],
+  "sources_checked_on": "2026-11-18",
+  "sources": [
+    "https://www.smogon.com/dex/dp/formats/ou/",
+    "https://www.smogon.com/forums/threads/dpp-ou-sleep-suspect-test-sleep-banned.3775522/page-2",
+    "https://raw.githubusercontent.com/smogon/pokemon-showdown/master/config/formats.ts"
+  ],
+  "upstream_direct_definition_comparison": "Reviewed public gen4ou direct ruleset and direct banlist match pinned runtime; not a full upstream source equivalence check",
+  "source_sha256": {
+    "work/pokemon-showdown/data/mods/gen4/rulesets.ts": "3b7e3b7f0919c576ca95fae2d14c8943280fcb26282f4071ab8b2c49f0d97beb",
+    "scripts/check-gen4ou-rules.cjs": "16bddf9731c8418dc5df1d9bc78dbaee20f9d9d4b9f4ec4ddad3de3493d032ae",
+    "work/pokemon-showdown/config/formats.ts": "831682d77c9389bc07fc309bba5de503559e74cb739e460abf8436db21c5cf84",
+    "config/showdown.json": "8a9336e1c58b890fd2faf59b19a35ad32e56f480a4b7f8c45c3af1a0472a32fd",
+    "work/pokemon-showdown/data/rulesets.ts": "b22a8840859f18db87bdb29b422bafe4904f956222dba9aadbb1022e8c2e6a2a",
+    "work/pokemon-showdown/data/mods/gen4/formats-data.ts": "e15a234e996dc818a571ed13770b68c99e2b8710cf46a3592f95065fd89a04b7"
+  }
+}

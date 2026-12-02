@@ -1,0 +1,132 @@
+{
+  "command": "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python scripts/check_bc_shard_generation.py",
+  "script_sha256": "08e8f9ae1713fb34eaa8b8cf2a55c32b9fcf3db1983c2bc58f6ca8cb020a2e8d",
+  "legacy": {
+    "mode": "legacy",
+    "baseline": {
+      "platform": "Windows-11-10.0.26300-SP0",
+      "pid": 37524,
+      "measured": true,
+      "process_rss_bytes": 316887040,
+      "process_peak_rss_bytes": 330047488,
+      "available_system_bytes": 12223533056,
+      "total_system_bytes": 33834049536,
+      "warnings": [],
+      "memory_targets_are_guidance": true
+    },
+    "splits": {
+      "train": {
+        "count": 148,
+        "seconds": 10.682845400006045,
+        "logical_sha256": "42612347333ec090a29519d91908402a290a186c56c8f2f1b2c79d0b94f0de2b",
+        "original_rows_exact": true,
+        "largest_canonical_row_bytes": 454828,
+        "memory": {
+          "platform": "Windows-11-10.0.26300-SP0",
+          "pid": 37524,
+          "measured": true,
+          "process_rss_bytes": 695173120,
+          "process_peak_rss_bytes": 801816576,
+          "available_system_bytes": 11885654016,
+          "total_system_bytes": 33834049536,
+          "warnings": [],
+          "memory_targets_are_guidance": true
+        }
+      },
+      "development": {
+        "count": 117,
+        "seconds": 8.253304800018668,
+        "logical_sha256": "f1c574c4c0255a4065069b0e516e6d77c372039fb4e38a9a0102da49a659f318",
+        "original_rows_exact": true,
+        "largest_canonical_row_bytes": 415085,
+        "memory": {
+          "platform": "Windows-11-10.0.26300-SP0",
+          "pid": 37524,
+          "measured": true,
+          "process_rss_bytes": 951255040,
+          "process_peak_rss_bytes": 1045393408,
+          "available_system_bytes": 11390107648,
+          "total_system_bytes": 33834049536,
+          "warnings": [],
+          "memory_targets_are_guidance": true
+        }
+      }
+    },
+    "final_memory": {
+      "platform": "Windows-11-10.0.26300-SP0",
+      "pid": 37524,
+      "measured": true,
+      "process_rss_bytes": 947363840,
+      "process_peak_rss_bytes": 1045393408,
+      "available_system_bytes": 11410997248,
+      "total_system_bytes": 33834049536,
+      "warnings": [],
+      "memory_targets_are_guidance": true
+    }
+  },
+  "streaming": {
+    "mode": "streaming",
+    "baseline": {
+      "platform": "Windows-11-10.0.26300-SP0",
+      "pid": 27028,
+      "measured": true,
+      "process_rss_bytes": 317595648,
+      "process_peak_rss_bytes": 329826304,
+      "available_system_bytes": 12243202048,
+      "total_system_bytes": 33834049536,
+      "warnings": [],
+      "memory_targets_are_guidance": true
+    },
+    "splits": {
+      "train": {
+        "count": 148,
+        "seconds": 14.804941300011706,
+        "logical_sha256": "42612347333ec090a29519d91908402a290a186c56c8f2f1b2c79d0b94f0de2b",
+        "original_rows_exact": true,
+        "largest_canonical_row_bytes": 454828,
+        "memory": {
+          "platform": "Windows-11-10.0.26300-SP0",
+          "pid": 27028,
+          "measured": true,
+          "process_rss_bytes": 370966528,
+          "process_peak_rss_bytes": 392491008,
+          "available_system_bytes": 12160827392,
+          "total_system_bytes": 33834049536,
+          "warnings": [],
+          "memory_targets_are_guidance": true
+        }
+      },
+      "development": {
+        "count": 117,
+        "seconds": 11.499890899984166,
+        "logical_sha256": "f1c574c4c0255a4065069b0e516e6d77c372039fb4e38a9a0102da49a659f318",
+        "original_rows_exact": true,
+        "largest_canonical_row_bytes": 415085,
+        "memory": {
+          "platform": "Windows-11-10.0.26300-SP0",
+          "pid": 27028,
+          "measured": true,
+          "process_rss_bytes": 368041984,
+          "process_peak_rss_bytes": 392491008,
+          "available_system_bytes": 12245778432,
+          "total_system_bytes": 33834049536,
+          "warnings": [],
+          "memory_targets_are_guidance": true
+        }
+      }
+    },
+    "final_memory": {
+      "platform": "Windows-11-10.0.26300-SP0",
+      "pid": 27028,
+      "measured": true,
+      "process_rss_bytes": 368050176,
+      "process_peak_rss_bytes": 392491008,
+      "available_system_bytes": 12245753856,
+      "total_system_bytes": 33834049536,
+      "warnings": [],
+      "memory_targets_are_guidance": true
+    }
+  },
+  "logical_hashes_equal": true,
+  "scope": "Same four existing teacher games; no new battles. Streaming limits model-row accumulation, not original single-game audit memory."
+}

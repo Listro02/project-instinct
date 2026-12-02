@@ -1,0 +1,168 @@
+{
+  "_publication": {
+    "scope": "public_reading_copy",
+    "original_file_sha256": "3ce03b8975c93b7d52fc44506bb34505ee8a2a471190b6b9275bdb79ed7cd845",
+    "note": "작성자 PC 경로를 자리표지로 바꿨다. 기록의 시드와 측정값 및 원본 해시 인용을 보존했다."
+  },
+  "date": "2026-11-27",
+  "status": "recovered_not_resumed",
+  "cause": "poke-env 0.16.1 implicit Grass IVs produce Steel in pinned gen4 engine; text-import validation missed wire format",
+  "parent": {
+    "directory": "<PROJECT_ROOT>\\work\\research-runs\\final-main-v7-20261127",
+    "plan_sha256": "2a031de14f52011877459095e1832779bc9b846598f06836ca3c9852b2136ae4",
+    "state_file_sha256": "7e21d31636317d12aa1fef1887bee796076ea28f76d48edba70e4b3a5c63c578",
+    "normal_games": 9,
+    "unsuccessful_attempts": 1,
+    "consumed_seconds": 879.6869999999763,
+    "unchanged": true
+  },
+  "amended": {
+    "directory": "<PROJECT_ROOT>\\work\\research-runs\\final-main-v7-hpfix-20261127",
+    "run_id": "3af55364c79b4bff886f10e8184c2634",
+    "plan_sha256": "6364fb1ea527eae81a7eedb0d5c80df72c179b36a0f95fb848925cdc0af39e9e",
+    "plan_file_sha256": "d6b27d9a66dacdeceb2516ff7474e358eba99073465489a6984f285c9ea14210",
+    "adopted_games": 9,
+    "new_games_executed": 0,
+    "remaining_games": 99,
+    "latency_calls_executed": 0,
+    "pending": null,
+    "failures": [],
+    "writer_lock_exists": false
+  },
+  "budget": {
+    "limit_seconds": 3600,
+    "saved_consumed_seconds": 994.75,
+    "remaining_seconds": 2605.25,
+    "additional_recovery_preparation_and_validation_seconds": 115.06300000002375
+  },
+  "wire_audit": {
+    "selected_teams": 16,
+    "original_rejections": [
+      "T19"
+    ],
+    "corrected_final_passed": 4,
+    "t19_type": "Grass",
+    "t19_power": 70,
+    "delivery": {
+      "version": "final-team-delivery-1",
+      "overrides": {
+        "T19": {
+          "path": "work/diagnostics/final-team-repair-20261127/T19-hp-grass-explicit-ivs.txt",
+          "sha256": "f4c3523ec85b84ec6e34fbafa32390a3cb19b11daab7050170de0840518295ba",
+          "source_sha256": "219bd24501f98b13a387a901b4808d83345c3a58f5b795e6bb802c77ce1a9f74",
+          "reason": "Explicit pinned-engine default HP Grass IVs; source text unchanged"
+        }
+      },
+      "packed_sha256": {
+        "T22": "cb6801861e91642b9d99ddc112b8e0f633a1045e6e5a5a48d1d37e227971776b",
+        "T02": "e3134aa82b65fa93ee7f794d057a2fb5a828c0d33fa6f3de2b4a156fe62dec75",
+        "T19": "2c46c6019c77761509dc10c133d2028a3de63475d4e748a7ca7b9cd88562452d",
+        "T08": "9961a336c87483328b6cfd56123a46be3f8fb8390b369cf4c6bfec1a9fa3d289"
+      }
+    }
+  },
+  "models": {
+    "bc": {
+      "path": "<PROJECT_ROOT>\\work\\learning-runs\\final-inference-v7-20261127\\evaluation-bc-ed3921d11c9136576279f1020ff97282b9e0b74b03949d8a92039eac28972ded.pt",
+      "sha256": "7cc5756d16f6c85e99f7609ec8db1ff3d80f180976665f36d831ee4f398bd484",
+      "method": "bc",
+      "scope": "selected",
+      "model_version": "38ed249cb80b8252f984bf024b7566ffec7c18b9809f055dd27a115ace41dfd6",
+      "source_checkpoint": "fb3fbe1ba6408222d62db7c5f4175b9324a2a9ce4ded27987390242ffaa314b9"
+    },
+    "bc_rl": {
+      "path": "<PROJECT_ROOT>\\work\\learning-runs\\final-inference-v7-20261127\\evaluation-bc_rl-68402362de6abee2ff81fc843d617a2dda5c03e3c60aed420a6a4dc772590b94.pt",
+      "sha256": "2d3ba41503d638fc6d62359bbea9df08273c86ccfa9d08a9174eac731e7d0ac5",
+      "method": "bc_rl",
+      "scope": "selected",
+      "model_version": "38233fa899e12e3cd0717ee617ea3e528588273414f973e683b1041d8cafcf54",
+      "source_checkpoint": "2ebf813927ed8567242a2c9aae9bd8646f67a01264067e85114ba59b14424cc1"
+    }
+  },
+  "samples_file_sha256": "b256ae71759027ed2e7caf42518415c2287add4d32617ac395d1d7e6c8e8c557",
+  "models_samples_conditions_unchanged": true,
+  "protected": {
+    "checked": 184,
+    "unchanged": 183,
+    "explicit_revision": [
+      "scripts/final_evaluation.py"
+    ]
+  },
+  "tests": {
+    "formal_cli": {
+      "command": [
+        "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_formal_evaluation_cli.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "wall_seconds": 10.75,
+      "tests": 15
+    },
+    "team_delivery": {
+      "returncode": 0,
+      "tests": 6,
+      "test_body_seconds": 1.456,
+      "scope": "actual packed validation; fake delivery and receipt adoption; no server/game/model update"
+    }
+  },
+  "strict_validation": {
+    "command": [
+      "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "scripts/final_evaluation.py",
+      "validate",
+      "--output",
+      "work/research-runs/final-main-v7-hpfix-20261127"
+    ],
+    "returncode": 0,
+    "wall_seconds": 19.67200000002049
+  },
+  "commands": {
+    "validate": [
+      "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "<PROJECT_ROOT>\\scripts\\final_evaluation.py",
+      "validate",
+      "--output",
+      "<PROJECT_ROOT>\\work\\research-runs\\final-main-v7-hpfix-20261127"
+    ],
+    "run": [
+      "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "<PROJECT_ROOT>\\scripts\\final_evaluation.py",
+      "resume",
+      "--output",
+      "<PROJECT_ROOT>\\work\\research-runs\\final-main-v7-hpfix-20261127"
+    ],
+    "status": [
+      "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "<PROJECT_ROOT>\\scripts\\final_evaluation.py",
+      "status",
+      "--output",
+      "<PROJECT_ROOT>\\work\\research-runs\\final-main-v7-hpfix-20261127"
+    ],
+    "request-stop": [
+      "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "<PROJECT_ROOT>\\scripts\\final_evaluation.py",
+      "request-stop",
+      "--output",
+      "<PROJECT_ROOT>\\work\\research-runs\\final-main-v7-hpfix-20261127"
+    ],
+    "resume": [
+      "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "<PROJECT_ROOT>\\scripts\\final_evaluation.py",
+      "resume",
+      "--output",
+      "<PROJECT_ROOT>\\work\\research-runs\\final-main-v7-hpfix-20261127"
+    ]
+  },
+  "limitations": [
+    "No new server battle or latency measurement executed",
+    "Unknown OS interruption and full remaining-budget adequacy not guaranteed"
+  ],
+  "evidence_directory": "<PROJECT_ROOT>\\work\\diagnostics\\final-team-repair-20261127"
+}

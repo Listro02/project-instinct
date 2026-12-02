@@ -1,0 +1,331 @@
+{
+  "_publication": {
+    "scope": "public_reading_copy",
+    "original_file_sha256": "809d7113e98da7e8ecf2bf88a38f491fa2cad2e82de95548d625fffd51407229",
+    "note": "작성자 PC 경로를 자리표지로 바꿨다. 기록의 시드와 측정값 및 원본 해시 인용을 보존했다."
+  },
+  "date": "2026-11-25",
+  "status": "passed_two_live_development_games_retry_latency_report_resume",
+  "command": "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python scripts/check_final_live.py",
+  "run_directory": "<PROJECT_ROOT>\\work\\research-runs\\f4-live-v2-20261125",
+  "plan_sha256": "eadbaa11fbbe233680b076dc311402cd5ce777dea6a61e062311d79928801d74",
+  "completed": 15,
+  "manifest_sha256": "cf1ccedda9294168e1c950a44d0dff3b0af18e3f2e79fd12fee5be99ec64bf7c",
+  "report": {
+    "scope": "diagnostic",
+    "budget": {
+      "limit_seconds": 3600,
+      "consumed_seconds": 86.75790371320909,
+      "allow_new_work": true
+    },
+    "combat": {
+      "planned": 2,
+      "reported": 2,
+      "complete": true,
+      "headline_eligible": false,
+      "plan_scope": "diagnostic_or_subset",
+      "scope": "fixed_model_fixed_schedule_exploratory_binomial_approximation",
+      "methods": {
+        "bc": {
+          "planned": 1,
+          "wins": 0,
+          "losses": 1,
+          "draws": 0,
+          "normal_completed": 1,
+          "win_rate": 0.0,
+          "mean_battle_result": -1.0,
+          "complete": true,
+          "not_attempted": [],
+          "incomplete": [],
+          "win_rate_wilson95": [
+            0.0,
+            0.7934506856227626
+          ],
+          "per_role": [
+            {
+              "role": [
+                "T09",
+                "T29"
+              ],
+              "planned": 1,
+              "wins": 0,
+              "losses": 1,
+              "draws": 0,
+              "normal_completed": 1,
+              "win_rate": 0.0,
+              "mean_battle_result": -1.0,
+              "complete": true,
+              "not_attempted": [],
+              "incomplete": []
+            }
+          ]
+        },
+        "bc_rl": {
+          "planned": 1,
+          "wins": 0,
+          "losses": 1,
+          "draws": 0,
+          "normal_completed": 1,
+          "win_rate": 0.0,
+          "mean_battle_result": -1.0,
+          "complete": true,
+          "not_attempted": [],
+          "incomplete": [],
+          "win_rate_wilson95": [
+            0.0,
+            0.7934506856227626
+          ],
+          "per_role": [
+            {
+              "role": [
+                "T09",
+                "T29"
+              ],
+              "planned": 1,
+              "wins": 0,
+              "losses": 1,
+              "draws": 0,
+              "normal_completed": 1,
+              "win_rate": 0.0,
+              "mean_battle_result": -1.0,
+              "complete": true,
+              "not_attempted": [],
+              "incomplete": []
+            }
+          ]
+        }
+      }
+    },
+    "latency": {
+      "unit": "milliseconds",
+      "quantile": "linear",
+      "methods": {
+        "original": {
+          "planned_states": 1,
+          "complete_states": 1,
+          "actual_states": 1,
+          "measured_calls": 3,
+          "preparation_calls": 1,
+          "complete": true,
+          "missing_calls": [],
+          "decision": {
+            "primary_median_of_state_medians_ms": 0.1104,
+            "p95_all_measured_ms": 0.13083,
+            "max_all_measured_ms": 0.1331
+          },
+          "forward": null,
+          "reset_total_ms": 11.5979,
+          "verification_total_ms": 1.2426,
+          "preparation_decision_total_ms": 0.1153,
+          "per_state": [
+            {
+              "state_id": "p1/p1-000001",
+              "measured_calls": 3,
+              "complete": true,
+              "median_ms": 0.1104
+            }
+          ]
+        },
+        "bc": {
+          "planned_states": 1,
+          "complete_states": 1,
+          "actual_states": 1,
+          "measured_calls": 3,
+          "preparation_calls": 1,
+          "complete": true,
+          "missing_calls": [],
+          "decision": {
+            "primary_median_of_state_medians_ms": 36.3451,
+            "p95_all_measured_ms": 36.9823,
+            "max_all_measured_ms": 37.0531
+          },
+          "forward": {
+            "primary_median_of_state_medians_ms": 23.1592,
+            "p95_all_measured_ms": 23.20708,
+            "max_all_measured_ms": 23.2124
+          },
+          "reset_total_ms": 13.4008,
+          "verification_total_ms": 4.0481,
+          "preparation_decision_total_ms": 37.9024,
+          "per_state": [
+            {
+              "state_id": "p1/p1-000001",
+              "measured_calls": 3,
+              "complete": true,
+              "median_ms": 36.3451
+            }
+          ]
+        },
+        "bc_rl": {
+          "planned_states": 1,
+          "complete_states": 1,
+          "actual_states": 1,
+          "measured_calls": 3,
+          "preparation_calls": 1,
+          "complete": true,
+          "missing_calls": [],
+          "decision": {
+            "primary_median_of_state_medians_ms": 40.3172,
+            "p95_all_measured_ms": 40.93136,
+            "max_all_measured_ms": 40.9996
+          },
+          "forward": {
+            "primary_median_of_state_medians_ms": 25.2398,
+            "p95_all_measured_ms": 25.65974,
+            "max_all_measured_ms": 25.7064
+          },
+          "reset_total_ms": 18.9236,
+          "verification_total_ms": 4.2635,
+          "preparation_decision_total_ms": 96.3892,
+          "per_state": [
+            {
+              "state_id": "p1/p1-000001",
+              "measured_calls": 3,
+              "complete": true,
+              "median_ms": 40.3172
+            }
+          ]
+        }
+      },
+      "complete": true,
+      "primary_uses_only_states_with_all_three_measured_calls": true
+    },
+    "pending": null,
+    "failures": []
+  },
+  "combat": [
+    {
+      "condition_id": "diagnostic/bc/development_combat/c0/T09-T29/r1",
+      "seeds": {
+        "engine": [
+          43975,
+          14225,
+          29875,
+          34531
+        ],
+        "p1_policy": null,
+        "p2_policy": 4959645649679920924
+      },
+      "normal_completion": true,
+      "quarantined": false,
+      "outcome": "loss",
+      "reason": null,
+      "attempts": [
+        {
+          "attempt": 1,
+          "directory": "<PROJECT_ROOT>\\work\\research-runs\\f4-live-v2-20261125\\battle-0fe0ea130cb0309d58de14a517ca586f78a1e3688037779775fbe728906e82cf\\attempt-1",
+          "reason": "transient_connection",
+          "normal_completion": false,
+          "quarantined": false,
+          "counts": {
+            "selections": 0,
+            "forced": 0,
+            "accepted": 0,
+            "rejected": 0
+          }
+        },
+        {
+          "attempt": 2,
+          "directory": "<PROJECT_ROOT>\\work\\research-runs\\f4-live-v2-20261125\\battle-0fe0ea130cb0309d58de14a517ca586f78a1e3688037779775fbe728906e82cf\\attempt-2",
+          "reason": null,
+          "normal_completion": true,
+          "quarantined": false,
+          "counts": {
+            "selections": 178,
+            "forced": 2,
+            "accepted": 180,
+            "rejected": 0
+          }
+        }
+      ]
+    },
+    {
+      "condition_id": "diagnostic/bc_rl/development_combat/c0/T09-T29/r1",
+      "seeds": {
+        "engine": [
+          43975,
+          14225,
+          29875,
+          34531
+        ],
+        "p1_policy": null,
+        "p2_policy": 4959645649679920924
+      },
+      "normal_completion": true,
+      "quarantined": false,
+      "outcome": "loss",
+      "reason": null,
+      "attempts": [
+        {
+          "attempt": 1,
+          "directory": "<PROJECT_ROOT>\\work\\research-runs\\f4-live-v2-20261125\\battle-d269c75e5de81156626edd62a805d219dd736c53ac892a05244e4ebac91c4d86\\attempt-1",
+          "reason": null,
+          "normal_completion": true,
+          "quarantined": false,
+          "counts": {
+            "selections": 178,
+            "forced": 2,
+            "accepted": 180,
+            "rejected": 0
+          }
+        }
+      ]
+    }
+  ],
+  "fault": "Synthetic transient connection before client launch; actual normal games=2",
+  "models": {
+    "bc": {
+      "path": "<PROJECT_ROOT>\\work\\learning-runs\\f4-live-inference-v2-20261125\\evaluation-bc-22cc1dcae53cd649e89f806140fc1208789b90cdc84176c96b387eec5fb6a232.pt",
+      "sha256": "9a20762c58fadc49be73b721581c085019765382c45535050e982bcb0ce6e156",
+      "method": "bc",
+      "scope": "diagnostic",
+      "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+      "source_checkpoint": "b8cfe5dfe1094c71ddcb6cc692e776401f9cdf0c18f64043d98d935a7171ecb1"
+    },
+    "bc_rl": {
+      "path": "<PROJECT_ROOT>\\work\\learning-runs\\f4-live-inference-v2-20261125\\evaluation-bc_rl-38d313c438f6b8523882830a04788d59c315851f61022131d97a5f09aa09083c.pt",
+      "sha256": "fde867b41d09662f2fbfeb84d07bcd63bb42dbf8a23d8d743140d5c0954004c6",
+      "method": "bc_rl",
+      "scope": "diagnostic",
+      "model_version": "a5e077251e0686c13d928d85e75ebec38ce4606e7c1f1014eb51dbac1f155508",
+      "source_checkpoint": "a4a01bdb4b5dd95ad3cb9f178e676ea999e752d565c82cf06b87cc65a27b4616"
+    }
+  },
+  "source_sha256": {
+    "instinct/final_transport.py": "72efff4c56b3a094d0e4c9dc564f1342577d7e370f65b9cc2edf4d8566dde535",
+    "instinct/final_execution.py": "ce3cf9157792eecf74ac7c18ee3ea39720d616138fe991dbc8d0b0e2cf225e5c",
+    "instinct/learning_run.py": "b1899722fe954060f4107d604bf9a86e6dd27940304de093131cca38eb0440ed",
+    "scripts/check_final_live.py": "c6d4f0cd3fcee832b5fff34dd9cb90e8934271d51f6bffb137134404cb3cbf6a"
+  },
+  "post_live_current_inference": {
+    "bc": {
+      "descriptor": {
+        "path": "<PROJECT_ROOT>\\work\\learning-runs\\f4-current-inference-20261125\\evaluation-bc-57e9d929f4bf9010b7c1a02d7362b5d40a7a8471643c0f184753d52dcc03d5a4.pt",
+        "sha256": "97daf060afb849659ea97327944c71ff9905cd3d2a25bc000932aa876ef074e6",
+        "method": "bc",
+        "scope": "diagnostic",
+        "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+        "source_checkpoint": "b8cfe5dfe1094c71ddcb6cc692e776401f9cdf0c18f64043d98d935a7171ecb1"
+      },
+      "action": "/choose move stealthrock"
+    },
+    "bc_rl": {
+      "descriptor": {
+        "path": "<PROJECT_ROOT>\\work\\learning-runs\\f4-current-inference-20261125\\evaluation-bc_rl-8cbdbc697f70aa492339e4eeaca8287faf1c9b14b4ace6977e5aedde28970fbf.pt",
+        "sha256": "ebce98683d7fbbfc02c203c5a87ff50ff591f1c63a6b7da84b1426bc5450f494",
+        "method": "bc_rl",
+        "scope": "diagnostic",
+        "model_version": "a5e077251e0686c13d928d85e75ebec38ce4606e7c1f1014eb51dbac1f155508",
+        "source_checkpoint": "a4a01bdb4b5dd95ad3cb9f178e676ea999e752d565c82cf06b87cc65a27b4616"
+      },
+      "action": "/choose move stealthrock"
+    }
+  },
+  "post_live_source_sha256": {
+    "instinct/final_transport.py": "3ea5786c7516a08c19c9723857ea5c957834a7214d02565220a4ce4ccdee9941",
+    "instinct/final_execution.py": "281b10c12a3ec1f3165d32e066f65e3396fc8faf7e1b45d9173ea76ac8e105e2",
+    "instinct/learning_run.py": "b1899722fe954060f4107d604bf9a86e6dd27940304de093131cca38eb0440ed",
+    "tests/test_final_transport.py": "c3984bebbdb04740ac87e18d4bc296e5f1294973b28296564ca6318d7f4e6960"
+  },
+  "post_live_change_scope": "Cache validation per plan and stop after normal result with cleanup warning; negative branch unit checks, no additional live games."
+}

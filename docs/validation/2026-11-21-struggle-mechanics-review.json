@@ -1,0 +1,320 @@
+{
+  "date": "2026-11-21",
+  "scope": "Four constructed one-turn engine fixtures; not study-team selection, frequency estimation, or policy performance",
+  "command": "node scripts/review-struggle-mechanics.cjs",
+  "provenance": {
+    "revision": "c0845f33d381402dfcb18ce324c20a94f18af075",
+    "format": "gen4ou",
+    "seed": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node": "v24.15.0",
+    "script_sha256": "0ba6ae67c744f3ce05194aaa96e5863de8bb0006b9e7214fb697be0d2bfa01e9",
+    "sources": {
+      "data/moves.ts": "43b516fdc01721f53f01de555479dd3d248e5e29d2a6f5072a7bd4a3585a5027",
+      "data/mods/gen4/moves.ts": "cf559c9dba99baecdb884340ae8ec5f3018d6b6798d931ce3975d4f719d6a738",
+      "data/mods/gen4/scripts.ts": "733563db852d6f9c3828c6e12579853f232a9cf54d6e2e460655a9a8935732fe",
+      "sim/battle-actions.ts": "9d477a6296f8916cbbbfc36ae18bb0729dfda0646e4ee1c00ccb4199661c56d4",
+      "sim/pokemon.ts": "42ebab9dcfc823b032d40dabb8aafc9e76276030f89bd9a0e98b5e7fb54cb607",
+      "sim/battle.ts": "966fe2263d943343bebc7bbf44ba5ec93454448276a6d45b497885d304dfda58",
+      "sim/side.ts": "05c9f5f6dcd611fd95ab9987e500de032319cd171edd3c5cdff949f76f267b09",
+      "dist/data/moves.js": "6695081fb51a7bc2229c058427b350a0a5fcf4c38bcc284de2ea07904bd7624f",
+      "dist/data/mods/gen4/moves.js": "234dddddc216db82b5c75ad10754ce5f11158c53155d65704793504f8da278f0",
+      "dist/data/mods/gen4/scripts.js": "8dbef844fc84ef1995991ef779c2e14af460e379e2fe52cd0a83c8aad775e339",
+      "dist/sim/battle-actions.js": "aba2f96242d1cb1aead1037861975b5933cbb6aa4342cd4f107e0d64f5bce6ff",
+      "dist/sim/pokemon.js": "6870e01f103d255f3df9598bdbee8f9ef381add0e484ce0afd71aaab2347fa58",
+      "dist/sim/battle.js": "40c53ff4c797b91af4bd684736d00d5065ec57e7ea036fbb4b30f67037b354ad",
+      "dist/sim/side.js": "c2b955d53aa07978e671bbe47259ffefb7b4d1f5d0ea3ec039741348a1c6618c"
+    }
+  },
+  "checks": {
+    "engine_revision_matches_pin": true,
+    "typeless_attack_damages_ghost": true,
+    "direct_recoil_not_prevented_by_magic_guard": true,
+    "recoil_is_max_hp_based_not_damage_based": true,
+    "gen4_floor_differs_from_generic_round": true,
+    "protect_blocks_hit_and_recoil": true,
+    "substitute_damage_still_triggers_recoil": true,
+    "pressure_does_not_create_or_consume_owned_struggle_pp": true
+  },
+  "cases": {
+    "ghost": {
+      "fixture_only": true,
+      "foeSpecies": "Gengar",
+      "foeAbility": "Levitate",
+      "foeMove": "spite",
+      "before": {
+        "own_hp": 331,
+        "own_max_hp": 331,
+        "foe_hp": 261,
+        "foe_max_hp": 261,
+        "owned_pp": [
+          0
+        ]
+      },
+      "after": {
+        "own_hp": 249,
+        "foe_hp": 219,
+        "owned_pp": [
+          0
+        ],
+        "substitute_hp": null
+      },
+      "own_hp_loss": 82,
+      "foe_hp_loss": 42,
+      "expected_nominal_recoil": 82,
+      "log": [
+        "|gametype|singles",
+        "|player|p1|mechanics_p1||",
+        "|player|p2|mechanics_p2||",
+        "|gen|4",
+        "|tier|[Gen 4] OU",
+        "|rule|HP Percentage Mod: HP is shown in percentages",
+        "|rule|Beat Up Nicknames Mod: Beat Up will not reveal any party members",
+        "|rule|Endless Battle Clause: Forcing endless battles is banned",
+        "|rule|Species Clause: Limit one of each Pokemon",
+        "|rule|OHKO Clause: OHKO moves are banned",
+        "|rule|Evasion Items Clause: Evasion items are banned",
+        "|rule|Evasion Moves Clause: Evasion moves are banned",
+        "|rule|Evasion Abilities Clause: Evasion abilities are banned",
+        "|rule|Baton Pass Stat Trap Clause: No Baton Passer may have a way to boost stats or trap Pokemon",
+        "|rule|Freeze Clause Mod: Limit one foe frozen",
+        "|rule|Sleep Moves Clause: Sleep-inducing moves are banned",
+        "|",
+        "|teamsize|p1|1",
+        "|teamsize|p2|1",
+        "|start",
+        "|split|p1",
+        "|switch|p1a: Clefable|Clefable, M|331/331",
+        "|switch|p1a: Clefable|Clefable, M|100/100",
+        "|split|p2",
+        "|switch|p2a: Gengar|Gengar, F|261/261",
+        "|switch|p2a: Gengar|Gengar, F|100/100",
+        "|turn|1",
+        "|",
+        "|move|p2a: Gengar|Spite||[still]",
+        "|-fail|p2a: Gengar",
+        "|move|p1a: Clefable|Struggle|p2a: Gengar",
+        "|split|p2",
+        "|-damage|p2a: Gengar|219/261",
+        "|-damage|p2a: Gengar|84/100",
+        "|split|p1",
+        "|-damage|p1a: Clefable|249/331|[from] recoil",
+        "|-damage|p1a: Clefable|76/100|[from] recoil",
+        "|",
+        "|upkeep",
+        "|turn|2"
+      ]
+    },
+    "protect": {
+      "fixture_only": true,
+      "foeSpecies": "Gengar",
+      "foeAbility": "Levitate",
+      "foeMove": "protect",
+      "before": {
+        "own_hp": 331,
+        "own_max_hp": 331,
+        "foe_hp": 261,
+        "foe_max_hp": 261,
+        "owned_pp": [
+          0
+        ]
+      },
+      "after": {
+        "own_hp": 331,
+        "foe_hp": 261,
+        "owned_pp": [
+          0
+        ],
+        "substitute_hp": null
+      },
+      "own_hp_loss": 0,
+      "foe_hp_loss": 0,
+      "expected_nominal_recoil": 82,
+      "log": [
+        "|gametype|singles",
+        "|player|p1|mechanics_p1||",
+        "|player|p2|mechanics_p2||",
+        "|gen|4",
+        "|tier|[Gen 4] OU",
+        "|rule|HP Percentage Mod: HP is shown in percentages",
+        "|rule|Beat Up Nicknames Mod: Beat Up will not reveal any party members",
+        "|rule|Endless Battle Clause: Forcing endless battles is banned",
+        "|rule|Species Clause: Limit one of each Pokemon",
+        "|rule|OHKO Clause: OHKO moves are banned",
+        "|rule|Evasion Items Clause: Evasion items are banned",
+        "|rule|Evasion Moves Clause: Evasion moves are banned",
+        "|rule|Evasion Abilities Clause: Evasion abilities are banned",
+        "|rule|Baton Pass Stat Trap Clause: No Baton Passer may have a way to boost stats or trap Pokemon",
+        "|rule|Freeze Clause Mod: Limit one foe frozen",
+        "|rule|Sleep Moves Clause: Sleep-inducing moves are banned",
+        "|",
+        "|teamsize|p1|1",
+        "|teamsize|p2|1",
+        "|start",
+        "|split|p1",
+        "|switch|p1a: Clefable|Clefable, M|331/331",
+        "|switch|p1a: Clefable|Clefable, M|100/100",
+        "|split|p2",
+        "|switch|p2a: Gengar|Gengar, F|261/261",
+        "|switch|p2a: Gengar|Gengar, F|100/100",
+        "|turn|1",
+        "|",
+        "|move|p2a: Gengar|Protect|p2a: Gengar",
+        "|-singleturn|p2a: Gengar|Protect",
+        "|move|p1a: Clefable|Struggle|p2a: Gengar",
+        "|-activate|p2a: Gengar|Protect",
+        "|",
+        "|upkeep",
+        "|turn|2"
+      ]
+    },
+    "substitute": {
+      "fixture_only": true,
+      "foeSpecies": "Gengar",
+      "foeAbility": "Levitate",
+      "foeMove": "substitute",
+      "before": {
+        "own_hp": 331,
+        "own_max_hp": 331,
+        "foe_hp": 261,
+        "foe_max_hp": 261,
+        "owned_pp": [
+          0
+        ]
+      },
+      "after": {
+        "own_hp": 249,
+        "foe_hp": 196,
+        "owned_pp": [
+          0
+        ],
+        "substitute_hp": 17
+      },
+      "own_hp_loss": 82,
+      "foe_hp_loss": 65,
+      "expected_nominal_recoil": 82,
+      "log": [
+        "|gametype|singles",
+        "|player|p1|mechanics_p1||",
+        "|player|p2|mechanics_p2||",
+        "|gen|4",
+        "|tier|[Gen 4] OU",
+        "|rule|HP Percentage Mod: HP is shown in percentages",
+        "|rule|Beat Up Nicknames Mod: Beat Up will not reveal any party members",
+        "|rule|Endless Battle Clause: Forcing endless battles is banned",
+        "|rule|Species Clause: Limit one of each Pokemon",
+        "|rule|OHKO Clause: OHKO moves are banned",
+        "|rule|Evasion Items Clause: Evasion items are banned",
+        "|rule|Evasion Moves Clause: Evasion moves are banned",
+        "|rule|Evasion Abilities Clause: Evasion abilities are banned",
+        "|rule|Baton Pass Stat Trap Clause: No Baton Passer may have a way to boost stats or trap Pokemon",
+        "|rule|Freeze Clause Mod: Limit one foe frozen",
+        "|rule|Sleep Moves Clause: Sleep-inducing moves are banned",
+        "|",
+        "|teamsize|p1|1",
+        "|teamsize|p2|1",
+        "|start",
+        "|split|p1",
+        "|switch|p1a: Clefable|Clefable, M|331/331",
+        "|switch|p1a: Clefable|Clefable, M|100/100",
+        "|split|p2",
+        "|switch|p2a: Gengar|Gengar, F|261/261",
+        "|switch|p2a: Gengar|Gengar, F|100/100",
+        "|turn|1",
+        "|",
+        "|move|p2a: Gengar|Substitute|p2a: Gengar",
+        "|-start|p2a: Gengar|Substitute",
+        "|split|p2",
+        "|-damage|p2a: Gengar|196/261",
+        "|-damage|p2a: Gengar|76/100",
+        "|move|p1a: Clefable|Struggle|p2a: Gengar",
+        "|-activate|p2a: Gengar|Substitute|[damage]",
+        "|split|p1",
+        "|-damage|p1a: Clefable|249/331|[from] recoil",
+        "|-damage|p1a: Clefable|76/100|[from] recoil",
+        "|",
+        "|upkeep",
+        "|turn|2"
+      ]
+    },
+    "pressure": {
+      "fixture_only": true,
+      "foeSpecies": "Dusknoir",
+      "foeAbility": "Pressure",
+      "foeMove": "spite",
+      "before": {
+        "own_hp": 331,
+        "own_max_hp": 331,
+        "foe_hp": 231,
+        "foe_max_hp": 231,
+        "owned_pp": [
+          0
+        ]
+      },
+      "after": {
+        "own_hp": 249,
+        "foe_hp": 206,
+        "owned_pp": [
+          0
+        ],
+        "substitute_hp": null
+      },
+      "own_hp_loss": 82,
+      "foe_hp_loss": 25,
+      "expected_nominal_recoil": 82,
+      "log": [
+        "|gametype|singles",
+        "|player|p1|mechanics_p1||",
+        "|player|p2|mechanics_p2||",
+        "|gen|4",
+        "|tier|[Gen 4] OU",
+        "|rule|HP Percentage Mod: HP is shown in percentages",
+        "|rule|Beat Up Nicknames Mod: Beat Up will not reveal any party members",
+        "|rule|Endless Battle Clause: Forcing endless battles is banned",
+        "|rule|Species Clause: Limit one of each Pokemon",
+        "|rule|OHKO Clause: OHKO moves are banned",
+        "|rule|Evasion Items Clause: Evasion items are banned",
+        "|rule|Evasion Moves Clause: Evasion moves are banned",
+        "|rule|Evasion Abilities Clause: Evasion abilities are banned",
+        "|rule|Baton Pass Stat Trap Clause: No Baton Passer may have a way to boost stats or trap Pokemon",
+        "|rule|Freeze Clause Mod: Limit one foe frozen",
+        "|rule|Sleep Moves Clause: Sleep-inducing moves are banned",
+        "|",
+        "|teamsize|p1|1",
+        "|teamsize|p2|1",
+        "|start",
+        "|split|p1",
+        "|switch|p1a: Clefable|Clefable, M|331/331",
+        "|switch|p1a: Clefable|Clefable, M|100/100",
+        "|split|p2",
+        "|switch|p2a: Dusknoir|Dusknoir, F|231/231",
+        "|switch|p2a: Dusknoir|Dusknoir, F|100/100",
+        "|-ability|p2a: Dusknoir|Pressure",
+        "|turn|1",
+        "|",
+        "|move|p1a: Clefable|Struggle|p2a: Dusknoir",
+        "|split|p2",
+        "|-damage|p2a: Dusknoir|206/231",
+        "|-damage|p2a: Dusknoir|90/100",
+        "|split|p1",
+        "|-damage|p1a: Clefable|249/331|[from] recoil",
+        "|-damage|p1a: Clefable|76/100|[from] recoil",
+        "|move|p2a: Dusknoir|Spite||[still]",
+        "|-fail|p2a: Dusknoir",
+        "|",
+        "|upkeep",
+        "|turn|2"
+      ]
+    }
+  },
+  "not_tested": [
+    "Live client/server interaction",
+    "All possible interactions",
+    "Model inference/training",
+    "Teacher scoring"
+  ]
+}

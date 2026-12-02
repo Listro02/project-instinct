@@ -1,0 +1,57 @@
+{
+  "scope": "descriptive_reaggregation_only",
+  "methods": {
+    "original": {
+      "measured_calls": 72,
+      "states": 24,
+      "decision": {
+        "median_of_state_medians_ms": 0.0838,
+        "pooled_p95_ms": 0.16473000000000002,
+        "pooled_max_ms": 0.2171
+      }
+    },
+    "bc": {
+      "measured_calls": 72,
+      "states": 24,
+      "decision": {
+        "median_of_state_medians_ms": 21.51915,
+        "pooled_p95_ms": 71.15999,
+        "pooled_max_ms": 77.2117
+      },
+      "forward": {
+        "median_of_state_medians_ms": 12.56375,
+        "pooled_p95_ms": 15.89861,
+        "pooled_max_ms": 46.6733
+      },
+      "outside_forward": {
+        "median_of_state_medians_ms": 8.81505,
+        "pooled_p95_ms": 59.75947500000001,
+        "pooled_max_ms": 62.4221
+      }
+    },
+    "bc_rl": {
+      "measured_calls": 72,
+      "states": 24,
+      "decision": {
+        "median_of_state_medians_ms": 21.67185,
+        "pooled_p95_ms": 27.162955,
+        "pooled_max_ms": 30.7636
+      },
+      "forward": {
+        "median_of_state_medians_ms": 12.5051,
+        "pooled_p95_ms": 15.869540000000002,
+        "pooled_max_ms": 18.1269
+      },
+      "outside_forward": {
+        "median_of_state_medians_ms": 9.26575,
+        "pooled_p95_ms": 11.87182,
+        "pooled_max_ms": 12.6367
+      }
+    }
+  },
+  "outside_forward_definition": "paired decision_ns - forward_ns per measured call; includes adapter, selection and instrumentation, not isolated preprocessing",
+  "sources": {
+    "state_sha256": "6d02e47b77bdc6b17d3ddf46dc9dd81f97e821002ed49046ab7e658f3e473c84",
+    "combined_summary_sha256": "d740380b76829a01555e25c7cc36602ac6b667ad446fb5e8eb9c174c721d9a7f"
+  }
+}

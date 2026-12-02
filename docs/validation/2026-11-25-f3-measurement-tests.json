@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-25",
+  "status": "passed_170_tests_including_eight_measurement_reporting_checks",
+  "command": "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python -m unittest discover -s tests -v",
+  "passed": 170,
+  "seconds": 92.952,
+  "log": "work\\research\\f3-measurement-v3-tests-20261125.log",
+  "log_sha256": "2d29eef2236ba4510c3f136de7b378fe936bdf2d265b638763a3862f2c93ccd6",
+  "f3_result_path": "docs/validation/2026-11-25-f3-measurement-check.json",
+  "f3_result_sha256": "76f2a778c7f3414684667aa5e6c27a0a34fe69dc07e6df28111e3d321da02e5c",
+  "source_sha256": {
+    "instinct/evaluation_measurement.py": "a957ff57327d32e9f2728535a30a8b6cf1aaabe17daf5afa43f647a1860d85fb",
+    "scripts/check_evaluation_measurement.py": "f688c8542b805d83bac68b10e3bbe75ef76868db9300db4fd6d0f10694929e83",
+    "tests/test_evaluation_measurement.py": "5f5deca87174d958c0b066da36011d9f90f9a7a63b8b215b12fa2f65e805db5b"
+  },
+  "source_and_original_evidence_unchanged_after_regression": true,
+  "scope": "F3 unit/integration diagnostic only; no main training/new battles/manuscript edits. Existing regression tests include isolated synthetic optimizer updates. Recorded replay tests explicitly skip if local evidence is absent."
+}

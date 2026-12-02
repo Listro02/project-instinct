@@ -1,0 +1,146 @@
+{
+  "date": "2026-11-25",
+  "status": "budget_review_proposal_not_adopted",
+  "command": "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python scripts/review_budget_after_shards.py",
+  "script_sha256": "bba36050e90aa6abbd25e45e0dec7b026c6f8b3b808a6b553543144f16583ce6",
+  "source_sha256": {
+    "docs\\validation\\2026-11-25-bc-shards-check.json": "57a68fe3d6be5d0f1d83af7f2ece0b4a91e5e4d310bb293f05c0cc8c6d347ab0",
+    "docs\\validation\\2026-11-25-resource-budget.json": "900c24605f985360238585fa6c0a7b0c92b945a1c9bb8348528570ab3957a643",
+    "instinct\\learning.py": "7fd378d0e04525d36d35a8d2ee4f1dc74e348788e87339c5af0ec87ec00f6e04",
+    "instinct\\prepared_input.py": "2e371e8285ad5a27ef29724f938c180d8da453391f15d81b8071921c21b768e7"
+  },
+  "storage_explanation": {
+    "splits": {
+      "train": {
+        "rows": 148,
+        "shards": 10,
+        "original_json_bytes": 63334138,
+        "canonical_rows_bytes": 55279586,
+        "compressed_body_bytes": 2415511,
+        "index_bytes": 27864,
+        "manifest_bytes": 3422,
+        "directory_bytes": 2446797,
+        "teacher_games": 2,
+        "teacher_raw_episode_bytes": 4843220
+      },
+      "development": {
+        "rows": 117,
+        "shards": 8,
+        "original_json_bytes": 47339252,
+        "canonical_rows_bytes": 41319626,
+        "compressed_body_bytes": 1807593,
+        "index_bytes": 22733,
+        "manifest_bytes": 3203,
+        "directory_bytes": 1833529,
+        "teacher_games": 2,
+        "teacher_raw_episode_bytes": 3521333
+      }
+    },
+    "total_bytes": 4280326,
+    "original_json_total_bytes": 110673390,
+    "canonical_rows_total_bytes": 96599212,
+    "compressed_bodies_total_bytes": 4223104,
+    "record_count": {
+      "CONTEXT": 265,
+      "ENTITY": 2460,
+      "CURRENT_EFFECT": 727,
+      "ACTION": 1639,
+      "MOVE": 7539,
+      "EFFECT": 27248,
+      "CONDITION": 14043,
+      "RELATION": 12362
+    },
+    "field_count": 1673049,
+    "value_state_count": {
+      "0": 706042,
+      "2": 956110,
+      "1": 10897
+    },
+    "measured_all_265_decode_seconds": 0.11570640112040564,
+    "measured_all_265_json_parse_seconds": 1.7684452999383211,
+    "measurement_is_one_pass_not_latency_distribution": true,
+    "legacy_json_preserved": true
+  },
+  "rl_cache_scope": {
+    "bc_sharded_max_bytes": 268435456,
+    "rl_immediate_after_start_max_bytes": 268435456,
+    "rl_after_resume_max_bytes": null,
+    "sample_cap": 512,
+    "record_cap": 131072,
+    "start_and_resume_byte_caps_match": false,
+    "no_training_or_battles": true,
+    "weights_unchanged_on_resume": true,
+    "probe_path": "work\\learning-runs\\budget-after-shards-20261125\\rl-start-cache-probe.pt",
+    "probe_sha256": "c139e2dc40f209f1c876aaef4232fd59f72428e5b7c43e3e31e6844e84808cfb"
+  },
+  "bc_conditional_projection": {
+    "train_decisions": 10360.0,
+    "development_decisions": 1755.0,
+    "batches_per_epoch": 324,
+    "train_seconds_per_epoch": 2539.7877399993013,
+    "validation_seconds_per_epoch": 368.5127174999798,
+    "checkpoint_seconds_per_epoch": 314.09170899976743,
+    "checkpoint_count_assumed": 326,
+    "seconds_per_epoch": 3222.3921664990485,
+    "hours_for_30_epochs": 26.853268054158736,
+    "epochs_in_2_hours": 2.234364915249407,
+    "hours_for_6_epochs": 5.370653610831748,
+    "assumptions": [
+      "Same P5 decisions/game and per-decision mix, per-decision time scaling.",
+      "Includes current save frequency; excludes direct combat validation, startup/resume and unexpected delays.",
+      "Not an empirical full-dataset or convergence estimate."
+    ]
+  },
+  "rl_previous_conditional_minutes": {
+    "1": 48.53382220500207,
+    "2": 92.41875533833809,
+    "3": 136.3036884716741,
+    "4": 180.18862160501013,
+    "5": 224.07355473834613
+  },
+  "rl_time_projection_not_refreshed_due_to_cache_scope_mismatch": true,
+  "storage_conditional_projection": {
+    "current_shared_bytes": 4782739243,
+    "disk_free_bytes": 370785325056,
+    "bc_compressed_bytes": 198778725.0,
+    "bc_teacher_raw_episode_bytes": 391845395.0,
+    "shared_plus_new_by_cycles_bytes": {
+      "1": 8721736928.0,
+      "2": 11578066382.0,
+      "3": 14434395836.0,
+      "4": 17290725290.0,
+      "5": 20147054744.0
+    },
+    "corrected_earlier_omission": "Now includes projected 140/30 original BC teacher episode directories.",
+    "omitted": [
+      "Selected/cycle checkpoints beyond prior model, run-level metadata, retries/exports/temp files.",
+      "Research-run default output is outside learning-runs; moving logs there does not eliminate physical storage needs."
+    ]
+  },
+  "retained_limits": {
+    "battle_seconds": 600,
+    "engine_turn_limit": 1000,
+    "external_early_turn_cap": null,
+    "engine_turn_limit_draw_reward": 0,
+    "transient_connection_additional_attempts": 1,
+    "retry": "same_role_model_seed; reuse_battle_spec; do_not_reset_action_rng_on_normal_reselection",
+    "timeout": "preserve_incomplete_and_review_no_blind_retry",
+    "retry_exhausted": "halt_current_collection_or_evaluation_for_review",
+    "rl_cumulative_seconds": 7200,
+    "budget_includes": [
+      "collection",
+      "updates",
+      "development_combat"
+    ],
+    "budget_boundary": "no_new_work_or_retry; ongoing_battle_keeps_original_600s_deadline; preserve_then_checkpoint",
+    "resume_resets_budget": false,
+    "bc_collection_review_seconds": 7200,
+    "bc_training_review_seconds": 7200,
+    "research_memory_target_gib": 16,
+    "system_available_memory_target_gib": 8,
+    "new_bc_rl_artifacts_limit_gib": 20,
+    "memory_targets_are_measured_guidance_not_verified_capacity": true
+  },
+  "configuration_changed": false,
+  "originals_preserved": true
+}

@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "files": {
+    "docs/validation/2026-11-24-p1-manifest-check.json": {
+      "public_path": "docs/validation/public/2026-11-24-p1-manifest-check.json",
+      "original_sha256": "bf6ae45b3ec274c4815b226c549795c9551aa41f35c3946716c29bf0bcd3fb70",
+      "public_sha256": "f868899dadb2e8d5637c6d4ea1354cf990f2dbe1ff90776f801b6680b3494090"
+    },
+    "docs/validation/2026-11-24-p2-client-check.json": {
+      "public_path": "docs/validation/public/2026-11-24-p2-client-check.json",
+      "original_sha256": "399bbcce4088915d3bf1da87ef8098889c0395b3eb6ca2af1d7b3b3a8a9a9e0e",
+      "public_sha256": "7c4b89aa234bce54d30095d37b9358d67c63781b7f31ca30b692f175119c49e3"
+    },
+    "docs/validation/2026-11-24-p3-xpu-attempt.json": {
+      "public_path": "docs/validation/public/2026-11-24-p3-xpu-attempt.json",
+      "original_sha256": "d35c0cf6602f3cea594793d9d4786998808db47c7ed0aa309b6a06e8328f4b6a",
+      "public_sha256": "f2de79ee8340fe5ac1ebfb61a8c5ad706650f823eb3ecd78d8dcd81e06750aba"
+    },
+    "docs/validation/2026-11-25-f2-inference-check.json": {
+      "public_path": "docs/validation/public/2026-11-25-f2-inference-check.json",
+      "original_sha256": "c8fedab7a1c2e8eb364d359e0432505eb2cbf1448b5a0ce68c333f40f930a91e",
+      "public_sha256": "2c4e2035e7c3eb3225501b544d61d3b1478ce06c71d091b6adeb9be10b6d9d5f"
+    },
+    "docs/validation/2026-11-25-f3-measurement-check.json": {
+      "public_path": "docs/validation/public/2026-11-25-f3-measurement-check.json",
+      "original_sha256": "76f2a778c7f3414684667aa5e6c27a0a34fe69dc07e6df28111e3d321da02e5c",
+      "public_sha256": "884eb5ada08b1ef7283f5a9ad0a7344c04a1124db0438d0cb554719c40d2ea01"
+    },
+    "docs/validation/2026-11-25-f4-execution-check.json": {
+      "public_path": "docs/validation/public/2026-11-25-f4-execution-check.json",
+      "original_sha256": "ea87cff704aeef9e4f74a8416228bba9c6dd93823f25020f9079247f6b5e3f2e",
+      "public_sha256": "03abb4a7f00091a8dfc9f1c600d713284d540f6d95dccc1476aa26afc0689db0"
+    },
+    "docs/validation/2026-11-25-f4-live-check.json": {
+      "public_path": "docs/validation/public/2026-11-25-f4-live-check.json",
+      "original_sha256": "809d7113e98da7e8ecf2bf88a38f491fa2cad2e82de95548d625fffd51407229",
+      "public_sha256": "b8141a4a483ddbfe9bb072ff94bb0d9b016b79ddaddfa8e5e93e25d7524aa475"
+    },
+    "docs/validation/2026-11-25-input-v2-check.json": {
+      "public_path": "docs/validation/public/2026-11-25-input-v2-check.json",
+      "original_sha256": "9f1f00afdc94e79ce7cd53698682a164bdaf2fdb8da8f49e3d395a339c77ba9d",
+      "public_sha256": "42bbaf0eb77594ac01a0f04301ba021f569b18ae3163dd29dbdcd0001c51280f"
+    },
+    "docs/validation/2026-11-25-input-v2-model-check.json": {
+      "public_path": "docs/validation/public/2026-11-25-input-v2-model-check.json",
+      "original_sha256": "6f211370b4aabc85b8aa615a59343a19448c146a660be53978e66a12a67e6909",
+      "public_sha256": "9a43e356bd85552bd7458d4c4c78d158d72b2ca99a55c2926fbaac376f8de8bb"
+    },
+    "docs/validation/2026-11-25-p3-check.json": {
+      "public_path": "docs/validation/public/2026-11-25-p3-check.json",
+      "original_sha256": "1d375a78a214e4e78d96a72d26c89378e4bd4ae301dfeb84b23c5cc518b08aa2",
+      "public_sha256": "efac78c15e7a966beb32ee1e0f652947f3994c6dc06924f0157810e1ea6f2fb3"
+    },
+    "docs/validation/2026-11-25-p4-check.json": {
+      "public_path": "docs/validation/public/2026-11-25-p4-check.json",
+      "original_sha256": "3bb2afdd63c07cdade332b2f3a6e0572aee1ece5b5f402d18977bf27761740e4",
+      "public_sha256": "d37ed017fe2b9d4abc1631922f241b453da47de891e1ca02e10389b2d54590a6"
+    },
+    "docs/validation/2026-11-25-p5-check.json": {
+      "public_path": "docs/validation/public/2026-11-25-p5-check.json",
+      "original_sha256": "81a938749693638036478015b178c86887ddeefd1b5a1b3ceee0a319e1a34bd9",
+      "public_sha256": "5a72343d1019ca05a2ba38ba3d6fa95e7db7ae5948d3f09c0d8afe73354a6afa"
+    },
+    "docs/validation/2026-11-25-reuse-check.json": {
+      "public_path": "docs/validation/public/2026-11-25-reuse-check.json",
+      "original_sha256": "4cd39db7ad3dcfc5dd5e2ac515ce23fdca7839e857af38481f7d7bd8f972dc09",
+      "public_sha256": "b2fb46df6a60e44c32f9d12d0aec8b20649965ca77f6971f381470e547d510bf"
+    },
+    "docs/validation/2026-11-27-final-results-audit.json": {
+      "public_path": "docs/validation/public/2026-11-27-final-results-audit.json",
+      "original_sha256": "9999d700fed24610643dcdbfad7960bef45e2c0a40eab5e4b8123dcf165a8561",
+      "public_sha256": "5286f796d0e9d1bdae1625a5ffd59609c451afa59af6ca3f0477ad28ebebd33e"
+    },
+    "docs/validation/2026-11-27-final-team-recovery.json": {
+      "public_path": "docs/validation/public/2026-11-27-final-team-recovery.json",
+      "original_sha256": "3ce03b8975c93b7d52fc44506bb34505ee8a2a471190b6b9275bdb79ed7cd845",
+      "public_sha256": "6c00bb9878f96b56f2475046c9ecd189781f3d000a1f19e4780c038aeb2b4ad9"
+    },
+    "docs/validation/2026-11-27-healbell-recovery.json": {
+      "public_path": "docs/validation/public/2026-11-27-healbell-recovery.json",
+      "original_sha256": "3e2648c3f8ff3078caeafb5ea5b528bc5ecf607a42a8da63358e19c4f7b8ead8",
+      "public_sha256": "ace9c3bc924669ecb2bbc28fd8a42e2ba45500db3881aac235d2008998a2a2d2"
+    }
+  }
+}

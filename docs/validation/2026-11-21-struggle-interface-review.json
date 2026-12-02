@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-21",
+  "scope": "Pinned Showdown in-memory request generation + installed poke-env parsing/order serialization; not a live battle or learned policy test",
+  "commands": [
+    "node scripts/review-struggle-interface.cjs",
+    "uv run --cache-dir work/uv-cache --all-extras --locked --no-sync python scripts/review_struggle_interface.py"
+  ],
+  "provenance": {
+    "engine": {
+      "revision": "c0845f33d381402dfcb18ce324c20a94f18af075",
+      "format": "gen4ou",
+      "seed": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "script_sha256": "a92f5a7cd1b898bdcaf618e5d616e68bfc2cdb979745f347c4f05ae788e12d93",
+      "team": {
+        "path": "work/team-review/2026-11-18/a-original.txt",
+        "sha256": "1f72af0ac1b51e49af820983bd34fc90c44e9d9461acfb0de8dd2ba426040367"
+      }
+    },
+    "fixture_sha256": "1cb27d86a717842408a299e84a12261b8b83851ea52bd5502d6215ac91719bf8",
+    "python_script_sha256": "10cd8053802803ca1052336e7f688315c7f5895df063c96ee403ef8ec1857219",
+    "python": "3.12.11",
+    "poke_env": "0.16.1"
+  },
+  "engine_checks": {
+    "normal_does_not_offer_struggle": true,
+    "normal_rejects_explicit_struggle": true,
+    "fallback_request_has_only_struggle": true,
+    "fallback_is_not_learned_move": true,
+    "fallback_engine_accepts_struggle": true,
+    "five_switch_targets_remain": true,
+    "no_bench_targets_when_fainted": true,
+    "request_does_not_claim_usable_pp": true
+  },
+  "client_checks": {
+    "installed_version_matches_pin": true,
+    "struggle_uses_regular_move_order": true,
+    "struggle_is_not_in_original_owned_slots": true,
+    "one_struggle_plus_five_switches": true,
+    "struggle_only_when_no_switches": true,
+    "normal_request_does_not_offer_struggle": true
+  },
+  "cases": {
+    "normal": {
+      "available_moves": [
+        "thunderbolt",
+        "hiddenpowerice",
+        "thunderwave",
+        "roost"
+      ],
+      "switch_count": 5,
+      "candidate_count": 9,
+      "move_candidates": [
+        "/choose move thunderbolt",
+        "/choose move hiddenpowerice",
+        "/choose move thunderwave",
+        "/choose move roost"
+      ],
+      "switch_candidates": [
+        "/choose switch Celebi",
+        "/choose switch Starmie",
+        "/choose switch Tyranitar",
+        "/choose switch Rhyperior",
+        "/choose switch Jirachi"
+      ],
+      "original_owned_moves": [
+        "thunderbolt",
+        "hiddenpower",
+        "thunderwave",
+        "roost"
+      ],
+      "struggle_object_metadata": []
+    },
+    "struggle_with_switches": {
+      "available_moves": [
+        "struggle"
+      ],
+      "switch_count": 5,
+      "candidate_count": 6,
+      "move_candidates": [
+        "/choose move struggle"
+      ],
+      "switch_candidates": [
+        "/choose switch Celebi",
+        "/choose switch Starmie",
+        "/choose switch Tyranitar",
+        "/choose switch Rhyperior",
+        "/choose switch Jirachi"
+      ],
+      "original_owned_moves": [
+        "thunderbolt",
+        "hiddenpower",
+        "thunderwave",
+        "roost"
+      ],
+      "struggle_object_metadata": [
+        {
+          "type": "NORMAL",
+          "base_power": 50,
+          "accuracy": 1.0,
+          "raw_accuracy": true,
+          "current_pp": 1,
+          "max_pp": 1,
+          "recoil": 0.25
+        }
+      ]
+    },
+    "struggle_only": {
+      "available_moves": [
+        "struggle"
+      ],
+      "switch_count": 0,
+      "candidate_count": 1,
+      "move_candidates": [
+        "/choose move struggle"
+      ],
+      "switch_candidates": [],
+      "original_owned_moves": [
+        "thunderbolt",
+        "hiddenpower",
+        "thunderwave",
+        "roost"
+      ],
+      "struggle_object_metadata": [
+        {
+          "type": "NORMAL",
+          "base_power": 50,
+          "accuracy": 1.0,
+          "raw_accuracy": true,
+          "current_pp": 1,
+          "max_pp": 1,
+          "recoil": 0.25
+        }
+      ]
+    }
+  },
+  "not_tested": [
+    "live client-server exchange",
+    "combat outcomes",
+    "training",
+    "special-move feature encoder",
+    "Struggle recoil or typeless mechanics"
+  ]
+}

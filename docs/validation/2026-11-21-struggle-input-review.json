@@ -1,0 +1,1010 @@
+{
+  "date": "2026-11-21",
+  "scope": "Static v0.5 extension and bounded public-request adapter, not a full policy observation encoder or learning test",
+  "command": "node scripts/extend-struggle-input.cjs",
+  "checks": {
+    "all_83_owned_moves_and_21_reactions_preserved": true,
+    "prior_category_ids_and_field_order_preserved": true,
+    "all_fragment_layouts_states_categories_and_references_valid": true,
+    "pinned_gen4_definition_matches_registered_attributes": true,
+    "real_fallback_request_binds_to_same_MOVE_pipeline": true,
+    "pp_metadata_not_copied_as_usable_pp": true,
+    "known_typeless_and_bypassed_accuracy_are_not_unknown": true,
+    "positive_damage_guard_not_future_damage_input": true,
+    "max_hp_direct_recoil_distinguished_from_brave_bird": true,
+    "nominal_recoil_uses_public_max_hp_and_rounding_without_clipping": true,
+    "normal_and_wait_requests_do_not_create_struggle": true,
+    "single_candidate_uses_identical_attributes": true,
+    "invalid_category_and_dangling_reference_fail": true,
+    "historical_v04_artifacts_unchanged": true
+  },
+  "provenance": {
+    "script_sha256": "bced9865ea66831c8612adaf963cd48312356f4306a132e5bc8527c28933bb5d",
+    "prior_artifacts": {
+      "docs/input-contract-v0.4.json": "d9c8623ee41c64b96db61886de664d9ec65d9f0e71a9d5916219e13ed682ca22",
+      "docs/input-effects-schema-v0.4.json": "3fe8058a76327f1ab7c1a1418f584b408d0c2276517fd335aab3e360cad07ba0",
+      "docs/input-effect-definitions-v0.4.json": "96beb90620f43b80c6682235c72fee99e5510d9c55f2d4428149244d3ecc275e"
+    },
+    "engine_revision": "c0845f33d381402dfcb18ce324c20a94f18af075",
+    "outputs": {
+      "docs/input-contract-v0.5.json": "6ff7b3f863ec498b43fdb2b9bcdd77625af4604f9e9409659b2e1a29acd3cd80",
+      "docs/input-effects-schema-v0.5.json": "a770b2ac47e9cfbe6db5fb1f2bee88992fd08a000ea2dbcbc202b723f067fb2a",
+      "docs/input-effect-definitions-v0.5.json": "d052a9dc4cc53dceaf1fa4a73512599b4b2652596340ff0b7bfacd5d506fe960"
+    },
+    "request_fixture": {
+      "path": "work/action-review/2026-11-21-struggle-requests.json",
+      "sha256": "1cb27d86a717842408a299e84a12261b8b83851ea52bd5502d6215ac91719bf8"
+    }
+  },
+  "counts": {
+    "owned_moves": 83,
+    "generated_moves": 1,
+    "reactions": 21,
+    "effect_fields": 41,
+    "condition_fields": 8,
+    "relation_fields": 3
+  },
+  "example": {
+    "move_attributes": {
+      "move_type": {
+        "value": 17,
+        "state": 0,
+        "reasons": [
+          0,
+          0
+        ]
+      },
+      "category": {
+        "value": 0,
+        "state": 0,
+        "reasons": [
+          0,
+          0
+        ]
+      },
+      "damage_mode": {
+        "value": 1,
+        "state": 0,
+        "reasons": [
+          0,
+          0
+        ]
+      },
+      "power_rule": {
+        "value": 1,
+        "state": 0,
+        "reasons": [
+          0,
+          0
+        ]
+      },
+      "fixed_damage_rule": {
+        "value": 0,
+        "state": 2,
+        "reasons": [
+          0,
+          0
+        ]
+      },
+      "accuracy_mode": {
+        "value": 0,
+        "state": 0,
+        "reasons": [
+          0,
+          0
+        ]
+      },
+      "move_target": {
+        "value": 8,
+        "state": 0,
+        "reasons": [
+          0,
+          0
+        ]
+      },
+      "critical_mode": {
+        "value": 1,
+        "state": 0,
+        "reasons": [
+          0,
+          0
+        ]
+      },
+      "fixed_power": {
+        "value": 0.2,
+        "state": 0,
+        "reasons": [
+          0,
+          0
+        ]
+      },
+      "conditional_base_power": {
+        "value": 0,
+        "state": 2,
+        "reasons": [
+          0,
+          0
+        ]
+      },
+      "current_nominal_power": {
+        "value": 0,
+        "state": 2,
+        "reasons": [
+          0,
+          0
+        ]
+      },
+      "current_nominal_power_lower": {
+        "value": 0,
+        "state": 2,
+        "reasons": [
+          0,
+          0
+        ]
+      },
+      "current_nominal_power_upper": {
+        "value": 0,
+        "state": 2,
+        "reasons": [
+          0,
+          0
+        ]
+      },
+      "nominal_fixed_damage_hp": {
+        "value": 0,
+        "state": 2,
+        "reasons": [
+          0,
+          0
+        ]
+      },
+      "nominal_accuracy": {
+        "value": 0,
+        "state": 2,
+        "reasons": [
+          0,
+          0
+        ]
+      },
+      "priority": {
+        "value": 0,
+        "state": 0,
+        "reasons": [
+          0,
+          0
+        ]
+      },
+      "own_current_pp": {
+        "value": 0,
+        "state": 2,
+        "reasons": [
+          0,
+          0
+        ]
+      },
+      "own_max_pp": {
+        "value": 0,
+        "state": 2,
+        "reasons": [
+          0,
+          0
+        ]
+      }
+    },
+    "flags": {
+      "columns": [
+        "protect_blockable",
+        "bypasses_substitute",
+        "makes_contact"
+      ],
+      "values": [
+        1,
+        0,
+        1
+      ],
+      "states": [
+        0,
+        0,
+        0
+      ],
+      "reasons": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "fragment": {
+      "audit_id": "struggle",
+      "source_for_audit": {
+        "origin": "pinned engine fallback request; not an original owned move slot"
+      },
+      "fragment_only": true,
+      "external_binding_policy": "ENTITY:0=user, MOVE:0=request-generated Struggle, ACTION:0=its candidate; rebind all refs when composing candidates",
+      "this_move_local_slot": null,
+      "required_external_refs": [
+        {
+          "namespace": 1,
+          "id": 0
+        },
+        {
+          "namespace": 4,
+          "id": 0
+        },
+        {
+          "namespace": 3,
+          "id": 0
+        }
+      ],
+      "sets": [],
+      "records": [
+        {
+          "record_kind": 5,
+          "self_ref": {
+            "namespace": 5,
+            "id": 0
+          },
+          "owner_ref": {
+            "namespace": 4,
+            "id": 0
+          },
+          "values": [
+            7,
+            20,
+            {
+              "namespace": 1,
+              "id": 0
+            },
+            {
+              "namespace": 1,
+              "id": 0
+            },
+            17,
+            22,
+            0,
+            1,
+            1,
+            0,
+            {
+              "namespace": 6,
+              "id": 0
+            },
+            0,
+            0,
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            3,
+            7,
+            1,
+            0,
+            0.25,
+            0.95,
+            0,
+            0,
+            0,
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "states": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            2,
+            2,
+            2,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            0
+          ],
+          "reasons": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "record_kind": 5,
+          "self_ref": {
+            "namespace": 5,
+            "id": 1
+          },
+          "owner_ref": {
+            "namespace": 4,
+            "id": 0
+          },
+          "values": [
+            12,
+            27,
+            {
+              "namespace": 1,
+              "id": 0
+            },
+            {
+              "namespace": 4,
+              "id": 0
+            },
+            15,
+            8,
+            3,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "states": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "reasons": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "record_kind": 6,
+          "self_ref": {
+            "namespace": 6,
+            "id": 0
+          },
+          "owner_ref": {
+            "namespace": 4,
+            "id": 0
+          },
+          "values": [
+            2,
+            5,
+            {
+              "namespace": 4,
+              "id": 0
+            },
+            2,
+            0,
+            0,
+            1,
+            0
+          ],
+          "states": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            2
+          ],
+          "reasons": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "position_map_for_audit": {
+        "EFFECT:0": 0,
+        "EFFECT:1": 1,
+        "CONDITION:0": 2
+      },
+      "logical_for_audit": [
+        {
+          "kind": "EFFECT",
+          "key": "EFFECT:0",
+          "owner": "THIS_MOVE",
+          "fields": {
+            "effect_kind": "HP",
+            "operation": "RECOIL",
+            "source_ref": "ENTITY:0",
+            "target_ref": "ENTITY:0",
+            "target_scope": "USER",
+            "trigger": "PRIMARY",
+            "timing": "AFTER_DAMAGE_PATH",
+            "lifecycle_phase": "APPLICATION",
+            "nominal_probability": 1,
+            "condition_ref": "CONDITION:0",
+            "hp_effect_kind": "RECOIL",
+            "basis_ref": "USER",
+            "basis_measure": "MAX_HP",
+            "ratio_rule": "FIXED_RATIO",
+            "ratio": 0.25,
+            "nominal_hp_amount": 95,
+            "hp_damage_route": "DIRECT_DAMAGE"
+          }
+        },
+        {
+          "kind": "EFFECT",
+          "key": "EFFECT:1",
+          "owner": "THIS_MOVE",
+          "fields": {
+            "effect_kind": "PP_COST",
+            "operation": "SET",
+            "source_ref": "ENTITY:0",
+            "target_ref": "THIS_MOVE",
+            "target_scope": "RELATED_MOVE",
+            "trigger": "BASE_PP_CONSUMPTION",
+            "timing": "AT_EVENT",
+            "lifecycle_phase": "APPLICATION",
+            "numeric_value": 0
+          }
+        },
+        {
+          "kind": "CONDITION",
+          "key": "CONDITION:0",
+          "owner": "THIS_MOVE",
+          "fields": {
+            "condition_kind": "ATOM",
+            "subject_role": "EVENT_MOVE",
+            "subject_ref": "THIS_MOVE",
+            "property": "ACTUAL_DAMAGE_POSITIVE",
+            "comparator": "EQ",
+            "expected_numeric": 1
+          }
+        }
+      ],
+      "omissions_for_audit": [
+        "Unselected source flags remain omitted under the existing three-flag policy.",
+        "The positive-damage condition is a rule, not advance knowledge of a hit or future damage."
+      ],
+      "coverage": [
+        {
+          "source": "struggleRecoil",
+          "locations": [
+            "EFFECT:0",
+            "CONDITION:0"
+          ]
+        },
+        {
+          "source": "no_owned_pp_slot",
+          "locations": [
+            "EFFECT:1"
+          ]
+        }
+      ]
+    },
+    "mapping_for_audit": {
+      "original_owned_slot": null,
+      "request_move_index": 0,
+      "action_ref": {
+        "namespace": 3,
+        "id": 0
+      },
+      "move_ref": {
+        "namespace": 4,
+        "id": 0
+      },
+      "order": "/choose move struggle"
+    },
+    "public_derivation_for_audit": {
+      "own_max_hp": 383,
+      "nominal_recoil_hp": 95,
+      "normalization_divisor": 100
+    }
+  },
+  "not_tested": [
+    "Full observation matrix composition",
+    "Transformer inference/training",
+    "Teacher scoring special handling",
+    "Live client/server controller integration"
+  ]
+}

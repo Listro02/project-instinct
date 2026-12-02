@@ -1,0 +1,886 @@
+{
+  "_publication": {
+    "scope": "public_reading_copy",
+    "original_file_sha256": "4cd39db7ad3dcfc5dd5e2ac515ce23fdca7839e857af38481f7d7bd8f972dc09",
+    "note": "작성자 PC 경로를 자리표지로 바꿨다. 기록의 시드와 측정값 및 원본 해시 인용을 보존했다."
+  },
+  "preserved_sha256": {
+    "config/research/input-runtime-v1.json": "8dd1d61df3eb51f2794d3035ecf1dbd6864820aa0c518db1bfc555e24a472408",
+    "config/research/method-v1.json": "2eb311d94d8dd38c063a9e5f8656538b10a3c63bc2bc046d3e0d7f388afcf49a",
+    "config/research/run-v1.json": "4eec7345d917e2a451106883a550b483f357a5dda417fe7d7464bade3f68abb8",
+    "config/research/teams-v1.json": "03d3e9732708ff71fdcff44ff312c9528742e20c1ca623e94b7fcf794dff7f58",
+    "docs/input-contract-review.json": "fe72380ddc40d6b570e898c76c1548014ca05ee6470a2fe8bc075be9c489d316",
+    "docs/input-contract-v0.2.json": "4317cba75e2bc498eb7b892c45bbf6b0dd981e21f15547bf6b9c9a6b172e2bd8",
+    "docs/input-contract-v0.3.json": "300d096f9a62dd04806bcd88fc1d4ee0bd6c2c359e7c9aa6b8d1cfef5cad578d",
+    "docs/input-contract-v0.4.json": "d9c8623ee41c64b96db61886de664d9ec65d9f0e71a9d5916219e13ed682ca22",
+    "docs/input-contract-v0.5.json": "6ff7b3f863ec498b43fdb2b9bcdd77625af4604f9e9409659b2e1a29acd3cd80",
+    "docs/input-effect-definitions-v0.4.json": "96beb90620f43b80c6682235c72fee99e5510d9c55f2d4428149244d3ecc275e",
+    "docs/input-effect-definitions-v0.5.json": "d052a9dc4cc53dceaf1fa4a73512599b4b2652596340ff0b7bfacd5d506fe960",
+    "docs/input-effects-schema-v0.4.json": "3fe8058a76327f1ab7c1a1418f584b408d0c2276517fd335aab3e360cad07ba0",
+    "docs/input-effects-schema-v0.5.json": "a770b2ac47e9cfbe6db5fb1f2bee88992fd08a000ea2dbcbc202b723f067fb2a",
+    "docs/record-vectorization-proposal-v1.json": "3f44eb3f20149240cb46f3afffa4bc461dc3a57cb7d01e1d1b032a36f1ebee48",
+    "docs/record-vectorization-v1.1.json": "f64643dbf89ab3ce89fe1d18626aa8c5bb71d089b98508cced2376dbb6e732d4",
+    "docs/record-vectorization-v1.json": "97fc96440ff6c5046044495fd8dddcd81f78b2dabab8ff755ebea86248d0c1c9",
+    "docs/validation/2026-10-26-devices.json": "40585484ea0d3c572b1b2b7f8453386dd6a6594d6f88ca18288677ac1de0a382",
+    "docs/validation/2026-10-26-smoke.json": "9d14d2fc2abe016f9bafd5522a253c8ed39472cadb76f494cf91ec9b63376c25",
+    "docs/validation/2026-10-30-control.json": "d30b7f3576dabe8a808c1c1555e7b949fd3f4b6e83d0dc7c43d4d92903a46464",
+    "docs/validation/2026-10-30-seed-visibility.json": "9e6eb1e301eecf75ee80ba7613f0ece15d849dabfaad2c106e7cf9a87adbc459",
+    "docs/validation/2026-11-18-additional-team-candidates.json": "ac55fa60c63df41cbb1714b286b836bc5a960a796097fb431cc0c4767dd8f937",
+    "docs/validation/2026-11-18-four-groups-review.json": "6ad2d04c0452979ccfc76d2969bc96a02dd13ece8bfa8d030a811a248968c014",
+    "docs/validation/2026-11-18-gen4ou-rules.json": "2ba27e11977e1e2a4b743c19b5bac4b29427c03196529c1a9f5f8a0f2328edee",
+    "docs/validation/2026-11-18-move-review.json": "1765447552ba9c46b67444dcd29e83d360159272baf2799a3bc00ce928a965ef",
+    "docs/validation/2026-11-18-team-candidates.json": "2b4d388d6dec5bb108bb6e9eaeab5f8f03316463467919b69381c2cab9161ad7",
+    "docs/validation/2026-11-18-team-catalog.json": "546956248145eaff879da401c999822a9d6f87b04b619af799848805dc65c0b6",
+    "docs/validation/2026-11-18-team-leads.json": "2c2c03c6fde95d51b8989e6f6ec8c2d2bc44f964aedb7c8406791f7b648c785d",
+    "docs/validation/2026-11-18-team-lineage.json": "48d53a7e3e6158c169197ac1d0b8276e7c108db9fb919a51bdf37b93d15ba62b",
+    "docs/validation/2026-11-20-input-consistency-review.json": "0ab2bf219eb74cbb6624e6aba5888407f3ede2d1a5bd3d5c8e9c9adc669fbf50",
+    "docs/validation/2026-11-20-input-effects-review.json": "5538ba3fc08d56dbf4b7c2dbc7db9325cc03c567da7d728222cb9026c81d6350",
+    "docs/validation/2026-11-20-input-final-review.json": "c629041ba07adfa82be07a8a5f4014521f650c5e0e7d403db8656967c08a0943",
+    "docs/validation/2026-11-20-input-integration-review.json": "f6ff38b67873218af706b34c5112ced10f31e288532af8c3823c4aabddbdc9bc",
+    "docs/validation/2026-11-20-input-scope-review.json": "db0dc7c81f4df0b6608ea9383f5e1f82412efe03a4a2667e7356779ab5240f2e",
+    "docs/validation/2026-11-20-numeric-modifier-review.json": "0928d42fbbeaf63214fc89af95551ccbf3dcddc5f0f84c915a8fb1ac34605977",
+    "docs/validation/2026-11-21-struggle-input-review.json": "f0e63c061905ba03de2bf2a6a68992416ec59e0f88ba0d65c9240885795ce6c4",
+    "docs/validation/2026-11-21-struggle-interface-review.json": "6c4c7104f3d4cfea1560025e927e6eaf9da02fe95f05d8781bb220b9f38643e2",
+    "docs/validation/2026-11-21-struggle-mechanics-review.json": "6e968d376692af4bb04969bfcea9c5a899eeb9a54802782072f89dc35d27eb64",
+    "docs/validation/2026-11-22-variable-length-model.json": "9ca1b08f1b4eeb3707eab75ce539e65ebc97a00d82dc45c5a6843fe0733baa00",
+    "docs/validation/2026-11-23-encoder-design-check.json": "8a3e655b5a49f0c918561ade61610c81616dda134272f64261a4095136a1a653",
+    "docs/validation/2026-11-23-encoder-parameter-count.json": "6e7f441837b92aa754131c440a1ed0a6748563bbc63ddea070523d711f34d522",
+    "docs/validation/2026-11-23-padding-learning.json": "cabc21654a994592b480da5da4eaeafbde73e9bfc460ec63e361b3db018a05b5",
+    "docs/validation/2026-11-23-position-encoding-adoption.json": "bb6cd6d636e8eeef14dad9897742c4971f3d6b3c9e122f3bcbbeaaa6cb34f290",
+    "docs/validation/2026-11-23-record-vectorization-adoption.json": "ac2302489048e59d253c039eaf8e23244f8a9283d45d019b0e59be145ca3e063",
+    "docs/validation/2026-11-23-stat-scales.json": "94b7c44122e53125092c90e2d5b2f8e7a9e1bb64a670afbb438a11710f2e5397",
+    "docs/validation/2026-11-24-historical-battle-turns.json": "38e3d79312a599a8d2fb3c872bf5f3665a0d892e9149f979ba5fc29ab77fe00d",
+    "docs/validation/2026-11-24-iv-code-design-audit.json": "cd4cac562047a7c40b99c7fc9737c1ee763196913d1c53e7b0b0cb96f88e0b40",
+    "docs/validation/2026-11-24-p1-manifest-check.json": "bf6ae45b3ec274c4815b226c549795c9551aa41f35c3946716c29bf0bcd3fb70",
+    "docs/validation/2026-11-24-p2-client-check.json": "399bbcce4088915d3bf1da87ef8098889c0395b3eb6ca2af1d7b3b3a8a9a9e0e",
+    "docs/validation/2026-11-24-p3-model-check.json": "d35c0cf6602f3cea594793d9d4786998808db47c7ed0aa309b6a06e8328f4b6a",
+    "docs/validation/2026-11-24-p3-xpu-attempt.json": "d35c0cf6602f3cea594793d9d4786998808db47c7ed0aa309b6a06e8328f4b6a",
+    "docs/validation/2026-11-25-observation-coverage-audit.json": "f44c2dc8a58a7e2bb7b45565c890d9dbd1b4e1a15be4538d4d34abf220c7efce",
+    "docs/validation/2026-11-25-p3-check.json": "1d375a78a214e4e78d96a72d26c89378e4bd4ae301dfeb84b23c5cc518b08aa2",
+    "docs/validation/2026-11-25-p3-model-check.json": "28183512e4ff1266539f911102227383795b38d16a48f06bea4f6a3074c7ce09",
+    "docs/validation/2026-11-25-selected-hidden-power-audit.json": "167267e1390167c0a1bfbdf2051916354d03c572ee5c33d93159598b85f4003e",
+    "docs/validation/2026-11-25-weather-input-gap-review.json": "b5a7fa6fdddd07e1d8c2c43ba97b8b200ee9b7ff5bccb82e3770064efb72a41f",
+    "docs/paper_진행중.docx": "3f6922b88c4909c20e1149d92812d154735a3c34c7e31b8ab543d291ff79db00",
+    "docs/paper-outline.md": "95a2af2544606ecdcec12da0d2841bd316d7b0f2fe31d313eb3f46115a942558",
+    "docs/paper-section-2-references.md": "d37a98eb7bf6a8f8853bb8ea17ec1a02ddb30d89d09f7f45bc4a9702ee70ee9d",
+    "docs/paper-section-3-draft.md": "586e622dd55f5d317e49b45620664d042c2195aa3b24ee0eb9bc039d43352f4b",
+    "docs/paper-section-3-reviewed.md": "f68232ba437df1289060b61dd10951dc542dbc31fcdc6c64d08eb9b7eb747eb5",
+    "docs/paper-section-4-method-status.md": "7d806d21a86842f64746ffbbc17e55bad059a83e44c6a132617cd52671826d87",
+    "docs/input-contract-v0.6.json": "55ef354c36a24fe69b0539866e5f14fb83456db91106c585bcfab34603243cc1",
+    "docs/input-effects-schema-v0.6.json": "d64fab792dd64581ab029c5b2fc13296b58d28f984b16ece006060e5268c7643",
+    "docs/input-effect-definitions-v0.6.json": "0ba7c0bc0e91eca930843cb886b0985a4d9a585ae21a032122dfa48d6eed17db",
+    "docs/record-vectorization-v1.2.json": "c1030d024d38c5c5feb7961df4c7cf317f52c750b8d9fad8df6a452ae1cd028c",
+    "docs/encoder-config-v1.1.json": "95c423778fed336c9a078c8da12ffefa6e67caa7edd9e0d506208d373bbab821",
+    "config/research/input-runtime-v2.json": "df12a258abe05ec0f89aa02ad613a2024db807cc48dcc0083ef8c41197331605",
+    "config/research/method-v2.json": "448704d3ee82be049bba7cecfc468185092cf732047a91a5f7153a5440712348",
+    "config/research/run-v2.json": "41b21739c55c395d81ff5329dda2a87c08a926cad5af41b96ad44dda60ac1312",
+    "work\\learning-runs\\p5-20261125\\rl\\latest.pt": "e92cea66c253fdef9e86128d7312d9ffa6aea43466cea1468ab1ace880e961df",
+    "work\\learning-runs\\p5-20261125\\bc\\latest.pt": "72d93a6386edbaaa159140508e5ccc2610b0f871bba4316bb5e62bfd2144b67e",
+    "docs\\validation\\2026-11-25-p5-check.json": "81a938749693638036478015b178c86887ddeefd1b5a1b3ceee0a319e1a34bd9",
+    "docs\\validation\\2026-11-25-fixed-memory-check.json": "034fe90d78138acf8af3423a6e2c4ca6f74064c94b49968462a3eacd21168469"
+  },
+  "paired": {
+    "bc": {
+      "rounds": [
+        {
+          "index": 1,
+          "uncached_update_seconds": 2.915356300014537,
+          "cached_update_seconds": 1.97644020000007,
+          "cached_save_seconds": 12.436708099965472,
+          "losses_gradients_weights_optimizer_rng_progress_exact": true
+        },
+        {
+          "index": 2,
+          "uncached_update_seconds": 2.4584626000141725,
+          "cached_update_seconds": 1.8765007000183687,
+          "cached_save_seconds": 0.12218400003621355,
+          "losses_gradients_weights_optimizer_rng_progress_exact": true
+        },
+        {
+          "index": 3,
+          "uncached_update_seconds": 2.5101942000328563,
+          "cached_update_seconds": 1.8673950000084005,
+          "cached_save_seconds": 0.14824720000615343,
+          "losses_gradients_weights_optimizer_rng_progress_exact": true
+        }
+      ],
+      "initial_load_seconds": {
+        "uncached": 33.01821160002146,
+        "cached": 36.74231770000188
+      },
+      "resume_exact": true,
+      "input_cache": {
+        "hits": 64,
+        "misses": 265,
+        "entries": 265,
+        "records": 66283
+      }
+    },
+    "rl": {
+      "rounds": [
+        {
+          "index": 1,
+          "uncached_update_seconds": 2.092434999998659,
+          "cached_update_seconds": 1.3013135999790393,
+          "cached_save_seconds": 25.16933910001535,
+          "losses_gradients_weights_optimizer_rng_progress_exact": true
+        },
+        {
+          "index": 2,
+          "uncached_update_seconds": 2.0826942999847233,
+          "cached_update_seconds": 1.3466176000074483,
+          "cached_save_seconds": 0.1972488000174053,
+          "losses_gradients_weights_optimizer_rng_progress_exact": true
+        },
+        {
+          "index": 3,
+          "uncached_update_seconds": 1.9016516999690793,
+          "cached_update_seconds": 1.2103739000158384,
+          "cached_save_seconds": 0.1940351000521332,
+          "losses_gradients_weights_optimizer_rng_progress_exact": true
+        }
+      ],
+      "initial_load_seconds": {
+        "uncached": 49.422578599944245,
+        "cached": 55.71135850000428
+      },
+      "resume_exact": true,
+      "input_cache": {
+        "hits": 64,
+        "misses": 411,
+        "entries": 411,
+        "records": 106573
+      }
+    }
+  },
+  "audit": [
+    {
+      "role": "bc_train",
+      "directory": "work\\learning-runs\\p5-20261125\\teacher\\20261125-123604-8ec32b49\\episode-0001-attempt-1",
+      "uncached_seconds": 0.23817219998454675,
+      "cold_cached_seconds": 0.5788380000158213,
+      "warm_seconds": [
+        0.04725410003447905,
+        0.048106800008099526,
+        0.04587739997077733
+      ],
+      "outputs_exact": true,
+      "cache_stats": {
+        "hits": 3,
+        "misses": 2,
+        "unstable": 0
+      }
+    },
+    {
+      "role": "rl_train",
+      "directory": "work\\learning-runs\\p5-20261125\\rl\\battles\\20261125-125552-0723db22\\episode-0001-attempt-1",
+      "uncached_seconds": 0.14361180004198104,
+      "cold_cached_seconds": 0.46879020001506433,
+      "warm_seconds": [
+        0.06356360000791028,
+        0.0631779000395909,
+        0.05906259996118024
+      ],
+      "outputs_exact": true,
+      "cache_stats": {
+        "hits": 3,
+        "misses": 2,
+        "unstable": 0
+      }
+    }
+  ],
+  "live": {
+    "evaluation_seconds": 278.9333442999632,
+    "initial_model": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+    "development": {
+      "cycle": 0,
+      "checkpoint": "bc-selected",
+      "wins": 4,
+      "losses": 20,
+      "draws": 0,
+      "mean_return": -0.6666666666666666,
+      "results": [
+        {
+          "condition_id": "development_combat/c0/T09-T29/r1",
+          "normal_completion": true,
+          "outcome": "loss",
+          "seeds": {
+            "engine": [
+              43975,
+              14225,
+              29875,
+              34531
+            ],
+            "p1_policy": null,
+            "p2_policy": 4959645649679920924
+          },
+          "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+          "directory": "<PROJECT_ROOT>\\work\\learning-runs\\reuse-20261125\\live\\battles\\20261125-145538-47c3c3b4\\episode-0001-attempt-1"
+        },
+        {
+          "condition_id": "development_combat/c0/T09-T29/r2",
+          "normal_completion": true,
+          "outcome": "loss",
+          "seeds": {
+            "engine": [
+              19861,
+              42527,
+              36714,
+              3900
+            ],
+            "p1_policy": null,
+            "p2_policy": 8691428984566525018
+          },
+          "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+          "directory": "<PROJECT_ROOT>\\work\\learning-runs\\reuse-20261125\\live\\battles\\20261125-145553-32e8decf\\episode-0001-attempt-1"
+        },
+        {
+          "condition_id": "development_combat/c0/T09-T16/r1",
+          "normal_completion": true,
+          "outcome": "loss",
+          "seeds": {
+            "engine": [
+              17519,
+              7007,
+              18974,
+              42009
+            ],
+            "p1_policy": null,
+            "p2_policy": 6835315552157072083
+          },
+          "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+          "directory": "<PROJECT_ROOT>\\work\\learning-runs\\reuse-20261125\\live\\battles\\20261125-145605-c34e787e\\episode-0001-attempt-1"
+        },
+        {
+          "condition_id": "development_combat/c0/T09-T16/r2",
+          "normal_completion": true,
+          "outcome": "loss",
+          "seeds": {
+            "engine": [
+              48145,
+              50297,
+              22554,
+              51688
+            ],
+            "p1_policy": null,
+            "p2_policy": 3576625533333177014
+          },
+          "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+          "directory": "<PROJECT_ROOT>\\work\\learning-runs\\reuse-20261125\\live\\battles\\20261125-145617-0e8fe8fb\\episode-0001-attempt-1"
+        },
+        {
+          "condition_id": "development_combat/c0/T09-T04/r1",
+          "normal_completion": true,
+          "outcome": "win",
+          "seeds": {
+            "engine": [
+              61712,
+              46141,
+              39541,
+              24842
+            ],
+            "p1_policy": null,
+            "p2_policy": 5235808873447562360
+          },
+          "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+          "directory": "<PROJECT_ROOT>\\work\\learning-runs\\reuse-20261125\\live\\battles\\20261125-145630-9be68e48\\episode-0001-attempt-1"
+        },
+        {
+          "condition_id": "development_combat/c0/T09-T04/r2",
+          "normal_completion": true,
+          "outcome": "loss",
+          "seeds": {
+            "engine": [
+              59923,
+              45874,
+              51332,
+              14170
+            ],
+            "p1_policy": null,
+            "p2_policy": 7250999476414505770
+          },
+          "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+          "directory": "<PROJECT_ROOT>\\work\\learning-runs\\reuse-20261125\\live\\battles\\20261125-145642-0d38f3e9\\episode-0001-attempt-1"
+        },
+        {
+          "condition_id": "development_combat/c0/T29-T09/r1",
+          "normal_completion": true,
+          "outcome": "loss",
+          "seeds": {
+            "engine": [
+              38000,
+              4523,
+              5821,
+              12156
+            ],
+            "p1_policy": null,
+            "p2_policy": 4494226061558274043
+          },
+          "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+          "directory": "<PROJECT_ROOT>\\work\\learning-runs\\reuse-20261125\\live\\battles\\20261125-145653-06de2751\\episode-0001-attempt-1"
+        },
+        {
+          "condition_id": "development_combat/c0/T29-T09/r2",
+          "normal_completion": true,
+          "outcome": "loss",
+          "seeds": {
+            "engine": [
+              27456,
+              563,
+              5074,
+              55338
+            ],
+            "p1_policy": null,
+            "p2_policy": 3179192462745197466
+          },
+          "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+          "directory": "<PROJECT_ROOT>\\work\\learning-runs\\reuse-20261125\\live\\battles\\20261125-145706-d1f1667d\\episode-0001-attempt-1"
+        },
+        {
+          "condition_id": "development_combat/c0/T29-T16/r1",
+          "normal_completion": true,
+          "outcome": "loss",
+          "seeds": {
+            "engine": [
+              35763,
+              17442,
+              20455,
+              39783
+            ],
+            "p1_policy": null,
+            "p2_policy": 3970356768323054827
+          },
+          "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+          "directory": "<PROJECT_ROOT>\\work\\learning-runs\\reuse-20261125\\live\\battles\\20261125-145718-dae709ae\\episode-0001-attempt-1"
+        },
+        {
+          "condition_id": "development_combat/c0/T29-T16/r2",
+          "normal_completion": true,
+          "outcome": "loss",
+          "seeds": {
+            "engine": [
+              33968,
+              42363,
+              56396,
+              31391
+            ],
+            "p1_policy": null,
+            "p2_policy": 8545775413173663819
+          },
+          "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+          "directory": "<PROJECT_ROOT>\\work\\learning-runs\\reuse-20261125\\live\\battles\\20261125-145727-d90993d5\\episode-0001-attempt-1"
+        },
+        {
+          "condition_id": "development_combat/c0/T29-T04/r1",
+          "normal_completion": true,
+          "outcome": "loss",
+          "seeds": {
+            "engine": [
+              16954,
+              54466,
+              19501,
+              3782
+            ],
+            "p1_policy": null,
+            "p2_policy": 8941046385229211476
+          },
+          "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+          "directory": "<PROJECT_ROOT>\\work\\learning-runs\\reuse-20261125\\live\\battles\\20261125-145737-b3b29c00\\episode-0001-attempt-1"
+        },
+        {
+          "condition_id": "development_combat/c0/T29-T04/r2",
+          "normal_completion": true,
+          "outcome": "win",
+          "seeds": {
+            "engine": [
+              40013,
+              1782,
+              18627,
+              40929
+            ],
+            "p1_policy": null,
+            "p2_policy": 6038610157501969516
+          },
+          "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+          "directory": "<PROJECT_ROOT>\\work\\learning-runs\\reuse-20261125\\live\\battles\\20261125-145748-d614ea0d\\episode-0001-attempt-1"
+        },
+        {
+          "condition_id": "development_combat/c0/T16-T09/r1",
+          "normal_completion": true,
+          "outcome": "loss",
+          "seeds": {
+            "engine": [
+              37545,
+              39478,
+              9721,
+              54435
+            ],
+            "p1_policy": null,
+            "p2_policy": 5424819875190646213
+          },
+          "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+          "directory": "<PROJECT_ROOT>\\work\\learning-runs\\reuse-20261125\\live\\battles\\20261125-145802-784f80af\\episode-0001-attempt-1"
+        },
+        {
+          "condition_id": "development_combat/c0/T16-T09/r2",
+          "normal_completion": true,
+          "outcome": "loss",
+          "seeds": {
+            "engine": [
+              10970,
+              42060,
+              16497,
+              34794
+            ],
+            "p1_policy": null,
+            "p2_policy": 921077074907441550
+          },
+          "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+          "directory": "<PROJECT_ROOT>\\work\\learning-runs\\reuse-20261125\\live\\battles\\20261125-145811-d43a831d\\episode-0001-attempt-1"
+        },
+        {
+          "condition_id": "development_combat/c0/T16-T29/r1",
+          "normal_completion": true,
+          "outcome": "loss",
+          "seeds": {
+            "engine": [
+              49308,
+              40617,
+              8578,
+              46977
+            ],
+            "p1_policy": null,
+            "p2_policy": 5935814027331146292
+          },
+          "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+          "directory": "<PROJECT_ROOT>\\work\\learning-runs\\reuse-20261125\\live\\battles\\20261125-145819-eec9f34a\\episode-0001-attempt-1"
+        },
+        {
+          "condition_id": "development_combat/c0/T16-T29/r2",
+          "normal_completion": true,
+          "outcome": "loss",
+          "seeds": {
+            "engine": [
+              39705,
+              55741,
+              3352,
+              39893
+            ],
+            "p1_policy": null,
+            "p2_policy": 7128424025893536731
+          },
+          "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+          "directory": "<PROJECT_ROOT>\\work\\learning-runs\\reuse-20261125\\live\\battles\\20261125-145829-5e82376a\\episode-0001-attempt-1"
+        },
+        {
+          "condition_id": "development_combat/c0/T16-T04/r1",
+          "normal_completion": true,
+          "outcome": "loss",
+          "seeds": {
+            "engine": [
+              53163,
+              13055,
+              56357,
+              19348
+            ],
+            "p1_policy": null,
+            "p2_policy": 804677361844066112
+          },
+          "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+          "directory": "<PROJECT_ROOT>\\work\\learning-runs\\reuse-20261125\\live\\battles\\20261125-145839-5cd6abcf\\episode-0001-attempt-1"
+        },
+        {
+          "condition_id": "development_combat/c0/T16-T04/r2",
+          "normal_completion": true,
+          "outcome": "loss",
+          "seeds": {
+            "engine": [
+              20730,
+              62319,
+              58497,
+              40757
+            ],
+            "p1_policy": null,
+            "p2_policy": 8422805270571576513
+          },
+          "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+          "directory": "<PROJECT_ROOT>\\work\\learning-runs\\reuse-20261125\\live\\battles\\20261125-145848-ddbe5e49\\episode-0001-attempt-1"
+        },
+        {
+          "condition_id": "development_combat/c0/T04-T09/r1",
+          "normal_completion": true,
+          "outcome": "loss",
+          "seeds": {
+            "engine": [
+              34849,
+              55502,
+              28705,
+              30663
+            ],
+            "p1_policy": null,
+            "p2_policy": 1369523427005406852
+          },
+          "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+          "directory": "<PROJECT_ROOT>\\work\\learning-runs\\reuse-20261125\\live\\battles\\20261125-145857-66661c16\\episode-0001-attempt-1"
+        },
+        {
+          "condition_id": "development_combat/c0/T04-T09/r2",
+          "normal_completion": true,
+          "outcome": "loss",
+          "seeds": {
+            "engine": [
+              43290,
+              12994,
+              49358,
+              62902
+            ],
+            "p1_policy": null,
+            "p2_policy": 8175260807202844861
+          },
+          "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+          "directory": "<PROJECT_ROOT>\\work\\learning-runs\\reuse-20261125\\live\\battles\\20261125-145909-93442332\\episode-0001-attempt-1"
+        },
+        {
+          "condition_id": "development_combat/c0/T04-T29/r1",
+          "normal_completion": true,
+          "outcome": "loss",
+          "seeds": {
+            "engine": [
+              10750,
+              7024,
+              39431,
+              13838
+            ],
+            "p1_policy": null,
+            "p2_policy": 2193448316908424599
+          },
+          "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+          "directory": "<PROJECT_ROOT>\\work\\learning-runs\\reuse-20261125\\live\\battles\\20261125-145920-5b273936\\episode-0001-attempt-1"
+        },
+        {
+          "condition_id": "development_combat/c0/T04-T29/r2",
+          "normal_completion": true,
+          "outcome": "loss",
+          "seeds": {
+            "engine": [
+              49864,
+              31444,
+              2033,
+              3532
+            ],
+            "p1_policy": null,
+            "p2_policy": 4097366878284948339
+          },
+          "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+          "directory": "<PROJECT_ROOT>\\work\\learning-runs\\reuse-20261125\\live\\battles\\20261125-145930-7ef06834\\episode-0001-attempt-1"
+        },
+        {
+          "condition_id": "development_combat/c0/T04-T16/r1",
+          "normal_completion": true,
+          "outcome": "win",
+          "seeds": {
+            "engine": [
+              40486,
+              62402,
+              35928,
+              19936
+            ],
+            "p1_policy": null,
+            "p2_policy": 5135399665892866364
+          },
+          "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+          "directory": "<PROJECT_ROOT>\\work\\learning-runs\\reuse-20261125\\live\\battles\\20261125-145946-778d16ed\\episode-0001-attempt-1"
+        },
+        {
+          "condition_id": "development_combat/c0/T04-T16/r2",
+          "normal_completion": true,
+          "outcome": "win",
+          "seeds": {
+            "engine": [
+              36666,
+              22154,
+              826,
+              34528
+            ],
+            "p1_policy": null,
+            "p2_policy": 8491924707714307093
+          },
+          "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+          "directory": "<PROJECT_ROOT>\\work\\learning-runs\\reuse-20261125\\live\\battles\\20261125-150001-2dad9670\\episode-0001-attempt-1"
+        }
+      ]
+    },
+    "weights_unchanged_by_evaluation": true,
+    "seed_shape_recovery": {
+      "archive": "work\\learning-runs\\reuse-20261125\\live\\latest-before-seed-shape.pt",
+      "sha256": "2efec8b20d63e8bdaf6324d728bda03f7c06b10edc2e3ef4ff8c01805aeb6369",
+      "sources": {
+        "instinct/learning_data.py": {
+          "before": "eff96d80a89494fd491ed7ffeef3a2ebbae32a860f094d3b172d98e4abd5eaf8",
+          "after": "c91b257678a55850b530d4b04f1da8ef7b28e1446cce2696fa406a60b0c29672"
+        }
+      },
+      "completed_game_reused": true,
+      "duplicate_games": 0,
+      "first_segment_seconds": 17.22265570005402,
+      "diagnostic_reload_seconds": 2.9402705999673344,
+      "ingest_seconds": 10.693884300009813
+    },
+    "connection_review": {
+      "archive_sha256": "cf794c3900781d89c8f37e52e7e8eea1782a82728811a68c4b4f0b14c2383b99",
+      "failed_directory": "work\\learning-runs\\reuse-20261125\\live\\battles\\20261125-150722-6bf5f8f4\\episode-0001-attempt-1",
+      "original_reason": "implementation_error",
+      "reviewed_reason": "temporary websocket startup/handshake failure before any observations",
+      "additional_retry": 1,
+      "same_condition_model_and_seeds": true,
+      "failed_attempt_seconds": 5.5939999999827705,
+      "diagnostic_reload_seconds": 47.70273710001493,
+      "failed_attempt_excluded_from_learning": true
+    },
+    "collect_and_verify_seconds": 279.6766557000228,
+    "decisions": 411,
+    "collection_time_basis": "cumulative active time, includes failed connection and reviewed ingestion; excludes operator pauses/diagnostic reload",
+    "update_and_save_seconds": 56.63229340000544,
+    "history": {
+      "checkpoint": "rl-c01-b01",
+      "steps": 26,
+      "decisions": 411,
+      "targets_sha256": "e89407741f5bb5ce81b3636f3d3ec5cc195e4312a422ff7ac805f3f366ce2183",
+      "model_version_in": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+      "model_version_out": "a5e077251e0686c13d928d85e75ebec38ce4606e7c1f1014eb51dbac1f155508",
+      "epochs": [
+        {
+          "actor_loss": 0.1560789089278293,
+          "value_loss": 0.9530493142831065,
+          "n": 411
+        },
+        {
+          "actor_loss": 0.1373687508151189,
+          "value_loss": 0.8803760951742928,
+          "n": 411
+        }
+      ]
+    },
+    "final_model": "a5e077251e0686c13d928d85e75ebec38ce4606e7c1f1014eb51dbac1f155508",
+    "matches_original_p5_final_weights": true,
+    "end_to_end_seconds": 615.2422933999915,
+    "resources": {
+      "platform": "Windows-11-10.0.26300-SP0",
+      "pid": 17840,
+      "measured": true,
+      "process_rss_bytes": 1703890944,
+      "process_peak_rss_bytes": 3668578304,
+      "available_system_bytes": 10738233344,
+      "total_system_bytes": 33834049536,
+      "warnings": [],
+      "memory_targets_are_guidance": true
+    },
+    "evidence_cache": {
+      "hits": 1,
+      "misses": 2,
+      "unstable": 0
+    },
+    "normal_games": 32,
+    "interrupted_connection_attempts": 1,
+    "checkpoint": "work\\learning-runs\\reuse-20261125\\live\\latest.pt"
+  },
+  "budget_planning": {
+    "development24_seconds": 278.9333442999632,
+    "collection8_and_two_passes_seconds": 336.30894910002826,
+    "formula": "T(c)=E+c*(7*B+E)",
+    "cycle_minutes": {
+      "1": 48.53382220500207,
+      "2": 92.41875533833809,
+      "3": 136.3036884716741,
+      "4": 180.18862160501013,
+      "5": 224.07355473834613
+    },
+    "adopted_limit_seconds": 7200,
+    "unchanged": true,
+    "caveats": [
+      "One measured 8-game block and one development round, not a full-cycle measurement.",
+      "Later models can change game length, decisions and record distribution.",
+      "Startup/resume and interruptions must be added when budgeting separate processes.",
+      "Maximum five cycles remains a ceiling; this diagnostic does not approve a larger budget."
+    ]
+  },
+  "status": "passed_record_and_closed_episode_reuse",
+  "date": "2026-11-25",
+  "commands": [
+    "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python scripts/check_reuse.py --stage all",
+    "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python scripts/check_reuse.py --stage live",
+    "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python scripts/check_reuse.py --stage recover",
+    "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python scripts/check_reuse.py --stage connection",
+    "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python scripts/check_reuse.py --stage report"
+  ],
+  "initial_script_sha256": "0b8bcc81dd57e1a1ede376e2d4e4342e8d527d2034fbc7c463cbdbf1b85bca46",
+  "source_sha256": {
+    "config/research/run-v2.json": "41b21739c55c395d81ff5329dda2a87c08a926cad5af41b96ad44dda60ac1312",
+    "config/showdown.json": "8a9336e1c58b890fd2faf59b19a35ad32e56f480a4b7f8c45c3af1a0472a32fd",
+    "config/research/teams-v1.json": "03d3e9732708ff71fdcff44ff312c9528742e20c1ca623e94b7fcf794dff7f58",
+    "config/research/method-v2.json": "448704d3ee82be049bba7cecfc468185092cf732047a91a5f7153a5440712348",
+    "docs/input-contract-v0.6.json": "55ef354c36a24fe69b0539866e5f14fb83456db91106c585bcfab34603243cc1",
+    "docs/input-effects-schema-v0.6.json": "d64fab792dd64581ab029c5b2fc13296b58d28f984b16ece006060e5268c7643",
+    "docs/input-effect-definitions-v0.6.json": "0ba7c0bc0e91eca930843cb886b0985a4d9a585ae21a032122dfa48d6eed17db",
+    "docs/record-vectorization-v1.2.json": "c1030d024d38c5c5feb7961df4c7cf317f52c750b8d9fad8df6a452ae1cd028c",
+    "docs/encoder-config-v1.1.json": "95c423778fed336c9a078c8da12ffefa6e67caa7edd9e0d506208d373bbab821",
+    "config/research/input-runtime-v2.json": "df12a258abe05ec0f89aa02ad613a2024db807cc48dcc0083ef8c41197331605",
+    "work/team-review/2026-11-18/a-original.txt": "1f72af0ac1b51e49af820983bd34fc90c44e9d9461acfb0de8dd2ba426040367",
+    "docs/validation/2026-11-18-team-catalog.json": "546956248145eaff879da401c999822a9d6f87b04b619af799848805dc65c0b6",
+    "work/team-review/2026-11-18/additional/t26-excal-balance.txt": "87d4252c3f54ed0f3b485df637c5b2442d050e3f8b49aa73d4158d614149eb4c",
+    "docs/validation/2026-11-18-additional-team-candidates.json": "ac55fa60c63df41cbb1714b286b836bc5a960a796097fb431cc0c4767dd8f937",
+    "work/team-review/2026-11-18/expanded/10-nidomilo.txt": "a2e561b7f722ae397835873c68d86c7a6daf4c2dd7b87ce3e92c7137c97b765b",
+    "work/team-review/2026-11-18/expanded/18-blue-heaven.txt": "a39b608dcb4312522ffed5c95c0d74a59414c5cb31309db2034fc3395d209d3b",
+    "work/team-review/2026-11-18/c-original.txt": "cc577dea484c9d1374c2a652023b137ed59344baa1507eb41ee569b553dc3860",
+    "work/team-review/2026-11-18/expanded/15-sd-scizor.txt": "e2a3f0afba284650b8c7d7b63e245dfdd6c39182c94904d78f90525aeda6afd0",
+    "work/team-review/2026-11-18/expanded/11-i-crawled.txt": "dc9a09ca129a5cf77f8f996bd242c20dfee5b08538d9e81118e0f56c806b491a",
+    "work/team-review/2026-11-18/additional/t27-withering-away.txt": "febe7f238496a6c85cdc7522b304570da410e0850cc7671524951454f3d958d6",
+    "work/team-review/2026-11-18/expanded/09-uxie-zapmie.txt": "4350f88b79baada308fe0cad95bd0818ba21e84e5bc52854b43364657c1670d9",
+    "work/team-review/2026-11-18/additional/t29-hippowdon-milotic-gengar.txt": "8ec634af167a27dac6c15943ef41efc74f9f3a4ba7a9da92985e158f063d9003",
+    "work/team-review/2026-11-18/expanded/16-zapdos-ho.txt": "f2e136e8235c94ee2eb441a664cbad927d0566eed2dd163e48f7d6bc35a9dc4b",
+    "work/team-review/2026-11-18/d-original.txt": "269da048c6e54ab33cb1fb82941618c7978d07652889ab6e1605d944d3815fc2",
+    "work/team-review/2026-11-18/additional/t22-forretress-zapdos.txt": "828e5a417e7486922a7004817ec7da3090296f8cdb064b322f3f96612f9694bf",
+    "work/team-review/2026-11-18/b-original.txt": "8fbb9e957d1bdab31afc92bbc9102041f9e829c7aaf822281845910329c395c4",
+    "work/team-review/2026-11-18/expanded/19-dragonite-boom.txt": "219bd24501f98b13a387a901b4808d83345c3a58f5b795e6bb802c77ce1a9f74",
+    "work/team-review/2026-11-18/expanded/08-double-water.txt": "0360489fa6e98b9b8a4cea2554b065c9f4077a71e15a1d04a707d3309eb8b3b3",
+    "instinct/__init__.py": "ff49ee2a8dcf6766fd4b6c4dccd438b3363a96d3f7c7683d600465c096b1c69e",
+    "instinct/arena.py": "9d6e19a932951c82cb0c9a258251fdb1002979ad28685328a42c986f5b722ae3",
+    "instinct/candidate_model.py": "ddf1b564d1a17f295bf189c734e8540686a504e224181bb836b9fc823ae366ab",
+    "instinct/checkpoint_storage.py": "b4b21d209ce4a7b2be1fba3caa1e7d66516c29677e938ecfd76fb81849bdfb5d",
+    "instinct/control.py": "4e7471ae5c0d91b7b532a8b042dc949c187a25664e9e598e0363ee1881b0e713",
+    "instinct/doctor.py": "fbde5b83c2e7d26a5c25d74ce69efae5358e895894420eb026f30836465270da",
+    "instinct/evidence_cache.py": "90dd0fc1a338d65897261e84beff9228abc877cd28d027569e3787fde0d223e8",
+    "instinct/fixed_data.py": "a3a5f0ab9b88e0f9aef81a0b9e3157d06ad534d742195d9aa7cf0cff328ef73a",
+    "instinct/learning.py": "eb507b69b27b1ca7c3f0f81307bc144201b2f4f22528465e55db5df9b7095f4f",
+    "instinct/learning_data.py": "c91b257678a55850b530d4b04f1da8ef7b28e1446cce2696fa406a60b0c29672",
+    "instinct/learning_resources.py": "b4641298acb9ee3372b5e3eae826bf102807d2532684256ef17581c9a62a2037",
+    "instinct/learning_run.py": "81a8ab5f0fb5bc600a38a60a82f986240b6e917de63568cb174b559d4791bc4a",
+    "instinct/lifecycle.py": "c81d01c33870e6dbf273400cc1dc1351a177596a66510691b51e2f869e5f2b50",
+    "instinct/model_input.py": "dd38203037c2b71d7f7e27c7f011712942d9e5cab71c1509a672d207166ecc12",
+    "instinct/observation_input.py": "cd1141fc9e3e481bbf758cfd17e7ebf4b825040b729d71c9b6b2d9b144ae82a0",
+    "instinct/prepared_input.py": "f8988697267d767f379c393df260a44e992672674a1b5abe1479fa8bec8ffd62",
+    "instinct/public_state.py": "1319531d9d4af4a1513e0626d9902d705621d9a287f860d3d7719acca285973a",
+    "instinct/records.py": "66d289c33f8fb4eeb3ef71263ceb25999018699f391c10098190a60dcfb646f7",
+    "instinct/repro.py": "0b2397ecd8c1d74c2107d9c2203b4572c2a34223a36340320d0afb97c3cc10e6",
+    "instinct/research.py": "7e12c2960a9f321c5fcabb10249a2f6698986ed5dccd00271c3f3aee0dcb7de2",
+    "instinct/research_run.py": "3ae1f122d1aec9b883ada90012a69250be9b8f50c25da5de0c36e7b51d601594",
+    "instinct/seeded-server.cjs": "74020a959fac8ca08288bbe8be2a6141ea5b67603083e41b400542212f2910f4",
+    "instinct/server.py": "23d138817e942fcbcf61a1414014eea7c79f3f4168cd7ff755dc5049fe3ca171",
+    "instinct/smoke.py": "e16f47ab281f2e6d900758a1718416d4cd986ef40e91cb6fb32b661b996dd638",
+    "instinct/teacher.py": "22b3ced4996a7583eff1dcfb455b38234011ea431224a6699398fb5bfe245a40",
+    "instinct/visibility.py": "8ae777d10e86c944682e240eaf34d72d4fb617c622db26de084447241bb0a62a",
+    "tests/test_checkpoint_storage.py": "60961cc6752decdefb5feb535fea00ddb1f524756060a68085b2822022fc5186",
+    "tests/test_control.py": "bd48ed05b73d5199f758940e7dfe1be9dc035c33a5e222f7043ea4d8cc326363",
+    "tests/test_fixed_data.py": "fb73fad37aa84aa77bf1c08d82dfb7ae2911e2669a08fb79bf40045099658105",
+    "tests/test_input_v2.py": "9b314dd17435e9045cf07ca527be4f8660610b453408f217c34122def43bef2a",
+    "tests/test_learning.py": "805e0143a86179223895c664b35f2491b6136c096b78a6c6f97664982c21e78b",
+    "tests/test_lifecycle.py": "5537aaeb44da5a9722c9b6d3182368bf6936f8e1f52294c0f78cf7486dd6af46",
+    "tests/test_model_pipeline.py": "59b4133554e2b3fd45ea1958495706346bf8fcd3f395952d176c9feae67b349b",
+    "tests/test_research.py": "f46df8c4a5ca9d00c333b4b50c2db8d924f13ff6952dcdd10cff3db4ce1c8a1d",
+    "tests/test_reuse.py": "1cd6a18586958f8c80b79685fb6d52d9f41505c8d37d0f39d4dfa2ee0df545b1",
+    "tests/test_teacher.py": "311584816e23f81e7be523941733b885119ce3e5195ab633b58499523ea1fbf5",
+    "tests/test_visibility.py": "0677ae507de632ed5c0f208521de612556af69ef3c6b841693ad1bf03e1ae31d",
+    "pyproject.toml": "d74715e45c6ad6a58e586888f95e39c4fb29a473da5a23a7b751761bf7d7f027",
+    "uv.lock": "2b85cdd1ecd4539fe810e194a2491b6417cba15ca953a92fb16e2491a308fb5b",
+    "config/showdown-local.cjs": "a229d1af454325b41592da0c66eb5be946a9ac6a5215901d7a53f7a300fb87fc",
+    "docs/iv-implementation-validation-plan.md": "1004d6c6c2e2cf55f85570deba6e57bdda31225457069cda1bfa13484f6ae63d",
+    "docs/research-plan.md": "01e5dbced3ba5cb650dace061a08a5d20a4cff85371fa79933fde72abc6de424",
+    "docs/imitation-policy-discussion.md": "50373c922a46ba60be4227600342933f5fbea9a853ce879d71fa60892e9797fd",
+    "docs/action-selection-proposal.md": "0d59877ccc0fdd6440509bfd69b75c222411da8b37fe4d8744bf284d1d34fd98",
+    "docs/rl-training-procedure-proposal.md": "f878021d1eb42f25c80458155a8d9cf55eff74827f9d1f2dc2ca96913bbfd6d7",
+    "docs/decisions.md": "18d561a949193d6048a9520f5f8e33c6009592a352ab26106800b4d0c84368b8",
+    "scripts/check_reuse.py": "28a0a0c3ca7d4f02eb1c028ab6b84916ea87d14f1c62cb19b8ec72b6fe92b693"
+  },
+  "software": {
+    "torch": "2.14.1+xpu",
+    "device": "cpu",
+    "cpu_threads": 2
+  },
+  "cache_limits": {
+    "input_samples": 512,
+    "input_records": 131072,
+    "evidence_entries": 4,
+    "evidence_input_bytes": 67108864
+  },
+  "cache_lifetime": "process_only; rebuilt and revalidated on resume",
+  "unchanged_design": true,
+  "full_research_training": false,
+  "stage_runtime_source_note": {
+    "paired_audit_and_first_live_before_seed_shape_repair": {
+      "instinct/__init__.py": "ff49ee2a8dcf6766fd4b6c4dccd438b3363a96d3f7c7683d600465c096b1c69e",
+      "instinct/arena.py": "9d6e19a932951c82cb0c9a258251fdb1002979ad28685328a42c986f5b722ae3",
+      "instinct/candidate_model.py": "ddf1b564d1a17f295bf189c734e8540686a504e224181bb836b9fc823ae366ab",
+      "instinct/checkpoint_storage.py": "b4b21d209ce4a7b2be1fba3caa1e7d66516c29677e938ecfd76fb81849bdfb5d",
+      "instinct/control.py": "4e7471ae5c0d91b7b532a8b042dc949c187a25664e9e598e0363ee1881b0e713",
+      "instinct/doctor.py": "fbde5b83c2e7d26a5c25d74ce69efae5358e895894420eb026f30836465270da",
+      "instinct/evidence_cache.py": "90dd0fc1a338d65897261e84beff9228abc877cd28d027569e3787fde0d223e8",
+      "instinct/fixed_data.py": "a3a5f0ab9b88e0f9aef81a0b9e3157d06ad534d742195d9aa7cf0cff328ef73a",
+      "instinct/learning.py": "eb507b69b27b1ca7c3f0f81307bc144201b2f4f22528465e55db5df9b7095f4f",
+      "instinct/learning_data.py": "eff96d80a89494fd491ed7ffeef3a2ebbae32a860f094d3b172d98e4abd5eaf8",
+      "instinct/learning_resources.py": "b4641298acb9ee3372b5e3eae826bf102807d2532684256ef17581c9a62a2037",
+      "instinct/learning_run.py": "81a8ab5f0fb5bc600a38a60a82f986240b6e917de63568cb174b559d4791bc4a",
+      "instinct/lifecycle.py": "c81d01c33870e6dbf273400cc1dc1351a177596a66510691b51e2f869e5f2b50",
+      "instinct/model_input.py": "dd38203037c2b71d7f7e27c7f011712942d9e5cab71c1509a672d207166ecc12",
+      "instinct/observation_input.py": "cd1141fc9e3e481bbf758cfd17e7ebf4b825040b729d71c9b6b2d9b144ae82a0",
+      "instinct/prepared_input.py": "f8988697267d767f379c393df260a44e992672674a1b5abe1479fa8bec8ffd62",
+      "instinct/public_state.py": "1319531d9d4af4a1513e0626d9902d705621d9a287f860d3d7719acca285973a",
+      "instinct/records.py": "66d289c33f8fb4eeb3ef71263ceb25999018699f391c10098190a60dcfb646f7",
+      "instinct/repro.py": "0b2397ecd8c1d74c2107d9c2203b4572c2a34223a36340320d0afb97c3cc10e6",
+      "instinct/research.py": "7e12c2960a9f321c5fcabb10249a2f6698986ed5dccd00271c3f3aee0dcb7de2",
+      "instinct/research_run.py": "3ae1f122d1aec9b883ada90012a69250be9b8f50c25da5de0c36e7b51d601594",
+      "instinct/seeded-server.cjs": "74020a959fac8ca08288bbe8be2a6141ea5b67603083e41b400542212f2910f4",
+      "instinct/server.py": "23d138817e942fcbcf61a1414014eea7c79f3f4168cd7ff755dc5049fe3ca171",
+      "instinct/smoke.py": "e16f47ab281f2e6d900758a1718416d4cd986ef40e91cb6fb32b661b996dd638",
+      "instinct/teacher.py": "22b3ced4996a7583eff1dcfb455b38234011ea431224a6699398fb5bfe245a40",
+      "instinct/visibility.py": "8ae777d10e86c944682e240eaf34d72d4fb617c622db26de084447241bb0a62a"
+    },
+    "seed_shape_repair_only_compares_sequence_values": true,
+    "final_collection_and_update_sources": {
+      "instinct/learning_data.py": {
+        "before": "eff96d80a89494fd491ed7ffeef3a2ebbae32a860f094d3b172d98e4abd5eaf8",
+        "after": "c91b257678a55850b530d4b04f1da8ef7b28e1446cce2696fa406a60b0c29672"
+      }
+    }
+  },
+  "post_documentation_checks": {
+    "production_sources_match": true,
+    "authority_docs_updated_after_execution": {
+      "docs/research-plan.md": {
+        "execution_manifest": "01e5dbced3ba5cb650dace061a08a5d20a4cff85371fa79933fde72abc6de424",
+        "current": "8ca9743f181d202d61ce19f61f7d60953ce54cb0c55b5ef6efb66a59398c1759"
+      },
+      "docs/decisions.md": {
+        "execution_manifest": "18d561a949193d6048a9520f5f8e33c6009592a352ab26106800b4d0c84368b8",
+        "current": "12017d2d0dd276d94d5bfb5471651b946b1206678933764c1e952079dadba5a7"
+      }
+    },
+    "originals_preserved": 73,
+    "active_manifest_valid": true,
+    "tests": {
+      "count": 120,
+      "status": "passed",
+      "command": "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python -m unittest discover -s tests -q",
+      "log": "work\\learning-runs\\reuse-20261125\\final-tests.txt",
+      "sha256": "2ea9ab467ad427ef34569db5119ee1cb4389adc18ba658b80c3cf25cd7acc7af"
+    },
+    "adopted_improvements_completed": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "normal_games": 32,
+    "full_ppo_optimizer_steps": 26,
+    "p5_final_weights_exact": true,
+    "docs_sha256": {
+      "docs/reuse-and-budget-review.md": "cea1c27a3a1c72fa1eb646b01e4583612cf5a289bfc6dbdeae71279680b97979",
+      "docs/decisions.md": "12017d2d0dd276d94d5bfb5471651b946b1206678933764c1e952079dadba5a7",
+      "docs/research-plan.md": "8ca9743f181d202d61ce19f61f7d60953ce54cb0c55b5ef6efb66a59398c1759",
+      "docs/learning-runtime.md": "df74d8f90e2ed44361b3cc2b3152d8af77f17199e0d461ae23644e42a4213bc1",
+      "docs/fixed-memory-update.md": "b2d112806b01ee3a25691ad8234b3e3bb08794db21c238ba479b1cfa7a64fdd4",
+      "docs/checkpoint-io-update.md": "6916992ea46c72e3837228e172a058de98c3f3e3568deafc2fc1f5d32655ec89",
+      "docs/learning-cost-budget-review.md": "ba7e6edacc17b9fefaedd56f2222f1504807a05708ff6569fe45a4bc8a47f933",
+      "README.md": "8124cc1b269a934b3f0fa3fcc3c2a278fc585da9e19716ab683d9b4b7103ecab"
+    }
+  }
+}

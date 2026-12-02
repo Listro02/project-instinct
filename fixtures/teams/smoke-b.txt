@@ -1,0 +1,53 @@
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 252 HP / 4 Atk / 252 Def
+Relaxed Nature
+- Stealth Rock
+- Earthquake
+- Ice Beam
+- Surf
+
+Heatran @ Choice Scarf
+Ability: Flash Fire
+EVs: 4 HP / 252 SpA / 252 Spe
+Naive Nature
+- Fire Blast
+- Earth Power
+- Dragon Pulse
+- Explosion
+
+Gyarados @ Lum Berry
+Ability: Intimidate
+EVs: 252 Atk / 4 Def / 252 Spe
+Adamant Nature
+- Dragon Dance
+- Waterfall
+- Stone Edge
+- Earthquake
+
+Breloom @ Toxic Orb
+Ability: Poison Heal
+EVs: 252 Atk / 4 Def / 252 Spe
+Adamant Nature
+- Substitute
+- Focus Punch
+- Seed Bomb
+- Mach Punch
+
+Jolteon @ Choice Specs
+Ability: Volt Absorb
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+- Thunderbolt
+- Shadow Ball
+- Signal Beam
+- Baton Pass
+
+Metagross @ Occa Berry
+Ability: Clear Body
+EVs: 252 HP / 252 Atk / 4 Spe
+Adamant Nature
+- Meteor Mash
+- Earthquake
+- Bullet Punch
+- Explosion

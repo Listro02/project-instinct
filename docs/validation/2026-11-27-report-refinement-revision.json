@@ -1,0 +1,32 @@
+{
+  "parent_report_sha256": "c50445c9a8cb51da3bef2a686c9d91b69d743828650e29581943498bc16294e6",
+  "parent_backup": "work\\diagnostics\\final-report-before-refinement-20261127.md",
+  "revised_report_sha256": "98994084a6d83279657b24a7ed97c94cf5b8e79eab3d69850332f0f8466ef06d",
+  "reasons": [
+    "audit corrections",
+    "separate measured facts from hypotheses",
+    "paired existing-call residual aggregation"
+  ],
+  "replacements": [
+    "## 0. 핵심 요약 (Executive Summary)",
+    "거절 `0건` / 총 `7,206` 수락 결정",
+    "예산 초과 연장 `13.641초`",
+    "예산 내 누적 **`3,603.812초`** + 예산 초과 연장 **`13.641초`** = 합계 **`3,617.453초`** (한도 대비 `+17.453초`)",
+    "5.2. 평가 축 A:",
+    "결정 수 (평균/전) | 강제 교체 |",
+    "총 `7,206`회 결정(`original` 2,029 + `bc` 2,635 + `bc_rl` 2,542)이 모두 엔진에 정상 수락되었다.",
+    "- **전처리 vs 모델 순전파 비중**: 학습 모델의 주 지연 약 `21.5~21.7 ms` 중 순수 신경망 `forward`는 약 `12.5~12.6 ms`(**약 58%**)",
+    "샌드박스 내 `psutil` 미설치 및 Win32 메모리 API 반환 제한으로 별도 RSS가 `null`로 기록되었다.",
+    "| 4a. 최종 평가 (예산 내) |",
+    "| 4b. 최종 평가 (초과 연장) |",
+    "(**사용자 명시 승인에 따른 3,600초 초과 연장**)",
+    "- **공유 저장량 (최종 완료 시점)**:",
+    "2. Cycle 5 말미에 `value_loss`가 `0.0050`까지 감소한 것은 수집 대전의 `91.1%`(`51/56`)가 `-1` 패배로 귀결되면서 가치 예측이 `-1` 부",
+    "## 7. 분석 및 결론 도출을 위한 핵심 정리 (사실 vs 해석 구분)"
+  ],
+  "raw_results_unchanged": true,
+  "manuscript_unchanged": true,
+  "metrics_memo_sha256": "1405b75930924cee3502920b2a62aeda9d52c84632585128656007bb48e68d55",
+  "derived_metrics_file": "docs/validation/2026-11-27-refined-result-metrics.json",
+  "audit_source": "docs/validation/2026-11-27-final-results-audit.json"
+}

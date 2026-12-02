@@ -1,0 +1,134 @@
+{
+  "date": "2026-11-25",
+  "status": "conditional_planning_not_full_experiment",
+  "command": "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python scripts/review_resource_budget.py",
+  "sources_sha256": {
+    "docs\\validation\\2026-11-25-reuse-check.json": "4cd39db7ad3dcfc5dd5e2ac515ce23fdca7839e857af38481f7d7bd8f972dc09",
+    "docs\\validation\\2026-11-25-bc-materialization.json": "41c23a846f109811ebafc66efdb91e4af1a48336b471e72d8ed16331a68b133d",
+    "scripts\\review_resource_budget.py": "c2acd399e9c7250aeedf55f39110c40a44af623963f5314dbcb84b69fe312f8d"
+  },
+  "retained_limits": {
+    "battle_seconds": 600,
+    "engine_turn_limit": 1000,
+    "external_early_turn_cap": null,
+    "engine_turn_limit_draw_reward": 0,
+    "transient_connection_additional_attempts": 1,
+    "retry": "same_role_model_seed; reuse_battle_spec; do_not_reset_action_rng_on_normal_reselection",
+    "timeout": "preserve_incomplete_and_review_no_blind_retry",
+    "retry_exhausted": "halt_current_collection_or_evaluation_for_review",
+    "rl_cumulative_seconds": 7200,
+    "budget_includes": [
+      "collection",
+      "updates",
+      "development_combat"
+    ],
+    "budget_boundary": "no_new_work_or_retry; ongoing_battle_keeps_original_600s_deadline; preserve_then_checkpoint",
+    "resume_resets_budget": false,
+    "bc_collection_review_seconds": 7200,
+    "bc_training_review_seconds": 7200,
+    "research_memory_target_gib": 16,
+    "system_available_memory_target_gib": 8,
+    "new_bc_rl_artifacts_limit_gib": 20,
+    "memory_targets_are_measured_guidance_not_verified_capacity": true
+  },
+  "rl_time": {
+    "development24_seconds": 278.9333442999632,
+    "collection8_and_two_passes_seconds": 336.30894910002826,
+    "formula": "T(c)=E+c*(7*B+E)",
+    "cycle_minutes": {
+      "1": 48.53382220500207,
+      "2": 92.41875533833809,
+      "3": 136.3036884716741,
+      "4": 180.18862160501013,
+      "5": 224.07355473834613
+    },
+    "adopted_limit_seconds": 7200,
+    "unchanged": true,
+    "caveats": [
+      "One measured 8-game block and one development round, not a full-cycle measurement.",
+      "Later models can change game length, decisions and record distribution.",
+      "Startup/resume and interruptions must be added when budgeting separate processes.",
+      "Maximum five cycles remains a ceiling; this diagnostic does not approve a larger budget."
+    ]
+  },
+  "bc_time": {
+    "projected_train_decisions": 10360.0,
+    "projected_development_decisions": 1755.0,
+    "batches_per_epoch": 324,
+    "cached_update_seconds": 1.9067786333422798,
+    "uncached_update_seconds": 2.6280043666871884,
+    "projected_fixed_validation_seconds": 28.08410100027686,
+    "illustrative_epoch_seconds": [
+      645.8803782031755,
+      879.557515806926
+    ],
+    "illustrative_thirty_epoch_hours": [
+      5.382336485026462,
+      7.329645965057717
+    ],
+    "excludes_initial_materialization_and_IO": true
+  },
+  "memory": {
+    "measured_raw_bytes": 708899142,
+    "measured_prepared_incremental_bytes": 350133163,
+    "projected_full_raw_bytes": 32915410975.0,
+    "measured_physical_bytes": 33834049536,
+    "measured_available_before_small_data_bytes": 11894579200,
+    "full_size_allocation_performed": false
+  },
+  "storage": {
+    "current_shared_root_bytes": 4611598898,
+    "available_filesystem_bytes": 370994626560,
+    "measured_episode_bytes": {
+      "development": 492044111,
+      "rl": 197082090,
+      "failed": 6538
+    },
+    "measured_episodes": {
+      "development": 24,
+      "rl": 8,
+      "failed": 1
+    },
+    "measured_eight_game_experience_bytes": 134325352,
+    "projected_bc_plain_json_bytes": 5143478440.0,
+    "projected_bc_reference_data_bytes": 3210376945.0,
+    "projections_by_cycles": {
+      "1": {
+        "fresh_bc_and_rl_bytes": 11702228950.0,
+        "plus_existing_shared_artifacts_bytes": 16313827848.0
+      },
+      "2": {
+        "fresh_bc_and_rl_bytes": 14558558404.0,
+        "plus_existing_shared_artifacts_bytes": 19170157302.0
+      },
+      "3": {
+        "fresh_bc_and_rl_bytes": 17414887858.0,
+        "plus_existing_shared_artifacts_bytes": 22026486756.0
+      },
+      "4": {
+        "fresh_bc_and_rl_bytes": 20271217312.0,
+        "plus_existing_shared_artifacts_bytes": 24882816210.0
+      },
+      "5": {
+        "fresh_bc_and_rl_bytes": 23127546766.0,
+        "plus_existing_shared_artifacts_bytes": 27739145664.0
+      }
+    },
+    "files_deleted_or_archived": false
+  },
+  "recommendations_not_new_adoptions": [
+    "Keep the current two-hour RL limit; maximum five cycles is a ceiling, not promised completion.",
+    "Before collecting/materializing the full BC dataset, design chunked immutable files and load only batches needed.",
+    "Preserve sample coverage, global shuffle/candidate order, losses and RNG/resume state when changing data IO.",
+    "Avoid retaining a redundant full plaintext BC dataset plus identical reference data without a storage plan.",
+    "Do not delete diagnostics or increase budgets automatically."
+  ],
+  "caveats": [
+    "Linear P5 scaling uses only a few pairings; no full-cycle/full-BC workload was measured.",
+    "BC cache hit rate declines beyond its bounds; two timing endpoints are scenarios, not confidence bounds.",
+    "Thirty BC epochs is a maximum; early stopping or time review may end earlier.",
+    "Storage projections omit extra selected checkpoints, export copies and future failed/retried attempts.",
+    "Memory excludes model/native allocator overhead and temporary copies in full-size projection.",
+    "Existing shared diagnostics are counted when evaluating the current 20-GiB artifact gate."
+  ]
+}

@@ -1,0 +1,1255 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-11-20",
+  "status": "static common-family correspondence review; not final input schema or runtime validation",
+  "runtime": {
+    "node": "v24.15.0",
+    "platform": "win32",
+    "arch": "x64"
+  },
+  "audit_script_sha256": "594d7461d52b7338e6b32c114fde4f1b4e1721ddb191098fa3b766bc51c2db82",
+  "revision": "c0845f33d381402dfcb18ce324c20a94f18af075",
+  "review_sha256": "1765447552ba9c46b67444dcd29e83d360159272baf2799a3bc00ce928a965ef",
+  "checks": {
+    "revision_matches_fixed_review": true,
+    "format_matches_gen4ou": true,
+    "engine_sources_unchanged": true,
+    "compiled_engine_files_unchanged": true,
+    "team_sources_unchanged": true,
+    "catalog_sources_unchanged": true,
+    "exactly_83_unique_entries": true,
+    "exactly_384_occurrences": true,
+    "all_occurrences_reference_reviewed_moves": true,
+    "all_reviewed_moves_have_sources": true,
+    "all_automatic_effect_kinds_classified": true,
+    "all_additional_review_tags_classified": true,
+    "no_status_move_left_with_only_base_mapping": true,
+    "all_reviewed_expected_hits_are_one": true
+  },
+  "hash_checks": {
+    "sourceHashes": {
+      "checked": 32,
+      "mismatches": []
+    },
+    "compiledHashes": {
+      "checked": 32,
+      "mismatches": []
+    },
+    "teamHashes": {
+      "checked": 16,
+      "mismatches": []
+    },
+    "catalogHashes": {
+      "checked": 2,
+      "mismatches": []
+    }
+  },
+  "entries": 83,
+  "occurrences": 384,
+  "group_counts_nonexclusive": {
+    "base": 83,
+    "stat": 18,
+    "status": 31,
+    "hp": 10,
+    "side_switch": 9,
+    "special": 12
+  },
+  "candidate_flag_presence_counts_not_an_adopted_allowlist": {
+    "protect": 62,
+    "bypasssub": 4,
+    "contact": 28
+  },
+  "callback_only_gaps_in_original_automatic_and_tag_lists": [
+    "brickbreak",
+    "haze",
+    "healbell",
+    "refresh"
+  ],
+  "unknown_kinds": [],
+  "unknown_tags": [],
+  "historical_core_api_comparison": {
+    "date": "2026-11-18",
+    "fields": 14,
+    "differences": 0,
+    "rerun_in_this_audit": false
+  },
+  "adopted_scales": {
+    "power": 250,
+    "priority": 7,
+    "nominal_fixed_damage_hp": 100,
+    "stage_delta": 6,
+    "layers": 3,
+    "time": 5,
+    "own_current_and_max_pp": 40
+  },
+  "unresolved": [
+    "general HP-amount scale extension",
+    "final support/simplification matrix and flag allowlist",
+    "final field order and category dictionaries",
+    "runtime extraction, masks and reference validation"
+  ],
+  "coverage": [
+    {
+      "id": "agility",
+      "groups": [
+        "base",
+        "stat"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Status",
+      "source_count": 1,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "aquajet",
+      "groups": [
+        "base"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Physical",
+      "source_count": 1,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "aquatail",
+      "groups": [
+        "base"
+      ],
+      "automatic_effect_count": 0,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Physical",
+      "source_count": 1,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "bodyslam",
+      "groups": [
+        "base",
+        "status"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Physical",
+      "source_count": 2,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "bravebird",
+      "groups": [
+        "base",
+        "hp"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Physical",
+      "source_count": 2,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "brickbreak",
+      "groups": [
+        "base",
+        "side_switch"
+      ],
+      "automatic_effect_count": 0,
+      "review_tags": [],
+      "callback_mapping": {
+        "groups": [
+          "side_switch"
+        ],
+        "meaning": "remove opposing screens before damage"
+      },
+      "category": "Physical",
+      "source_count": 1,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "bulletpunch",
+      "groups": [
+        "base"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Physical",
+      "source_count": 1,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "calmmind",
+      "groups": [
+        "base",
+        "stat"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Status",
+      "source_count": 1,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "closecombat",
+      "groups": [
+        "base",
+        "stat"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Physical",
+      "source_count": 1,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "crunch",
+      "groups": [
+        "base",
+        "stat"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Physical",
+      "source_count": 1,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "dracometeor",
+      "groups": [
+        "base",
+        "stat"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Special",
+      "source_count": 2,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "dragondance",
+      "groups": [
+        "base",
+        "stat"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Status",
+      "source_count": 1,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "dragonpulse",
+      "groups": [
+        "base"
+      ],
+      "automatic_effect_count": 0,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Special",
+      "source_count": 2,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "drillpeck",
+      "groups": [
+        "base"
+      ],
+      "automatic_effect_count": 0,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Physical",
+      "source_count": 1,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "earthpower",
+      "groups": [
+        "base",
+        "stat"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Special",
+      "source_count": 1,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "earthquake",
+      "groups": [
+        "base"
+      ],
+      "automatic_effect_count": 0,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Physical",
+      "source_count": 1,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "explosion",
+      "groups": [
+        "base",
+        "hp",
+        "special"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [
+        "self_faint",
+        "gen4_defense_halving"
+      ],
+      "callback_mapping": null,
+      "category": "Physical",
+      "source_count": 1,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "extremespeed",
+      "groups": [
+        "base"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Physical",
+      "source_count": 2,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "fireblast",
+      "groups": [
+        "base",
+        "status"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Special",
+      "source_count": 2,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "firefang",
+      "groups": [
+        "base",
+        "status"
+      ],
+      "automatic_effect_count": 2,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Physical",
+      "source_count": 1,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "firepunch",
+      "groups": [
+        "base",
+        "status"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Physical",
+      "source_count": 1,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "flamethrower",
+      "groups": [
+        "base",
+        "status"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Special",
+      "source_count": 2,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "flashcannon",
+      "groups": [
+        "base",
+        "stat"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Special",
+      "source_count": 1,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "focusblast",
+      "groups": [
+        "base",
+        "stat"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Special",
+      "source_count": 1,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "grassknot",
+      "groups": [
+        "base"
+      ],
+      "automatic_effect_count": 0,
+      "review_tags": [
+        "weight_dependent_power"
+      ],
+      "callback_mapping": null,
+      "category": "Special",
+      "source_count": 2,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "gyroball",
+      "groups": [
+        "base"
+      ],
+      "automatic_effect_count": 0,
+      "review_tags": [
+        "speed_ratio_power"
+      ],
+      "callback_mapping": null,
+      "category": "Physical",
+      "source_count": 2,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "haze",
+      "groups": [
+        "base",
+        "stat",
+        "status"
+      ],
+      "automatic_effect_count": 0,
+      "review_tags": [],
+      "callback_mapping": {
+        "groups": [
+          "stat",
+          "status"
+        ],
+        "meaning": "reset stages and Gen 4 Focus Energy removal"
+      },
+      "category": "Status",
+      "source_count": 2,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "healbell",
+      "groups": [
+        "base",
+        "status"
+      ],
+      "automatic_effect_count": 0,
+      "review_tags": [],
+      "callback_mapping": {
+        "groups": [
+          "status"
+        ],
+        "meaning": "team major-status cure"
+      },
+      "category": "Status",
+      "source_count": 4,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "heatwave",
+      "groups": [
+        "base",
+        "status"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Special",
+      "source_count": 2,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "hiddenpowerfire",
+      "groups": [
+        "base"
+      ],
+      "automatic_effect_count": 0,
+      "review_tags": [
+        "iv_dependent_type_power"
+      ],
+      "callback_mapping": null,
+      "category": "Special",
+      "source_count": 3,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "hiddenpowergrass",
+      "groups": [
+        "base"
+      ],
+      "automatic_effect_count": 0,
+      "review_tags": [
+        "iv_dependent_type_power"
+      ],
+      "callback_mapping": null,
+      "category": "Special",
+      "source_count": 3,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "hiddenpowerground",
+      "groups": [
+        "base"
+      ],
+      "automatic_effect_count": 0,
+      "review_tags": [
+        "iv_dependent_type_power"
+      ],
+      "callback_mapping": null,
+      "category": "Special",
+      "source_count": 3,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "hiddenpowerice",
+      "groups": [
+        "base"
+      ],
+      "automatic_effect_count": 0,
+      "review_tags": [
+        "iv_dependent_type_power"
+      ],
+      "callback_mapping": null,
+      "category": "Special",
+      "source_count": 3,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "icebeam",
+      "groups": [
+        "base",
+        "status"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Special",
+      "source_count": 2,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "icefang",
+      "groups": [
+        "base",
+        "status"
+      ],
+      "automatic_effect_count": 2,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Physical",
+      "source_count": 1,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "icepunch",
+      "groups": [
+        "base",
+        "status"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Physical",
+      "source_count": 1,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "icywind",
+      "groups": [
+        "base",
+        "stat"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Special",
+      "source_count": 1,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "ironhead",
+      "groups": [
+        "base",
+        "status"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Physical",
+      "source_count": 1,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "knockoff",
+      "groups": [
+        "base",
+        "special"
+      ],
+      "automatic_effect_count": 0,
+      "review_tags": [
+        "item_removal",
+        "item_acquisition_block"
+      ],
+      "callback_mapping": null,
+      "category": "Physical",
+      "source_count": 3,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "lavaplume",
+      "groups": [
+        "base",
+        "status"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Special",
+      "source_count": 1,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "leechseed",
+      "groups": [
+        "base",
+        "hp",
+        "special",
+        "status"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [
+        "residual_damage_heal",
+        "persistent_volatile"
+      ],
+      "callback_mapping": null,
+      "category": "Status",
+      "source_count": 2,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "magnetrise",
+      "groups": [
+        "base",
+        "special",
+        "status"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [
+        "temporary_immunity",
+        "duration"
+      ],
+      "callback_mapping": null,
+      "category": "Status",
+      "source_count": 2,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "meteormash",
+      "groups": [
+        "base",
+        "stat"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Physical",
+      "source_count": 2,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "outrage",
+      "groups": [
+        "base",
+        "special",
+        "status"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [
+        "multi_turn_lock",
+        "confusion_after_lock"
+      ],
+      "callback_mapping": null,
+      "category": "Physical",
+      "source_count": 2,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "overheat",
+      "groups": [
+        "base",
+        "stat"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Special",
+      "source_count": 2,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "payback",
+      "groups": [
+        "base"
+      ],
+      "automatic_effect_count": 0,
+      "review_tags": [
+        "action_order_dependent_power"
+      ],
+      "callback_mapping": null,
+      "category": "Physical",
+      "source_count": 2,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "protect",
+      "groups": [
+        "base",
+        "special",
+        "status"
+      ],
+      "automatic_effect_count": 2,
+      "review_tags": [
+        "protection",
+        "history_dependent_success"
+      ],
+      "callback_mapping": null,
+      "category": "Status",
+      "source_count": 2,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "psychic",
+      "groups": [
+        "base",
+        "stat"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Special",
+      "source_count": 1,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "pursuit",
+      "groups": [
+        "base",
+        "special"
+      ],
+      "automatic_effect_count": 0,
+      "review_tags": [
+        "switch_interception",
+        "switch_dependent_power"
+      ],
+      "callback_mapping": null,
+      "category": "Physical",
+      "source_count": 3,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "rapidspin",
+      "groups": [
+        "base",
+        "side_switch",
+        "status"
+      ],
+      "automatic_effect_count": 0,
+      "review_tags": [
+        "hazard_removal",
+        "volatile_removal",
+        "damage_plus_removal"
+      ],
+      "callback_mapping": null,
+      "category": "Physical",
+      "source_count": 3,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "recover",
+      "groups": [
+        "base",
+        "hp"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Status",
+      "source_count": 2,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "reflect",
+      "groups": [
+        "base",
+        "side_switch"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [
+        "damage_screen",
+        "item_dependent_duration"
+      ],
+      "callback_mapping": null,
+      "category": "Status",
+      "source_count": 3,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "refresh",
+      "groups": [
+        "base",
+        "status"
+      ],
+      "automatic_effect_count": 0,
+      "review_tags": [],
+      "callback_mapping": {
+        "groups": [
+          "status"
+        ],
+        "meaning": "self cure of selected major statuses"
+      },
+      "category": "Status",
+      "source_count": 2,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "rest",
+      "groups": [
+        "base",
+        "hp",
+        "status"
+      ],
+      "automatic_effect_count": 0,
+      "review_tags": [
+        "full_heal",
+        "self_sleep",
+        "status_replacement"
+      ],
+      "callback_mapping": null,
+      "category": "Status",
+      "source_count": 2,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "roar",
+      "groups": [
+        "base",
+        "side_switch"
+      ],
+      "automatic_effect_count": 2,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Status",
+      "source_count": 3,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "rockslide",
+      "groups": [
+        "base",
+        "status"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Physical",
+      "source_count": 1,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "roost",
+      "groups": [
+        "base",
+        "hp",
+        "special",
+        "status"
+      ],
+      "automatic_effect_count": 2,
+      "review_tags": [
+        "fractional_heal",
+        "temporary_type_change"
+      ],
+      "callback_mapping": null,
+      "category": "Status",
+      "source_count": 2,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "seedflare",
+      "groups": [
+        "base",
+        "stat"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Special",
+      "source_count": 3,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "seismictoss",
+      "groups": [
+        "base"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [
+        "level_fixed_damage"
+      ],
+      "callback_mapping": null,
+      "category": "Physical",
+      "source_count": 1,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "shadowball",
+      "groups": [
+        "base",
+        "stat"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Special",
+      "source_count": 1,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "slackoff",
+      "groups": [
+        "base",
+        "hp"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Status",
+      "source_count": 2,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "sleeptalk",
+      "groups": [
+        "base",
+        "special",
+        "status"
+      ],
+      "automatic_effect_count": 0,
+      "review_tags": [
+        "random_move_call",
+        "sleep_requirement"
+      ],
+      "callback_mapping": null,
+      "category": "Status",
+      "source_count": 4,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "sludgebomb",
+      "groups": [
+        "base",
+        "status"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Special",
+      "source_count": 1,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "softboiled",
+      "groups": [
+        "base",
+        "hp"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Status",
+      "source_count": 2,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "spikes",
+      "groups": [
+        "base",
+        "side_switch"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Status",
+      "source_count": 2,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "stealthrock",
+      "groups": [
+        "base",
+        "side_switch"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Status",
+      "source_count": 2,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "stoneedge",
+      "groups": [
+        "base"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Physical",
+      "source_count": 1,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "substitute",
+      "groups": [
+        "base",
+        "hp",
+        "special",
+        "status"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [
+        "hp_cost",
+        "substitute"
+      ],
+      "callback_mapping": null,
+      "category": "Status",
+      "source_count": 3,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "superpower",
+      "groups": [
+        "base",
+        "stat"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Physical",
+      "source_count": 1,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "surf",
+      "groups": [
+        "base"
+      ],
+      "automatic_effect_count": 0,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Special",
+      "source_count": 2,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "swordsdance",
+      "groups": [
+        "base",
+        "stat"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Status",
+      "source_count": 2,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "taunt",
+      "groups": [
+        "base",
+        "special",
+        "status"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [
+        "status_move_restriction",
+        "random_duration"
+      ],
+      "callback_mapping": null,
+      "category": "Status",
+      "source_count": 2,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "thunderbolt",
+      "groups": [
+        "base",
+        "status"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Special",
+      "source_count": 2,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "thunderwave",
+      "groups": [
+        "base",
+        "status"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Status",
+      "source_count": 2,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "toxic",
+      "groups": [
+        "base",
+        "status"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Status",
+      "source_count": 4,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "toxicspikes",
+      "groups": [
+        "base",
+        "side_switch"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Status",
+      "source_count": 2,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "trick",
+      "groups": [
+        "base",
+        "special"
+      ],
+      "automatic_effect_count": 0,
+      "review_tags": [
+        "item_swap"
+      ],
+      "callback_mapping": null,
+      "category": "Status",
+      "source_count": 1,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "uturn",
+      "groups": [
+        "base",
+        "side_switch"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Physical",
+      "source_count": 1,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "waterfall",
+      "groups": [
+        "base",
+        "status"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Physical",
+      "source_count": 1,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "whirlwind",
+      "groups": [
+        "base",
+        "side_switch"
+      ],
+      "automatic_effect_count": 2,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Status",
+      "source_count": 3,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "willowisp",
+      "groups": [
+        "base",
+        "status"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Status",
+      "source_count": 2,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "wingattack",
+      "groups": [
+        "base"
+      ],
+      "automatic_effect_count": 0,
+      "review_tags": [],
+      "callback_mapping": null,
+      "category": "Physical",
+      "source_count": 1,
+      "input_implementation_verified": false
+    },
+    {
+      "id": "wish",
+      "groups": [
+        "base",
+        "hp"
+      ],
+      "automatic_effect_count": 1,
+      "review_tags": [
+        "delayed_heal",
+        "slot_target"
+      ],
+      "callback_mapping": null,
+      "category": "Status",
+      "source_count": 2,
+      "input_implementation_verified": false
+    }
+  ]
+}

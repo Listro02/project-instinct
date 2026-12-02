@@ -1,0 +1,68 @@
+{
+  "status": "passed_single_lineage_reduced_development_and_final_schedule",
+  "date": "2026-11-25",
+  "unit_tests": {
+    "passed": 143,
+    "seconds": 68.972,
+    "command": "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python -m unittest discover -s tests -v",
+    "log": "work\\research\\evaluation-v4-tests-20261125.log",
+    "log_sha256": "de46e6ade6374157fa530735cdc93ee10a8cb0887fb5e5eb9b579bfd7100bb07"
+  },
+  "manifest": {
+    "path": "work\\research\\evaluation-v4-manifest-20261125.json",
+    "file_sha256": "88d38b32f0087f1aac33bc6a8c1cfb325e892687b13e3f4613d264fe135fbc94",
+    "manifest_sha256": "8f60e36550c51cbfb091800bbfdbc007750ca68e0a8654539e6c1d2198c594ff",
+    "counts": {
+      "teams": 16,
+      "train_teams": 8,
+      "development_teams": 4,
+      "final_teams": 4,
+      "bc_train_battles": 140,
+      "bc_development_battles": 30,
+      "rl_roles_per_cycle": 56,
+      "rl_batches": 35,
+      "rl_training_battles_max": 280,
+      "development_battles_per_round": 12,
+      "development_rounds_max": 6,
+      "development_battles_max": 72,
+      "training_lineages": 1,
+      "final_roles": 12,
+      "final_repeats_per_role": 3,
+      "final_battles_per_method": 36,
+      "final_battles_total": 108
+    }
+  },
+  "seed_list": {
+    "path": "docs\\validation\\2026-11-25-repetition-seeds.json",
+    "sha256": "23f697e0db1ba953f5114707d492b6caf364516bdb014aa7647bcc5232d2ddd9"
+  },
+  "checks": {
+    "unchanged_first_lineage_and_bc_data_schedules": true,
+    "development_is_old_repeat1_subset": true,
+    "paired_final_engine_and_opponent_seeds": true,
+    "final_domains_disjoint_from_training_and_development": true,
+    "corrupted_final_seed_or_split_rejected": true,
+    "twelve_result_requirement_and_score_denominator": true,
+    "existing_bc_ppo_gradient_and_resume_regressions_passed": true
+  },
+  "scope": {
+    "new_battles": 0,
+    "main_training_started": false,
+    "final_execution_ready": false,
+    "final_execution_pending": "reporting/latency protocol and frozen selected checkpoint binding",
+    "manuscript_read_or_modified": false,
+    "main_environment_driver_changed": false,
+    "historical_profiles_overwritten": false
+  },
+  "sources_sha256": {
+    "config/research/method-v4.json": "0d627c2ff1a2a4bc8ce83bf2fd08b94e9261e10a2e1bf40396785ac44e3a1627",
+    "config/research/run-v4.json": "c25beec8408e7c41ae708781a307dfe53c4141baf16c03f857ada5aabc61f930",
+    "instinct/research.py": "24f81679af88b0bd7e3c7e21114a210d95a97440051078353435fb9b69f2086d",
+    "instinct/learning.py": "58a6ab3db218a346e27b0439c722434a059e3bc956110fc4d174e3b0e529aba2",
+    "instinct/learning_run.py": "333d4439c6567c7ca5407e96b3a6623a523a388a7338025852f7049a0c057d24",
+    "tests/test_evaluation_schedule.py": "6ab0076fb9d8730ea4cb49acfbd9b2c60d3298a634cd68dad54a7323fbab6747",
+    "tests/test_cpu_budget.py": "ad024d28d53813beedab3f17c96ddd1116a95d575733123277657e21159683f7",
+    "tests/test_learning.py": "7810c2792fe48d820d0e3a698c823d980717f869029d567cf5227186702f0642",
+    "scripts/review_reduced_evaluation.py": "3a133de4cc34d5f2a61f79edf03f21a5bce866f1295b955673c52953182cb594"
+  }
+}

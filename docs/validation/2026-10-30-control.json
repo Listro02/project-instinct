@@ -1,0 +1,75 @@
+{
+  "date": "2026-10-30",
+  "purpose": "rule-policy environment verification only; no training or performance evaluation",
+  "config": "config/battles/rules-check.json",
+  "format": "gen4ou",
+  "team_size": 6,
+  "concurrency": 1,
+  "python_seed": 42,
+  "engine_seed": null,
+  "commands": [
+    "uv run --all-extras --locked --cache-dir work/uv-cache python -m instinct.control --check",
+    "uv run --all-extras --locked --cache-dir work/uv-cache python -m unittest discover -s tests -v",
+    "uv run --all-extras --locked --cache-dir work/uv-cache python -m instinct.control",
+    "uv run --all-extras --locked --cache-dir work/uv-cache python -m instinct.control --config work/rules-alternate.json",
+    "uv run --all-extras --locked --cache-dir work/uv-cache python -m instinct.control --config work/rules-turn-limit.json",
+    "uv run --all-extras --locked --cache-dir work/uv-cache python -m instinct.control --config work/rules-timeout.json"
+  ],
+  "unit_checks": {
+    "passed": 16,
+    "teacher": 8,
+    "control_visibility_records": 8
+  },
+  "runs": [
+    {
+      "path": "work/battles/20261030-172157-9101097f",
+      "ai": ["deterministic_heuristics", "max_base_power"],
+      "status": "completed",
+      "battles": 3,
+      "observations": 104,
+      "selections": 104,
+      "forced_switch_selections": 24,
+      "replays": 6,
+      "audit": "passed"
+    },
+    {
+      "path": "work/battles/20261030-172216-09988311",
+      "ai": ["simple_heuristics", "max_base_power"],
+      "overrides": {"battle.count": 1, "players.p1.ai": "simple_heuristics"},
+      "status": "completed",
+      "battles": 1,
+      "observations": 38,
+      "selections": 38,
+      "forced_switch_selections": 8,
+      "replays": 2,
+      "audit": "passed"
+    },
+    {
+      "path": "work/battles/20261030-172226-d5897541",
+      "overrides": {"battle.count": 1, "battle.max_turns": 1},
+      "status": "failed_as_expected",
+      "error": "turn_limit: 2 > 1",
+      "interrupted_player_records": 2,
+      "summary_preserved": true
+    },
+    {
+      "path": "work/battles/20261030-172235-a5100d6b",
+      "overrides": {"battle.count": 1, "battle.timeout_seconds": 0.000001},
+      "status": "failed_as_expected",
+      "error_type": "TimeoutError",
+      "error": "battle_timeout: battle did not finish in time",
+      "summary_preserved": true,
+      "battle_created": false
+    }
+  ],
+  "provenance": "Each local run contains resolved config, team copies/hashes and manifest source hashes/runtime metadata. Original fixture team texts remain tracked. Nondefault test configs used absolute paths to the same fixture teams.",
+  "limitations": [
+    "Engine RNG is uncontrolled; exact reproducibility is not established",
+    "Fixture teams are not the final research team pool",
+    "Send attempts are not labels of server acceptance",
+    "Only policy-call duration is captured; no latency or throughput benchmark claim",
+    "Retry rejection is covered by a simulated protocol-message unit check, not an actual server-rejection battle",
+    "No manual Ctrl+C, disk-failure, exhaustive game mechanic or long-run stress validation",
+    "Model implementation, training, rewards and data splits are outside this work"
+  ]
+}

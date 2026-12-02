@@ -1,0 +1,2857 @@
+{
+  "schema_version": "input-effects-review-0.4",
+  "date": "2026-11-20",
+  "status": "selected_ECR_dictionary_and_parameter_layout_compiled; live_extraction_not_implemented",
+  "provenance": {
+    "command": "node scripts/compile-input-effects.cjs",
+    "revision": "c0845f33d381402dfcb18ce324c20a94f18af075",
+    "format": "gen4ou",
+    "node": "v24.15.0",
+    "sources": [
+      {
+        "path": "scripts/input-effect-catalog.cjs",
+        "sha256": "da92584e003caa446d5448d985253579025b09ecbf87a7d7cb25af2e41722179"
+      },
+      {
+        "path": "scripts/input-effect-recipes.cjs",
+        "sha256": "ec83c5affa63bf38b5bd381b3cc1ff3a1389f7e853e4586846dcbc51cfb6262c"
+      },
+      {
+        "path": "scripts/input-reaction-recipes.cjs",
+        "sha256": "1f71f537708f354c6aca05971cba1e29903959cddcebf7ee977d69d05d4f4804"
+      },
+      {
+        "path": "scripts/compile-input-effects.cjs",
+        "sha256": "ff328db4d979e1f2831bf864a8e8a607e225edf89ff0fb34ebd0a93a412ff3c4"
+      },
+      {
+        "path": "docs/input-contract-v0.3.json",
+        "sha256": "300d096f9a62dd04806bcd88fc1d4ee0bd6c2c359e7c9aa6b8d1cfef5cad578d"
+      },
+      {
+        "path": "docs/validation/2026-11-18-move-review.json",
+        "sha256": "1765447552ba9c46b67444dcd29e83d360159272baf2799a3bc00ce928a965ef"
+      },
+      {
+        "path": "docs/validation/2026-11-20-input-integration-review.json",
+        "sha256": "f6ff38b67873218af706b34c5112ced10f31e288532af8c3823c4aabddbdc9bc"
+      },
+      {
+        "path": "work/move-review/engine.json",
+        "sha256": "648888664392052b1c0b2ddaad00862a07814991db4c92f24a6de44b408a7511"
+      }
+    ],
+    "outputs": [
+      {
+        "path": "docs/input-effects-schema-v0.4.json",
+        "sha256": "3fe8058a76327f1ab7c1a1418f584b408d0c2276517fd335aab3e360cad07ba0"
+      },
+      {
+        "path": "docs/input-effect-definitions-v0.4.json",
+        "sha256": "96beb90620f43b80c6682235c72fee99e5510d9c55f2d4428149244d3ecc275e"
+      },
+      {
+        "path": "docs/input-contract-v0.4.json",
+        "sha256": "d9c8623ee41c64b96db61886de664d9ec65d9f0e71a9d5916219e13ed682ca22"
+      }
+    ]
+  },
+  "counts": {
+    "moves": 83,
+    "slots": 384,
+    "selected_D2_objects": 21,
+    "dictionaries": 27,
+    "categories": 302,
+    "records": 504,
+    "composite_example_records": 13,
+    "fields": {
+      "EFFECT": 40,
+      "CONDITION": 8,
+      "RELATION": 3
+    }
+  },
+  "checks": {
+    "fixed_engine_revision_and_format": true,
+    "preserved_sources_and_compiled_files": true,
+    "16_team_and_catalog_sources_unchanged": true,
+    "83_moves_384_slots_accounted": true,
+    "all_raw_effect_records_have_concrete_fields_or_records": true,
+    "all_extra_tags_have_concrete_fields_or_records": true,
+    "manual_callback_recipes_have_concrete_field_and_record_bindings": true,
+    "21_selected_D2_objects_bound": true,
+    "all_category_dictionaries_unique_dense_without_state_sentinels": true,
+    "all_predicates_have_defined_meanings_and_units": true,
+    "predicate_state_and_type_dependencies_have_registered_categories": true,
+    "effect_kinds_all_have_parameter_masks": true,
+    "each_record_kind_has_fixed_order": true,
+    "prior_core_normalization_and_flags_preserved": true,
+    "no_move_or_species_name_dictionary": true,
+    "all_fragments_have_fixed_shapes_and_valid_state_placeholders": true,
+    "boundary_and_negative_fixtures": true
+  },
+  "fixtures": [
+    {
+      "name": "fire_fang_probabilities_separate",
+      "pass": true
+    },
+    {
+      "name": "rest_heal_requires_sleep_success",
+      "pass": true
+    },
+    {
+      "name": "taunt_both_selection_and_execution",
+      "pass": true
+    },
+    {
+      "name": "seed_heal_uses_actual_damage",
+      "pass": true
+    },
+    {
+      "name": "spikes_three_discrete_ratios",
+      "pass": true
+    },
+    {
+      "name": "future_entrant_has_role_not_fabricated_entity",
+      "pass": true
+    },
+    {
+      "name": "toxic_spikes_absorption_priority",
+      "pass": true
+    },
+    {
+      "name": "protect_no_exact_history_probability_field",
+      "pass": true
+    },
+    {
+      "name": "no_substitute_hp_tracker",
+      "pass": true
+    },
+    {
+      "name": "wish_recipient_is_slot_not_caster",
+      "pass": true
+    },
+    {
+      "name": "reject_numeric_factor_in_status_payload",
+      "pass": true
+    },
+    {
+      "name": "reject_wrong_dependency_endpoint_kind",
+      "pass": true
+    },
+    {
+      "name": "reject_dangling_condition",
+      "pass": true
+    },
+    {
+      "name": "reject_unregistered_effect_kind",
+      "pass": true
+    },
+    {
+      "name": "reject_fabricated_future_entrant_binding",
+      "pass": true
+    },
+    {
+      "name": "base_pp_cost_uses_same_divisor40",
+      "pass": true
+    },
+    {
+      "name": "reject_category_in_wrong_predicate_domain",
+      "pass": true
+    },
+    {
+      "name": "call_pool_does_not_include_sleep_talk",
+      "pass": true
+    },
+    {
+      "name": "compile_is_deterministic",
+      "pass": true
+    },
+    {
+      "name": "reject_entity_scope_pointing_to_side",
+      "pass": true
+    },
+    {
+      "name": "reject_wrong_stage_vector_width",
+      "pass": true
+    },
+    {
+      "name": "reject_missing_required_stage_delta",
+      "pass": true
+    },
+    {
+      "name": "reject_boolean_predicate_value_two",
+      "pass": true
+    },
+    {
+      "name": "reject_cyclic_condition_group",
+      "pass": true
+    },
+    {
+      "name": "base_cost_bound_to_original_move_slot",
+      "pass": true
+    },
+    {
+      "name": "candidate_fragments_have_unique_composed_local_ids",
+      "pass": true
+    },
+    {
+      "name": "serene_grace_bound_to_each_own_secondary",
+      "pass": true
+    },
+    {
+      "name": "lockedmove_restart_not_false_duplicate_rejection",
+      "pass": true
+    },
+    {
+      "name": "life_orb_loss_not_direct_HP_cost",
+      "pass": true
+    },
+    {
+      "name": "singleton_screen_wish_and_rocks_have_duplicate_guards",
+      "pass": true
+    },
+    {
+      "name": "rapid_spin_sub_damage_path_keeps_survival_condition",
+      "pass": true
+    },
+    {
+      "name": "pursuit_has_conditional_accuracy_override",
+      "pass": true
+    },
+    {
+      "name": "reject_nonbinary_stat_filter",
+      "pass": true
+    },
+    {
+      "name": "reject_negative_heal_ratio",
+      "pass": true
+    }
+  ],
+  "coverage": [
+    {
+      "id_for_audit": "agility",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 0,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T03",
+        "pokemon_slot": 4,
+        "move_slot": 0
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "aquajet",
+      "counts": {
+        "EFFECT": 1,
+        "CONDITION": 0,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T03",
+        "pokemon_slot": 5,
+        "move_slot": 3
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "MOVE.priority"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "aquatail",
+      "counts": {
+        "EFFECT": 1,
+        "CONDITION": 0,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T03",
+        "pokemon_slot": 3,
+        "move_slot": 3
+      },
+      "coverage": [],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "bodyslam",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 1,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T09",
+        "pokemon_slot": 5,
+        "move_slot": 2
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "bravebird",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 0,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T11",
+        "pokemon_slot": 1,
+        "move_slot": 3
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "brickbreak",
+      "counts": {
+        "EFFECT": 3,
+        "CONDITION": 0,
+        "RELATION": 2
+      },
+      "source_for_audit": {
+        "team": "T15",
+        "pokemon_slot": 1,
+        "move_slot": 2
+      },
+      "coverage": [
+        {
+          "source": "callback:REMOVE_OPPOSING_SCREENS_BEFORE_DAMAGE",
+          "locations": [
+            "EFFECT:0",
+            "EFFECT:1"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "bulletpunch",
+      "counts": {
+        "EFFECT": 1,
+        "CONDITION": 0,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T26",
+        "pokemon_slot": 4,
+        "move_slot": 1
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "MOVE.priority"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "calmmind",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 0,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T22",
+        "pokemon_slot": 2,
+        "move_slot": 0
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "closecombat",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 1,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T15",
+        "pokemon_slot": 3,
+        "move_slot": 2
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "crunch",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 1,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T01",
+        "pokemon_slot": 3,
+        "move_slot": 1
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "dracometeor",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 1,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T15",
+        "pokemon_slot": 5,
+        "move_slot": 1
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "dragondance",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 0,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T03",
+        "pokemon_slot": 1,
+        "move_slot": 3
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "dragonpulse",
+      "counts": {
+        "EFFECT": 1,
+        "CONDITION": 0,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T26",
+        "pokemon_slot": 5,
+        "move_slot": 2
+      },
+      "coverage": [],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "drillpeck",
+      "counts": {
+        "EFFECT": 1,
+        "CONDITION": 0,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T03",
+        "pokemon_slot": 5,
+        "move_slot": 2
+      },
+      "coverage": [],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "earthpower",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 1,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T26",
+        "pokemon_slot": 5,
+        "move_slot": 1
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "earthquake",
+      "counts": {
+        "EFFECT": 1,
+        "CONDITION": 0,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T01",
+        "pokemon_slot": 4,
+        "move_slot": 1
+      },
+      "coverage": [],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "explosion",
+      "counts": {
+        "EFFECT": 3,
+        "CONDITION": 0,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T26",
+        "pokemon_slot": 5,
+        "move_slot": 3
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        },
+        {
+          "source": "tag:self_faint",
+          "locations": [
+            "EFFECT:0"
+          ]
+        },
+        {
+          "source": "tag:gen4_defense_halving",
+          "locations": [
+            "EFFECT:1"
+          ]
+        },
+        {
+          "source": "callback:SELF_FAINT_WITHOUT_REQUIRING_DAMAGE_SUCCESS",
+          "locations": [
+            "EFFECT:0"
+          ]
+        },
+        {
+          "source": "callback:GEN4_DEFENSE_FACTOR_ONE_HALF",
+          "locations": [
+            "EFFECT:1"
+          ]
+        }
+      ],
+      "omissions": [
+        "방어 내림/최솟값1은 입력에서 생략; 엔진 계산은 유지"
+      ]
+    },
+    {
+      "id_for_audit": "extremespeed",
+      "counts": {
+        "EFFECT": 1,
+        "CONDITION": 0,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T03",
+        "pokemon_slot": 2,
+        "move_slot": 3
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "MOVE.priority"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "fireblast",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 1,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T26",
+        "pokemon_slot": 5,
+        "move_slot": 0
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "firefang",
+      "counts": {
+        "EFFECT": 3,
+        "CONDITION": 2,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T02",
+        "pokemon_slot": 3,
+        "move_slot": 2
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        },
+        {
+          "source": "effect_records/1",
+          "locations": [
+            "EFFECT:1"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "firepunch",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 1,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T01",
+        "pokemon_slot": 5,
+        "move_slot": 1
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "flamethrower",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 1,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T10",
+        "pokemon_slot": 1,
+        "move_slot": 2
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "flashcannon",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 1,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T10",
+        "pokemon_slot": 2,
+        "move_slot": 3
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "focusblast",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 1,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T29",
+        "pokemon_slot": 5,
+        "move_slot": 1
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "grassknot",
+      "counts": {
+        "EFFECT": 1,
+        "CONDITION": 0,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T01",
+        "pokemon_slot": 1,
+        "move_slot": 1
+      },
+      "coverage": [
+        {
+          "source": "tag:weight_dependent_power",
+          "locations": [
+            "MOVE.power_rule",
+            "MOVE.current_nominal_power",
+            "MOVE.current_nominal_power_lower",
+            "MOVE.current_nominal_power_upper"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "gyroball",
+      "counts": {
+        "EFFECT": 1,
+        "CONDITION": 0,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T19",
+        "pokemon_slot": 2,
+        "move_slot": 2
+      },
+      "coverage": [
+        {
+          "source": "tag:speed_ratio_power",
+          "locations": [
+            "MOVE.power_rule",
+            "MOVE.current_nominal_power"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "haze",
+      "counts": {
+        "EFFECT": 3,
+        "CONDITION": 0,
+        "RELATION": 2
+      },
+      "source_for_audit": {
+        "team": "T10",
+        "pokemon_slot": 3,
+        "move_slot": 2
+      },
+      "coverage": [
+        {
+          "source": "callback:RESET_ALL_ACTIVE_STAGES",
+          "locations": [
+            "EFFECT:0"
+          ]
+        },
+        {
+          "source": "callback:REMOVE_FOCUS_ENERGY_GEN4",
+          "locations": [
+            "EFFECT:1"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "healbell",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 0,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T22",
+        "pokemon_slot": 5,
+        "move_slot": 3
+      },
+      "coverage": [
+        {
+          "source": "callback:CURE_OWN_TEAM_MAJOR_STATUSES",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": [
+        "치료의 Soundproof 등 미선정 세부 상호작용은 D2 범위 밖"
+      ]
+    },
+    {
+      "id_for_audit": "heatwave",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 1,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T16",
+        "pokemon_slot": 2,
+        "move_slot": 2
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "hiddenpowerfire",
+      "counts": {
+        "EFFECT": 1,
+        "CONDITION": 0,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T26",
+        "pokemon_slot": 2,
+        "move_slot": 3
+      },
+      "coverage": [
+        {
+          "source": "tag:iv_dependent_type_power",
+          "locations": [
+            "MOVE.move_type",
+            "MOVE.current_nominal_power"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "hiddenpowergrass",
+      "counts": {
+        "EFFECT": 1,
+        "CONDITION": 0,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T16",
+        "pokemon_slot": 2,
+        "move_slot": 3
+      },
+      "coverage": [
+        {
+          "source": "tag:iv_dependent_type_power",
+          "locations": [
+            "MOVE.move_type",
+            "MOVE.current_nominal_power"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "hiddenpowerground",
+      "counts": {
+        "EFFECT": 1,
+        "CONDITION": 0,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T16",
+        "pokemon_slot": 5,
+        "move_slot": 3
+      },
+      "coverage": [
+        {
+          "source": "tag:iv_dependent_type_power",
+          "locations": [
+            "MOVE.move_type",
+            "MOVE.current_nominal_power"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "hiddenpowerice",
+      "counts": {
+        "EFFECT": 1,
+        "CONDITION": 0,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T01",
+        "pokemon_slot": 0,
+        "move_slot": 1
+      },
+      "coverage": [
+        {
+          "source": "tag:iv_dependent_type_power",
+          "locations": [
+            "MOVE.move_type",
+            "MOVE.current_nominal_power"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "icebeam",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 1,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T22",
+        "pokemon_slot": 4,
+        "move_slot": 2
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "icefang",
+      "counts": {
+        "EFFECT": 3,
+        "CONDITION": 2,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T29",
+        "pokemon_slot": 0,
+        "move_slot": 3
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        },
+        {
+          "source": "effect_records/1",
+          "locations": [
+            "EFFECT:1"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "icepunch",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 1,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T01",
+        "pokemon_slot": 4,
+        "move_slot": 3
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "icywind",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 1,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T04",
+        "pokemon_slot": 0,
+        "move_slot": 3
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "ironhead",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 1,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T01",
+        "pokemon_slot": 5,
+        "move_slot": 0
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "knockoff",
+      "counts": {
+        "EFFECT": 3,
+        "CONDITION": 3,
+        "RELATION": 3
+      },
+      "source_for_audit": {
+        "team": "T18",
+        "pokemon_slot": 4,
+        "move_slot": 2
+      },
+      "coverage": [
+        {
+          "source": "tag:item_removal",
+          "locations": [
+            "EFFECT:0"
+          ]
+        },
+        {
+          "source": "tag:item_acquisition_block",
+          "locations": [
+            "EFFECT:1"
+          ]
+        },
+        {
+          "source": "callback:REMOVE_TARGET_ITEM",
+          "locations": [
+            "EFFECT:0"
+          ]
+        },
+        {
+          "source": "callback:BLOCK_LATER_ITEM_ACQUISITION_GEN4",
+          "locations": [
+            "EFFECT:1"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "lavaplume",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 1,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T27",
+        "pokemon_slot": 4,
+        "move_slot": 1
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "leechseed",
+      "counts": {
+        "EFFECT": 6,
+        "CONDITION": 2,
+        "RELATION": 5
+      },
+      "source_for_audit": {
+        "team": "T26",
+        "pokemon_slot": 2,
+        "move_slot": 2
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        },
+        {
+          "source": "tag:residual_damage_heal",
+          "locations": [
+            "EFFECT:3",
+            "EFFECT:4"
+          ]
+        },
+        {
+          "source": "tag:persistent_volatile",
+          "locations": [
+            "EFFECT:0"
+          ]
+        },
+        {
+          "source": "callback:APPLY_RESIDUAL_HP_EFFECT",
+          "locations": [
+            "EFFECT:3"
+          ]
+        },
+        {
+          "source": "callback:LINK_DAMAGE_TO_OWN_SIDE_SLOT_HEAL",
+          "locations": [
+            "EFFECT:4",
+            "RELATION:4"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "magnetrise",
+      "counts": {
+        "EFFECT": 10,
+        "CONDITION": 5,
+        "RELATION": 8
+      },
+      "source_for_audit": {
+        "team": "T18",
+        "pokemon_slot": 5,
+        "move_slot": 2
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        },
+        {
+          "source": "tag:temporary_immunity",
+          "locations": [
+            "EFFECT:4"
+          ]
+        },
+        {
+          "source": "tag:duration",
+          "locations": [
+            "EFFECT:0"
+          ]
+        },
+        {
+          "source": "callback:GRANT_GROUND_IMMUNITY",
+          "locations": [
+            "EFFECT:4"
+          ]
+        },
+        {
+          "source": "callback:PUBLIC_CURRENT_EFFECT_AND_TIME",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "meteormash",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 1,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T03",
+        "pokemon_slot": 4,
+        "move_slot": 1
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "outrage",
+      "counts": {
+        "EFFECT": 6,
+        "CONDITION": 2,
+        "RELATION": 5
+      },
+      "source_for_audit": {
+        "team": "T18",
+        "pokemon_slot": 1,
+        "move_slot": 2
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        },
+        {
+          "source": "tag:multi_turn_lock",
+          "locations": [
+            "EFFECT:0",
+            "EFFECT:3"
+          ]
+        },
+        {
+          "source": "tag:confusion_after_lock",
+          "locations": [
+            "EFFECT:4"
+          ]
+        },
+        {
+          "source": "callback:LOCK_MOVE_REFERENCE",
+          "locations": [
+            "EFFECT:3"
+          ]
+        },
+        {
+          "source": "callback:CONDITIONAL_END_CONFUSION",
+          "locations": [
+            "EFFECT:4"
+          ]
+        }
+      ],
+      "omissions": [
+        "구속 종료/재시작의 전체 예외 경로는 재현하지 않음; 초기 카운터 범위와 종료 조건만 표현하며 중복 부여 거절로 축약하지 않음"
+      ]
+    },
+    {
+      "id_for_audit": "overheat",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 1,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T11",
+        "pokemon_slot": 5,
+        "move_slot": 2
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "payback",
+      "counts": {
+        "EFFECT": 1,
+        "CONDITION": 0,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T22",
+        "pokemon_slot": 1,
+        "move_slot": 3
+      },
+      "coverage": [
+        {
+          "source": "tag:action_order_dependent_power",
+          "locations": [
+            "MOVE.power_rule",
+            "MOVE.conditional_base_power"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "protect",
+      "counts": {
+        "EFFECT": 6,
+        "CONDITION": 4,
+        "RELATION": 6
+      },
+      "source_for_audit": {
+        "team": "T09",
+        "pokemon_slot": 3,
+        "move_slot": 3
+      },
+      "coverage": [
+        {
+          "source": "effect_records/1",
+          "locations": [
+            "MOVE.priority"
+          ]
+        },
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        },
+        {
+          "source": "tag:protection",
+          "locations": [
+            "EFFECT:0",
+            "EFFECT:4"
+          ]
+        },
+        {
+          "source": "tag:history_dependent_success",
+          "locations": [
+            "CONDITION:2"
+          ]
+        },
+        {
+          "source": "callback:BLOCK_PROTECT_FLAGGED_MOVES",
+          "locations": [
+            "EFFECT:4"
+          ]
+        },
+        {
+          "source": "callback:HISTORY_DEPENDENT_SUCCESS_WITHOUT_EXTRA_CALCULATOR",
+          "locations": [
+            "CONDITION:0"
+          ]
+        }
+      ],
+      "omissions": [
+        "D4: 연속 사용의 정확 성공률/추가 이력 계산기는 제외; 명목1은 조건 통과 후 경로에만 해당"
+      ]
+    },
+    {
+      "id_for_audit": "psychic",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 1,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T16",
+        "pokemon_slot": 5,
+        "move_slot": 1
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "pursuit",
+      "counts": {
+        "EFFECT": 3,
+        "CONDITION": 1,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T01",
+        "pokemon_slot": 3,
+        "move_slot": 0
+      },
+      "coverage": [
+        {
+          "source": "tag:switch_interception",
+          "locations": [
+            "EFFECT:0"
+          ]
+        },
+        {
+          "source": "tag:switch_dependent_power",
+          "locations": [
+            "MOVE.power_rule",
+            "MOVE.conditional_base_power"
+          ]
+        },
+        {
+          "source": "callback:INTERCEPT_SWITCH_BEFORE_DEPARTURE",
+          "locations": [
+            "EFFECT:0"
+          ]
+        },
+        {
+          "source": "callback:CONDITIONAL_POWER_AND_ACCURACY",
+          "locations": [
+            "MOVE.power_rule",
+            "EFFECT:1"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "rapidspin",
+      "counts": {
+        "EFFECT": 11,
+        "CONDITION": 1,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T01",
+        "pokemon_slot": 2,
+        "move_slot": 2
+      },
+      "coverage": [
+        {
+          "source": "tag:hazard_removal",
+          "locations": [
+            "EFFECT:0",
+            "EFFECT:1",
+            "EFFECT:2",
+            "EFFECT:5",
+            "EFFECT:6",
+            "EFFECT:7"
+          ]
+        },
+        {
+          "source": "tag:volatile_removal",
+          "locations": [
+            "EFFECT:3",
+            "EFFECT:4",
+            "EFFECT:8",
+            "EFFECT:9"
+          ]
+        },
+        {
+          "source": "tag:damage_plus_removal",
+          "locations": [
+            "EFFECT:0",
+            "EFFECT:1",
+            "EFFECT:2",
+            "EFFECT:5",
+            "EFFECT:6",
+            "EFFECT:7",
+            "EFFECT:3",
+            "EFFECT:4",
+            "EFFECT:8",
+            "EFFECT:9"
+          ]
+        },
+        {
+          "source": "callback:DAMAGE_THEN_REMOVE_OWN_HAZARDS_SEED_AND_PARTIAL_TRAP",
+          "locations": [
+            "EFFECT:0",
+            "EFFECT:1",
+            "EFFECT:2",
+            "EFFECT:3",
+            "EFFECT:4",
+            "EFFECT:5",
+            "EFFECT:6",
+            "EFFECT:7",
+            "EFFECT:8",
+            "EFFECT:9"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "recover",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 0,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T01",
+        "pokemon_slot": 1,
+        "move_slot": 3
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "reflect",
+      "counts": {
+        "EFFECT": 5,
+        "CONDITION": 6,
+        "RELATION": 6
+      },
+      "source_for_audit": {
+        "team": "T02",
+        "pokemon_slot": 5,
+        "move_slot": 1
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        },
+        {
+          "source": "tag:damage_screen",
+          "locations": [
+            "EFFECT:0",
+            "EFFECT:2"
+          ]
+        },
+        {
+          "source": "tag:item_dependent_duration",
+          "locations": [
+            "EFFECT:3"
+          ]
+        },
+        {
+          "source": "callback:PHYSICAL_DAMAGE_SCREEN",
+          "locations": [
+            "EFFECT:2"
+          ]
+        },
+        {
+          "source": "callback:TIME_RULE_WITH_PUBLIC_ITEM_CONDITION",
+          "locations": [
+            "EFFECT:3"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "refresh",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 0,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T01",
+        "pokemon_slot": 5,
+        "move_slot": 2
+      },
+      "coverage": [
+        {
+          "source": "callback:CURE_SELF_BRN_PAR_PSN_TOX",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "rest",
+      "counts": {
+        "EFFECT": 3,
+        "CONDITION": 3,
+        "RELATION": 3
+      },
+      "source_for_audit": {
+        "team": "T22",
+        "pokemon_slot": 1,
+        "move_slot": 2
+      },
+      "coverage": [
+        {
+          "source": "tag:full_heal",
+          "locations": [
+            "EFFECT:1"
+          ]
+        },
+        {
+          "source": "tag:self_sleep",
+          "locations": [
+            "EFFECT:0"
+          ]
+        },
+        {
+          "source": "tag:status_replacement",
+          "locations": [
+            "EFFECT:0"
+          ]
+        },
+        {
+          "source": "callback:REPLACE_SELF_STATUS_WITH_SLEEP",
+          "locations": [
+            "EFFECT:0"
+          ]
+        },
+        {
+          "source": "callback:FULL_HEAL_REQUIRES_STATUS_APPLICATION_SUCCESS",
+          "locations": [
+            "EFFECT:1",
+            "RELATION:2"
+          ]
+        }
+      ],
+      "omissions": [
+        "D1/D2: 수면 자체의 전체 진행 규칙과 미선정 수면 방지 특성 규칙을 별도 확장하지 않음"
+      ]
+    },
+    {
+      "id_for_audit": "roar",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 1,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T26",
+        "pokemon_slot": 0,
+        "move_slot": 3
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        },
+        {
+          "source": "effect_records/1",
+          "locations": [
+            "MOVE.priority"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "rockslide",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 1,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T01",
+        "pokemon_slot": 4,
+        "move_slot": 2
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "roost",
+      "counts": {
+        "EFFECT": 3,
+        "CONDITION": 2,
+        "RELATION": 1
+      },
+      "source_for_audit": {
+        "team": "T01",
+        "pokemon_slot": 0,
+        "move_slot": 3
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        },
+        {
+          "source": "effect_records/1",
+          "locations": [
+            "EFFECT:1"
+          ]
+        },
+        {
+          "source": "tag:fractional_heal",
+          "locations": [
+            "EFFECT:0"
+          ]
+        },
+        {
+          "source": "tag:temporary_type_change",
+          "locations": [
+            "EFFECT:1"
+          ]
+        },
+        {
+          "source": "callback:HALF_MAX_HP_HEAL",
+          "locations": [
+            "EFFECT:0"
+          ]
+        },
+        {
+          "source": "callback:TEMPORARY_FLYING_TYPE_REMOVAL",
+          "locations": [
+            "EFFECT:1"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "seedflare",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 1,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T27",
+        "pokemon_slot": 3,
+        "move_slot": 2
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "seismictoss",
+      "counts": {
+        "EFFECT": 1,
+        "CONDITION": 0,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T22",
+        "pokemon_slot": 5,
+        "move_slot": 0
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "MOVE.fixed_damage_rule",
+            "MOVE.nominal_fixed_damage_hp"
+          ]
+        },
+        {
+          "source": "tag:level_fixed_damage",
+          "locations": [
+            "MOVE.fixed_damage_rule",
+            "MOVE.nominal_fixed_damage_hp"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "shadowball",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 1,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T29",
+        "pokemon_slot": 5,
+        "move_slot": 0
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "slackoff",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 0,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T26",
+        "pokemon_slot": 0,
+        "move_slot": 2
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "sleeptalk",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 5,
+        "RELATION": 7
+      },
+      "source_for_audit": {
+        "team": "T19",
+        "pokemon_slot": 1,
+        "move_slot": 0
+      },
+      "coverage": [
+        {
+          "source": "tag:random_move_call",
+          "locations": [
+            "EFFECT:0"
+          ]
+        },
+        {
+          "source": "tag:sleep_requirement",
+          "locations": [
+            "CONDITION:4"
+          ]
+        },
+        {
+          "source": "callback:REQUIRES_SLEEP",
+          "locations": [
+            "CONDITION:0"
+          ]
+        },
+        {
+          "source": "callback:CALL_ELIGIBLE_OWN_MOVE_UNIFORMLY",
+          "locations": [
+            "RELATION:0",
+            "RELATION:1",
+            "RELATION:2",
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "sludgebomb",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 1,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T26",
+        "pokemon_slot": 1,
+        "move_slot": 3
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "softboiled",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 0,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T22",
+        "pokemon_slot": 5,
+        "move_slot": 2
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "spikes",
+      "counts": {
+        "EFFECT": 5,
+        "CONDITION": 9,
+        "RELATION": 9
+      },
+      "source_for_audit": {
+        "team": "T22",
+        "pokemon_slot": 1,
+        "move_slot": 0
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "stealthrock",
+      "counts": {
+        "EFFECT": 4,
+        "CONDITION": 1,
+        "RELATION": 2
+      },
+      "source_for_audit": {
+        "team": "T01",
+        "pokemon_slot": 1,
+        "move_slot": 0
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "stoneedge",
+      "counts": {
+        "EFFECT": 1,
+        "CONDITION": 0,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T01",
+        "pokemon_slot": 3,
+        "move_slot": 3
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "MOVE.critical_mode"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "substitute",
+      "counts": {
+        "EFFECT": 7,
+        "CONDITION": 10,
+        "RELATION": 12
+      },
+      "source_for_audit": {
+        "team": "T26",
+        "pokemon_slot": 3,
+        "move_slot": 0
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:1"
+          ]
+        },
+        {
+          "source": "tag:hp_cost",
+          "locations": [
+            "EFFECT:0"
+          ]
+        },
+        {
+          "source": "tag:substitute",
+          "locations": [
+            "EFFECT:1",
+            "EFFECT:4",
+            "EFFECT:5"
+          ]
+        },
+        {
+          "source": "callback:QUARTER_MAX_HP_COST",
+          "locations": [
+            "EFFECT:0"
+          ]
+        },
+        {
+          "source": "callback:CREATE_AND_OBSERVE_SUBSTITUTE",
+          "locations": [
+            "EFFECT:1"
+          ]
+        },
+        {
+          "source": "callback:CORE_INTERCEPTION_WITHOUT_HP_TRACKER",
+          "locations": [
+            "EFFECT:4",
+            "EFFECT:5"
+          ]
+        }
+      ],
+      "omissions": [
+        "D3: 대타 초기/현재 HP·잔여내구도 추적과 일부 피격 예외는 입력에서 제외"
+      ]
+    },
+    {
+      "id_for_audit": "superpower",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 1,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T01",
+        "pokemon_slot": 3,
+        "move_slot": 2
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "surf",
+      "counts": {
+        "EFFECT": 1,
+        "CONDITION": 0,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T01",
+        "pokemon_slot": 2,
+        "move_slot": 0
+      },
+      "coverage": [],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "swordsdance",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 0,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T01",
+        "pokemon_slot": 4,
+        "move_slot": 0
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "taunt",
+      "counts": {
+        "EFFECT": 7,
+        "CONDITION": 1,
+        "RELATION": 5
+      },
+      "source_for_audit": {
+        "team": "T26",
+        "pokemon_slot": 3,
+        "move_slot": 2
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        },
+        {
+          "source": "tag:status_move_restriction",
+          "locations": [
+            "EFFECT:0",
+            "EFFECT:4",
+            "EFFECT:5"
+          ]
+        },
+        {
+          "source": "tag:random_duration",
+          "locations": [
+            "EFFECT:0"
+          ]
+        },
+        {
+          "source": "callback:RESTRICT_STATUS_MOVE_SELECTION",
+          "locations": [
+            "EFFECT:4"
+          ]
+        },
+        {
+          "source": "callback:PREVENT_STATUS_MOVE_EXECUTION",
+          "locations": [
+            "EFFECT:5"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "thunderbolt",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 1,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T01",
+        "pokemon_slot": 0,
+        "move_slot": 0
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "thunderwave",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 0,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T01",
+        "pokemon_slot": 0,
+        "move_slot": 2
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "toxic",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 0,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T10",
+        "pokemon_slot": 3,
+        "move_slot": 1
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "toxicspikes",
+      "counts": {
+        "EFFECT": 5,
+        "CONDITION": 11,
+        "RELATION": 13
+      },
+      "source_for_audit": {
+        "team": "T26",
+        "pokemon_slot": 1,
+        "move_slot": 0
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "trick",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 1,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T09",
+        "pokemon_slot": 0,
+        "move_slot": 0
+      },
+      "coverage": [
+        {
+          "source": "tag:item_swap",
+          "locations": [
+            "EFFECT:0"
+          ]
+        },
+        {
+          "source": "callback:SWAP_ITEM_SLOTS",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": [
+        "D2: 도구 교환의 전체 종별/특성별 예외는 추가하지 않음"
+      ]
+    },
+    {
+      "id_for_audit": "uturn",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 3,
+        "RELATION": 2
+      },
+      "source_for_audit": {
+        "team": "T26",
+        "pokemon_slot": 4,
+        "move_slot": 2
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "waterfall",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 1,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T09",
+        "pokemon_slot": 3,
+        "move_slot": 0
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "whirlwind",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 1,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T11",
+        "pokemon_slot": 1,
+        "move_slot": 1
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        },
+        {
+          "source": "effect_records/1",
+          "locations": [
+            "MOVE.priority"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "willowisp",
+      "counts": {
+        "EFFECT": 2,
+        "CONDITION": 0,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T29",
+        "pokemon_slot": 5,
+        "move_slot": 2
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "wingattack",
+      "counts": {
+        "EFFECT": 1,
+        "CONDITION": 0,
+        "RELATION": 0
+      },
+      "source_for_audit": {
+        "team": "T18",
+        "pokemon_slot": 3,
+        "move_slot": 2
+      },
+      "coverage": [],
+      "omissions": []
+    },
+    {
+      "id_for_audit": "wish",
+      "counts": {
+        "EFFECT": 4,
+        "CONDITION": 1,
+        "RELATION": 2
+      },
+      "source_for_audit": {
+        "team": "T22",
+        "pokemon_slot": 3,
+        "move_slot": 0
+      },
+      "coverage": [
+        {
+          "source": "effect_records/0",
+          "locations": [
+            "EFFECT:0"
+          ]
+        },
+        {
+          "source": "tag:delayed_heal",
+          "locations": [
+            "EFFECT:0",
+            "EFFECT:2"
+          ]
+        },
+        {
+          "source": "tag:slot_target",
+          "locations": [
+            "EFFECT:0"
+          ]
+        },
+        {
+          "source": "callback:CREATE_PENDING_SIDE_SLOT_EFFECT",
+          "locations": [
+            "EFFECT:0"
+          ]
+        },
+        {
+          "source": "callback:HEAL_AT_NEXT_TURN_END_USING_RECIPIENT_BASIS",
+          "locations": [
+            "EFFECT:2"
+          ]
+        }
+      ],
+      "omissions": []
+    }
+  ],
+  "reaction_coverage": [
+    {
+      "id_for_audit": "ability:clearbody",
+      "coverage": [
+        {
+          "source": "selected_component/0:BLOCK_EXTERNAL_NEGATIVE_STAT_CHANGES",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": [
+        "D2: 위에 배치한 선정 핵심 반응만 표현; 전체 도구/특성 기믹 지원이 아님"
+      ]
+    },
+    {
+      "id_for_audit": "ability:flashfire",
+      "coverage": [
+        {
+          "source": "selected_component/0:FIRE_MOVE_IMMUNITY",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": [
+        "발동 후 화염 피해 증폭은 기존 선정 핵심 반응에 포함하지 않음",
+        "D2: 위에 배치한 선정 핵심 반응만 표현; 전체 도구/특성 기믹 지원이 아님"
+      ]
+    },
+    {
+      "id_for_audit": "ability:hypercutter",
+      "coverage": [
+        {
+          "source": "selected_component/0:BLOCK_EXTERNAL_ATK_DROP",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": [
+        "D2: 위에 배치한 선정 핵심 반응만 표현; 전체 도구/특성 기믹 지원이 아님"
+      ]
+    },
+    {
+      "id_for_audit": "ability:innerfocus",
+      "coverage": [
+        {
+          "source": "selected_component/0:BLOCK_FLINCH",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": [
+        "D2: 위에 배치한 선정 핵심 반응만 표현; 전체 도구/특성 기믹 지원이 아님"
+      ]
+    },
+    {
+      "id_for_audit": "ability:intimidate",
+      "coverage": [
+        {
+          "source": "selected_component/0:ENTRY_TO_OPPONENT_ATK_MINUS_1",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": [
+        "D2: U-turn이 방금 대타를 파괴한 직후의 세부 예외 표지는 별도 입력/추적하지 않음",
+        "D2: 위에 배치한 선정 핵심 반응만 표현; 전체 도구/특성 기믹 지원이 아님"
+      ]
+    },
+    {
+      "id_for_audit": "ability:keeneye",
+      "coverage": [
+        {
+          "source": "selected_component/0:BLOCK_EXTERNAL_ACCURACY_DROP",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": [
+        "D2: 위에 배치한 선정 핵심 반응만 표현; 전체 도구/특성 기믹 지원이 아님"
+      ]
+    },
+    {
+      "id_for_audit": "ability:levitate",
+      "coverage": [
+        {
+          "source": "selected_component/0:GROUND_IMMUNITY_SUBJECT_TO_GROUNDED_CONDITIONS",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": [
+        "D2: 위에 배치한 선정 핵심 반응만 표현; 전체 도구/특성 기믹 지원이 아님"
+      ]
+    },
+    {
+      "id_for_audit": "ability:liquidooze",
+      "coverage": [
+        {
+          "source": "selected_component/0:LINKED_DRAIN_HEAL_TO_HP_LOSS",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": [
+        "D2: 위에 배치한 선정 핵심 반응만 표현; 전체 도구/특성 기믹 지원이 아님"
+      ]
+    },
+    {
+      "id_for_audit": "ability:magicguard",
+      "coverage": [
+        {
+          "source": "selected_component/0:NON_MOVE_DAMAGE_BLOCK",
+          "locations": [
+            "EFFECT:0",
+            "EFFECT:1"
+          ]
+        },
+        {
+          "source": "selected_component/1:GEN4_TOXIC_SPIKES_STATUS_BLOCK",
+          "locations": [
+            "EFFECT:0",
+            "EFFECT:1"
+          ]
+        }
+      ],
+      "omissions": [
+        "D2: 위에 배치한 선정 핵심 반응만 표현; 전체 도구/특성 기믹 지원이 아님"
+      ]
+    },
+    {
+      "id_for_audit": "ability:magnetpull",
+      "coverage": [
+        {
+          "source": "selected_component/0:STEEL_TARGET_SWITCH_RESTRICTION",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": [
+        "D2: 위에 배치한 선정 핵심 반응만 표현; 전체 도구/특성 기믹 지원이 아님"
+      ]
+    },
+    {
+      "id_for_audit": "ability:naturalcure",
+      "coverage": [
+        {
+          "source": "selected_component/0:SWITCH_OUT_TO_MAJOR_STATUS_CURE",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": [
+        "D2: 위에 배치한 선정 핵심 반응만 표현; 전체 도구/특성 기믹 지원이 아님"
+      ]
+    },
+    {
+      "id_for_audit": "ability:poisonpoint",
+      "coverage": [
+        {
+          "source": "selected_component/0:CONTACT_DAMAGE_EVENT_TO_NOMINAL_POISON_0_3",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": [
+        "D2: 위에 배치한 선정 핵심 반응만 표현; 전체 도구/특성 기믹 지원이 아님"
+      ]
+    },
+    {
+      "id_for_audit": "ability:pressure",
+      "coverage": [
+        {
+          "source": "selected_component/0:TARGETED_MOVE_ADDITIONAL_PP_COST",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": [
+        "D2: 위에 배치한 선정 핵심 반응만 표현; 전체 도구/특성 기믹 지원이 아님"
+      ]
+    },
+    {
+      "id_for_audit": "ability:serenegrace",
+      "coverage": [
+        {
+          "source": "selected_component/0:SECONDARY_NOMINAL_CHANCE_MULTIPLIER_2",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": [
+        "D2: 위에 배치한 선정 핵심 반응만 표현; 전체 도구/특성 기믹 지원이 아님"
+      ]
+    },
+    {
+      "id_for_audit": "item:blacksludge",
+      "coverage": [
+        {
+          "source": "selected_component/0:POISON_TYPE_HEAL_ONE_SIXTEENTH_ELSE_DAMAGE_ONE_EIGHTH",
+          "locations": [
+            "EFFECT:0",
+            "EFFECT:1"
+          ]
+        }
+      ],
+      "omissions": [
+        "D2: 위에 배치한 선정 핵심 반응만 표현; 전체 도구/특성 기믹 지원이 아님"
+      ]
+    },
+    {
+      "id_for_audit": "item:choiceband",
+      "coverage": [
+        {
+          "source": "selected_component/0:MOVE_CHOICE_LOCK",
+          "locations": [
+            "EFFECT:0",
+            "EFFECT:3"
+          ]
+        }
+      ],
+      "omissions": [
+        "기존 D2 핵심 반응은 기술 선택 구속뿐이며 공격/속도/특수공격 배율1.5는 추가하지 않음",
+        "D2: 위에 배치한 선정 핵심 반응만 표현; 전체 도구/특성 기믹 지원이 아님"
+      ]
+    },
+    {
+      "id_for_audit": "item:choicescarf",
+      "coverage": [
+        {
+          "source": "selected_component/0:MOVE_CHOICE_LOCK",
+          "locations": [
+            "EFFECT:0",
+            "EFFECT:3"
+          ]
+        }
+      ],
+      "omissions": [
+        "기존 D2 핵심 반응은 기술 선택 구속뿐이며 공격/속도/특수공격 배율1.5는 추가하지 않음",
+        "D2: 위에 배치한 선정 핵심 반응만 표현; 전체 도구/특성 기믹 지원이 아님"
+      ]
+    },
+    {
+      "id_for_audit": "item:choicespecs",
+      "coverage": [
+        {
+          "source": "selected_component/0:MOVE_CHOICE_LOCK",
+          "locations": [
+            "EFFECT:0",
+            "EFFECT:3"
+          ]
+        }
+      ],
+      "omissions": [
+        "기존 D2 핵심 반응은 기술 선택 구속뿐이며 공격/속도/특수공격 배율1.5는 추가하지 않음",
+        "D2: 위에 배치한 선정 핵심 반응만 표현; 전체 도구/특성 기믹 지원이 아님"
+      ]
+    },
+    {
+      "id_for_audit": "item:leftovers",
+      "coverage": [
+        {
+          "source": "selected_component/0:TURN_END_HEAL_ONE_SIXTEENTH_MAX_HP",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": [
+        "D2: 위에 배치한 선정 핵심 반응만 표현; 전체 도구/특성 기믹 지원이 아님"
+      ]
+    },
+    {
+      "id_for_audit": "item:lifeorb",
+      "coverage": [
+        {
+          "source": "selected_component/0:GEN4_CONDITIONAL_POST_MOVE_HP_LOSS_ONE_TENTH",
+          "locations": [
+            "EFFECT:0"
+          ]
+        }
+      ],
+      "omissions": [
+        "기존 D2 핵심 반응은 조건부 간접 HP 피해뿐이며 피해 배율1.3은 이번 입력 규칙에 추가하지 않음; 대타의 직접 HP 비용과 구별",
+        "D2: 위에 배치한 선정 핵심 반응만 표현; 전체 도구/특성 기믹 지원이 아님"
+      ]
+    },
+    {
+      "id_for_audit": "item:lumberry",
+      "coverage": [
+        {
+          "source": "selected_component/0:STATUS_OR_CONFUSION_TO_CONSUME_AND_CURE",
+          "locations": [
+            "EFFECT:0",
+            "EFFECT:1",
+            "EFFECT:2"
+          ]
+        }
+      ],
+      "omissions": [
+        "D2: 위에 배치한 선정 핵심 반응만 표현; 전체 도구/특성 기믹 지원이 아님"
+      ]
+    }
+  ],
+  "selected_reaction_fragment_aliases": [
+    [
+      "item:choiceband",
+      "item:choicescarf",
+      "item:choicespecs"
+    ]
+  ],
+  "support_boundary": {
+    "included_reaction_object_ids_for_audit": [
+      "clearbody",
+      "flashfire",
+      "hypercutter",
+      "innerfocus",
+      "intimidate",
+      "keeneye",
+      "levitate",
+      "liquidooze",
+      "magicguard",
+      "magnetpull",
+      "naturalcure",
+      "poisonpoint",
+      "pressure",
+      "serenegrace",
+      "blacksludge",
+      "choiceband",
+      "choicescarf",
+      "choicespecs",
+      "leftovers",
+      "lifeorb",
+      "lumberry"
+    ],
+    "omitted_reaction_object_ids_for_audit": [
+      "blaze",
+      "marvelscale",
+      "sandstream",
+      "solidrock",
+      "sturdy",
+      "technician",
+      "torrent",
+      "chopleberry",
+      "custapberry",
+      "expertbelt",
+      "focussash",
+      "ironball",
+      "occaberry",
+      "seaincense",
+      "shucaberry",
+      "wacanberry",
+      "yacheberry"
+    ]
+  },
+  "not_claimed": [
+    "full_game_mechanics",
+    "runtime_observation_encoder",
+    "public_evidence_and_pending_state_tracker_verified",
+    "III-C_action_mapping_complete",
+    "IV_architecture_fixed",
+    "relation_learning",
+    "combat_performance_or_latency"
+  ]
+}

@@ -1,0 +1,2192 @@
+{
+  "_publication": {
+    "scope": "public_reading_copy",
+    "original_file_sha256": "b8fce4b053276a79c77631e593a036fe5d7c266fe4c52cadae9d2da8b63eae71",
+    "path_token": "<PROJECT_ROOT>",
+    "note": "작성 환경의 프로젝트 절대경로를 자리표지로 바꿨다. 본문에 인용한 해시는 당시 기록을 가리킨다."
+  },
+  "checked_at": "2026-11-25T20:38:03.673617+09:00",
+  "status": "conditional_G2_B_deterministic_repeat_and_BC_resume_passed",
+  "accepted_criteria": {
+    "global_tolerance_increase": false,
+    "original_relu_used_for_training": true,
+    "cross_device_relu_branch_difference": "Separate documented conditional exception; no CPU activation masks used in training",
+    "same_device_repeat": "bit-exact logits, loss, all240 gradient tensors and RNG",
+    "resume": "bit-exact learning states and remaining updates; elapsed times excluded"
+  },
+  "execution_profile": {
+    "device": "xpu:0",
+    "device_name": "Intel(R) Arc(TM) 140V GPU (16GB)",
+    "torch_commit": "70d99e998b4955e0049d13a98d77ae1b14db1f45",
+    "embedding_lookup": "index_select",
+    "deterministic_algorithms": true,
+    "deterministic_warn_only": false
+  },
+  "torch": "2.11.0+xpu",
+  "driver": [
+    {
+      "name": "Intel(R) Arc(TM) 140V GPU (16GB)",
+      "version": "32.0.101.8626"
+    }
+  ],
+  "repeat": {
+    "status": "passed",
+    "checks": [
+      {
+        "batch": 32,
+        "indices": [
+          27,
+          39,
+          137,
+          141,
+          13,
+          22,
+          71,
+          17,
+          24,
+          95,
+          83,
+          69,
+          133,
+          59,
+          36,
+          87,
+          31,
+          96,
+          119,
+          45,
+          64,
+          102,
+          62,
+          55,
+          135,
+          99,
+          41,
+          116,
+          147,
+          78,
+          121,
+          80
+        ],
+        "dropout": false,
+        "loss": 1.3674051761627197,
+        "exact_logits": true,
+        "exact_loss": true,
+        "gradient_tensors": 240,
+        "different_gradients": [],
+        "exact_rng": true,
+        "seconds": [
+          2.5664178000297397,
+          0.6029131999821402
+        ],
+        "xpu_peak_allocated": 497690112
+      },
+      {
+        "batch": 32,
+        "indices": [
+          27,
+          39,
+          137,
+          141,
+          13,
+          22,
+          71,
+          17,
+          24,
+          95,
+          83,
+          69,
+          133,
+          59,
+          36,
+          87,
+          31,
+          96,
+          119,
+          45,
+          64,
+          102,
+          62,
+          55,
+          135,
+          99,
+          41,
+          116,
+          147,
+          78,
+          121,
+          80
+        ],
+        "dropout": true,
+        "loss": 1.5044904947280884,
+        "exact_logits": true,
+        "exact_loss": true,
+        "gradient_tensors": 240,
+        "different_gradients": [],
+        "exact_rng": true,
+        "seconds": [
+          0.619763900001999,
+          0.7170356999849901
+        ],
+        "xpu_peak_allocated": 757243904,
+        "continued_rng_changes_logits": true
+      },
+      {
+        "batch": 20,
+        "indices": [
+          50,
+          6,
+          144,
+          115,
+          14,
+          19,
+          126,
+          66,
+          84,
+          70,
+          18,
+          56,
+          4,
+          108,
+          43,
+          130,
+          128,
+          105,
+          48,
+          74
+        ],
+        "dropout": false,
+        "loss": 1.250213861465454,
+        "exact_logits": true,
+        "exact_loss": true,
+        "gradient_tensors": 240,
+        "different_gradients": [],
+        "exact_rng": true,
+        "seconds": [
+          0.8489187000086531,
+          0.5294663999811746
+        ],
+        "xpu_peak_allocated": 1039544320
+      },
+      {
+        "batch": 20,
+        "indices": [
+          50,
+          6,
+          144,
+          115,
+          14,
+          19,
+          126,
+          66,
+          84,
+          70,
+          18,
+          56,
+          4,
+          108,
+          43,
+          130,
+          128,
+          105,
+          48,
+          74
+        ],
+        "dropout": true,
+        "loss": 1.4622553586959839,
+        "exact_logits": true,
+        "exact_loss": true,
+        "gradient_tensors": 240,
+        "different_gradients": [],
+        "exact_rng": true,
+        "seconds": [
+          0.5704627000377513,
+          0.45431509998161346
+        ],
+        "xpu_peak_allocated": 1201903104,
+        "continued_rng_changes_logits": true
+      }
+    ],
+    "optimizer_steps": 0,
+    "steps": [
+      {
+        "stage": "batch32_dropoutFalse",
+        "seconds": 5.745769100030884,
+        "memory": {
+          "platform": "Windows-11-10.0.26300-SP0",
+          "pid": 22776,
+          "measured": true,
+          "process_rss_bytes": 1108066304,
+          "process_peak_rss_bytes": 1109352448,
+          "available_system_bytes": 9067675648,
+          "total_system_bytes": 33834049536,
+          "warnings": [],
+          "memory_targets_are_guidance": true
+        }
+      },
+      {
+        "stage": "batch32_dropoutTrue",
+        "seconds": 8.996880799997598,
+        "memory": {
+          "platform": "Windows-11-10.0.26300-SP0",
+          "pid": 22776,
+          "measured": true,
+          "process_rss_bytes": 3487866880,
+          "process_peak_rss_bytes": 3582484480,
+          "available_system_bytes": 6686670848,
+          "total_system_bytes": 33834049536,
+          "warnings": [
+            "system_available_memory_below_guidance"
+          ],
+          "memory_targets_are_guidance": true
+        }
+      },
+      {
+        "stage": "batch20_dropoutFalse",
+        "seconds": 12.65434660000028,
+        "memory": {
+          "platform": "Windows-11-10.0.26300-SP0",
+          "pid": 22776,
+          "measured": true,
+          "process_rss_bytes": 3812159488,
+          "process_peak_rss_bytes": 3812159488,
+          "available_system_bytes": 6329073664,
+          "total_system_bytes": 33834049536,
+          "warnings": [
+            "system_available_memory_below_guidance"
+          ],
+          "memory_targets_are_guidance": true
+        }
+      },
+      {
+        "stage": "batch20_dropoutTrue",
+        "seconds": 14.03860650002025,
+        "memory": {
+          "platform": "Windows-11-10.0.26300-SP0",
+          "pid": 22776,
+          "measured": true,
+          "process_rss_bytes": 4131491840,
+          "process_peak_rss_bytes": 4131491840,
+          "available_system_bytes": 6054522880,
+          "total_system_bytes": 33834049536,
+          "warnings": [
+            "system_available_memory_below_guidance"
+          ],
+          "memory_targets_are_guidance": true
+        }
+      },
+      {
+        "stage": "complete",
+        "seconds": 15.429541799996514,
+        "memory": {
+          "platform": "Windows-11-10.0.26300-SP0",
+          "pid": 22776,
+          "measured": true,
+          "process_rss_bytes": 4236398592,
+          "process_peak_rss_bytes": 4241657856,
+          "available_system_bytes": 5958479872,
+          "total_system_bytes": 33834049536,
+          "warnings": [
+            "system_available_memory_below_guidance"
+          ],
+          "memory_targets_are_guidance": true
+        }
+      }
+    ],
+    "torch": "2.11.0+xpu",
+    "execution": {
+      "device": "xpu:0",
+      "device_name": "Intel(R) Arc(TM) 140V GPU (16GB)",
+      "torch_commit": "70d99e998b4955e0049d13a98d77ae1b14db1f45",
+      "embedding_lookup": "index_select",
+      "deterministic_algorithms": true,
+      "deterministic_warn_only": false
+    },
+    "source_sha256": {
+      "config/research/run-v2.json": "41b21739c55c395d81ff5329dda2a87c08a926cad5af41b96ad44dda60ac1312",
+      "config/showdown.json": "8a9336e1c58b890fd2faf59b19a35ad32e56f480a4b7f8c45c3af1a0472a32fd",
+      "config/research/teams-v1.json": "03d3e9732708ff71fdcff44ff312c9528742e20c1ca623e94b7fcf794dff7f58",
+      "config/research/method-v2.json": "448704d3ee82be049bba7cecfc468185092cf732047a91a5f7153a5440712348",
+      "docs/input-contract-v0.6.json": "55ef354c36a24fe69b0539866e5f14fb83456db91106c585bcfab34603243cc1",
+      "docs/input-effects-schema-v0.6.json": "d64fab792dd64581ab029c5b2fc13296b58d28f984b16ece006060e5268c7643",
+      "docs/input-effect-definitions-v0.6.json": "0ba7c0bc0e91eca930843cb886b0985a4d9a585ae21a032122dfa48d6eed17db",
+      "docs/record-vectorization-v1.2.json": "c1030d024d38c5c5feb7961df4c7cf317f52c750b8d9fad8df6a452ae1cd028c",
+      "docs/encoder-config-v1.1.json": "95c423778fed336c9a078c8da12ffefa6e67caa7edd9e0d506208d373bbab821",
+      "config/research/input-runtime-v2.json": "df12a258abe05ec0f89aa02ad613a2024db807cc48dcc0083ef8c41197331605",
+      "work/team-review/2026-11-18/a-original.txt": "1f72af0ac1b51e49af820983bd34fc90c44e9d9461acfb0de8dd2ba426040367",
+      "docs/validation/2026-11-18-team-catalog.json": "546956248145eaff879da401c999822a9d6f87b04b619af799848805dc65c0b6",
+      "work/team-review/2026-11-18/additional/t26-excal-balance.txt": "87d4252c3f54ed0f3b485df637c5b2442d050e3f8b49aa73d4158d614149eb4c",
+      "docs/validation/2026-11-18-additional-team-candidates.json": "ac55fa60c63df41cbb1714b286b836bc5a960a796097fb431cc0c4767dd8f937",
+      "work/team-review/2026-11-18/expanded/10-nidomilo.txt": "a2e561b7f722ae397835873c68d86c7a6daf4c2dd7b87ce3e92c7137c97b765b",
+      "work/team-review/2026-11-18/expanded/18-blue-heaven.txt": "a39b608dcb4312522ffed5c95c0d74a59414c5cb31309db2034fc3395d209d3b",
+      "work/team-review/2026-11-18/c-original.txt": "cc577dea484c9d1374c2a652023b137ed59344baa1507eb41ee569b553dc3860",
+      "work/team-review/2026-11-18/expanded/15-sd-scizor.txt": "e2a3f0afba284650b8c7d7b63e245dfdd6c39182c94904d78f90525aeda6afd0",
+      "work/team-review/2026-11-18/expanded/11-i-crawled.txt": "dc9a09ca129a5cf77f8f996bd242c20dfee5b08538d9e81118e0f56c806b491a",
+      "work/team-review/2026-11-18/additional/t27-withering-away.txt": "febe7f238496a6c85cdc7522b304570da410e0850cc7671524951454f3d958d6",
+      "work/team-review/2026-11-18/expanded/09-uxie-zapmie.txt": "4350f88b79baada308fe0cad95bd0818ba21e84e5bc52854b43364657c1670d9",
+      "work/team-review/2026-11-18/additional/t29-hippowdon-milotic-gengar.txt": "8ec634af167a27dac6c15943ef41efc74f9f3a4ba7a9da92985e158f063d9003",
+      "work/team-review/2026-11-18/expanded/16-zapdos-ho.txt": "f2e136e8235c94ee2eb441a664cbad927d0566eed2dd163e48f7d6bc35a9dc4b",
+      "work/team-review/2026-11-18/d-original.txt": "269da048c6e54ab33cb1fb82941618c7978d07652889ab6e1605d944d3815fc2",
+      "work/team-review/2026-11-18/additional/t22-forretress-zapdos.txt": "828e5a417e7486922a7004817ec7da3090296f8cdb064b322f3f96612f9694bf",
+      "work/team-review/2026-11-18/b-original.txt": "8fbb9e957d1bdab31afc92bbc9102041f9e829c7aaf822281845910329c395c4",
+      "work/team-review/2026-11-18/expanded/19-dragonite-boom.txt": "219bd24501f98b13a387a901b4808d83345c3a58f5b795e6bb802c77ce1a9f74",
+      "work/team-review/2026-11-18/expanded/08-double-water.txt": "0360489fa6e98b9b8a4cea2554b065c9f4077a71e15a1d04a707d3309eb8b3b3",
+      "instinct/__init__.py": "ff49ee2a8dcf6766fd4b6c4dccd438b3363a96d3f7c7683d600465c096b1c69e",
+      "instinct/arena.py": "9d6e19a932951c82cb0c9a258251fdb1002979ad28685328a42c986f5b722ae3",
+      "instinct/bc_storage.py": "63bb2fef375470fe0b507be82ccbdfdb3ffa9e3bbe80067c47f88375cda51f3f",
+      "instinct/candidate_model.py": "303ce0728f29ac96212cdb91d0a494ef12347de62360d28f7d24ee1485a317d3",
+      "instinct/checkpoint_storage.py": "391853de81c87df82d9870f3d54b431465d0672bb1fd51e8b51f654d143e8d61",
+      "instinct/control.py": "4e7471ae5c0d91b7b532a8b042dc949c187a25664e9e598e0363ee1881b0e713",
+      "instinct/doctor.py": "fbde5b83c2e7d26a5c25d74ce69efae5358e895894420eb026f30836465270da",
+      "instinct/evidence_cache.py": "90dd0fc1a338d65897261e84beff9228abc877cd28d027569e3787fde0d223e8",
+      "instinct/fixed_data.py": "a3a5f0ab9b88e0f9aef81a0b9e3157d06ad534d742195d9aa7cf0cff328ef73a",
+      "instinct/learning.py": "4c926133b151073afd4d60932e57b2b30d9cd2c6b58f82bcf5f717386748c7b5",
+      "instinct/learning_data.py": "bc36f461259ef5e4bbab13cd32f1a8cefefbcea8f7bc52337ed8e7b072c96920",
+      "instinct/learning_resources.py": "b4641298acb9ee3372b5e3eae826bf102807d2532684256ef17581c9a62a2037",
+      "instinct/learning_run.py": "6550d82b0bf1125fea4cd8bf185e72d823ecb1db1c244f87678ba7f7dd607697",
+      "instinct/lifecycle.py": "c81d01c33870e6dbf273400cc1dc1351a177596a66510691b51e2f869e5f2b50",
+      "instinct/model_input.py": "4b3a1b54be527aaba2450214a1c255d42fac07379d28ea9422af1721ed912b18",
+      "instinct/observation_input.py": "cd1141fc9e3e481bbf758cfd17e7ebf4b825040b729d71c9b6b2d9b144ae82a0",
+      "instinct/prepared_input.py": "6c33f2448ee933331f1b6e3b5531c5b11c0cb0e06ff55d660d76f734c7ca8c2d",
+      "instinct/public_state.py": "1319531d9d4af4a1513e0626d9902d705621d9a287f860d3d7719acca285973a",
+      "instinct/records.py": "66d289c33f8fb4eeb3ef71263ceb25999018699f391c10098190a60dcfb646f7",
+      "instinct/repro.py": "0b2397ecd8c1d74c2107d9c2203b4572c2a34223a36340320d0afb97c3cc10e6",
+      "instinct/research.py": "7e12c2960a9f321c5fcabb10249a2f6698986ed5dccd00271c3f3aee0dcb7de2",
+      "instinct/research_run.py": "3ae1f122d1aec9b883ada90012a69250be9b8f50c25da5de0c36e7b51d601594",
+      "instinct/seeded-server.cjs": "74020a959fac8ca08288bbe8be2a6141ea5b67603083e41b400542212f2910f4",
+      "instinct/server.py": "23d138817e942fcbcf61a1414014eea7c79f3f4168cd7ff755dc5049fe3ca171",
+      "instinct/smoke.py": "e16f47ab281f2e6d900758a1718416d4cd986ef40e91cb6fb32b661b996dd638",
+      "instinct/teacher.py": "22b3ced4996a7583eff1dcfb455b38234011ea431224a6699398fb5bfe245a40",
+      "instinct/visibility.py": "8ae777d10e86c944682e240eaf34d72d4fb617c622db26de084447241bb0a62a",
+      "tests/test_bc_storage.py": "2b35b28f3d5464c9c52ad9f4f187c804a1422652ff749393bb0e37163b580e47",
+      "tests/test_checkpoint_storage.py": "60961cc6752decdefb5feb535fea00ddb1f524756060a68085b2822022fc5186",
+      "tests/test_control.py": "bd48ed05b73d5199f758940e7dfe1be9dc035c33a5e222f7043ea4d8cc326363",
+      "tests/test_device_bc.py": "af93a05d2bfff0d3bf5eb6247efd1ab3a3b2d46a614863d5fee7cde75aa5d475",
+      "tests/test_fixed_data.py": "fb73fad37aa84aa77bf1c08d82dfb7ae2911e2669a08fb79bf40045099658105",
+      "tests/test_input_preparation.py": "06fa10f0b788c8d5671fb92c077d5e59118bab3a82e5400c3a8ac6e81521768a",
+      "tests/test_input_v2.py": "9b314dd17435e9045cf07ca527be4f8660610b453408f217c34122def43bef2a",
+      "tests/test_learning.py": "805e0143a86179223895c664b35f2491b6136c096b78a6c6f97664982c21e78b",
+      "tests/test_lifecycle.py": "5537aaeb44da5a9722c9b6d3182368bf6936f8e1f52294c0f78cf7486dd6af46",
+      "tests/test_model_pipeline.py": "59b4133554e2b3fd45ea1958495706346bf8fcd3f395952d176c9feae67b349b",
+      "tests/test_research.py": "f46df8c4a5ca9d00c333b4b50c2db8d924f13ff6952dcdd10cff3db4ce1c8a1d",
+      "tests/test_reuse.py": "1cd6a18586958f8c80b79685fb6d52d9f41505c8d37d0f39d4dfa2ee0df545b1",
+      "tests/test_teacher.py": "311584816e23f81e7be523941733b885119ce3e5195ab633b58499523ea1fbf5",
+      "tests/test_visibility.py": "0677ae507de632ed5c0f208521de612556af69ef3c6b841693ad1bf03e1ae31d",
+      "pyproject.toml": "d74715e45c6ad6a58e586888f95e39c4fb29a473da5a23a7b751761bf7d7f027",
+      "uv.lock": "2b85cdd1ecd4539fe810e194a2491b6417cba15ca953a92fb16e2491a308fb5b",
+      "config/showdown-local.cjs": "a229d1af454325b41592da0c66eb5be946a9ac6a5215901d7a53f7a300fb87fc",
+      "docs/imitation-policy-discussion.md": "50373c922a46ba60be4227600342933f5fbea9a853ce879d71fa60892e9797fd",
+      "docs/decisions.md": "13ffda886f6d4893b4318206602ea7d850a995c1b2498082605d394e58c3369e",
+      "docs/action-selection-proposal.md": "0d59877ccc0fdd6440509bfd69b75c222411da8b37fe4d8744bf284d1d34fd98",
+      "docs/iv-implementation-validation-plan.md": "1004d6c6c2e2cf55f85570deba6e57bdda31225457069cda1bfa13484f6ae63d",
+      "docs/research-plan.md": "17b0a89e1391d8c772ff9de2d4e4c74e013a24af77cfb9a8bf3df8db9d0289b1",
+      "docs/rl-training-procedure-proposal.md": "f878021d1eb42f25c80458155a8d9cf55eff74827f9d1f2dc2ca96913bbfd6d7"
+    },
+    "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8"
+  },
+  "default_repeat": {
+    "status": "failed",
+    "exact_logits": true,
+    "exact_loss": true,
+    "different_gradient_tensors": 195,
+    "path": "work/learning-runs/gpu-bc-b2110-final-20261125/repeat/result.json"
+  },
+  "runs": {
+    "cpu-clean": {
+      "result": {
+        "case": "cpu-clean",
+        "status": "passed",
+        "torch": "2.11.0+xpu",
+        "script_sha256": "4bc0a67ed08eed3ba9ff6f7353249c3a19d2e5777ce3d9af4f7aa910d110c077",
+        "source_sha256": {
+          "config/research/run-v2.json": "41b21739c55c395d81ff5329dda2a87c08a926cad5af41b96ad44dda60ac1312",
+          "config/showdown.json": "8a9336e1c58b890fd2faf59b19a35ad32e56f480a4b7f8c45c3af1a0472a32fd",
+          "config/research/teams-v1.json": "03d3e9732708ff71fdcff44ff312c9528742e20c1ca623e94b7fcf794dff7f58",
+          "config/research/method-v2.json": "448704d3ee82be049bba7cecfc468185092cf732047a91a5f7153a5440712348",
+          "docs/input-contract-v0.6.json": "55ef354c36a24fe69b0539866e5f14fb83456db91106c585bcfab34603243cc1",
+          "docs/input-effects-schema-v0.6.json": "d64fab792dd64581ab029c5b2fc13296b58d28f984b16ece006060e5268c7643",
+          "docs/input-effect-definitions-v0.6.json": "0ba7c0bc0e91eca930843cb886b0985a4d9a585ae21a032122dfa48d6eed17db",
+          "docs/record-vectorization-v1.2.json": "c1030d024d38c5c5feb7961df4c7cf317f52c750b8d9fad8df6a452ae1cd028c",
+          "docs/encoder-config-v1.1.json": "95c423778fed336c9a078c8da12ffefa6e67caa7edd9e0d506208d373bbab821",
+          "config/research/input-runtime-v2.json": "df12a258abe05ec0f89aa02ad613a2024db807cc48dcc0083ef8c41197331605",
+          "work/team-review/2026-11-18/a-original.txt": "1f72af0ac1b51e49af820983bd34fc90c44e9d9461acfb0de8dd2ba426040367",
+          "docs/validation/2026-11-18-team-catalog.json": "546956248145eaff879da401c999822a9d6f87b04b619af799848805dc65c0b6",
+          "work/team-review/2026-11-18/additional/t26-excal-balance.txt": "87d4252c3f54ed0f3b485df637c5b2442d050e3f8b49aa73d4158d614149eb4c",
+          "docs/validation/2026-11-18-additional-team-candidates.json": "ac55fa60c63df41cbb1714b286b836bc5a960a796097fb431cc0c4767dd8f937",
+          "work/team-review/2026-11-18/expanded/10-nidomilo.txt": "a2e561b7f722ae397835873c68d86c7a6daf4c2dd7b87ce3e92c7137c97b765b",
+          "work/team-review/2026-11-18/expanded/18-blue-heaven.txt": "a39b608dcb4312522ffed5c95c0d74a59414c5cb31309db2034fc3395d209d3b",
+          "work/team-review/2026-11-18/c-original.txt": "cc577dea484c9d1374c2a652023b137ed59344baa1507eb41ee569b553dc3860",
+          "work/team-review/2026-11-18/expanded/15-sd-scizor.txt": "e2a3f0afba284650b8c7d7b63e245dfdd6c39182c94904d78f90525aeda6afd0",
+          "work/team-review/2026-11-18/expanded/11-i-crawled.txt": "dc9a09ca129a5cf77f8f996bd242c20dfee5b08538d9e81118e0f56c806b491a",
+          "work/team-review/2026-11-18/additional/t27-withering-away.txt": "febe7f238496a6c85cdc7522b304570da410e0850cc7671524951454f3d958d6",
+          "work/team-review/2026-11-18/expanded/09-uxie-zapmie.txt": "4350f88b79baada308fe0cad95bd0818ba21e84e5bc52854b43364657c1670d9",
+          "work/team-review/2026-11-18/additional/t29-hippowdon-milotic-gengar.txt": "8ec634af167a27dac6c15943ef41efc74f9f3a4ba7a9da92985e158f063d9003",
+          "work/team-review/2026-11-18/expanded/16-zapdos-ho.txt": "f2e136e8235c94ee2eb441a664cbad927d0566eed2dd163e48f7d6bc35a9dc4b",
+          "work/team-review/2026-11-18/d-original.txt": "269da048c6e54ab33cb1fb82941618c7978d07652889ab6e1605d944d3815fc2",
+          "work/team-review/2026-11-18/additional/t22-forretress-zapdos.txt": "828e5a417e7486922a7004817ec7da3090296f8cdb064b322f3f96612f9694bf",
+          "work/team-review/2026-11-18/b-original.txt": "8fbb9e957d1bdab31afc92bbc9102041f9e829c7aaf822281845910329c395c4",
+          "work/team-review/2026-11-18/expanded/19-dragonite-boom.txt": "219bd24501f98b13a387a901b4808d83345c3a58f5b795e6bb802c77ce1a9f74",
+          "work/team-review/2026-11-18/expanded/08-double-water.txt": "0360489fa6e98b9b8a4cea2554b065c9f4077a71e15a1d04a707d3309eb8b3b3",
+          "instinct/__init__.py": "ff49ee2a8dcf6766fd4b6c4dccd438b3363a96d3f7c7683d600465c096b1c69e",
+          "instinct/arena.py": "9d6e19a932951c82cb0c9a258251fdb1002979ad28685328a42c986f5b722ae3",
+          "instinct/bc_storage.py": "63bb2fef375470fe0b507be82ccbdfdb3ffa9e3bbe80067c47f88375cda51f3f",
+          "instinct/candidate_model.py": "303ce0728f29ac96212cdb91d0a494ef12347de62360d28f7d24ee1485a317d3",
+          "instinct/checkpoint_storage.py": "391853de81c87df82d9870f3d54b431465d0672bb1fd51e8b51f654d143e8d61",
+          "instinct/control.py": "4e7471ae5c0d91b7b532a8b042dc949c187a25664e9e598e0363ee1881b0e713",
+          "instinct/doctor.py": "fbde5b83c2e7d26a5c25d74ce69efae5358e895894420eb026f30836465270da",
+          "instinct/evidence_cache.py": "90dd0fc1a338d65897261e84beff9228abc877cd28d027569e3787fde0d223e8",
+          "instinct/fixed_data.py": "a3a5f0ab9b88e0f9aef81a0b9e3157d06ad534d742195d9aa7cf0cff328ef73a",
+          "instinct/learning.py": "4c926133b151073afd4d60932e57b2b30d9cd2c6b58f82bcf5f717386748c7b5",
+          "instinct/learning_data.py": "bc36f461259ef5e4bbab13cd32f1a8cefefbcea8f7bc52337ed8e7b072c96920",
+          "instinct/learning_resources.py": "b4641298acb9ee3372b5e3eae826bf102807d2532684256ef17581c9a62a2037",
+          "instinct/learning_run.py": "6550d82b0bf1125fea4cd8bf185e72d823ecb1db1c244f87678ba7f7dd607697",
+          "instinct/lifecycle.py": "c81d01c33870e6dbf273400cc1dc1351a177596a66510691b51e2f869e5f2b50",
+          "instinct/model_input.py": "4b3a1b54be527aaba2450214a1c255d42fac07379d28ea9422af1721ed912b18",
+          "instinct/observation_input.py": "cd1141fc9e3e481bbf758cfd17e7ebf4b825040b729d71c9b6b2d9b144ae82a0",
+          "instinct/prepared_input.py": "6c33f2448ee933331f1b6e3b5531c5b11c0cb0e06ff55d660d76f734c7ca8c2d",
+          "instinct/public_state.py": "1319531d9d4af4a1513e0626d9902d705621d9a287f860d3d7719acca285973a",
+          "instinct/records.py": "66d289c33f8fb4eeb3ef71263ceb25999018699f391c10098190a60dcfb646f7",
+          "instinct/repro.py": "0b2397ecd8c1d74c2107d9c2203b4572c2a34223a36340320d0afb97c3cc10e6",
+          "instinct/research.py": "7e12c2960a9f321c5fcabb10249a2f6698986ed5dccd00271c3f3aee0dcb7de2",
+          "instinct/research_run.py": "3ae1f122d1aec9b883ada90012a69250be9b8f50c25da5de0c36e7b51d601594",
+          "instinct/seeded-server.cjs": "74020a959fac8ca08288bbe8be2a6141ea5b67603083e41b400542212f2910f4",
+          "instinct/server.py": "23d138817e942fcbcf61a1414014eea7c79f3f4168cd7ff755dc5049fe3ca171",
+          "instinct/smoke.py": "e16f47ab281f2e6d900758a1718416d4cd986ef40e91cb6fb32b661b996dd638",
+          "instinct/teacher.py": "22b3ced4996a7583eff1dcfb455b38234011ea431224a6699398fb5bfe245a40",
+          "instinct/visibility.py": "8ae777d10e86c944682e240eaf34d72d4fb617c622db26de084447241bb0a62a",
+          "tests/test_bc_storage.py": "2b35b28f3d5464c9c52ad9f4f187c804a1422652ff749393bb0e37163b580e47",
+          "tests/test_checkpoint_storage.py": "60961cc6752decdefb5feb535fea00ddb1f524756060a68085b2822022fc5186",
+          "tests/test_control.py": "bd48ed05b73d5199f758940e7dfe1be9dc035c33a5e222f7043ea4d8cc326363",
+          "tests/test_device_bc.py": "af93a05d2bfff0d3bf5eb6247efd1ab3a3b2d46a614863d5fee7cde75aa5d475",
+          "tests/test_fixed_data.py": "fb73fad37aa84aa77bf1c08d82dfb7ae2911e2669a08fb79bf40045099658105",
+          "tests/test_input_preparation.py": "06fa10f0b788c8d5671fb92c077d5e59118bab3a82e5400c3a8ac6e81521768a",
+          "tests/test_input_v2.py": "9b314dd17435e9045cf07ca527be4f8660610b453408f217c34122def43bef2a",
+          "tests/test_learning.py": "805e0143a86179223895c664b35f2491b6136c096b78a6c6f97664982c21e78b",
+          "tests/test_lifecycle.py": "5537aaeb44da5a9722c9b6d3182368bf6936f8e1f52294c0f78cf7486dd6af46",
+          "tests/test_model_pipeline.py": "59b4133554e2b3fd45ea1958495706346bf8fcd3f395952d176c9feae67b349b",
+          "tests/test_research.py": "f46df8c4a5ca9d00c333b4b50c2db8d924f13ff6952dcdd10cff3db4ce1c8a1d",
+          "tests/test_reuse.py": "1cd6a18586958f8c80b79685fb6d52d9f41505c8d37d0f39d4dfa2ee0df545b1",
+          "tests/test_teacher.py": "311584816e23f81e7be523941733b885119ce3e5195ab633b58499523ea1fbf5",
+          "tests/test_visibility.py": "0677ae507de632ed5c0f208521de612556af69ef3c6b841693ad1bf03e1ae31d",
+          "pyproject.toml": "d74715e45c6ad6a58e586888f95e39c4fb29a473da5a23a7b751761bf7d7f027",
+          "uv.lock": "2b85cdd1ecd4539fe810e194a2491b6417cba15ca953a92fb16e2491a308fb5b",
+          "config/showdown-local.cjs": "a229d1af454325b41592da0c66eb5be946a9ac6a5215901d7a53f7a300fb87fc",
+          "docs/decisions.md": "13ffda886f6d4893b4318206602ea7d850a995c1b2498082605d394e58c3369e",
+          "docs/imitation-policy-discussion.md": "50373c922a46ba60be4227600342933f5fbea9a853ce879d71fa60892e9797fd",
+          "docs/rl-training-procedure-proposal.md": "f878021d1eb42f25c80458155a8d9cf55eff74827f9d1f2dc2ca96913bbfd6d7",
+          "docs/iv-implementation-validation-plan.md": "1004d6c6c2e2cf55f85570deba6e57bdda31225457069cda1bfa13484f6ae63d",
+          "docs/action-selection-proposal.md": "0d59877ccc0fdd6440509bfd69b75c222411da8b37fe4d8744bf284d1d34fd98",
+          "docs/research-plan.md": "17b0a89e1391d8c772ff9de2d4e4c74e013a24af77cfb9a8bf3df8db9d0289b1"
+        },
+        "input_fingerprint": "539bd1b3499afa980a10e2d53ee97b1c6817602d2cb2c1efa43c6c2d935c2da6",
+        "events": [
+          {
+            "stage": "load",
+            "seconds": 0.04936250002356246,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 20268,
+              "measured": true,
+              "process_rss_bytes": 574922752,
+              "process_peak_rss_bytes": 575696896,
+              "available_system_bytes": 9633484800,
+              "total_system_bytes": 33834049536,
+              "warnings": [],
+              "memory_targets_are_guidance": true
+            }
+          },
+          {
+            "stage": "bc_update",
+            "seconds": 0.15089310001349077,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 20268,
+              "measured": true,
+              "process_rss_bytes": 612327424,
+              "process_peak_rss_bytes": 612900864,
+              "available_system_bytes": 9588928512,
+              "total_system_bytes": 33834049536,
+              "warnings": [],
+              "memory_targets_are_guidance": true
+            },
+            "next_step": 1
+          },
+          {
+            "stage": "bc_updated",
+            "seconds": 3.830054799967911,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 20268,
+              "measured": true,
+              "process_rss_bytes": 1874567168,
+              "process_peak_rss_bytes": 1874567168,
+              "available_system_bytes": 8344088576,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true
+            },
+            "step": 1,
+            "update_seconds": 3.671450999972876
+          },
+          {
+            "stage": "bc_update",
+            "seconds": 4.488627800019458,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 20268,
+              "measured": true,
+              "process_rss_bytes": 1876504576,
+              "process_peak_rss_bytes": 1876504576,
+              "available_system_bytes": 8323596288,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true
+            },
+            "next_step": 2
+          },
+          {
+            "stage": "bc_updated",
+            "seconds": 7.920253899996169,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 20268,
+              "measured": true,
+              "process_rss_bytes": 2154283008,
+              "process_peak_rss_bytes": 2228019200,
+              "available_system_bytes": 8066473984,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true
+            },
+            "step": 2,
+            "update_seconds": 3.4225717000081204
+          },
+          {
+            "stage": "bc_update",
+            "seconds": 8.596046799968462,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 20268,
+              "measured": true,
+              "process_rss_bytes": 2156277760,
+              "process_peak_rss_bytes": 2228019200,
+              "available_system_bytes": 8118427648,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true
+            },
+            "next_step": 3
+          },
+          {
+            "stage": "bc_updated",
+            "seconds": 11.607088999997359,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 20268,
+              "measured": true,
+              "process_rss_bytes": 2247532544,
+              "process_peak_rss_bytes": 2301296640,
+              "available_system_bytes": 8024145920,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true
+            },
+            "step": 3,
+            "update_seconds": 3.0036153999972157
+          },
+          {
+            "stage": "bc_update",
+            "seconds": 12.22161559999222,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 20268,
+              "measured": true,
+              "process_rss_bytes": 2245271552,
+              "process_peak_rss_bytes": 2301296640,
+              "available_system_bytes": 8033697792,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true
+            },
+            "next_step": 4
+          },
+          {
+            "stage": "bc_updated",
+            "seconds": 15.66788829996949,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 20268,
+              "measured": true,
+              "process_rss_bytes": 2289020928,
+              "process_peak_rss_bytes": 2357657600,
+              "available_system_bytes": 8024719360,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true
+            },
+            "step": 4,
+            "update_seconds": 3.4375321000115946
+          },
+          {
+            "stage": "bc_update",
+            "seconds": 16.28698809997877,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 20268,
+              "measured": true,
+              "process_rss_bytes": 2286055424,
+              "process_peak_rss_bytes": 2357657600,
+              "available_system_bytes": 8028692480,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true
+            },
+            "next_step": 5
+          },
+          {
+            "stage": "bc_updated",
+            "seconds": 18.58454559999518,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 20268,
+              "measured": true,
+              "process_rss_bytes": 2355765248,
+              "process_peak_rss_bytes": 2397151232,
+              "available_system_bytes": 7975411712,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true
+            },
+            "step": 5,
+            "update_seconds": 2.2880750000476837
+          },
+          {
+            "stage": "bc_validation",
+            "seconds": 19.222160000004806,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 20268,
+              "measured": true,
+              "process_rss_bytes": 2357334016,
+              "process_peak_rss_bytes": 2397151232,
+              "available_system_bytes": 7973478400,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true
+            }
+          },
+          {
+            "stage": "complete",
+            "seconds": 29.533511299989186,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 20268,
+              "measured": true,
+              "process_rss_bytes": 2405609472,
+              "process_peak_rss_bytes": 2421731328,
+              "available_system_bytes": 7922819072,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true
+            }
+          }
+        ],
+        "origin": {
+          "path": "work\\learning-runs\\input-prep-20261125\\after-bc\\latest.pt",
+          "sha256": "f1e9150ddad2a50b880e30902dc0907ae21a66b4494cc8fc1f7524ff0b7a2502",
+          "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+          "mode": "weights-only diagnostic start; fresh optimizer/progress/RNG, not a main training resume"
+        },
+        "attach_seconds": 0.01907879998907447,
+        "execution": {
+          "device": "cpu",
+          "device_name": "cpu",
+          "torch_commit": "70d99e998b4955e0049d13a98d77ae1b14db1f45",
+          "embedding_lookup": "native_embedding",
+          "deterministic_algorithms": true,
+          "deterministic_warn_only": false
+        },
+        "updates": [
+          {
+            "result": {
+              "kind": "bc_update",
+              "step": 1,
+              "n": 32,
+              "lr": 2e-05,
+              "gradient_norm": 4.160119533538818
+            },
+            "seconds": 3.671450999972876,
+            "step": 1,
+            "indices": [
+              27,
+              39,
+              137,
+              141,
+              13,
+              22,
+              71,
+              17,
+              24,
+              95,
+              83,
+              69,
+              133,
+              59,
+              36,
+              87,
+              31,
+              96,
+              119,
+              45,
+              64,
+              102,
+              62,
+              55,
+              135,
+              99,
+              41,
+              116,
+              147,
+              78,
+              121,
+              80
+            ],
+            "weights": "b69a00f05eee51da6701e3642744bdcc871ce6b94f6982e2ebc1198a4eb90314",
+            "gradients": "4fdfcc4bb88f116133b5f1318177edaff8b8ec92562c653701da5a0fb23e0088"
+          },
+          {
+            "result": {
+              "kind": "bc_update",
+              "step": 2,
+              "n": 32,
+              "lr": 4e-05,
+              "gradient_norm": 4.62258243560791
+            },
+            "seconds": 3.4225717000081204,
+            "step": 2,
+            "indices": [
+              68,
+              142,
+              16,
+              89,
+              9,
+              61,
+              112,
+              0,
+              93,
+              8,
+              7,
+              92,
+              122,
+              109,
+              53,
+              20,
+              145,
+              65,
+              67,
+              110,
+              82,
+              101,
+              132,
+              63,
+              32,
+              12,
+              91,
+              5,
+              42,
+              85,
+              21,
+              111
+            ],
+            "weights": "fed69745a30e2802ef04b92660da095fefa04b69f5c6b317c51e9e830ab82021",
+            "gradients": "f3b5689be99bd6c5181ca2f485847d93f18102b2f60f23eac4f63dfad1997648"
+          },
+          {
+            "result": {
+              "kind": "bc_update",
+              "step": 3,
+              "n": 32,
+              "lr": 6e-05,
+              "gradient_norm": 4.423704147338867
+            },
+            "seconds": 3.0036153999972157,
+            "step": 3,
+            "indices": [
+              15,
+              35,
+              140,
+              124,
+              143,
+              131,
+              75,
+              90,
+              2,
+              134,
+              138,
+              25,
+              136,
+              28,
+              114,
+              98,
+              120,
+              1,
+              107,
+              10,
+              52,
+              125,
+              117,
+              46,
+              88,
+              38,
+              79,
+              113,
+              51,
+              76,
+              103,
+              11
+            ],
+            "weights": "0f3b85f511cbac94311e868be8272e4e16cece54a321273eaea2c577d82540e0",
+            "gradients": "ed000c74a27c7b4af32595522a69124f43499c9acad4498bf643bbbae58bd70a"
+          },
+          {
+            "result": {
+              "kind": "bc_update",
+              "step": 4,
+              "n": 32,
+              "lr": 8e-05,
+              "gradient_norm": 4.212226390838623
+            },
+            "seconds": 3.4375321000115946,
+            "step": 4,
+            "indices": [
+              106,
+              57,
+              47,
+              81,
+              58,
+              29,
+              97,
+              33,
+              123,
+              44,
+              73,
+              49,
+              129,
+              94,
+              104,
+              34,
+              26,
+              23,
+              100,
+              127,
+              54,
+              118,
+              60,
+              40,
+              146,
+              30,
+              77,
+              139,
+              37,
+              3,
+              86,
+              72
+            ],
+            "weights": "dbf2e3aab9b0e67eddd96be209baeb9882a05c24ca6545bdd851a27f3ace672a",
+            "gradients": "232a591aa4900e0db0bd903a60122f4b254012b15f6f10b57e34b613013cf8c8"
+          },
+          {
+            "result": "epoch_needs_validation",
+            "seconds": 2.2880750000476837,
+            "step": 5,
+            "indices": [
+              50,
+              6,
+              144,
+              115,
+              14,
+              19,
+              126,
+              66,
+              84,
+              70,
+              18,
+              56,
+              4,
+              108,
+              43,
+              130,
+              128,
+              105,
+              48,
+              74
+            ],
+            "weights": "5723853595c8e0195da7536325c13880db015a28cb5734b84688379a53c3f449",
+            "gradients": "2996bd9005e215e6a2b6f770d4bf37df18471be7b9d9d87a172a1d2d1dac1022"
+          }
+        ],
+        "saves": [
+          0.6574243999784812,
+          0.6743379000108689,
+          0.6133265999960713,
+          0.6177219999954104,
+          0.6361970999860205,
+          0.6676751000341028
+        ],
+        "validation": {
+          "ce": 1.043812010023329,
+          "accuracy": 0.42735042735042733,
+          "n": 117
+        },
+        "validation_seconds": 9.596281899954192
+      },
+      "path": "work\\learning-runs\\gpu-bc-b2110-final-v2-20261125\\cpu-clean\\result.json",
+      "sha256": "04b802b607aa780fc1b8f1ff9e6e35e362ff07d5b2fb91c3092ce3bed9e29a96",
+      "launcher": {
+        "command": [
+          "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Scripts\\python.exe",
+          "<PROJECT_ROOT>\\scripts\\check_gpu_bc_b2110_final_v2.py",
+          "--worker",
+          "cpu-clean"
+        ],
+        "returncode": 0,
+        "timeout": false,
+        "wall_seconds": 34.25107019999996
+      },
+      "cost": {
+        "updates_seconds": 15.82324520003749,
+        "validation_seconds": 9.596281899954192,
+        "saves_seconds": 3.866683100000955,
+        "max_recorded_peak_rss": 2421731328,
+        "min_recorded_available_system": 7922819072,
+        "xpu_peak_allocated": 0
+      }
+    },
+    "xpu": {
+      "result": {
+        "case": "xpu",
+        "status": "passed",
+        "torch": "2.11.0+xpu",
+        "script_sha256": "4bc0a67ed08eed3ba9ff6f7353249c3a19d2e5777ce3d9af4f7aa910d110c077",
+        "source_sha256": {
+          "config/research/run-v2.json": "41b21739c55c395d81ff5329dda2a87c08a926cad5af41b96ad44dda60ac1312",
+          "config/showdown.json": "8a9336e1c58b890fd2faf59b19a35ad32e56f480a4b7f8c45c3af1a0472a32fd",
+          "config/research/teams-v1.json": "03d3e9732708ff71fdcff44ff312c9528742e20c1ca623e94b7fcf794dff7f58",
+          "config/research/method-v2.json": "448704d3ee82be049bba7cecfc468185092cf732047a91a5f7153a5440712348",
+          "docs/input-contract-v0.6.json": "55ef354c36a24fe69b0539866e5f14fb83456db91106c585bcfab34603243cc1",
+          "docs/input-effects-schema-v0.6.json": "d64fab792dd64581ab029c5b2fc13296b58d28f984b16ece006060e5268c7643",
+          "docs/input-effect-definitions-v0.6.json": "0ba7c0bc0e91eca930843cb886b0985a4d9a585ae21a032122dfa48d6eed17db",
+          "docs/record-vectorization-v1.2.json": "c1030d024d38c5c5feb7961df4c7cf317f52c750b8d9fad8df6a452ae1cd028c",
+          "docs/encoder-config-v1.1.json": "95c423778fed336c9a078c8da12ffefa6e67caa7edd9e0d506208d373bbab821",
+          "config/research/input-runtime-v2.json": "df12a258abe05ec0f89aa02ad613a2024db807cc48dcc0083ef8c41197331605",
+          "work/team-review/2026-11-18/a-original.txt": "1f72af0ac1b51e49af820983bd34fc90c44e9d9461acfb0de8dd2ba426040367",
+          "docs/validation/2026-11-18-team-catalog.json": "546956248145eaff879da401c999822a9d6f87b04b619af799848805dc65c0b6",
+          "work/team-review/2026-11-18/additional/t26-excal-balance.txt": "87d4252c3f54ed0f3b485df637c5b2442d050e3f8b49aa73d4158d614149eb4c",
+          "docs/validation/2026-11-18-additional-team-candidates.json": "ac55fa60c63df41cbb1714b286b836bc5a960a796097fb431cc0c4767dd8f937",
+          "work/team-review/2026-11-18/expanded/10-nidomilo.txt": "a2e561b7f722ae397835873c68d86c7a6daf4c2dd7b87ce3e92c7137c97b765b",
+          "work/team-review/2026-11-18/expanded/18-blue-heaven.txt": "a39b608dcb4312522ffed5c95c0d74a59414c5cb31309db2034fc3395d209d3b",
+          "work/team-review/2026-11-18/c-original.txt": "cc577dea484c9d1374c2a652023b137ed59344baa1507eb41ee569b553dc3860",
+          "work/team-review/2026-11-18/expanded/15-sd-scizor.txt": "e2a3f0afba284650b8c7d7b63e245dfdd6c39182c94904d78f90525aeda6afd0",
+          "work/team-review/2026-11-18/expanded/11-i-crawled.txt": "dc9a09ca129a5cf77f8f996bd242c20dfee5b08538d9e81118e0f56c806b491a",
+          "work/team-review/2026-11-18/additional/t27-withering-away.txt": "febe7f238496a6c85cdc7522b304570da410e0850cc7671524951454f3d958d6",
+          "work/team-review/2026-11-18/expanded/09-uxie-zapmie.txt": "4350f88b79baada308fe0cad95bd0818ba21e84e5bc52854b43364657c1670d9",
+          "work/team-review/2026-11-18/additional/t29-hippowdon-milotic-gengar.txt": "8ec634af167a27dac6c15943ef41efc74f9f3a4ba7a9da92985e158f063d9003",
+          "work/team-review/2026-11-18/expanded/16-zapdos-ho.txt": "f2e136e8235c94ee2eb441a664cbad927d0566eed2dd163e48f7d6bc35a9dc4b",
+          "work/team-review/2026-11-18/d-original.txt": "269da048c6e54ab33cb1fb82941618c7978d07652889ab6e1605d944d3815fc2",
+          "work/team-review/2026-11-18/additional/t22-forretress-zapdos.txt": "828e5a417e7486922a7004817ec7da3090296f8cdb064b322f3f96612f9694bf",
+          "work/team-review/2026-11-18/b-original.txt": "8fbb9e957d1bdab31afc92bbc9102041f9e829c7aaf822281845910329c395c4",
+          "work/team-review/2026-11-18/expanded/19-dragonite-boom.txt": "219bd24501f98b13a387a901b4808d83345c3a58f5b795e6bb802c77ce1a9f74",
+          "work/team-review/2026-11-18/expanded/08-double-water.txt": "0360489fa6e98b9b8a4cea2554b065c9f4077a71e15a1d04a707d3309eb8b3b3",
+          "instinct/__init__.py": "ff49ee2a8dcf6766fd4b6c4dccd438b3363a96d3f7c7683d600465c096b1c69e",
+          "instinct/arena.py": "9d6e19a932951c82cb0c9a258251fdb1002979ad28685328a42c986f5b722ae3",
+          "instinct/bc_storage.py": "63bb2fef375470fe0b507be82ccbdfdb3ffa9e3bbe80067c47f88375cda51f3f",
+          "instinct/candidate_model.py": "303ce0728f29ac96212cdb91d0a494ef12347de62360d28f7d24ee1485a317d3",
+          "instinct/checkpoint_storage.py": "391853de81c87df82d9870f3d54b431465d0672bb1fd51e8b51f654d143e8d61",
+          "instinct/control.py": "4e7471ae5c0d91b7b532a8b042dc949c187a25664e9e598e0363ee1881b0e713",
+          "instinct/doctor.py": "fbde5b83c2e7d26a5c25d74ce69efae5358e895894420eb026f30836465270da",
+          "instinct/evidence_cache.py": "90dd0fc1a338d65897261e84beff9228abc877cd28d027569e3787fde0d223e8",
+          "instinct/fixed_data.py": "a3a5f0ab9b88e0f9aef81a0b9e3157d06ad534d742195d9aa7cf0cff328ef73a",
+          "instinct/learning.py": "4c926133b151073afd4d60932e57b2b30d9cd2c6b58f82bcf5f717386748c7b5",
+          "instinct/learning_data.py": "bc36f461259ef5e4bbab13cd32f1a8cefefbcea8f7bc52337ed8e7b072c96920",
+          "instinct/learning_resources.py": "b4641298acb9ee3372b5e3eae826bf102807d2532684256ef17581c9a62a2037",
+          "instinct/learning_run.py": "6550d82b0bf1125fea4cd8bf185e72d823ecb1db1c244f87678ba7f7dd607697",
+          "instinct/lifecycle.py": "c81d01c33870e6dbf273400cc1dc1351a177596a66510691b51e2f869e5f2b50",
+          "instinct/model_input.py": "4b3a1b54be527aaba2450214a1c255d42fac07379d28ea9422af1721ed912b18",
+          "instinct/observation_input.py": "cd1141fc9e3e481bbf758cfd17e7ebf4b825040b729d71c9b6b2d9b144ae82a0",
+          "instinct/prepared_input.py": "6c33f2448ee933331f1b6e3b5531c5b11c0cb0e06ff55d660d76f734c7ca8c2d",
+          "instinct/public_state.py": "1319531d9d4af4a1513e0626d9902d705621d9a287f860d3d7719acca285973a",
+          "instinct/records.py": "66d289c33f8fb4eeb3ef71263ceb25999018699f391c10098190a60dcfb646f7",
+          "instinct/repro.py": "0b2397ecd8c1d74c2107d9c2203b4572c2a34223a36340320d0afb97c3cc10e6",
+          "instinct/research.py": "7e12c2960a9f321c5fcabb10249a2f6698986ed5dccd00271c3f3aee0dcb7de2",
+          "instinct/research_run.py": "3ae1f122d1aec9b883ada90012a69250be9b8f50c25da5de0c36e7b51d601594",
+          "instinct/seeded-server.cjs": "74020a959fac8ca08288bbe8be2a6141ea5b67603083e41b400542212f2910f4",
+          "instinct/server.py": "23d138817e942fcbcf61a1414014eea7c79f3f4168cd7ff755dc5049fe3ca171",
+          "instinct/smoke.py": "e16f47ab281f2e6d900758a1718416d4cd986ef40e91cb6fb32b661b996dd638",
+          "instinct/teacher.py": "22b3ced4996a7583eff1dcfb455b38234011ea431224a6699398fb5bfe245a40",
+          "instinct/visibility.py": "8ae777d10e86c944682e240eaf34d72d4fb617c622db26de084447241bb0a62a",
+          "tests/test_bc_storage.py": "2b35b28f3d5464c9c52ad9f4f187c804a1422652ff749393bb0e37163b580e47",
+          "tests/test_checkpoint_storage.py": "60961cc6752decdefb5feb535fea00ddb1f524756060a68085b2822022fc5186",
+          "tests/test_control.py": "bd48ed05b73d5199f758940e7dfe1be9dc035c33a5e222f7043ea4d8cc326363",
+          "tests/test_device_bc.py": "af93a05d2bfff0d3bf5eb6247efd1ab3a3b2d46a614863d5fee7cde75aa5d475",
+          "tests/test_fixed_data.py": "fb73fad37aa84aa77bf1c08d82dfb7ae2911e2669a08fb79bf40045099658105",
+          "tests/test_input_preparation.py": "06fa10f0b788c8d5671fb92c077d5e59118bab3a82e5400c3a8ac6e81521768a",
+          "tests/test_input_v2.py": "9b314dd17435e9045cf07ca527be4f8660610b453408f217c34122def43bef2a",
+          "tests/test_learning.py": "805e0143a86179223895c664b35f2491b6136c096b78a6c6f97664982c21e78b",
+          "tests/test_lifecycle.py": "5537aaeb44da5a9722c9b6d3182368bf6936f8e1f52294c0f78cf7486dd6af46",
+          "tests/test_model_pipeline.py": "59b4133554e2b3fd45ea1958495706346bf8fcd3f395952d176c9feae67b349b",
+          "tests/test_research.py": "f46df8c4a5ca9d00c333b4b50c2db8d924f13ff6952dcdd10cff3db4ce1c8a1d",
+          "tests/test_reuse.py": "1cd6a18586958f8c80b79685fb6d52d9f41505c8d37d0f39d4dfa2ee0df545b1",
+          "tests/test_teacher.py": "311584816e23f81e7be523941733b885119ce3e5195ab633b58499523ea1fbf5",
+          "tests/test_visibility.py": "0677ae507de632ed5c0f208521de612556af69ef3c6b841693ad1bf03e1ae31d",
+          "pyproject.toml": "d74715e45c6ad6a58e586888f95e39c4fb29a473da5a23a7b751761bf7d7f027",
+          "uv.lock": "2b85cdd1ecd4539fe810e194a2491b6417cba15ca953a92fb16e2491a308fb5b",
+          "config/showdown-local.cjs": "a229d1af454325b41592da0c66eb5be946a9ac6a5215901d7a53f7a300fb87fc",
+          "docs/iv-implementation-validation-plan.md": "1004d6c6c2e2cf55f85570deba6e57bdda31225457069cda1bfa13484f6ae63d",
+          "docs/decisions.md": "13ffda886f6d4893b4318206602ea7d850a995c1b2498082605d394e58c3369e",
+          "docs/imitation-policy-discussion.md": "50373c922a46ba60be4227600342933f5fbea9a853ce879d71fa60892e9797fd",
+          "docs/research-plan.md": "17b0a89e1391d8c772ff9de2d4e4c74e013a24af77cfb9a8bf3df8db9d0289b1",
+          "docs/action-selection-proposal.md": "0d59877ccc0fdd6440509bfd69b75c222411da8b37fe4d8744bf284d1d34fd98",
+          "docs/rl-training-procedure-proposal.md": "f878021d1eb42f25c80458155a8d9cf55eff74827f9d1f2dc2ca96913bbfd6d7"
+        },
+        "input_fingerprint": "539bd1b3499afa980a10e2d53ee97b1c6817602d2cb2c1efa43c6c2d935c2da6",
+        "events": [
+          {
+            "stage": "load",
+            "seconds": 0.05053639999823645,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 37036,
+              "measured": true,
+              "process_rss_bytes": 575549440,
+              "process_peak_rss_bytes": 576331776,
+              "available_system_bytes": 9701191680,
+              "total_system_bytes": 33834049536,
+              "warnings": [],
+              "memory_targets_are_guidance": true
+            }
+          },
+          {
+            "stage": "bc_update",
+            "seconds": 0.34280750004108995,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 37036,
+              "measured": true,
+              "process_rss_bytes": 989503488,
+              "process_peak_rss_bytes": 996429824,
+              "available_system_bytes": 9338859520,
+              "total_system_bytes": 33834049536,
+              "warnings": [],
+              "memory_targets_are_guidance": true,
+              "xpu": {
+                "allocated": 6190592,
+                "reserved": 6291456,
+                "peak_allocated": 6190592,
+                "peak_reserved": 6291456
+              }
+            },
+            "next_step": 1
+          },
+          {
+            "stage": "bc_updated",
+            "seconds": 5.6425997000187635,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 37036,
+              "measured": true,
+              "process_rss_bytes": 4681916416,
+              "process_peak_rss_bytes": 4681916416,
+              "available_system_bytes": 5706817536,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true,
+              "xpu": {
+                "allocated": 24756224,
+                "reserved": 889192448,
+                "peak_allocated": 760077824,
+                "peak_reserved": 889192448
+              }
+            },
+            "step": 1,
+            "update_seconds": 5.276500099978875
+          },
+          {
+            "stage": "bc_update",
+            "seconds": 6.388741500035394,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 37036,
+              "measured": true,
+              "process_rss_bytes": 4684111872,
+              "process_peak_rss_bytes": 4684111872,
+              "available_system_bytes": 5724028928,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true,
+              "xpu": {
+                "allocated": 24756224,
+                "reserved": 889192448,
+                "peak_allocated": 760077824,
+                "peak_reserved": 889192448
+              }
+            },
+            "next_step": 2
+          },
+          {
+            "stage": "bc_updated",
+            "seconds": 9.384486599999946,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 37036,
+              "measured": true,
+              "process_rss_bytes": 4853575680,
+              "process_peak_rss_bytes": 4853575680,
+              "available_system_bytes": 5567303680,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true,
+              "xpu": {
+                "allocated": 24756224,
+                "reserved": 908066816,
+                "peak_allocated": 770507264,
+                "peak_reserved": 908066816
+              }
+            },
+            "step": 2,
+            "update_seconds": 2.9718897999846376
+          },
+          {
+            "stage": "bc_update",
+            "seconds": 10.784406399994623,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 37036,
+              "measured": true,
+              "process_rss_bytes": 4799451136,
+              "process_peak_rss_bytes": 4853628928,
+              "available_system_bytes": 5591359488,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true,
+              "xpu": {
+                "allocated": 24756224,
+                "reserved": 908066816,
+                "peak_allocated": 770507264,
+                "peak_reserved": 908066816
+              }
+            },
+            "next_step": 3
+          },
+          {
+            "stage": "bc_updated",
+            "seconds": 13.274973499996122,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 37036,
+              "measured": true,
+              "process_rss_bytes": 4870361088,
+              "process_peak_rss_bytes": 4872986624,
+              "available_system_bytes": 5554053120,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true,
+              "xpu": {
+                "allocated": 24756224,
+                "reserved": 908066816,
+                "peak_allocated": 770507264,
+                "peak_reserved": 908066816
+              }
+            },
+            "step": 3,
+            "update_seconds": 2.469613399996888
+          },
+          {
+            "stage": "bc_update",
+            "seconds": 13.954351800028235,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 37036,
+              "measured": true,
+              "process_rss_bytes": 4867915776,
+              "process_peak_rss_bytes": 4872986624,
+              "available_system_bytes": 5551251456,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true,
+              "xpu": {
+                "allocated": 24756224,
+                "reserved": 908066816,
+                "peak_allocated": 770507264,
+                "peak_reserved": 908066816
+              }
+            },
+            "next_step": 4
+          },
+          {
+            "stage": "bc_updated",
+            "seconds": 16.853079300024547,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 37036,
+              "measured": true,
+              "process_rss_bytes": 4924612608,
+              "process_peak_rss_bytes": 4924612608,
+              "available_system_bytes": 5515300864,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true,
+              "xpu": {
+                "allocated": 24756224,
+                "reserved": 908066816,
+                "peak_allocated": 771086848,
+                "peak_reserved": 908066816
+              }
+            },
+            "step": 4,
+            "update_seconds": 2.8779711999814026
+          },
+          {
+            "stage": "bc_update",
+            "seconds": 17.51775480003562,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 37036,
+              "measured": true,
+              "process_rss_bytes": 4871434240,
+              "process_peak_rss_bytes": 4924669952,
+              "available_system_bytes": 5556170752,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true,
+              "xpu": {
+                "allocated": 24756224,
+                "reserved": 908066816,
+                "peak_allocated": 771086848,
+                "peak_reserved": 908066816
+              }
+            },
+            "next_step": 5
+          },
+          {
+            "stage": "bc_updated",
+            "seconds": 19.664201400009915,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 37036,
+              "measured": true,
+              "process_rss_bytes": 4968374272,
+              "process_peak_rss_bytes": 4968374272,
+              "available_system_bytes": 5496524800,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true,
+              "xpu": {
+                "allocated": 24756224,
+                "reserved": 908066816,
+                "peak_allocated": 771086848,
+                "peak_reserved": 908066816
+              }
+            },
+            "step": 5,
+            "update_seconds": 2.127272899961099
+          },
+          {
+            "stage": "bc_validation",
+            "seconds": 20.33207380003296,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 37036,
+              "measured": true,
+              "process_rss_bytes": 4881285120,
+              "process_peak_rss_bytes": 4968484864,
+              "available_system_bytes": 5560442880,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true,
+              "xpu": {
+                "allocated": 24756224,
+                "reserved": 908066816,
+                "peak_allocated": 771086848,
+                "peak_reserved": 908066816
+              }
+            }
+          },
+          {
+            "stage": "complete",
+            "seconds": 31.05719439999666,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 37036,
+              "measured": true,
+              "process_rss_bytes": 5077966848,
+              "process_peak_rss_bytes": 5153742848,
+              "available_system_bytes": 5472776192,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true,
+              "xpu": {
+                "allocated": 24756224,
+                "reserved": 908066816,
+                "peak_allocated": 771086848,
+                "peak_reserved": 908066816
+              }
+            }
+          }
+        ],
+        "origin": {
+          "path": "work\\learning-runs\\input-prep-20261125\\after-bc\\latest.pt",
+          "sha256": "f1e9150ddad2a50b880e30902dc0907ae21a66b4494cc8fc1f7524ff0b7a2502",
+          "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+          "mode": "weights-only diagnostic start; fresh optimizer/progress/RNG, not a main training resume"
+        },
+        "attach_seconds": 0.018564200028777122,
+        "execution": {
+          "device": "xpu:0",
+          "device_name": "Intel(R) Arc(TM) 140V GPU (16GB)",
+          "torch_commit": "70d99e998b4955e0049d13a98d77ae1b14db1f45",
+          "embedding_lookup": "index_select",
+          "deterministic_algorithms": true,
+          "deterministic_warn_only": false
+        },
+        "updates": [
+          {
+            "result": {
+              "kind": "bc_update",
+              "step": 1,
+              "n": 32,
+              "lr": 2e-05,
+              "gradient_norm": 4.502285957336426
+            },
+            "seconds": 5.276500099978875,
+            "step": 1,
+            "indices": [
+              27,
+              39,
+              137,
+              141,
+              13,
+              22,
+              71,
+              17,
+              24,
+              95,
+              83,
+              69,
+              133,
+              59,
+              36,
+              87,
+              31,
+              96,
+              119,
+              45,
+              64,
+              102,
+              62,
+              55,
+              135,
+              99,
+              41,
+              116,
+              147,
+              78,
+              121,
+              80
+            ],
+            "weights": "a3b33745e1224e54ba796707dc73f903005d68e539ff48ba72a797501436b578",
+            "gradients": "281ffcc9a88ccbaebd9ac2767e3ae4592b36b46d763bcaabd566392dbd635db0"
+          },
+          {
+            "result": {
+              "kind": "bc_update",
+              "step": 2,
+              "n": 32,
+              "lr": 4e-05,
+              "gradient_norm": 4.417469501495361
+            },
+            "seconds": 2.9718897999846376,
+            "step": 2,
+            "indices": [
+              68,
+              142,
+              16,
+              89,
+              9,
+              61,
+              112,
+              0,
+              93,
+              8,
+              7,
+              92,
+              122,
+              109,
+              53,
+              20,
+              145,
+              65,
+              67,
+              110,
+              82,
+              101,
+              132,
+              63,
+              32,
+              12,
+              91,
+              5,
+              42,
+              85,
+              21,
+              111
+            ],
+            "weights": "b079ddfa72b18da0f36bd1b4eec53cb5f85d369d009b2fde86f81e73db881d7f",
+            "gradients": "a87b2aa36db4bb02e1ea57976300c8f772529035914bd3baed60943431835dde"
+          },
+          {
+            "result": {
+              "kind": "bc_update",
+              "step": 3,
+              "n": 32,
+              "lr": 6e-05,
+              "gradient_norm": 4.750129699707031
+            },
+            "seconds": 2.469613399996888,
+            "step": 3,
+            "indices": [
+              15,
+              35,
+              140,
+              124,
+              143,
+              131,
+              75,
+              90,
+              2,
+              134,
+              138,
+              25,
+              136,
+              28,
+              114,
+              98,
+              120,
+              1,
+              107,
+              10,
+              52,
+              125,
+              117,
+              46,
+              88,
+              38,
+              79,
+              113,
+              51,
+              76,
+              103,
+              11
+            ],
+            "weights": "2b0624e319286a86a03d2807c68704fa41cc2c04286289e29befd0ce26d71cc5",
+            "gradients": "8b17698a8869011ca856773c17a8c91bdaac7180b2982584ed9b31be54b7a79e"
+          },
+          {
+            "result": {
+              "kind": "bc_update",
+              "step": 4,
+              "n": 32,
+              "lr": 8e-05,
+              "gradient_norm": 5.166803359985352
+            },
+            "seconds": 2.8779711999814026,
+            "step": 4,
+            "indices": [
+              106,
+              57,
+              47,
+              81,
+              58,
+              29,
+              97,
+              33,
+              123,
+              44,
+              73,
+              49,
+              129,
+              94,
+              104,
+              34,
+              26,
+              23,
+              100,
+              127,
+              54,
+              118,
+              60,
+              40,
+              146,
+              30,
+              77,
+              139,
+              37,
+              3,
+              86,
+              72
+            ],
+            "weights": "2d249348247ab8773de871d43575f2fdfc3e04b57c5e9b8cdbb8904a5aad154e",
+            "gradients": "7e87a1f6b5a30c1e9ed548532e9ea0c68d2843436c811a19dd008cc258089197"
+          },
+          {
+            "result": "epoch_needs_validation",
+            "seconds": 2.127272899961099,
+            "step": 5,
+            "indices": [
+              50,
+              6,
+              144,
+              115,
+              14,
+              19,
+              126,
+              66,
+              84,
+              70,
+              18,
+              56,
+              4,
+              108,
+              43,
+              130,
+              128,
+              105,
+              48,
+              74
+            ],
+            "weights": "a726f9e6ab8945c5c2b3cd5bda075c2ff49a6194a0d1f343409262f02532b468",
+            "gradients": "c120d9a2eb66b2a3ee19051d958ad364bcd0886296a97f8e373efca3f6fd1fd0"
+          }
+        ],
+        "saves": [
+          0.7443686000187881,
+          0.7641687000286765,
+          0.6773263000068255,
+          0.6627733999630436,
+          0.6659138000104576,
+          0.9751267000101507
+        ],
+        "middle_save_seconds": 0.6336537000024691,
+        "validation": {
+          "ce": 1.0646787790151744,
+          "accuracy": 0.452991452991453,
+          "n": 117
+        },
+        "validation_seconds": 9.656509799999185
+      },
+      "path": "work\\learning-runs\\gpu-bc-b2110-final-v2-20261125\\xpu\\result.json",
+      "sha256": "e33749dbc66a2754f135436acc7decb6688807232c00009404394f2c31e8ed84",
+      "launcher": {
+        "command": [
+          "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Scripts\\python.exe",
+          "<PROJECT_ROOT>\\scripts\\check_gpu_bc_b2110_final_v2.py",
+          "--worker",
+          "xpu"
+        ],
+        "returncode": 0,
+        "timeout": false,
+        "wall_seconds": 36.136110799969174
+      },
+      "cost": {
+        "updates_seconds": 15.723247399902903,
+        "validation_seconds": 9.656509799999185,
+        "saves_seconds": 4.489677500037942,
+        "max_recorded_peak_rss": 5153742848,
+        "min_recorded_available_system": 5472776192,
+        "xpu_peak_allocated": 771086848
+      }
+    },
+    "resumed": {
+      "result": {
+        "case": "resumed",
+        "status": "passed",
+        "torch": "2.11.0+xpu",
+        "script_sha256": "4bc0a67ed08eed3ba9ff6f7353249c3a19d2e5777ce3d9af4f7aa910d110c077",
+        "source_sha256": {
+          "config/research/run-v2.json": "41b21739c55c395d81ff5329dda2a87c08a926cad5af41b96ad44dda60ac1312",
+          "config/showdown.json": "8a9336e1c58b890fd2faf59b19a35ad32e56f480a4b7f8c45c3af1a0472a32fd",
+          "config/research/teams-v1.json": "03d3e9732708ff71fdcff44ff312c9528742e20c1ca623e94b7fcf794dff7f58",
+          "config/research/method-v2.json": "448704d3ee82be049bba7cecfc468185092cf732047a91a5f7153a5440712348",
+          "docs/input-contract-v0.6.json": "55ef354c36a24fe69b0539866e5f14fb83456db91106c585bcfab34603243cc1",
+          "docs/input-effects-schema-v0.6.json": "d64fab792dd64581ab029c5b2fc13296b58d28f984b16ece006060e5268c7643",
+          "docs/input-effect-definitions-v0.6.json": "0ba7c0bc0e91eca930843cb886b0985a4d9a585ae21a032122dfa48d6eed17db",
+          "docs/record-vectorization-v1.2.json": "c1030d024d38c5c5feb7961df4c7cf317f52c750b8d9fad8df6a452ae1cd028c",
+          "docs/encoder-config-v1.1.json": "95c423778fed336c9a078c8da12ffefa6e67caa7edd9e0d506208d373bbab821",
+          "config/research/input-runtime-v2.json": "df12a258abe05ec0f89aa02ad613a2024db807cc48dcc0083ef8c41197331605",
+          "work/team-review/2026-11-18/a-original.txt": "1f72af0ac1b51e49af820983bd34fc90c44e9d9461acfb0de8dd2ba426040367",
+          "docs/validation/2026-11-18-team-catalog.json": "546956248145eaff879da401c999822a9d6f87b04b619af799848805dc65c0b6",
+          "work/team-review/2026-11-18/additional/t26-excal-balance.txt": "87d4252c3f54ed0f3b485df637c5b2442d050e3f8b49aa73d4158d614149eb4c",
+          "docs/validation/2026-11-18-additional-team-candidates.json": "ac55fa60c63df41cbb1714b286b836bc5a960a796097fb431cc0c4767dd8f937",
+          "work/team-review/2026-11-18/expanded/10-nidomilo.txt": "a2e561b7f722ae397835873c68d86c7a6daf4c2dd7b87ce3e92c7137c97b765b",
+          "work/team-review/2026-11-18/expanded/18-blue-heaven.txt": "a39b608dcb4312522ffed5c95c0d74a59414c5cb31309db2034fc3395d209d3b",
+          "work/team-review/2026-11-18/c-original.txt": "cc577dea484c9d1374c2a652023b137ed59344baa1507eb41ee569b553dc3860",
+          "work/team-review/2026-11-18/expanded/15-sd-scizor.txt": "e2a3f0afba284650b8c7d7b63e245dfdd6c39182c94904d78f90525aeda6afd0",
+          "work/team-review/2026-11-18/expanded/11-i-crawled.txt": "dc9a09ca129a5cf77f8f996bd242c20dfee5b08538d9e81118e0f56c806b491a",
+          "work/team-review/2026-11-18/additional/t27-withering-away.txt": "febe7f238496a6c85cdc7522b304570da410e0850cc7671524951454f3d958d6",
+          "work/team-review/2026-11-18/expanded/09-uxie-zapmie.txt": "4350f88b79baada308fe0cad95bd0818ba21e84e5bc52854b43364657c1670d9",
+          "work/team-review/2026-11-18/additional/t29-hippowdon-milotic-gengar.txt": "8ec634af167a27dac6c15943ef41efc74f9f3a4ba7a9da92985e158f063d9003",
+          "work/team-review/2026-11-18/expanded/16-zapdos-ho.txt": "f2e136e8235c94ee2eb441a664cbad927d0566eed2dd163e48f7d6bc35a9dc4b",
+          "work/team-review/2026-11-18/d-original.txt": "269da048c6e54ab33cb1fb82941618c7978d07652889ab6e1605d944d3815fc2",
+          "work/team-review/2026-11-18/additional/t22-forretress-zapdos.txt": "828e5a417e7486922a7004817ec7da3090296f8cdb064b322f3f96612f9694bf",
+          "work/team-review/2026-11-18/b-original.txt": "8fbb9e957d1bdab31afc92bbc9102041f9e829c7aaf822281845910329c395c4",
+          "work/team-review/2026-11-18/expanded/19-dragonite-boom.txt": "219bd24501f98b13a387a901b4808d83345c3a58f5b795e6bb802c77ce1a9f74",
+          "work/team-review/2026-11-18/expanded/08-double-water.txt": "0360489fa6e98b9b8a4cea2554b065c9f4077a71e15a1d04a707d3309eb8b3b3",
+          "instinct/__init__.py": "ff49ee2a8dcf6766fd4b6c4dccd438b3363a96d3f7c7683d600465c096b1c69e",
+          "instinct/arena.py": "9d6e19a932951c82cb0c9a258251fdb1002979ad28685328a42c986f5b722ae3",
+          "instinct/bc_storage.py": "63bb2fef375470fe0b507be82ccbdfdb3ffa9e3bbe80067c47f88375cda51f3f",
+          "instinct/candidate_model.py": "303ce0728f29ac96212cdb91d0a494ef12347de62360d28f7d24ee1485a317d3",
+          "instinct/checkpoint_storage.py": "391853de81c87df82d9870f3d54b431465d0672bb1fd51e8b51f654d143e8d61",
+          "instinct/control.py": "4e7471ae5c0d91b7b532a8b042dc949c187a25664e9e598e0363ee1881b0e713",
+          "instinct/doctor.py": "fbde5b83c2e7d26a5c25d74ce69efae5358e895894420eb026f30836465270da",
+          "instinct/evidence_cache.py": "90dd0fc1a338d65897261e84beff9228abc877cd28d027569e3787fde0d223e8",
+          "instinct/fixed_data.py": "a3a5f0ab9b88e0f9aef81a0b9e3157d06ad534d742195d9aa7cf0cff328ef73a",
+          "instinct/learning.py": "4c926133b151073afd4d60932e57b2b30d9cd2c6b58f82bcf5f717386748c7b5",
+          "instinct/learning_data.py": "bc36f461259ef5e4bbab13cd32f1a8cefefbcea8f7bc52337ed8e7b072c96920",
+          "instinct/learning_resources.py": "b4641298acb9ee3372b5e3eae826bf102807d2532684256ef17581c9a62a2037",
+          "instinct/learning_run.py": "6550d82b0bf1125fea4cd8bf185e72d823ecb1db1c244f87678ba7f7dd607697",
+          "instinct/lifecycle.py": "c81d01c33870e6dbf273400cc1dc1351a177596a66510691b51e2f869e5f2b50",
+          "instinct/model_input.py": "4b3a1b54be527aaba2450214a1c255d42fac07379d28ea9422af1721ed912b18",
+          "instinct/observation_input.py": "cd1141fc9e3e481bbf758cfd17e7ebf4b825040b729d71c9b6b2d9b144ae82a0",
+          "instinct/prepared_input.py": "6c33f2448ee933331f1b6e3b5531c5b11c0cb0e06ff55d660d76f734c7ca8c2d",
+          "instinct/public_state.py": "1319531d9d4af4a1513e0626d9902d705621d9a287f860d3d7719acca285973a",
+          "instinct/records.py": "66d289c33f8fb4eeb3ef71263ceb25999018699f391c10098190a60dcfb646f7",
+          "instinct/repro.py": "0b2397ecd8c1d74c2107d9c2203b4572c2a34223a36340320d0afb97c3cc10e6",
+          "instinct/research.py": "7e12c2960a9f321c5fcabb10249a2f6698986ed5dccd00271c3f3aee0dcb7de2",
+          "instinct/research_run.py": "3ae1f122d1aec9b883ada90012a69250be9b8f50c25da5de0c36e7b51d601594",
+          "instinct/seeded-server.cjs": "74020a959fac8ca08288bbe8be2a6141ea5b67603083e41b400542212f2910f4",
+          "instinct/server.py": "23d138817e942fcbcf61a1414014eea7c79f3f4168cd7ff755dc5049fe3ca171",
+          "instinct/smoke.py": "e16f47ab281f2e6d900758a1718416d4cd986ef40e91cb6fb32b661b996dd638",
+          "instinct/teacher.py": "22b3ced4996a7583eff1dcfb455b38234011ea431224a6699398fb5bfe245a40",
+          "instinct/visibility.py": "8ae777d10e86c944682e240eaf34d72d4fb617c622db26de084447241bb0a62a",
+          "tests/test_bc_storage.py": "2b35b28f3d5464c9c52ad9f4f187c804a1422652ff749393bb0e37163b580e47",
+          "tests/test_checkpoint_storage.py": "60961cc6752decdefb5feb535fea00ddb1f524756060a68085b2822022fc5186",
+          "tests/test_control.py": "bd48ed05b73d5199f758940e7dfe1be9dc035c33a5e222f7043ea4d8cc326363",
+          "tests/test_device_bc.py": "af93a05d2bfff0d3bf5eb6247efd1ab3a3b2d46a614863d5fee7cde75aa5d475",
+          "tests/test_fixed_data.py": "fb73fad37aa84aa77bf1c08d82dfb7ae2911e2669a08fb79bf40045099658105",
+          "tests/test_input_preparation.py": "06fa10f0b788c8d5671fb92c077d5e59118bab3a82e5400c3a8ac6e81521768a",
+          "tests/test_input_v2.py": "9b314dd17435e9045cf07ca527be4f8660610b453408f217c34122def43bef2a",
+          "tests/test_learning.py": "805e0143a86179223895c664b35f2491b6136c096b78a6c6f97664982c21e78b",
+          "tests/test_lifecycle.py": "5537aaeb44da5a9722c9b6d3182368bf6936f8e1f52294c0f78cf7486dd6af46",
+          "tests/test_model_pipeline.py": "59b4133554e2b3fd45ea1958495706346bf8fcd3f395952d176c9feae67b349b",
+          "tests/test_research.py": "f46df8c4a5ca9d00c333b4b50c2db8d924f13ff6952dcdd10cff3db4ce1c8a1d",
+          "tests/test_reuse.py": "1cd6a18586958f8c80b79685fb6d52d9f41505c8d37d0f39d4dfa2ee0df545b1",
+          "tests/test_teacher.py": "311584816e23f81e7be523941733b885119ce3e5195ab633b58499523ea1fbf5",
+          "tests/test_visibility.py": "0677ae507de632ed5c0f208521de612556af69ef3c6b841693ad1bf03e1ae31d",
+          "pyproject.toml": "d74715e45c6ad6a58e586888f95e39c4fb29a473da5a23a7b751761bf7d7f027",
+          "uv.lock": "2b85cdd1ecd4539fe810e194a2491b6417cba15ca953a92fb16e2491a308fb5b",
+          "config/showdown-local.cjs": "a229d1af454325b41592da0c66eb5be946a9ac6a5215901d7a53f7a300fb87fc",
+          "docs/iv-implementation-validation-plan.md": "1004d6c6c2e2cf55f85570deba6e57bdda31225457069cda1bfa13484f6ae63d",
+          "docs/decisions.md": "13ffda886f6d4893b4318206602ea7d850a995c1b2498082605d394e58c3369e",
+          "docs/action-selection-proposal.md": "0d59877ccc0fdd6440509bfd69b75c222411da8b37fe4d8744bf284d1d34fd98",
+          "docs/rl-training-procedure-proposal.md": "f878021d1eb42f25c80458155a8d9cf55eff74827f9d1f2dc2ca96913bbfd6d7",
+          "docs/imitation-policy-discussion.md": "50373c922a46ba60be4227600342933f5fbea9a853ce879d71fa60892e9797fd",
+          "docs/research-plan.md": "17b0a89e1391d8c772ff9de2d4e4c74e013a24af77cfb9a8bf3df8db9d0289b1"
+        },
+        "input_fingerprint": "539bd1b3499afa980a10e2d53ee97b1c6817602d2cb2c1efa43c6c2d935c2da6",
+        "events": [
+          {
+            "stage": "load",
+            "seconds": 0.05070019996492192,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 12272,
+              "measured": true,
+              "process_rss_bytes": 575352832,
+              "process_peak_rss_bytes": 576126976,
+              "available_system_bytes": 9946013696,
+              "total_system_bytes": 33834049536,
+              "warnings": [],
+              "memory_targets_are_guidance": true
+            }
+          },
+          {
+            "stage": "bc_update",
+            "seconds": 0.421891100006178,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 12272,
+              "measured": true,
+              "process_rss_bytes": 1030852608,
+              "process_peak_rss_bytes": 1035436032,
+              "available_system_bytes": 9532182528,
+              "total_system_bytes": 33834049536,
+              "warnings": [],
+              "memory_targets_are_guidance": true,
+              "xpu": {
+                "allocated": 18567680,
+                "reserved": 18874368,
+                "peak_allocated": 18567680,
+                "peak_reserved": 18874368
+              }
+            },
+            "next_step": 3
+          },
+          {
+            "stage": "bc_updated",
+            "seconds": 5.4711073999642394,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 12272,
+              "measured": true,
+              "process_rss_bytes": 4746629120,
+              "process_peak_rss_bytes": 4746629120,
+              "available_system_bytes": 5816819712,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true,
+              "xpu": {
+                "allocated": 24756224,
+                "reserved": 899678208,
+                "peak_allocated": 768097792,
+                "peak_reserved": 899678208
+              }
+            },
+            "step": 3,
+            "update_seconds": 5.024337600043509
+          },
+          {
+            "stage": "bc_update",
+            "seconds": 6.150068899965845,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 12272,
+              "measured": true,
+              "process_rss_bytes": 4683694080,
+              "process_peak_rss_bytes": 4746743808,
+              "available_system_bytes": 5854523392,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true,
+              "xpu": {
+                "allocated": 24756224,
+                "reserved": 899678208,
+                "peak_allocated": 768097792,
+                "peak_reserved": 899678208
+              }
+            },
+            "next_step": 4
+          },
+          {
+            "stage": "bc_updated",
+            "seconds": 9.322398499993142,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 12272,
+              "measured": true,
+              "process_rss_bytes": 4864729088,
+              "process_peak_rss_bytes": 4864729088,
+              "available_system_bytes": 5670871040,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true,
+              "xpu": {
+                "allocated": 24756224,
+                "reserved": 908066816,
+                "peak_allocated": 771086848,
+                "peak_reserved": 908066816
+              }
+            },
+            "step": 4,
+            "update_seconds": 3.148102300008759
+          },
+          {
+            "stage": "bc_update",
+            "seconds": 9.976321599970106,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 12272,
+              "measured": true,
+              "process_rss_bytes": 4798976000,
+              "process_peak_rss_bytes": 4864925696,
+              "available_system_bytes": 5722996736,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true,
+              "xpu": {
+                "allocated": 24756224,
+                "reserved": 908066816,
+                "peak_allocated": 771086848,
+                "peak_reserved": 908066816
+              }
+            },
+            "next_step": 5
+          },
+          {
+            "stage": "bc_updated",
+            "seconds": 12.055589800002053,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 12272,
+              "measured": true,
+              "process_rss_bytes": 4922163200,
+              "process_peak_rss_bytes": 4978380800,
+              "available_system_bytes": 5627191296,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true,
+              "xpu": {
+                "allocated": 24756224,
+                "reserved": 908066816,
+                "peak_allocated": 771086848,
+                "peak_reserved": 908066816
+              }
+            },
+            "step": 5,
+            "update_seconds": 2.051491599995643
+          },
+          {
+            "stage": "bc_validation",
+            "seconds": 12.765538599982392,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 12272,
+              "measured": true,
+              "process_rss_bytes": 4923801600,
+              "process_peak_rss_bytes": 4978380800,
+              "available_system_bytes": 5608882176,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true,
+              "xpu": {
+                "allocated": 24756224,
+                "reserved": 908066816,
+                "peak_allocated": 771086848,
+                "peak_reserved": 908066816
+              }
+            }
+          },
+          {
+            "stage": "complete",
+            "seconds": 23.506159299984574,
+            "memory": {
+              "platform": "Windows-11-10.0.26300-SP0",
+              "pid": 12272,
+              "measured": true,
+              "process_rss_bytes": 5100847104,
+              "process_peak_rss_bytes": 5151481856,
+              "available_system_bytes": 5464653824,
+              "total_system_bytes": 33834049536,
+              "warnings": [
+                "system_available_memory_below_guidance"
+              ],
+              "memory_targets_are_guidance": true,
+              "xpu": {
+                "allocated": 24756224,
+                "reserved": 908066816,
+                "peak_allocated": 771086848,
+                "peak_reserved": 908066816
+              }
+            }
+          }
+        ],
+        "origin": {
+          "path": "work\\learning-runs\\input-prep-20261125\\after-bc\\latest.pt",
+          "sha256": "f1e9150ddad2a50b880e30902dc0907ae21a66b4494cc8fc1f7524ff0b7a2502",
+          "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+          "mode": "weights-only diagnostic start; fresh optimizer/progress/RNG, not a main training resume"
+        },
+        "load_seconds": 0.15183399996021762,
+        "resume_from_step": 2,
+        "execution": {
+          "device": "xpu:0",
+          "device_name": "Intel(R) Arc(TM) 140V GPU (16GB)",
+          "torch_commit": "70d99e998b4955e0049d13a98d77ae1b14db1f45",
+          "embedding_lookup": "index_select",
+          "deterministic_algorithms": true,
+          "deterministic_warn_only": false
+        },
+        "updates": [
+          {
+            "result": {
+              "kind": "bc_update",
+              "step": 3,
+              "n": 32,
+              "lr": 6e-05,
+              "gradient_norm": 4.750129699707031
+            },
+            "seconds": 5.024337600043509,
+            "step": 3,
+            "indices": [
+              15,
+              35,
+              140,
+              124,
+              143,
+              131,
+              75,
+              90,
+              2,
+              134,
+              138,
+              25,
+              136,
+              28,
+              114,
+              98,
+              120,
+              1,
+              107,
+              10,
+              52,
+              125,
+              117,
+              46,
+              88,
+              38,
+              79,
+              113,
+              51,
+              76,
+              103,
+              11
+            ],
+            "weights": "2b0624e319286a86a03d2807c68704fa41cc2c04286289e29befd0ce26d71cc5",
+            "gradients": "8b17698a8869011ca856773c17a8c91bdaac7180b2982584ed9b31be54b7a79e"
+          },
+          {
+            "result": {
+              "kind": "bc_update",
+              "step": 4,
+              "n": 32,
+              "lr": 8e-05,
+              "gradient_norm": 5.166803359985352
+            },
+            "seconds": 3.148102300008759,
+            "step": 4,
+            "indices": [
+              106,
+              57,
+              47,
+              81,
+              58,
+              29,
+              97,
+              33,
+              123,
+              44,
+              73,
+              49,
+              129,
+              94,
+              104,
+              34,
+              26,
+              23,
+              100,
+              127,
+              54,
+              118,
+              60,
+              40,
+              146,
+              30,
+              77,
+              139,
+              37,
+              3,
+              86,
+              72
+            ],
+            "weights": "2d249348247ab8773de871d43575f2fdfc3e04b57c5e9b8cdbb8904a5aad154e",
+            "gradients": "7e87a1f6b5a30c1e9ed548532e9ea0c68d2843436c811a19dd008cc258089197"
+          },
+          {
+            "result": "epoch_needs_validation",
+            "seconds": 2.051491599995643,
+            "step": 5,
+            "indices": [
+              50,
+              6,
+              144,
+              115,
+              14,
+              19,
+              126,
+              66,
+              84,
+              70,
+              18,
+              56,
+              4,
+              108,
+              43,
+              130,
+              128,
+              105,
+              48,
+              74
+            ],
+            "weights": "a726f9e6ab8945c5c2b3cd5bda075c2ff49a6194a0d1f343409262f02532b468",
+            "gradients": "c120d9a2eb66b2a3ee19051d958ad364bcd0886296a97f8e373efca3f6fd1fd0"
+          }
+        ],
+        "saves": [
+          0.677051400009077,
+          0.6523309000185691,
+          0.7081708000041544,
+          0.6902669999981299
+        ],
+        "validation": {
+          "ce": 1.0646787790151744,
+          "accuracy": 0.452991452991453,
+          "n": 117
+        },
+        "validation_seconds": 9.867673800035845,
+        "resume_differences": []
+      },
+      "path": "work\\learning-runs\\gpu-bc-b2110-final-v2-20261125\\resumed\\result.json",
+      "sha256": "2369ac94fef953357f9dd8868430859abc35974b29ab2548685a72ade780af91",
+      "launcher": {
+        "command": [
+          "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Scripts\\python.exe",
+          "<PROJECT_ROOT>\\scripts\\check_gpu_bc_b2110_final_v2.py",
+          "--worker",
+          "resumed"
+        ],
+        "returncode": 0,
+        "timeout": false,
+        "wall_seconds": 28.391669799981173
+      },
+      "cost": {
+        "updates_seconds": 10.223931500047911,
+        "validation_seconds": 9.867673800035845,
+        "saves_seconds": 2.7278201000299305,
+        "max_recorded_peak_rss": 5151481856,
+        "min_recorded_available_system": 5464653824,
+        "xpu_peak_allocated": 771086848
+      }
+    }
+  },
+  "source_after_sha256": {
+    "pyproject.toml": "d74715e45c6ad6a58e586888f95e39c4fb29a473da5a23a7b751761bf7d7f027",
+    "uv.lock": "2b85cdd1ecd4539fe810e194a2491b6417cba15ca953a92fb16e2491a308fb5b",
+    "instinct/candidate_model.py": "303ce0728f29ac96212cdb91d0a494ef12347de62360d28f7d24ee1485a317d3",
+    "instinct/learning.py": "4c926133b151073afd4d60932e57b2b30d9cd2c6b58f82bcf5f717386748c7b5",
+    "instinct/learning_run.py": "6550d82b0bf1125fea4cd8bf185e72d823ecb1db1c244f87678ba7f7dd607697",
+    ".venv/pyvenv.cfg": "cfc9a3c8e0badbc3062b17059020b6d3d55316fad2be472634d50fc9a98e7aca"
+  },
+  "changed_existing_files": [
+    "instinct/learning.py"
+  ],
+  "preserved": {
+    "main_environment_package_metadata": 46,
+    "all_metadata_unchanged": true,
+    "driver_unchanged": true,
+    "manuscript_accessed": false
+  },
+  "scripts": {
+    "scripts/check_b2110_repeat_v2.py": "77a45ae4b7c327db232c21cb678b2d09a109588f8fd82eb964c1d29c2740889a",
+    "scripts/check_gpu_bc_b2110_final_v2.py": "4bc0a67ed08eed3ba9ff6f7353249c3a19d2e5777ce3d9af4f7aa910d110c077"
+  },
+  "raw_result_hashes": {
+    "work\\learning-runs\\gpu-bc-b2110-final-v2-20261125\\cpu\\result.json": "99dd0fc98e413ab1ca672fae40d2267a5d8f7a2e5d0d0a8c9336f3b52a9d9cb8",
+    "work\\learning-runs\\gpu-bc-b2110-final-v2-20261125\\cpu-clean\\result.json": "04b802b607aa780fc1b8f1ff9e6e35e362ff07d5b2fb91c3092ce3bed9e29a96",
+    "work\\learning-runs\\gpu-bc-b2110-final-v2-20261125\\repeat-deterministic\\result.json": "a6cee2c77507a2725c858ff35b6172f9fd943ac1bca94c6666a0877766a2d01f",
+    "work\\learning-runs\\gpu-bc-b2110-final-v2-20261125\\resumed\\result.json": "2369ac94fef953357f9dd8868430859abc35974b29ab2548685a72ade780af91",
+    "work\\learning-runs\\gpu-bc-b2110-final-v2-20261125\\xpu\\result.json": "e33749dbc66a2754f135436acc7decb6688807232c00009404394f2c31e8ed84"
+  },
+  "regression": {
+    "command": "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python -m unittest discover -s tests -p test_learning.py",
+    "tests": 18,
+    "passed": true,
+    "seconds": 21.029
+  },
+  "scope": {
+    "training_decisions": 148,
+    "development_decisions": 117,
+    "epochs": 1,
+    "unique_update_path": [
+      32,
+      32,
+      32,
+      32,
+      20
+    ],
+    "final_gpu_execution_steps": 5,
+    "resume_replayed_steps": 3,
+    "pre_cpu_compat_fix_gpu_diagnostic_steps": 8,
+    "new_battles": 0,
+    "ppo": false,
+    "npu": false,
+    "main_training": false
+  },
+  "setup": {
+    "production_fix": "CPU fork_rng omits device_type instead of passing None;2.11 compatibility,18 CPU regression tests passed",
+    "discarded_timing": "First v2 CPU measurement overlapped regression tests; cpu-clean sequential rerun used for comparison",
+    "final_runs_are_sequential": true,
+    "supplemental_requirements": "config\\diagnostics\\xpu-ab-20261125\\B-project-requirements.txt",
+    "supplemental_sha256": "73737fdeed1d28a231f4f794b64e62eb3bc8b9f54473e781af414bb3d737936e"
+  },
+  "limitations": [
+    "Single small epoch and one cold resume in this fixed B/driver profile; no general determinism guarantee across hardware/versions.",
+    "CPU/GPU dropout streams differ; their final model/validation values need not match and are not performance results.",
+    "Timing includes input preparation and synchronization, no isolated kernel speed claim or sufficient full-budget conclusion.",
+    "Global production XPU gate remains false; only scoped B diagnostic execution was enabled after repeat gate.",
+    "PPO collection/update, broader inputs, deployment profile and main training budget remain untested."
+  ]
+}

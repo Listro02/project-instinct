@@ -1,0 +1,5857 @@
+{
+  "schema_version": "input-consistency-review-0.1",
+  "date": "2026-11-20",
+  "scope": "targeted semantic consistency audit; no repeated engine/battle/model tests",
+  "provenance": {
+    "command": "node scripts/review-input-consistency.cjs",
+    "script_sha256": "a69472f3bab7d94d85683983e9d6b4cbc96f11f02e5557a35bd73d34a77c2eca",
+    "inputs": [
+      {
+        "path": "docs/input-contract-v0.2.json",
+        "sha256": "4317cba75e2bc498eb7b892c45bbf6b0dd981e21f15547bf6b9c9a6b172e2bd8"
+      },
+      {
+        "path": "docs/validation/2026-11-20-input-final-review.json",
+        "sha256": "c629041ba07adfa82be07a8a5f4014521f650c5e0e7d403db8656967c08a0943"
+      },
+      {
+        "path": "docs/validation/2026-11-20-input-integration-review.json",
+        "sha256": "f6ff38b67873218af706b34c5112ced10f31e288532af8c3823c4aabddbdc9bc"
+      }
+    ],
+    "contract": {
+      "path": "docs/input-contract-v0.3.json",
+      "sha256": "300d096f9a62dd04806bcd88fc1d4ee0bd6c2c359e7c9aa6b8d1cfef5cad578d"
+    }
+  },
+  "corrections": [
+    {
+      "id": "RELATION_ENDPOINT_NAMING",
+      "classification": "schema_description_mismatch",
+      "action": "effect-only endpoint field names generalized; effect dependency keeps type restrictions"
+    },
+    {
+      "id": "CATEGORY_STATE_DUPLICATION",
+      "classification": "ambiguous_double_representation",
+      "action": "NOT_APPLICABLE represented by value_state, not a second normal category; dictionaries renumbered under new version"
+    },
+    {
+      "id": "OPERATION_DUPLICATION",
+      "classification": "conflicting_values_possible_without_constraint",
+      "action": "one canonical operation; old field names are compatibility aliases, not independent model inputs"
+    },
+    {
+      "id": "REFERENCE_NAMESPACE",
+      "classification": "clarification_not_new_record_type",
+      "action": "record-backed positions distinguished from side/slot/set registry targets"
+    },
+    {
+      "id": "HP_BASIS_ROLE",
+      "classification": "clarification_not_new_observation",
+      "action": "basis_ref role category distinguished from typed object references"
+    }
+  ],
+  "checks": {
+    "previous_report_contract_hash_valid": true,
+    "all_previously_recorded_checks_pass": true,
+    "adopted_units_unchanged": true,
+    "numeric_modifier_bindings_unchanged": true,
+    "group_order_flags_and_state_masks_unchanged": true,
+    "generic_relation_endpoints_declared": true,
+    "operation_has_single_canonical_field": true,
+    "state_dictionary_retains_not_applicable": true,
+    "category_dictionaries_have_no_state_sentinels": true,
+    "all_dictionary_ids_unique_and_dense": true,
+    "all_83_attribute_samples_encode_without_new_categories": true,
+    "new_consistency_fixtures_pass": true,
+    "full_schema_and_runtime_still_explicitly_unfinished": true,
+    "previous_snapshots_unchanged": true
+  },
+  "fixtures": [
+    {
+      "name": "known_category_zero_preserves_value",
+      "pass": true
+    },
+    {
+      "name": "not_applicable_zero_is_not_bug",
+      "pass": true
+    },
+    {
+      "name": "fixed_damage_absence_is_state_not_category",
+      "pass": true
+    },
+    {
+      "name": "unsupported_category_still_fails",
+      "pass": true
+    },
+    {
+      "name": "same_operation_alias_consistent",
+      "pass": true
+    },
+    {
+      "name": "contradictory_stat_operations_rejected",
+      "pass": true
+    },
+    {
+      "name": "contradictory_status_operations_rejected",
+      "pass": true
+    },
+    {
+      "name": "effect_dependency_accepts_effect_endpoints",
+      "pass": true
+    },
+    {
+      "name": "effect_dependency_rejects_entity_endpoint",
+      "pass": true
+    },
+    {
+      "name": "generic_source_field_not_effect_only",
+      "pass": true
+    }
+  ],
+  "category_samples_for_audit": [
+    {
+      "id_for_audit_only": "agility",
+      "categories": {
+        "move_type": {
+          "value": 13,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 9,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "aquajet",
+      "categories": {
+        "move_type": {
+          "value": 16,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "aquatail",
+      "categories": {
+        "move_type": {
+          "value": 16,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "bodyslam",
+      "categories": {
+        "move_type": {
+          "value": 11,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "bravebird",
+      "categories": {
+        "move_type": {
+          "value": 6,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 5,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "brickbreak",
+      "categories": {
+        "move_type": {
+          "value": 4,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "bulletpunch",
+      "categories": {
+        "move_type": {
+          "value": 15,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "calmmind",
+      "categories": {
+        "move_type": {
+          "value": 13,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 9,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "closecombat",
+      "categories": {
+        "move_type": {
+          "value": 4,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "crunch",
+      "categories": {
+        "move_type": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "dracometeor",
+      "categories": {
+        "move_type": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "dragondance",
+      "categories": {
+        "move_type": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 9,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "dragonpulse",
+      "categories": {
+        "move_type": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 5,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "drillpeck",
+      "categories": {
+        "move_type": {
+          "value": 6,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 5,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "earthpower",
+      "categories": {
+        "move_type": {
+          "value": 9,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "earthquake",
+      "categories": {
+        "move_type": {
+          "value": 9,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "explosion",
+      "categories": {
+        "move_type": {
+          "value": 11,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "extremespeed",
+      "categories": {
+        "move_type": {
+          "value": 11,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "fireblast",
+      "categories": {
+        "move_type": {
+          "value": 5,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "firefang",
+      "categories": {
+        "move_type": {
+          "value": 5,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "firepunch",
+      "categories": {
+        "move_type": {
+          "value": 5,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "flamethrower",
+      "categories": {
+        "move_type": {
+          "value": 5,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "flashcannon",
+      "categories": {
+        "move_type": {
+          "value": 15,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "focusblast",
+      "categories": {
+        "move_type": {
+          "value": 4,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "grassknot",
+      "categories": {
+        "move_type": {
+          "value": 8,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 4,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "gyroball",
+      "categories": {
+        "move_type": {
+          "value": 15,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "haze",
+      "categories": {
+        "move_type": {
+          "value": 10,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "healbell",
+      "categories": {
+        "move_type": {
+          "value": 11,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 4,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "heatwave",
+      "categories": {
+        "move_type": {
+          "value": 5,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "hiddenpowerfire",
+      "categories": {
+        "move_type": {
+          "value": 5,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "hiddenpowergrass",
+      "categories": {
+        "move_type": {
+          "value": 8,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "hiddenpowerground",
+      "categories": {
+        "move_type": {
+          "value": 9,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "hiddenpowerice",
+      "categories": {
+        "move_type": {
+          "value": 10,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "icebeam",
+      "categories": {
+        "move_type": {
+          "value": 10,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "icefang",
+      "categories": {
+        "move_type": {
+          "value": 10,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "icepunch",
+      "categories": {
+        "move_type": {
+          "value": 10,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "icywind",
+      "categories": {
+        "move_type": {
+          "value": 10,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "ironhead",
+      "categories": {
+        "move_type": {
+          "value": 15,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "knockoff",
+      "categories": {
+        "move_type": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "lavaplume",
+      "categories": {
+        "move_type": {
+          "value": 5,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "leechseed",
+      "categories": {
+        "move_type": {
+          "value": 8,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "magnetrise",
+      "categories": {
+        "move_type": {
+          "value": 3,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 9,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "meteormash",
+      "categories": {
+        "move_type": {
+          "value": 15,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "outrage",
+      "categories": {
+        "move_type": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 8,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "overheat",
+      "categories": {
+        "move_type": {
+          "value": 5,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "payback",
+      "categories": {
+        "move_type": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "protect",
+      "categories": {
+        "move_type": {
+          "value": 11,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 9,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "psychic",
+      "categories": {
+        "move_type": {
+          "value": 13,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "pursuit",
+      "categories": {
+        "move_type": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 3,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "rapidspin",
+      "categories": {
+        "move_type": {
+          "value": 11,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "recover",
+      "categories": {
+        "move_type": {
+          "value": 11,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 9,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "reflect",
+      "categories": {
+        "move_type": {
+          "value": 13,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 3,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "refresh",
+      "categories": {
+        "move_type": {
+          "value": 11,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 9,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "rest",
+      "categories": {
+        "move_type": {
+          "value": 13,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 9,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "roar",
+      "categories": {
+        "move_type": {
+          "value": 11,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "rockslide",
+      "categories": {
+        "move_type": {
+          "value": 14,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "roost",
+      "categories": {
+        "move_type": {
+          "value": 6,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 9,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "seedflare",
+      "categories": {
+        "move_type": {
+          "value": 8,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "seismictoss",
+      "categories": {
+        "move_type": {
+          "value": 4,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "shadowball",
+      "categories": {
+        "move_type": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "slackoff",
+      "categories": {
+        "move_type": {
+          "value": 11,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 9,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "sleeptalk",
+      "categories": {
+        "move_type": {
+          "value": 11,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 9,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "sludgebomb",
+      "categories": {
+        "move_type": {
+          "value": 12,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "softboiled",
+      "categories": {
+        "move_type": {
+          "value": 11,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 9,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "spikes",
+      "categories": {
+        "move_type": {
+          "value": 9,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 6,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "stealthrock",
+      "categories": {
+        "move_type": {
+          "value": 14,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 6,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "stoneedge",
+      "categories": {
+        "move_type": {
+          "value": 14,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "substitute",
+      "categories": {
+        "move_type": {
+          "value": 11,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 9,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "superpower",
+      "categories": {
+        "move_type": {
+          "value": 4,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "surf",
+      "categories": {
+        "move_type": {
+          "value": 16,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "swordsdance",
+      "categories": {
+        "move_type": {
+          "value": 11,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 9,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "taunt",
+      "categories": {
+        "move_type": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "thunderbolt",
+      "categories": {
+        "move_type": {
+          "value": 3,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "thunderwave",
+      "categories": {
+        "move_type": {
+          "value": 3,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "toxic",
+      "categories": {
+        "move_type": {
+          "value": 12,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "toxicspikes",
+      "categories": {
+        "move_type": {
+          "value": 12,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 6,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "trick",
+      "categories": {
+        "move_type": {
+          "value": 13,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "uturn",
+      "categories": {
+        "move_type": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "waterfall",
+      "categories": {
+        "move_type": {
+          "value": 16,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "whirlwind",
+      "categories": {
+        "move_type": {
+          "value": 11,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "willowisp",
+      "categories": {
+        "move_type": {
+          "value": 5,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 7,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "wingattack",
+      "categories": {
+        "move_type": {
+          "value": 6,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 5,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 1,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id_for_audit_only": "wish",
+      "categories": {
+        "move_type": {
+          "value": 11,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "category": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "damage_mode": {
+          "value": 2,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "power_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "fixed_damage_rule": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "accuracy_mode": {
+          "value": 0,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "move_target": {
+          "value": 9,
+          "state": "KNOWN",
+          "reasons": [
+            0,
+            0
+          ]
+        },
+        "critical_mode": {
+          "value": 0,
+          "state": "NOT_APPLICABLE",
+          "reasons": [
+            0,
+            0
+          ]
+        }
+      }
+    }
+  ],
+  "unchanged": [
+    "adopted_units",
+    "original_value_plus_rule_input",
+    "reference_representation",
+    "scope_boundaries",
+    "model_flow",
+    "teacher_action_imitation_objective"
+  ],
+  "unresolved": [
+    "complete_effect_condition_relation_dictionaries_and_argument_layouts",
+    "selected_entity_numeric_transforms",
+    "complete_CONTEXT_ENTITY_ACTION_field_layouts_after_III-C",
+    "reference_capacity_and_tensor_dtypes",
+    "III-C_request_action_mapping_and_special_candidates",
+    "IV_dimensions_positions_projection_and_batch_padding"
+  ]
+}

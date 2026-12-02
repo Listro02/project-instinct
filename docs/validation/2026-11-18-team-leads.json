@@ -1,0 +1,257 @@
+{
+  "date": "2026-11-18",
+  "purpose": "Saved source order, packing order and first actual switch audit; no new battles",
+  "candidates": {
+    "a": {
+      "source": "https://pokepast.es/47f6e794a017744d",
+      "source_snapshot": "work\\team-review\\2026-11-18\\a-original.txt",
+      "source_hash_matches": true,
+      "source_order": [
+        "Zapdos",
+        "Celebi",
+        "Starmie",
+        "Tyranitar",
+        "Rhyperior",
+        "Jirachi"
+      ],
+      "packed_order": [
+        "Zapdos",
+        "Celebi",
+        "Starmie",
+        "Tyranitar",
+        "Rhyperior",
+        "Jirachi"
+      ],
+      "opening_switches": [
+        {
+          "run": "work\\battles\\20261118-142543-8660882a",
+          "battle_id": "battle-gen4ou-199",
+          "player": "p1",
+          "lead": "Zapdos"
+        },
+        {
+          "run": "work\\battles\\20261118-142543-8660882a",
+          "battle_id": "battle-gen4ou-200",
+          "player": "p1",
+          "lead": "Zapdos"
+        },
+        {
+          "run": "work\\battles\\20261118-142543-8660882a",
+          "battle_id": "battle-gen4ou-201",
+          "player": "p1",
+          "lead": "Zapdos"
+        },
+        {
+          "run": "work\\battles\\20261118-142548-6cfdd6e3",
+          "battle_id": "battle-gen4ou-210",
+          "player": "p2",
+          "lead": "Zapdos"
+        },
+        {
+          "run": "work\\battles\\20261118-142548-6cfdd6e3",
+          "battle_id": "battle-gen4ou-211",
+          "player": "p2",
+          "lead": "Zapdos"
+        },
+        {
+          "run": "work\\battles\\20261118-142548-6cfdd6e3",
+          "battle_id": "battle-gen4ou-212",
+          "player": "p2",
+          "lead": "Zapdos"
+        }
+      ],
+      "passed": true
+    },
+    "b": {
+      "source": "https://pokepast.es/894af897a657f7fa",
+      "source_snapshot": "work\\team-review\\2026-11-18\\b-original.txt",
+      "source_hash_matches": true,
+      "source_order": [
+        "Hippowdon",
+        "Jirachi",
+        "Magneton",
+        "Gliscor",
+        "Clefable",
+        "Latias"
+      ],
+      "packed_order": [
+        "Hippowdon",
+        "Jirachi",
+        "Magneton",
+        "Gliscor",
+        "Clefable",
+        "Latias"
+      ],
+      "opening_switches": [
+        {
+          "run": "work\\battles\\20261118-142553-58ca6551",
+          "battle_id": "battle-gen4ou-221",
+          "player": "p1",
+          "lead": "Hippowdon"
+        },
+        {
+          "run": "work\\battles\\20261118-142553-58ca6551",
+          "battle_id": "battle-gen4ou-222",
+          "player": "p1",
+          "lead": "Hippowdon"
+        },
+        {
+          "run": "work\\battles\\20261118-142553-58ca6551",
+          "battle_id": "battle-gen4ou-223",
+          "player": "p1",
+          "lead": "Hippowdon"
+        },
+        {
+          "run": "work\\battles\\20261118-142558-61d0a689",
+          "battle_id": "battle-gen4ou-232",
+          "player": "p2",
+          "lead": "Hippowdon"
+        },
+        {
+          "run": "work\\battles\\20261118-142558-61d0a689",
+          "battle_id": "battle-gen4ou-233",
+          "player": "p2",
+          "lead": "Hippowdon"
+        },
+        {
+          "run": "work\\battles\\20261118-142558-61d0a689",
+          "battle_id": "battle-gen4ou-234",
+          "player": "p2",
+          "lead": "Hippowdon"
+        }
+      ],
+      "passed": true
+    },
+    "c": {
+      "source": "https://pokepast.es/21c8fb9054102af8",
+      "source_snapshot": "work\\team-review\\2026-11-18\\c-original.txt",
+      "source_hash_matches": true,
+      "source_order": [
+        "Azelf",
+        "Gyarados",
+        "Dragonite",
+        "Tyranitar",
+        "Metagross",
+        "Empoleon"
+      ],
+      "packed_order": [
+        "Azelf",
+        "Gyarados",
+        "Dragonite",
+        "Tyranitar",
+        "Metagross",
+        "Empoleon"
+      ],
+      "opening_switches": [
+        {
+          "run": "work\\battles\\20261118-142603-35d7724c",
+          "battle_id": "battle-gen4ou-243",
+          "player": "p1",
+          "lead": "Azelf"
+        },
+        {
+          "run": "work\\battles\\20261118-142603-35d7724c",
+          "battle_id": "battle-gen4ou-244",
+          "player": "p1",
+          "lead": "Azelf"
+        },
+        {
+          "run": "work\\battles\\20261118-142603-35d7724c",
+          "battle_id": "battle-gen4ou-245",
+          "player": "p1",
+          "lead": "Azelf"
+        },
+        {
+          "run": "work\\battles\\20261118-142607-857dc759",
+          "battle_id": "battle-gen4ou-254",
+          "player": "p2",
+          "lead": "Azelf"
+        },
+        {
+          "run": "work\\battles\\20261118-142607-857dc759",
+          "battle_id": "battle-gen4ou-255",
+          "player": "p2",
+          "lead": "Azelf"
+        },
+        {
+          "run": "work\\battles\\20261118-142607-857dc759",
+          "battle_id": "battle-gen4ou-256",
+          "player": "p2",
+          "lead": "Azelf"
+        }
+      ],
+      "passed": true
+    },
+    "d": {
+      "source": "https://pokepast.es/c907e0088d9e9678",
+      "source_snapshot": "work\\team-review\\2026-11-18\\d-original.txt",
+      "source_hash_matches": true,
+      "source_order": [
+        "Skarmory",
+        "Heatran",
+        "Rotom-Heat",
+        "Scizor",
+        "Infernape",
+        "Latias"
+      ],
+      "packed_order": [
+        "Skarmory",
+        "Heatran",
+        "Rotom-Heat",
+        "Scizor",
+        "Infernape",
+        "Latias"
+      ],
+      "opening_switches": [
+        {
+          "run": "work\\battles\\20261118-142612-2bec8ae4",
+          "battle_id": "battle-gen4ou-265",
+          "player": "p1",
+          "lead": "Skarmory"
+        },
+        {
+          "run": "work\\battles\\20261118-142612-2bec8ae4",
+          "battle_id": "battle-gen4ou-266",
+          "player": "p1",
+          "lead": "Skarmory"
+        },
+        {
+          "run": "work\\battles\\20261118-142612-2bec8ae4",
+          "battle_id": "battle-gen4ou-267",
+          "player": "p1",
+          "lead": "Skarmory"
+        },
+        {
+          "run": "work\\battles\\20261118-142616-d4a37364",
+          "battle_id": "battle-gen4ou-276",
+          "player": "p2",
+          "lead": "Skarmory"
+        },
+        {
+          "run": "work\\battles\\20261118-142616-d4a37364",
+          "battle_id": "battle-gen4ou-277",
+          "player": "p2",
+          "lead": "Skarmory"
+        },
+        {
+          "run": "work\\battles\\20261118-142616-d4a37364",
+          "battle_id": "battle-gen4ou-278",
+          "player": "p2",
+          "lead": "Skarmory"
+        }
+      ],
+      "passed": true
+    }
+  },
+  "status": "passed",
+  "verification_method": "Compare saved PokePaste team order with poke-env ConstantTeambuilder pack/unpack order and earliest own-side switch event in original received protocol logs for each of 24 existing pilot battles",
+  "command": "uv run --all-extras --locked --cache-dir work/uv-cache python work/check-team-leads.py",
+  "engine_revision": "c0845f33d381402dfcb18ce324c20a94f18af075",
+  "rules": "gen4ou has no Team Preview; default singles start uses side.pokemon[0]",
+  "limitations": [
+    "Uses saved source snapshots and existing battle logs; no new battles",
+    "Web search tool could not reopen individual PokePaste pages during this check",
+    "Original member order is data, not proof of universally optimal lead or prescribed sequence of later switches",
+    "Sample forum icon order can differ from team-file order"
+  ]
+}

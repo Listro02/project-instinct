@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-25",
+  "status": "measured_small_materialization_only",
+  "command": "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python scripts/measure_bc_materialization.py",
+  "script_sha256": "d292121d4644d1459e50b21981c7cd738f0ba14e99d2a8bab39f437b8966bd86",
+  "counts": {
+    "train": 148,
+    "development": 117,
+    "train_games": 2,
+    "development_games": 2
+  },
+  "source_sha256": {
+    "work\\learning-runs\\p5-20261125\\train.json": "01833956118333443cd28bfeaef076a28f8bd1a119c77ef2d9edda5c687e9e16",
+    "work\\learning-runs\\p5-20261125\\development.json": "4fa2bfaf14ac9ee20286f510d47ee9c718f41ef1bdc2b08fe5b99faad2fd4453"
+  },
+  "data_registration_seconds": 28.154403600026853,
+  "baseline": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "pid": 23052,
+    "measured": true,
+    "process_rss_bytes": 426614784,
+    "process_peak_rss_bytes": 427380736,
+    "available_system_bytes": 11894579200,
+    "total_system_bytes": 33834049536,
+    "warnings": [],
+    "memory_targets_are_guidance": true
+  },
+  "after_fixed_data_and_cache": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "pid": 23052,
+    "measured": true,
+    "process_rss_bytes": 2073362432,
+    "process_peak_rss_bytes": 2083692544,
+    "available_system_bytes": 10273161216,
+    "total_system_bytes": 33834049536,
+    "warnings": [],
+    "memory_targets_are_guidance": true
+  },
+  "python_retained_bytes": {
+    "train": 405124975,
+    "development": 303777515,
+    "combined_raw": 708899142,
+    "prepared_incremental": 350133163
+  },
+  "fixed_development_evaluation_seconds": [
+    1.887240500014741,
+    1.8704512999975123,
+    1.8591284000431187
+  ],
+  "evaluation_weights_unchanged": true,
+  "disk_json_bytes": {
+    "train": 63334138,
+    "development": 47339252
+  },
+  "illustrative_140_and_30_game_projection": {
+    "train_decisions": 10360.0,
+    "development_decisions": 1755.0,
+    "fixed_raw_python_bytes": 32915410975.0,
+    "plain_json_bytes": 5143478440.0
+  },
+  "limits": [
+    "Linear extrapolation assumes P5 decisions/game and representation sizes; not a measured full dataset.",
+    "Deep sizes count reachable Python containers, not allocator overhead or transient duplicate representations.",
+    "Prepared-cache storage is bounded and must not be scaled linearly with the full dataset.",
+    "P5 contains only a few team pairings; full schedules may have different game/input length distributions.",
+    "No full-size allocation, new games, or parameter updates were performed."
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "purpose": "environment verification only",
+  "finished_battles": 3,
+  "counts": {
+    "decisions": 47,
+    "moves": 35,
+    "switches": 12,
+    "forced_switches": 11
+  },
+  "elapsed_seconds": 2.7961559999966994,
+  "battles": [
+    {
+      "id": "battle-gen4ou-12",
+      "turns": 11,
+      "teacher_won": true
+    },
+    {
+      "id": "battle-gen4ou-13",
+      "turns": 11,
+      "teacher_won": true
+    },
+    {
+      "id": "battle-gen4ou-14",
+      "turns": 14,
+      "teacher_won": null
+    }
+  ],
+  "determinism_check": "Repeated each teacher call; same action and unchanged Python RNG",
+  "limitations": "Server RNG not pinned; smoke fixtures are not the experiment team pool",
+  "environment": {
+    "python": "3.12.11",
+    "os": "Windows-11-10.0.26300-SP0",
+    "poke_env": "0.16.1",
+    "showdown_revision": "c0845f33d381402dfcb18ce324c20a94f18af075",
+    "node": "v24.15.0",
+    "format": "gen4ou",
+    "team_size": 6
+  }
+}

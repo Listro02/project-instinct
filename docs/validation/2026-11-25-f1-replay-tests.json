@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-25",
+  "status": "passed_158_tests_including_seven_replay_checks",
+  "command": "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python -m unittest discover -s tests -v",
+  "passed": 158,
+  "seconds": 71.786,
+  "log": "work\\research\\f1-replay-tests-20261125.log",
+  "log_sha256": "bc58d792df258df254fc1ddd1a42c5e9830ace74d361382a221e71b1d6ff8219",
+  "f1_result_path": "docs\\validation\\2026-11-25-f1-replay-check.json",
+  "f1_result_sha256": "8c54d4352f344b75ed841707b6e49243c20b7c57837b700c01661bb581ce87e6",
+  "source_sha256": {
+    "instinct/observation_replay.py": "6a6149578c03ed8776a5c7264e9c566f74d012efa86739ab75a258e6ef6cc7b2",
+    "scripts/check_observation_replay.py": "0b12470f40b43870306e73a234172c9cf23eead68ffa381ea4b14abd1053b4a0",
+    "tests/test_observation_replay.py": "2345ed292597aa27386779deb16f0110a057027af88f827d13feceb72086a7d3"
+  },
+  "scope": "configuration unchanged; no new battle or main learning; unit-test learner updates are diagnostic only; recorded integration tests skip if local evidence absent"
+}

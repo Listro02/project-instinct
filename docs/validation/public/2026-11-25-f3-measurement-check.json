@@ -1,0 +1,1390 @@
+{
+  "_publication": {
+    "scope": "public_reading_copy",
+    "original_file_sha256": "76f2a778c7f3414684667aa5e6c27a0a34fe69dc07e6df28111e3d321da02e5c",
+    "note": "작성자 PC 경로를 자리표지로 바꿨다. 기록의 시드와 측정값 및 원본 해시 인용을 보존했다."
+  },
+  "date": "2026-11-25",
+  "status": "passed_three_state_measurement_and_diagnostic_aggregation",
+  "scope": "F3 diagnostic only: no new battles/training/final-team performance claim",
+  "command": "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python scripts/check_evaluation_measurement.py --output work\\research\\f3-measurement-v3-20261125",
+  "manifest_sha256": "b4be72d8feb1b361b57f8d096624eb03a1f9a40f60849f6e854d0a7e26d47761",
+  "input_fingerprint": "539bd1b3499afa980a10e2d53ee97b1c6817602d2cb2c1efa43c6c2d935c2da6",
+  "snapshot_manifest_sha256": "dbbbaf274bf55e78a903881aa4a2a8998ddfa83d903170322c6123fe9dbc2977",
+  "added_measurement_sources": [
+    "instinct/evaluation_measurement.py"
+  ],
+  "script_sha256": "f688c8542b805d83bac68b10e3bbe75ef76868db9300db4fd6d0f10694929e83",
+  "evidence_sha256": {
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\audit.json": "8b0800089a1f37aa7acaac2e7fcd9d7a0c115a90c96f731a200a472c19097f12",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\config.resolved.json": "25d680a0f32b7a1cc0b13cf76f2bc243e8291139c43bb6daad41bd6a039b501c",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\control.jsonl": "f4adf724c7c8f9fc097ecb4e4207882f4179f77f2e6e004d75e567dce3e9c0df",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\decision-timing.jsonl": "1ff0655a749737014fad6f53f14664fa46f8b95a50c0a1d4f654caf8b925d4eb",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\decisions.jsonl": "5cc7fd7023881a8f160656115fa43c50fdfac4c7994cfb60a5e4a43c92ec8a92",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\lifecycle.jsonl": "b1dbe26e3cd3e4cf837d50f7c36ed4246a2ed9b39331bd35dc800d7febdbfb74",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\normal-result.json": "213cbdb8e433ca8ac83c2006cfbcf86529911e50188b3ac97c20693238644a21",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\observations.jsonl": "8d6d03627c438aea478d72e6dac17e592a3ab372b0fe17098e0497092d116166",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\protocol-p1.jsonl": "0a964588551ea92e8a528f0f4bb6d44f8efa9932b167011e2093f8e59f2b8c3b",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\protocol-p2.jsonl": "904a7dcf57fd81ef0db655a2ef48d20efcb4b98f67d27c404b2eecbd9e5bdca6",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\results.jsonl": "06f1df50e5b2c3c28610df400daedf41351c1ff787b972c4f36741c87a762286",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\server.log": "c31f51201330fe8e69b861c8587a72d6e85975f146ab34f0c3c48c4b3efe77b6",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\worker-result.json": "dd1850086a6247e31ce21aa6cf5fd89e825ec9be9ed80f05d32d76b7f1f01b46",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\worker.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\engine\\battle-gen4ou-342.json": "bb62cd910cc56ab8ad84e740a2afbcb64d5edd36ac82ce3847757f91c2683813",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\engine\\events.jsonl": "bf2529a87a524218d673574c4bcd100494dc20fa7e5daec4425977d0dd021aad",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\engine\\plan.json": "6c842bc478c24b8a2f7153362f07cd1adef837e0c3a2e06f9d893a7a481947b4",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\engine\\ready.json": "b342fc286d0216cc212e0d7ba234894e2e7283ddf14f959adf0fe7fd5924308a",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\replays\\Instttempt-1p1 - battle-gen4ou-342.html": "f7a433f5b432a79f138bec404117a7db9d366e06a37996dc8a4e11c32bdf8032",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\replays\\Instttempt-1p2 - battle-gen4ou-342.html": "3c2882b98e26d0429fe45e3b290632a4a32244d85e122151190fa22f1f5086b0",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\teams\\p1.txt": "4350f88b79baada308fe0cad95bd0818ba21e84e5bc52854b43364657c1670d9",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\teams\\p2.txt": "8ec634af167a27dac6c15943ef41efc74f9f3a4ba7a9da92985e158f063d9003",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\audit.json": "7b0c621354c927813f0e00dd4d67e4d3cef7e7deff8aab10135a22e18881bbd1",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\config.resolved.json": "95bdc9ad1b4a63b6ca121da5a205bcc091f2a50cc49ccc03dd8b75855bec2f24",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\control.jsonl": "afdcd26fa556df1f6c3f36130c536da668d5c508bccb1606699177354616055e",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\decision-timing.jsonl": "c6ccb35969bef7a74242db106e8cb3a5a9901087252ee13429b2fa75049079b1",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\decisions.jsonl": "e7b5cf607c126359e64e855049070820fa7964fd09f582098b74534258d641c3",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\lifecycle.jsonl": "c34d09760e5b82f0b8fc1823d6535f345a472eac76afa14d8a2d49e3c1ce090a",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\normal-result.json": "4daf895d4cdcdc197eb99458d1b52c658784e47fdf181764e71966605361ceb6",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\observations.jsonl": "eca5913af20dbcfebe066b0c5fd775fa183e78c21729e3b0296486b77f596f57",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\protocol-p1.jsonl": "f4933120a003e5d00c27f4b2b4700ebdc375df6bd8a20363b82d3e5a8b39bf53",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\protocol-p2.jsonl": "3268c9379669a0603062a6f76dcbf6c1724610bca1d7e945e615fac8d1ac1742",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\results.jsonl": "ca95d2c217b031b26aa961383cb2dcee91606eadbd181bcea02b7a8fd0bdd72f",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\server.log": "c31f51201330fe8e69b861c8587a72d6e85975f146ab34f0c3c48c4b3efe77b6",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\worker-result.json": "33e0dc9ef9296f148a63e8ba2ed81dd0f9c9a0ffab31b2405131309fd82bc25a",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\worker.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\engine\\battle-gen4ou-353.json": "29cdaf69545f90694e96073cac5556320eb187b3f4a9a1cf03488fcf7a7bb0c4",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\engine\\events.jsonl": "fbfc56c6ddf185ae309688924fe4ac35a12b6b6dd4dcf25591edfaed3fa4c9a3",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\engine\\plan.json": "0512af93bdd8fcd7634b82978f144bfea480a853c635c5db9c6bd3256729868d",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\engine\\ready.json": "b342fc286d0216cc212e0d7ba234894e2e7283ddf14f959adf0fe7fd5924308a",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\replays\\Instttempt-1p1 - battle-gen4ou-353.html": "9f56dbd442cee821d0376f420b45c1317d37e99fe30f3765832c8b879f6d5234",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\replays\\Instttempt-1p2 - battle-gen4ou-353.html": "6174185076aa4a6e6c33c9cb705c994842398a9ef71dd13f05ae9621be6309e1",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\teams\\p1.txt": "f2e136e8235c94ee2eb441a664cbad927d0566eed2dd163e48f7d6bc35a9dc4b",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\teams\\p2.txt": "269da048c6e54ab33cb1fb82941618c7978d07652889ab6e1605d944d3815fc2",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\research-manifest.json": "6d44810716bc14d8f5f83768e196605fa2456b13f27eacc801995465ff4a8a0a",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\summary.json": "092b761a1a356fae160885c6d937ef7dac36526d6c2dc8681f06bdc08efa1833",
+    "work\\learning-runs\\f2-inference-20261125\\manifest.json": "f74a85e7358b3c9469e7c1bd75478958011b2c2900ed730db83bac1463fa84bd",
+    "docs\\validation\\2026-11-25-f2-inference-check.json": "c8fedab7a1c2e8eb364d359e0432505eb2cbf1448b5a0ce68c333f40f930a91e",
+    "work\\learning-runs\\f2-inference-20261125\\evaluation-bc-bd58753adadf9611acc5341c333db53962642c09c3b68b23ba9b627aa5923640.pt": "7568ab8871c32fb8a5c37f3c0c38a55bda840d8bb191bb4e625ff2882371561f",
+    "work\\learning-runs\\f2-inference-20261125\\evaluation-bc_rl-2bf9efc47fefc185d0afb154146429037f787b8cd1800e0df96bfbe0e2b58445.pt": "33b3d661b979e94ca95c5b8cac3c539c5b3d8128f1647f7f8dee2400c85f4bb4"
+  },
+  "samples": {
+    "scope": "F1_representatives_only_not_formal_first_middle_24_state_set",
+    "samples": [
+      {
+        "state_id": "p1/p1-000001",
+        "case": "initial_normal",
+        "episode": "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1",
+        "player": "p1",
+        "decision_id": "p1-000001",
+        "candidates": 9,
+        "records": 225,
+        "public_observation_sha256": "e11a0609923831f90f7036f6c809486f13c5338c8c20c374cb08fa83f29c3a1f",
+        "model_commands": [
+          "/choose move trick",
+          "/choose move stealthrock",
+          "/choose move thunderwave",
+          "/choose move uturn",
+          "/choose switch Tyranitar",
+          "/choose switch Starmie",
+          "/choose switch Swampert",
+          "/choose switch Zapdos",
+          "/choose switch Jirachi"
+        ],
+        "canonical_input_sha256": "a5d8c7c310efe6516e769d5ee94c81b6b0cd72b22ad76df67d19a46eea28f08a"
+      },
+      {
+        "state_id": "p1/p1-000018",
+        "case": "forced_switch",
+        "episode": "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1",
+        "player": "p1",
+        "decision_id": "p1-000018",
+        "candidates": 5,
+        "records": 245,
+        "public_observation_sha256": "6a08f9eb9916ab6dd96e021722cc81f45fb2cafff22c6a20f46cda96872ae23d",
+        "model_commands": [
+          "/choose switch Tyranitar",
+          "/choose switch Starmie",
+          "/choose switch Swampert",
+          "/choose switch Zapdos",
+          "/choose switch Jirachi"
+        ],
+        "canonical_input_sha256": "a0c7e257e2294062153b3c07be1398315de5259267ce4ab052788a00a32a8453"
+      },
+      {
+        "state_id": "p2/p2-000022",
+        "case": "opposite_perspective_middle",
+        "episode": "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1",
+        "player": "p2",
+        "decision_id": "p2-000022",
+        "candidates": 8,
+        "records": 237,
+        "public_observation_sha256": "ff8bd70190934501da527827a98c7acc7a2716f12305f154e19c618c61c1046c",
+        "model_commands": [
+          "/choose move stealthrock",
+          "/choose move slackoff",
+          "/choose move icefang",
+          "/choose switch Jirachi",
+          "/choose switch Magnezone",
+          "/choose switch Milotic",
+          "/choose switch Clefable",
+          "/choose switch Gengar"
+        ],
+        "canonical_input_sha256": "e3d3190226b90f2289f6d1796a7019bfbc54636601caef960e81be0b4978d840"
+      }
+    ],
+    "sha256": "5d7989521da7d2929bd2b0fed2f785005b50f42b17f0007cf7ad7c5e8b8642a7"
+  },
+  "snapshots": {
+    "bc": {
+      "path": "<PROJECT_ROOT>\\work\\learning-runs\\f2-inference-20261125\\evaluation-bc-bd58753adadf9611acc5341c333db53962642c09c3b68b23ba9b627aa5923640.pt",
+      "sha256": "7568ab8871c32fb8a5c37f3c0c38a55bda840d8bb191bb4e625ff2882371561f",
+      "method": "bc",
+      "scope": "diagnostic",
+      "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+      "source_checkpoint": "b8cfe5dfe1094c71ddcb6cc692e776401f9cdf0c18f64043d98d935a7171ecb1"
+    },
+    "bc_rl": {
+      "path": "<PROJECT_ROOT>\\work\\learning-runs\\f2-inference-20261125\\evaluation-bc_rl-2bf9efc47fefc185d0afb154146429037f787b8cd1800e0df96bfbe0e2b58445.pt",
+      "sha256": "33b3d661b979e94ca95c5b8cac3c539c5b3d8128f1647f7f8dee2400c85f4bb4",
+      "method": "bc_rl",
+      "scope": "diagnostic",
+      "model_version": "a5e077251e0686c13d928d85e75ebec38ce4606e7c1f1014eb51dbac1f155508",
+      "source_checkpoint": "a4a01bdb4b5dd95ad3cb9f178e676ea999e752d565c82cf06b87cc65a27b4616"
+    }
+  },
+  "runtime": {
+    "python": "3.12.11",
+    "poke_env": "0.16.1",
+    "torch": "2.14.1+xpu",
+    "node": "v24.15.0",
+    "showdown_revision": "c0845f33d381402dfcb18ce324c20a94f18af075",
+    "showdown_tracked_clean": true,
+    "original_baselines_sha256": "8e5812fa9bbb879aaeec32c706f3eee9bd8bf7de0ae102eff0be3d1c0f6a8e85",
+    "project_commit": null,
+    "project_status": [
+      "?? .gitignore",
+      "?? .python-version",
+      "?? AGENTS.md",
+      "?? LICENSES/",
+      "?? README.md",
+      "?? THIRD_PARTY.md",
+      "?? config/",
+      "?? docs/",
+      "?? fixtures/",
+      "?? instinct/",
+      "?? pyproject.toml",
+      "?? scripts/",
+      "?? tests/",
+      "?? uv.lock"
+    ],
+    "note": "Observed package versions and source hashes; not a device or model readiness check"
+  },
+  "cpu_threads": 2,
+  "device": "cpu",
+  "dtype": "float32",
+  "latency": {
+    "unit": "milliseconds",
+    "quantile": "linear",
+    "methods": {
+      "original": {
+        "planned_states": 3,
+        "complete_states": 3,
+        "actual_states": 3,
+        "measured_calls": 9,
+        "preparation_calls": 3,
+        "complete": true,
+        "missing_calls": [],
+        "decision": {
+          "primary_median_of_state_medians_ms": 0.1045,
+          "p95_all_measured_ms": 0.17514,
+          "max_all_measured_ms": 0.1907
+        },
+        "forward": null,
+        "reset_total_ms": 35.77,
+        "verification_total_ms": 3.7288,
+        "preparation_decision_total_ms": 0.3509,
+        "per_state": [
+          {
+            "state_id": "p1/p1-000001",
+            "measured_calls": 3,
+            "complete": true,
+            "median_ms": 0.0731
+          },
+          {
+            "state_id": "p1/p1-000018",
+            "measured_calls": 3,
+            "complete": true,
+            "median_ms": 0.1045
+          },
+          {
+            "state_id": "p2/p2-000022",
+            "measured_calls": 3,
+            "complete": true,
+            "median_ms": 0.1518
+          }
+        ]
+      },
+      "bc": {
+        "planned_states": 3,
+        "complete_states": 3,
+        "actual_states": 3,
+        "measured_calls": 9,
+        "preparation_calls": 3,
+        "complete": true,
+        "missing_calls": [],
+        "decision": {
+          "primary_median_of_state_medians_ms": 45.5261,
+          "p95_all_measured_ms": 97.90311999999997,
+          "max_all_measured_ms": 127.7244
+        },
+        "forward": {
+          "primary_median_of_state_medians_ms": 27.8772,
+          "p95_all_measured_ms": 33.7122,
+          "max_all_measured_ms": 37.0668
+        },
+        "reset_total_ms": 50.4304,
+        "verification_total_ms": 12.5292,
+        "preparation_decision_total_ms": 140.8975,
+        "per_state": [
+          {
+            "state_id": "p1/p1-000001",
+            "measured_calls": 3,
+            "complete": true,
+            "median_ms": 42.5746
+          },
+          {
+            "state_id": "p1/p1-000018",
+            "measured_calls": 3,
+            "complete": true,
+            "median_ms": 45.5261
+          },
+          {
+            "state_id": "p2/p2-000022",
+            "measured_calls": 3,
+            "complete": true,
+            "median_ms": 45.947
+          }
+        ]
+      },
+      "bc_rl": {
+        "planned_states": 3,
+        "complete_states": 3,
+        "actual_states": 3,
+        "measured_calls": 9,
+        "preparation_calls": 3,
+        "complete": true,
+        "missing_calls": [],
+        "decision": {
+          "primary_median_of_state_medians_ms": 47.3128,
+          "p95_all_measured_ms": 99.15549999999998,
+          "max_all_measured_ms": 130.1245
+        },
+        "forward": {
+          "primary_median_of_state_medians_ms": 28.9586,
+          "p95_all_measured_ms": 34.0696,
+          "max_all_measured_ms": 34.1962
+        },
+        "reset_total_ms": 50.7933,
+        "verification_total_ms": 12.3069,
+        "preparation_decision_total_ms": 145.7753,
+        "per_state": [
+          {
+            "state_id": "p1/p1-000001",
+            "measured_calls": 3,
+            "complete": true,
+            "median_ms": 47.3128
+          },
+          {
+            "state_id": "p1/p1-000018",
+            "measured_calls": 3,
+            "complete": true,
+            "median_ms": 44.4558
+          },
+          {
+            "state_id": "p2/p2-000022",
+            "measured_calls": 3,
+            "complete": true,
+            "median_ms": 51.4266
+          }
+        ]
+      }
+    },
+    "complete": true,
+    "primary_uses_only_states_with_all_three_measured_calls": true
+  },
+  "workers": {
+    "original": {
+      "method": "original",
+      "scope": "three_state_diagnostic_not_final_benchmark",
+      "rows": [
+        {
+          "state_id": "p1/p1-000001",
+          "method": "original",
+          "kind": "preparation",
+          "repeat": 0,
+          "decision_ns": 130100,
+          "forward_ns": null,
+          "reset_ns": 2724200,
+          "verification_ns": 366100,
+          "command": "/choose move stealthrock",
+          "output_sha256": "7c63315f8d7ee9dfd17e6eacfbcaa17aaad11165fc43128c35ba356fd566591c",
+          "candidates": 9,
+          "records": null
+        },
+        {
+          "state_id": "p1/p1-000001",
+          "method": "original",
+          "kind": "measurement",
+          "repeat": 0,
+          "decision_ns": 73100,
+          "forward_ns": null,
+          "reset_ns": 2401400,
+          "verification_ns": 253800,
+          "command": "/choose move stealthrock",
+          "output_sha256": "7c63315f8d7ee9dfd17e6eacfbcaa17aaad11165fc43128c35ba356fd566591c",
+          "candidates": 9,
+          "records": null
+        },
+        {
+          "state_id": "p1/p1-000001",
+          "method": "original",
+          "kind": "measurement",
+          "repeat": 1,
+          "decision_ns": 64200,
+          "forward_ns": null,
+          "reset_ns": 2238500,
+          "verification_ns": 244300,
+          "command": "/choose move stealthrock",
+          "output_sha256": "7c63315f8d7ee9dfd17e6eacfbcaa17aaad11165fc43128c35ba356fd566591c",
+          "candidates": 9,
+          "records": null
+        },
+        {
+          "state_id": "p1/p1-000001",
+          "method": "original",
+          "kind": "measurement",
+          "repeat": 2,
+          "decision_ns": 127200,
+          "forward_ns": null,
+          "reset_ns": 2908600,
+          "verification_ns": 315300,
+          "command": "/choose move stealthrock",
+          "output_sha256": "7c63315f8d7ee9dfd17e6eacfbcaa17aaad11165fc43128c35ba356fd566591c",
+          "candidates": 9,
+          "records": null
+        },
+        {
+          "state_id": "p1/p1-000018",
+          "method": "original",
+          "kind": "preparation",
+          "repeat": 0,
+          "decision_ns": 81300,
+          "forward_ns": null,
+          "reset_ns": 2937700,
+          "verification_ns": 264600,
+          "command": "/choose switch Starmie",
+          "output_sha256": "fd305f8e250c65561a1e5805216a4d3f30fe0cc07b5fb3ab8d20e9a7c38416ce",
+          "candidates": 5,
+          "records": null
+        },
+        {
+          "state_id": "p1/p1-000018",
+          "method": "original",
+          "kind": "measurement",
+          "repeat": 0,
+          "decision_ns": 104500,
+          "forward_ns": null,
+          "reset_ns": 2841100,
+          "verification_ns": 314200,
+          "command": "/choose switch Starmie",
+          "output_sha256": "fd305f8e250c65561a1e5805216a4d3f30fe0cc07b5fb3ab8d20e9a7c38416ce",
+          "candidates": 5,
+          "records": null
+        },
+        {
+          "state_id": "p1/p1-000018",
+          "method": "original",
+          "kind": "measurement",
+          "repeat": 1,
+          "decision_ns": 66200,
+          "forward_ns": null,
+          "reset_ns": 2820100,
+          "verification_ns": 264600,
+          "command": "/choose switch Starmie",
+          "output_sha256": "fd305f8e250c65561a1e5805216a4d3f30fe0cc07b5fb3ab8d20e9a7c38416ce",
+          "candidates": 5,
+          "records": null
+        },
+        {
+          "state_id": "p1/p1-000018",
+          "method": "original",
+          "kind": "measurement",
+          "repeat": 2,
+          "decision_ns": 139800,
+          "forward_ns": null,
+          "reset_ns": 3138500,
+          "verification_ns": 402300,
+          "command": "/choose switch Starmie",
+          "output_sha256": "fd305f8e250c65561a1e5805216a4d3f30fe0cc07b5fb3ab8d20e9a7c38416ce",
+          "candidates": 5,
+          "records": null
+        },
+        {
+          "state_id": "p2/p2-000022",
+          "method": "original",
+          "kind": "preparation",
+          "repeat": 0,
+          "decision_ns": 139500,
+          "forward_ns": null,
+          "reset_ns": 3397900,
+          "verification_ns": 289200,
+          "command": "/choose move icefang",
+          "output_sha256": "ef915e7ac368d1a67712685ab06471084e6f96ded93afafba2017073fc38d28a",
+          "candidates": 8,
+          "records": null
+        },
+        {
+          "state_id": "p2/p2-000022",
+          "method": "original",
+          "kind": "measurement",
+          "repeat": 0,
+          "decision_ns": 120200,
+          "forward_ns": null,
+          "reset_ns": 3205900,
+          "verification_ns": 317700,
+          "command": "/choose move icefang",
+          "output_sha256": "ef915e7ac368d1a67712685ab06471084e6f96ded93afafba2017073fc38d28a",
+          "candidates": 8,
+          "records": null
+        },
+        {
+          "state_id": "p2/p2-000022",
+          "method": "original",
+          "kind": "measurement",
+          "repeat": 1,
+          "decision_ns": 151800,
+          "forward_ns": null,
+          "reset_ns": 3487400,
+          "verification_ns": 341500,
+          "command": "/choose move icefang",
+          "output_sha256": "ef915e7ac368d1a67712685ab06471084e6f96ded93afafba2017073fc38d28a",
+          "candidates": 8,
+          "records": null
+        },
+        {
+          "state_id": "p2/p2-000022",
+          "method": "original",
+          "kind": "measurement",
+          "repeat": 2,
+          "decision_ns": 190700,
+          "forward_ns": null,
+          "reset_ns": 3668700,
+          "verification_ns": 355200,
+          "command": "/choose move icefang",
+          "output_sha256": "ef915e7ac368d1a67712685ab06471084e6f96ded93afafba2017073fc38d28a",
+          "candidates": 8,
+          "records": null
+        }
+      ],
+      "load_and_policy_setup_ns": 7000,
+      "replay_freeze_validation_ns": 515548600,
+      "baseline_memory": {
+        "platform": "Windows-11-10.0.26300-SP0",
+        "pid": 17844,
+        "measured": true,
+        "process_rss_bytes": 329273344,
+        "process_peak_rss_bytes": 330039296,
+        "available_system_bytes": 8272736256,
+        "total_system_bytes": 33834049536,
+        "warnings": [
+          "system_available_memory_below_guidance"
+        ],
+        "memory_targets_are_guidance": true
+      },
+      "loaded_memory": {
+        "platform": "Windows-11-10.0.26300-SP0",
+        "pid": 17844,
+        "measured": true,
+        "process_rss_bytes": 329277440,
+        "process_peak_rss_bytes": 330039296,
+        "available_system_bytes": 8272728064,
+        "total_system_bytes": 33834049536,
+        "warnings": [
+          "system_available_memory_below_guidance"
+        ],
+        "memory_targets_are_guidance": true
+      },
+      "before_measurement_memory": {
+        "platform": "Windows-11-10.0.26300-SP0",
+        "pid": 17844,
+        "measured": true,
+        "process_rss_bytes": 375910400,
+        "process_peak_rss_bytes": 380964864,
+        "available_system_bytes": 8244338688,
+        "total_system_bytes": 33834049536,
+        "warnings": [
+          "system_available_memory_below_guidance"
+        ],
+        "memory_targets_are_guidance": true
+      },
+      "group_memory": [
+        {
+          "state_id": "p1/p1-000001",
+          "snapshot": {
+            "platform": "Windows-11-10.0.26300-SP0",
+            "pid": 17844,
+            "measured": true,
+            "process_rss_bytes": 376164352,
+            "process_peak_rss_bytes": 380964864,
+            "available_system_bytes": 8244178944,
+            "total_system_bytes": 33834049536,
+            "warnings": [
+              "system_available_memory_below_guidance"
+            ],
+            "memory_targets_are_guidance": true
+          }
+        },
+        {
+          "state_id": "p1/p1-000018",
+          "snapshot": {
+            "platform": "Windows-11-10.0.26300-SP0",
+            "pid": 17844,
+            "measured": true,
+            "process_rss_bytes": 376164352,
+            "process_peak_rss_bytes": 380964864,
+            "available_system_bytes": 8244178944,
+            "total_system_bytes": 33834049536,
+            "warnings": [
+              "system_available_memory_below_guidance"
+            ],
+            "memory_targets_are_guidance": true
+          }
+        },
+        {
+          "state_id": "p2/p2-000022",
+          "snapshot": {
+            "platform": "Windows-11-10.0.26300-SP0",
+            "pid": 17844,
+            "measured": true,
+            "process_rss_bytes": 376168448,
+            "process_peak_rss_bytes": 380964864,
+            "available_system_bytes": 8244178944,
+            "total_system_bytes": 33834049536,
+            "warnings": [
+              "system_available_memory_below_guidance"
+            ],
+            "memory_targets_are_guidance": true
+          }
+        }
+      ],
+      "final_memory": {
+        "platform": "Windows-11-10.0.26300-SP0",
+        "pid": 17844,
+        "measured": true,
+        "process_rss_bytes": 376168448,
+        "process_peak_rss_bytes": 380964864,
+        "available_system_bytes": 8244178944,
+        "total_system_bytes": 33834049536,
+        "warnings": [
+          "system_available_memory_below_guidance"
+        ],
+        "memory_targets_are_guidance": true
+      },
+      "model_version": null,
+      "selection": null,
+      "snapshot_scope": null,
+      "input_fingerprint": "539bd1b3499afa980a10e2d53ee97b1c6817602d2cb2c1efa43c6c2d935c2da6",
+      "rng_preserved": true,
+      "weights_unchanged": true,
+      "gradients_absent": true,
+      "prepared_input_cache": false,
+      "worker_body_ns": 717072200
+    },
+    "bc": {
+      "method": "bc",
+      "scope": "three_state_diagnostic_not_final_benchmark",
+      "rows": [
+        {
+          "state_id": "p1/p1-000001",
+          "method": "bc",
+          "kind": "preparation",
+          "repeat": 0,
+          "decision_ns": 44605800,
+          "forward_ns": 29735100,
+          "reset_ns": 3385000,
+          "verification_ns": 999900,
+          "command": "/choose move stealthrock",
+          "output_sha256": "556316ef9acc46eda9cd491f04e3aaf8e2027f0a2698b540c47bef2d80f17867",
+          "candidates": 9,
+          "records": 225
+        },
+        {
+          "state_id": "p1/p1-000001",
+          "method": "bc",
+          "kind": "measurement",
+          "repeat": 0,
+          "decision_ns": 42574600,
+          "forward_ns": 27002500,
+          "reset_ns": 3734700,
+          "verification_ns": 899600,
+          "command": "/choose move stealthrock",
+          "output_sha256": "556316ef9acc46eda9cd491f04e3aaf8e2027f0a2698b540c47bef2d80f17867",
+          "candidates": 9,
+          "records": 225
+        },
+        {
+          "state_id": "p1/p1-000001",
+          "method": "bc",
+          "kind": "measurement",
+          "repeat": 1,
+          "decision_ns": 127724400,
+          "forward_ns": 26684100,
+          "reset_ns": 3580700,
+          "verification_ns": 1116600,
+          "command": "/choose move stealthrock",
+          "output_sha256": "556316ef9acc46eda9cd491f04e3aaf8e2027f0a2698b540c47bef2d80f17867",
+          "candidates": 9,
+          "records": 225
+        },
+        {
+          "state_id": "p1/p1-000001",
+          "method": "bc",
+          "kind": "measurement",
+          "repeat": 2,
+          "decision_ns": 41343700,
+          "forward_ns": 25997800,
+          "reset_ns": 3395100,
+          "verification_ns": 1124100,
+          "command": "/choose move stealthrock",
+          "output_sha256": "556316ef9acc46eda9cd491f04e3aaf8e2027f0a2698b540c47bef2d80f17867",
+          "candidates": 9,
+          "records": 225
+        },
+        {
+          "state_id": "p1/p1-000018",
+          "method": "bc",
+          "kind": "preparation",
+          "repeat": 0,
+          "decision_ns": 46202000,
+          "forward_ns": 28373500,
+          "reset_ns": 3920700,
+          "verification_ns": 948300,
+          "command": "/choose switch Starmie",
+          "output_sha256": "b27c0ebecd003d05cc045f2a144868014ac77b5aa0cf8c2adf0f01482223aa8c",
+          "candidates": 5,
+          "records": 245
+        },
+        {
+          "state_id": "p1/p1-000018",
+          "method": "bc",
+          "kind": "measurement",
+          "repeat": 0,
+          "decision_ns": 53171200,
+          "forward_ns": 37066800,
+          "reset_ns": 4011400,
+          "verification_ns": 1083000,
+          "command": "/choose switch Starmie",
+          "output_sha256": "b27c0ebecd003d05cc045f2a144868014ac77b5aa0cf8c2adf0f01482223aa8c",
+          "candidates": 5,
+          "records": 245
+        },
+        {
+          "state_id": "p1/p1-000018",
+          "method": "bc",
+          "kind": "measurement",
+          "repeat": 1,
+          "decision_ns": 45142000,
+          "forward_ns": 28237700,
+          "reset_ns": 5036300,
+          "verification_ns": 937500,
+          "command": "/choose switch Starmie",
+          "output_sha256": "b27c0ebecd003d05cc045f2a144868014ac77b5aa0cf8c2adf0f01482223aa8c",
+          "candidates": 5,
+          "records": 245
+        },
+        {
+          "state_id": "p1/p1-000018",
+          "method": "bc",
+          "kind": "measurement",
+          "repeat": 2,
+          "decision_ns": 45526100,
+          "forward_ns": 28111400,
+          "reset_ns": 3708000,
+          "verification_ns": 954100,
+          "command": "/choose switch Starmie",
+          "output_sha256": "b27c0ebecd003d05cc045f2a144868014ac77b5aa0cf8c2adf0f01482223aa8c",
+          "candidates": 5,
+          "records": 245
+        },
+        {
+          "state_id": "p2/p2-000022",
+          "method": "bc",
+          "kind": "preparation",
+          "repeat": 0,
+          "decision_ns": 50089700,
+          "forward_ns": 32141300,
+          "reset_ns": 5089800,
+          "verification_ns": 1535800,
+          "command": "/choose move slackoff",
+          "output_sha256": "b37f62fdb0397ce359168e197e21b929d3aaee26df6f510248cec75276b5f053",
+          "candidates": 8,
+          "records": 237
+        },
+        {
+          "state_id": "p2/p2-000022",
+          "method": "bc",
+          "kind": "measurement",
+          "repeat": 0,
+          "decision_ns": 47173100,
+          "forward_ns": 27877200,
+          "reset_ns": 5390800,
+          "verification_ns": 986100,
+          "command": "/choose move slackoff",
+          "output_sha256": "b37f62fdb0397ce359168e197e21b929d3aaee26df6f510248cec75276b5f053",
+          "candidates": 8,
+          "records": 237
+        },
+        {
+          "state_id": "p2/p2-000022",
+          "method": "bc",
+          "kind": "measurement",
+          "repeat": 1,
+          "decision_ns": 45396900,
+          "forward_ns": 27815900,
+          "reset_ns": 4760900,
+          "verification_ns": 963600,
+          "command": "/choose move slackoff",
+          "output_sha256": "b37f62fdb0397ce359168e197e21b929d3aaee26df6f510248cec75276b5f053",
+          "candidates": 8,
+          "records": 237
+        },
+        {
+          "state_id": "p2/p2-000022",
+          "method": "bc",
+          "kind": "measurement",
+          "repeat": 2,
+          "decision_ns": 45947000,
+          "forward_ns": 28680300,
+          "reset_ns": 4417000,
+          "verification_ns": 980600,
+          "command": "/choose move slackoff",
+          "output_sha256": "b37f62fdb0397ce359168e197e21b929d3aaee26df6f510248cec75276b5f053",
+          "candidates": 8,
+          "records": 237
+        }
+      ],
+      "load_and_policy_setup_ns": 84418400,
+      "replay_freeze_validation_ns": 535962700,
+      "baseline_memory": {
+        "platform": "Windows-11-10.0.26300-SP0",
+        "pid": 14120,
+        "measured": true,
+        "process_rss_bytes": 331096064,
+        "process_peak_rss_bytes": 331849728,
+        "available_system_bytes": 8261599232,
+        "total_system_bytes": 33834049536,
+        "warnings": [
+          "system_available_memory_below_guidance"
+        ],
+        "memory_targets_are_guidance": true
+      },
+      "loaded_memory": {
+        "platform": "Windows-11-10.0.26300-SP0",
+        "pid": 14120,
+        "measured": true,
+        "process_rss_bytes": 349048832,
+        "process_peak_rss_bytes": 351100928,
+        "available_system_bytes": 8242745344,
+        "total_system_bytes": 33834049536,
+        "warnings": [
+          "system_available_memory_below_guidance"
+        ],
+        "memory_targets_are_guidance": true
+      },
+      "before_measurement_memory": {
+        "platform": "Windows-11-10.0.26300-SP0",
+        "pid": 14120,
+        "measured": true,
+        "process_rss_bytes": 393072640,
+        "process_peak_rss_bytes": 399147008,
+        "available_system_bytes": 8217423872,
+        "total_system_bytes": 33834049536,
+        "warnings": [
+          "system_available_memory_below_guidance"
+        ],
+        "memory_targets_are_guidance": true
+      },
+      "group_memory": [
+        {
+          "state_id": "p1/p1-000001",
+          "snapshot": {
+            "platform": "Windows-11-10.0.26300-SP0",
+            "pid": 14120,
+            "measured": true,
+            "process_rss_bytes": 391168000,
+            "process_peak_rss_bytes": 399147008,
+            "available_system_bytes": 8215486464,
+            "total_system_bytes": 33834049536,
+            "warnings": [
+              "system_available_memory_below_guidance"
+            ],
+            "memory_targets_are_guidance": true
+          }
+        },
+        {
+          "state_id": "p1/p1-000018",
+          "snapshot": {
+            "platform": "Windows-11-10.0.26300-SP0",
+            "pid": 14120,
+            "measured": true,
+            "process_rss_bytes": 392151040,
+            "process_peak_rss_bytes": 399147008,
+            "available_system_bytes": 8217927680,
+            "total_system_bytes": 33834049536,
+            "warnings": [
+              "system_available_memory_below_guidance"
+            ],
+            "memory_targets_are_guidance": true
+          }
+        },
+        {
+          "state_id": "p2/p2-000022",
+          "snapshot": {
+            "platform": "Windows-11-10.0.26300-SP0",
+            "pid": 14120,
+            "measured": true,
+            "process_rss_bytes": 392503296,
+            "process_peak_rss_bytes": 399147008,
+            "available_system_bytes": 8216817664,
+            "total_system_bytes": 33834049536,
+            "warnings": [
+              "system_available_memory_below_guidance"
+            ],
+            "memory_targets_are_guidance": true
+          }
+        }
+      ],
+      "final_memory": {
+        "platform": "Windows-11-10.0.26300-SP0",
+        "pid": 14120,
+        "measured": true,
+        "process_rss_bytes": 400773120,
+        "process_peak_rss_bytes": 400773120,
+        "available_system_bytes": 8210538496,
+        "total_system_bytes": 33834049536,
+        "warnings": [
+          "system_available_memory_below_guidance"
+        ],
+        "memory_targets_are_guidance": true
+      },
+      "model_version": "879c08665229a26b36e9ee7d3ad6db649562b5b761ddca660164ca7d63da09b8",
+      "selection": {
+        "status": "selected",
+        "criterion": "lowest_validation_CE",
+        "ce": 1.0341734600882244
+      },
+      "snapshot_scope": "diagnostic",
+      "input_fingerprint": "539bd1b3499afa980a10e2d53ee97b1c6817602d2cb2c1efa43c6c2d935c2da6",
+      "rng_preserved": true,
+      "weights_unchanged": true,
+      "gradients_absent": true,
+      "prepared_input_cache": false,
+      "worker_body_ns": 1508254200
+    },
+    "bc_rl": {
+      "method": "bc_rl",
+      "scope": "three_state_diagnostic_not_final_benchmark",
+      "rows": [
+        {
+          "state_id": "p1/p1-000001",
+          "method": "bc_rl",
+          "kind": "preparation",
+          "repeat": 0,
+          "decision_ns": 51632700,
+          "forward_ns": 33942100,
+          "reset_ns": 3782500,
+          "verification_ns": 1027400,
+          "command": "/choose move stealthrock",
+          "output_sha256": "5b818bcd94d09b03322c8344dfa8a7e1a696d3d2b2a93593b082a6184793b2b9",
+          "candidates": 9,
+          "records": 225
+        },
+        {
+          "state_id": "p1/p1-000001",
+          "method": "bc_rl",
+          "kind": "measurement",
+          "repeat": 0,
+          "decision_ns": 47312800,
+          "forward_ns": 29765100,
+          "reset_ns": 3571700,
+          "verification_ns": 957600,
+          "command": "/choose move stealthrock",
+          "output_sha256": "5b818bcd94d09b03322c8344dfa8a7e1a696d3d2b2a93593b082a6184793b2b9",
+          "candidates": 9,
+          "records": 225
+        },
+        {
+          "state_id": "p1/p1-000001",
+          "method": "bc_rl",
+          "kind": "measurement",
+          "repeat": 1,
+          "decision_ns": 130124500,
+          "forward_ns": 28958600,
+          "reset_ns": 3387900,
+          "verification_ns": 1037500,
+          "command": "/choose move stealthrock",
+          "output_sha256": "5b818bcd94d09b03322c8344dfa8a7e1a696d3d2b2a93593b082a6184793b2b9",
+          "candidates": 9,
+          "records": 225
+        },
+        {
+          "state_id": "p1/p1-000001",
+          "method": "bc_rl",
+          "kind": "measurement",
+          "repeat": 2,
+          "decision_ns": 41732700,
+          "forward_ns": 25931000,
+          "reset_ns": 3372700,
+          "verification_ns": 997400,
+          "command": "/choose move stealthrock",
+          "output_sha256": "5b818bcd94d09b03322c8344dfa8a7e1a696d3d2b2a93593b082a6184793b2b9",
+          "candidates": 9,
+          "records": 225
+        },
+        {
+          "state_id": "p1/p1-000018",
+          "method": "bc_rl",
+          "kind": "preparation",
+          "repeat": 0,
+          "decision_ns": 45625900,
+          "forward_ns": 28020000,
+          "reset_ns": 4061800,
+          "verification_ns": 962700,
+          "command": "/choose switch Starmie",
+          "output_sha256": "ce3c2f87cf82a9861a0e8054dcd85c8eecf59c4317c51a9e9d081d30f05780c3",
+          "candidates": 5,
+          "records": 245
+        },
+        {
+          "state_id": "p1/p1-000018",
+          "method": "bc_rl",
+          "kind": "measurement",
+          "repeat": 0,
+          "decision_ns": 43615100,
+          "forward_ns": 27121000,
+          "reset_ns": 3864900,
+          "verification_ns": 952700,
+          "command": "/choose switch Starmie",
+          "output_sha256": "ce3c2f87cf82a9861a0e8054dcd85c8eecf59c4317c51a9e9d081d30f05780c3",
+          "candidates": 5,
+          "records": 245
+        },
+        {
+          "state_id": "p1/p1-000018",
+          "method": "bc_rl",
+          "kind": "measurement",
+          "repeat": 1,
+          "decision_ns": 44455800,
+          "forward_ns": 27806700,
+          "reset_ns": 4986700,
+          "verification_ns": 891300,
+          "command": "/choose switch Starmie",
+          "output_sha256": "ce3c2f87cf82a9861a0e8054dcd85c8eecf59c4317c51a9e9d081d30f05780c3",
+          "candidates": 5,
+          "records": 245
+        },
+        {
+          "state_id": "p1/p1-000018",
+          "method": "bc_rl",
+          "kind": "measurement",
+          "repeat": 2,
+          "decision_ns": 47017900,
+          "forward_ns": 29598700,
+          "reset_ns": 3934500,
+          "verification_ns": 917700,
+          "command": "/choose switch Starmie",
+          "output_sha256": "ce3c2f87cf82a9861a0e8054dcd85c8eecf59c4317c51a9e9d081d30f05780c3",
+          "candidates": 5,
+          "records": 245
+        },
+        {
+          "state_id": "p2/p2-000022",
+          "method": "bc_rl",
+          "kind": "preparation",
+          "repeat": 0,
+          "decision_ns": 48516700,
+          "forward_ns": 30746600,
+          "reset_ns": 4573500,
+          "verification_ns": 1006000,
+          "command": "/choose move slackoff",
+          "output_sha256": "9f577fe45033fb681c832481d8def469c36e156da4f7e9f71f8d5e65d9384e90",
+          "candidates": 8,
+          "records": 237
+        },
+        {
+          "state_id": "p2/p2-000022",
+          "method": "bc_rl",
+          "kind": "measurement",
+          "repeat": 0,
+          "decision_ns": 47180200,
+          "forward_ns": 29336500,
+          "reset_ns": 5081400,
+          "verification_ns": 1032300,
+          "command": "/choose move slackoff",
+          "output_sha256": "9f577fe45033fb681c832481d8def469c36e156da4f7e9f71f8d5e65d9384e90",
+          "candidates": 8,
+          "records": 237
+        },
+        {
+          "state_id": "p2/p2-000022",
+          "method": "bc_rl",
+          "kind": "measurement",
+          "repeat": 1,
+          "decision_ns": 51426600,
+          "forward_ns": 34196200,
+          "reset_ns": 4578900,
+          "verification_ns": 1319400,
+          "command": "/choose move slackoff",
+          "output_sha256": "9f577fe45033fb681c832481d8def469c36e156da4f7e9f71f8d5e65d9384e90",
+          "candidates": 8,
+          "records": 237
+        },
+        {
+          "state_id": "p2/p2-000022",
+          "method": "bc_rl",
+          "kind": "measurement",
+          "repeat": 2,
+          "decision_ns": 52702000,
+          "forward_ns": 33879700,
+          "reset_ns": 5596800,
+          "verification_ns": 1204900,
+          "command": "/choose move slackoff",
+          "output_sha256": "9f577fe45033fb681c832481d8def469c36e156da4f7e9f71f8d5e65d9384e90",
+          "candidates": 8,
+          "records": 237
+        }
+      ],
+      "load_and_policy_setup_ns": 84176800,
+      "replay_freeze_validation_ns": 526524500,
+      "baseline_memory": {
+        "platform": "Windows-11-10.0.26300-SP0",
+        "pid": 29472,
+        "measured": true,
+        "process_rss_bytes": 331898880,
+        "process_peak_rss_bytes": 332668928,
+        "available_system_bytes": 8281231360,
+        "total_system_bytes": 33834049536,
+        "warnings": [
+          "system_available_memory_below_guidance"
+        ],
+        "memory_targets_are_guidance": true
+      },
+      "loaded_memory": {
+        "platform": "Windows-11-10.0.26300-SP0",
+        "pid": 29472,
+        "measured": true,
+        "process_rss_bytes": 349224960,
+        "process_peak_rss_bytes": 351342592,
+        "available_system_bytes": 8269017088,
+        "total_system_bytes": 33834049536,
+        "warnings": [
+          "system_available_memory_below_guidance"
+        ],
+        "memory_targets_are_guidance": true
+      },
+      "before_measurement_memory": {
+        "platform": "Windows-11-10.0.26300-SP0",
+        "pid": 29472,
+        "measured": true,
+        "process_rss_bytes": 386195456,
+        "process_peak_rss_bytes": 386789376,
+        "available_system_bytes": 8236769280,
+        "total_system_bytes": 33834049536,
+        "warnings": [
+          "system_available_memory_below_guidance"
+        ],
+        "memory_targets_are_guidance": true
+      },
+      "group_memory": [
+        {
+          "state_id": "p1/p1-000001",
+          "snapshot": {
+            "platform": "Windows-11-10.0.26300-SP0",
+            "pid": 29472,
+            "measured": true,
+            "process_rss_bytes": 391393280,
+            "process_peak_rss_bytes": 391393280,
+            "available_system_bytes": 8237121536,
+            "total_system_bytes": 33834049536,
+            "warnings": [
+              "system_available_memory_below_guidance"
+            ],
+            "memory_targets_are_guidance": true
+          }
+        },
+        {
+          "state_id": "p1/p1-000018",
+          "snapshot": {
+            "platform": "Windows-11-10.0.26300-SP0",
+            "pid": 29472,
+            "measured": true,
+            "process_rss_bytes": 392396800,
+            "process_peak_rss_bytes": 392396800,
+            "available_system_bytes": 8237756416,
+            "total_system_bytes": 33834049536,
+            "warnings": [
+              "system_available_memory_below_guidance"
+            ],
+            "memory_targets_are_guidance": true
+          }
+        },
+        {
+          "state_id": "p2/p2-000022",
+          "snapshot": {
+            "platform": "Windows-11-10.0.26300-SP0",
+            "pid": 29472,
+            "measured": true,
+            "process_rss_bytes": 387096576,
+            "process_peak_rss_bytes": 392433664,
+            "available_system_bytes": 8243601408,
+            "total_system_bytes": 33834049536,
+            "warnings": [
+              "system_available_memory_below_guidance"
+            ],
+            "memory_targets_are_guidance": true
+          }
+        }
+      ],
+      "final_memory": {
+        "platform": "Windows-11-10.0.26300-SP0",
+        "pid": 29472,
+        "measured": true,
+        "process_rss_bytes": 395501568,
+        "process_peak_rss_bytes": 395501568,
+        "available_system_bytes": 8234663936,
+        "total_system_bytes": 33834049536,
+        "warnings": [
+          "system_available_memory_below_guidance"
+        ],
+        "memory_targets_are_guidance": true
+      },
+      "model_version": "a5e077251e0686c13d928d85e75ebec38ce4606e7c1f1014eb51dbac1f155508",
+      "selection": {
+        "status": "diagnostic_candidate_not_selected",
+        "criterion": null,
+        "best_cycle": null
+      },
+      "snapshot_scope": "diagnostic",
+      "input_fingerprint": "539bd1b3499afa980a10e2d53ee97b1c6817602d2cb2c1efa43c6c2d935c2da6",
+      "rng_preserved": true,
+      "weights_unchanged": true,
+      "gradients_absent": true,
+      "prepared_input_cache": false,
+      "worker_body_ns": 1506722500
+    }
+  },
+  "combat_diagnostic": {
+    "label": "existing_two_teacher_games_p1_only_not_final_evaluation",
+    "conditions": [
+      {
+        "id": "bc_development/c0/T09-T29/r1",
+        "phase": "bc_development",
+        "cycle": 0,
+        "batch": 0,
+        "repeat": 1,
+        "p1": {
+          "team": "T09",
+          "policy": "simple_heuristics"
+        },
+        "p2": {
+          "team": "T29",
+          "policy": "simple_heuristics"
+        },
+        "collect_sides": [
+          "p1",
+          "p2"
+        ],
+        "checkpoint": null,
+        "selection": "upstream_original",
+        "seeds": {
+          "engine": [
+            51833,
+            60095,
+            1084,
+            34873
+          ],
+          "p1_policy": 1708025991596140998,
+          "p2_policy": 241979901463163169
+        },
+        "evaluation_method": "original"
+      },
+      {
+        "id": "bc_development/c0/T16-T04/r1",
+        "phase": "bc_development",
+        "cycle": 0,
+        "batch": 0,
+        "repeat": 1,
+        "p1": {
+          "team": "T16",
+          "policy": "simple_heuristics"
+        },
+        "p2": {
+          "team": "T04",
+          "policy": "simple_heuristics"
+        },
+        "collect_sides": [
+          "p1",
+          "p2"
+        ],
+        "checkpoint": null,
+        "selection": "upstream_original",
+        "seeds": {
+          "engine": [
+            4255,
+            50491,
+            54118,
+            17219
+          ],
+          "p1_policy": 326269475807953877,
+          "p2_policy": 550539833487924160
+        },
+        "evaluation_method": "original"
+      }
+    ],
+    "rows": [
+      {
+        "condition_id": "bc_development/c0/T09-T29/r1",
+        "seeds": {
+          "engine": [
+            51833,
+            60095,
+            1084,
+            34873
+          ],
+          "p1_policy": 1708025991596140998,
+          "p2_policy": 241979901463163169
+        },
+        "normal_completion": true,
+        "quarantined": false,
+        "outcome": "win",
+        "reason": null
+      },
+      {
+        "condition_id": "bc_development/c0/T16-T04/r1",
+        "seeds": {
+          "engine": [
+            4255,
+            50491,
+            54118,
+            17219
+          ],
+          "p1_policy": 326269475807953877,
+          "p2_policy": 550539833487924160
+        },
+        "normal_completion": true,
+        "quarantined": false,
+        "outcome": "loss",
+        "reason": null
+      }
+    ],
+    "summary": {
+      "planned": 2,
+      "reported": 2,
+      "complete": true,
+      "headline_eligible": false,
+      "plan_scope": "diagnostic_or_subset",
+      "scope": "fixed_model_fixed_schedule_exploratory_binomial_approximation",
+      "methods": {
+        "original": {
+          "planned": 2,
+          "wins": 1,
+          "losses": 1,
+          "draws": 0,
+          "normal_completed": 2,
+          "win_rate": 0.5,
+          "mean_battle_result": 0.0,
+          "complete": true,
+          "not_attempted": [],
+          "incomplete": [],
+          "win_rate_wilson95": [
+            0.09453120573423074,
+            0.9054687942657693
+          ],
+          "per_role": [
+            {
+              "role": [
+                "T09",
+                "T29"
+              ],
+              "planned": 1,
+              "wins": 1,
+              "losses": 0,
+              "draws": 0,
+              "normal_completed": 1,
+              "win_rate": 1.0,
+              "mean_battle_result": 1.0,
+              "complete": true,
+              "not_attempted": [],
+              "incomplete": []
+            },
+            {
+              "role": [
+                "T16",
+                "T04"
+              ],
+              "planned": 1,
+              "wins": 0,
+              "losses": 1,
+              "draws": 0,
+              "normal_completed": 1,
+              "win_rate": 0.0,
+              "mean_battle_result": -1.0,
+              "complete": true,
+              "not_attempted": [],
+              "incomplete": []
+            }
+          ]
+        }
+      }
+    },
+    "operational_counts_both_players": [
+      {
+        "condition_id": "bc_development/c0/T09-T29/r1",
+        "selections": 86,
+        "forced": 2,
+        "accepted": 88,
+        "rejected": 0
+      },
+      {
+        "condition_id": "bc_development/c0/T16-T04/r1",
+        "selections": 31,
+        "forced": 1,
+        "accepted": 32,
+        "rejected": 0
+      }
+    ]
+  },
+  "costs": {
+    "parent_freeze_ns": 604209800,
+    "child_process_total_ns": {
+      "original": 5435045700,
+      "bc": 6378269800,
+      "bc_rl": 6948351300
+    },
+    "terminal_audit_and_aggregation_ns": 78443300
+  },
+  "timing_notes": [
+    "Nested forward clocks add instrumentation overhead to primary time",
+    "Forward includes tensor creation, embeddings, projections, encoder and heads; not just attention",
+    "Reset/replay/load/verification/preparation/network/disk are not pooled into measured decisions",
+    "Peak RSS is process high-water including common Torch/harness/imports/replay, not isolated model bytes",
+    "Sequential isolated method workers; fixed method order, only three representative states"
+  ],
+  "original_files_unchanged": true,
+  "diagnostic_total_ns": 21558128600,
+  "remaining": [
+    "Formal selected BC/RL models and frozen full available latency sample catalog",
+    "F4 final controller, common cumulative budget, frozen execution/resume and outcome adapters",
+    "F5 small integration; final 108 battles/full latency benchmark not run"
+  ]
+}

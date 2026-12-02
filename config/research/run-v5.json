@@ -1,0 +1,75 @@
+{
+  "version": "research-run-5",
+  "purpose": "research_plan_only",
+  "seed": {
+    "root": 20261124,
+    "algorithm": "sha256-json-v1",
+    "status": "P1 engineering reproducibility seed; not evidence of multiple-training-seed robustness"
+  },
+  "teacher": {
+    "alias": "simple_heuristics",
+    "package": "poke-env",
+    "version": "0.16.1",
+    "class": "poke_env.player.baselines.SimpleHeuristicsPlayer"
+  },
+  "components": {
+    "teams": {
+      "path": "config/research/teams-v1.json",
+      "sha256": "03d3e9732708ff71fdcff44ff312c9528742e20c1ca623e94b7fcf794dff7f58",
+      "version_key": "version",
+      "version": "research-teams-1"
+    },
+    "method": {
+      "path": "config/research/method-v5.json",
+      "sha256": "3bc671f1402ad18e3197ffefafdb55e5749e860aaffe8deec140b336a2ad19b7",
+      "version_key": "version",
+      "version": "research-method-5"
+    },
+    "input": {
+      "path": "docs/input-contract-v0.6.json",
+      "sha256": "55ef354c36a24fe69b0539866e5f14fb83456db91106c585bcfab34603243cc1",
+      "version_key": "schema_version",
+      "version": "input-contract-0.6"
+    },
+    "effect_schema": {
+      "path": "docs/input-effects-schema-v0.6.json",
+      "sha256": "d64fab792dd64581ab029c5b2fc13296b58d28f984b16ece006060e5268c7643",
+      "version_key": "schema_version",
+      "version": "input-effects-0.6"
+    },
+    "effects": {
+      "path": "docs/input-effect-definitions-v0.6.json",
+      "sha256": "0ba7c0bc0e91eca930843cb886b0985a4d9a585ae21a032122dfa48d6eed17db",
+      "version_key": "schema_version",
+      "version": "input-effects-0.6"
+    },
+    "vectorization": {
+      "path": "docs/record-vectorization-v1.2.json",
+      "sha256": "c1030d024d38c5c5feb7961df4c7cf317f52c750b8d9fad8df6a452ae1cd028c",
+      "version_key": "version",
+      "version": "record-vectorization-1.2"
+    },
+    "encoder": {
+      "path": "docs/encoder-config-v1.1.json",
+      "sha256": "95c423778fed336c9a078c8da12ffefa6e67caa7edd9e0d506208d373bbab821",
+      "version_key": "version",
+      "version": "encoder-1.1"
+    },
+    "runtime": {
+      "path": "config/research/input-runtime-v2.json",
+      "sha256": "df12a258abe05ec0f89aa02ad613a2024db807cc48dcc0083ef8c41197331605",
+      "version_key": "version",
+      "version": "input-runtime-2"
+    }
+  },
+  "design_authority": [
+    "docs/decisions.md",
+    "docs/research-plan.md",
+    "docs/iv-implementation-validation-plan.md"
+  ],
+  "pending": [
+    "V reporting, uncertainty and controlled latency protocol; final execution requires frozen selected checkpoint binding",
+    "Full-scale CPU BC/RL time/storage confirmation after first epoch/cycle",
+    "GPU/NPU validation deferred; one training lineage only; no automatic repetition expansion"
+  ]
+}

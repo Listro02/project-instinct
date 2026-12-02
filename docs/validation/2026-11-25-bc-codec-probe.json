@@ -1,0 +1,1064 @@
+{
+  "date": "2026-11-25",
+  "status": "read_only_proposal_probe",
+  "proposal_not_adopted": true,
+  "command": "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python scripts/probe_bc_record_codec.py",
+  "script_sha256": "0f0947f0096396bb26d0e36a1e0f6ee31417ea96db62ad0023eab14ec1fc00ad",
+  "originals_sha256": {
+    "work\\learning-runs\\p5-20261125\\train.json": "01833956118333443cd28bfeaef076a28f8bd1a119c77ef2d9edda5c687e9e16",
+    "work\\learning-runs\\p5-20261125\\development.json": "4fa2bfaf14ac9ee20286f510d47ee9c718f41ef1bdc2b08fe5b99faad2fd4453"
+  },
+  "counts": {
+    "train": {
+      "rows": 148,
+      "games": 2
+    },
+    "development": {
+      "rows": 117,
+      "games": 2
+    }
+  },
+  "samples_per_split": 24,
+  "codec": {
+    "format": "one independent canonical JSON/zlib frame per decision",
+    "zlib": "1.3.1"
+  },
+  "aggregate": {
+    "1": {
+      "canonical_bytes": {
+        "mean": 364013.1875,
+        "min": 217079,
+        "max": 454828
+      },
+      "compressed_bytes": {
+        "mean": 15857.520833333334,
+        "min": 10398,
+        "max": 19555
+      },
+      "encode_seconds": {
+        "mean": 0.005261497916459727,
+        "min": 0.003119400003924966,
+        "max": 0.006447500025387853
+      },
+      "compress_seconds": {
+        "mean": 0.0010516812471905723,
+        "min": 0.0006113999988883734,
+        "max": 0.001759599952492863
+      },
+      "decode_seconds": {
+        "mean": 0.006204539583753406,
+        "min": 0.0037318000104278326,
+        "max": 0.008633600024040788
+      },
+      "ratio_total": 0.04356303941140411,
+      "projected_10360_and_1755_bytes": 193442799.58333334
+    },
+    "3": {
+      "canonical_bytes": {
+        "mean": 364013.1875,
+        "min": 217079,
+        "max": 454828
+      },
+      "compressed_bytes": {
+        "mean": 13889.875,
+        "min": 9262,
+        "max": 16847
+      },
+      "encode_seconds": {
+        "mean": 0.005261497916459727,
+        "min": 0.003119400003924966,
+        "max": 0.006447500025387853
+      },
+      "compress_seconds": {
+        "mean": 0.0011079479166558788,
+        "min": 0.0006757999653927982,
+        "max": 0.0016656999941915274
+      },
+      "decode_seconds": {
+        "mean": 0.006243564582594748,
+        "min": 0.0035235999966971576,
+        "max": 0.011674700013827533
+      },
+      "ratio_total": 0.03815761482542442,
+      "projected_10360_and_1755_bytes": 168923361.875
+    }
+  },
+  "rows": [
+    {
+      "split": "train",
+      "index": 0,
+      "level": 1,
+      "canonical_bytes": 255709,
+      "compressed_bytes": 11535,
+      "encode_seconds": 0.003978500026278198,
+      "compress_seconds": 0.001759599952492863,
+      "decode_seconds": 0.003998400003183633
+    },
+    {
+      "split": "train",
+      "index": 0,
+      "level": 3,
+      "canonical_bytes": 255709,
+      "compressed_bytes": 10092,
+      "encode_seconds": 0.003978500026278198,
+      "compress_seconds": 0.0008004999835975468,
+      "decode_seconds": 0.0035235999966971576
+    },
+    {
+      "split": "train",
+      "index": 6,
+      "level": 1,
+      "canonical_bytes": 280087,
+      "compressed_bytes": 12682,
+      "encode_seconds": 0.0040213000029325485,
+      "compress_seconds": 0.000777199980802834,
+      "decode_seconds": 0.004192000022158027
+    },
+    {
+      "split": "train",
+      "index": 6,
+      "level": 3,
+      "canonical_bytes": 280087,
+      "compressed_bytes": 11003,
+      "encode_seconds": 0.0040213000029325485,
+      "compress_seconds": 0.000845199974719435,
+      "decode_seconds": 0.0037028000224381685
+    },
+    {
+      "split": "train",
+      "index": 13,
+      "level": 1,
+      "canonical_bytes": 359688,
+      "compressed_bytes": 16288,
+      "encode_seconds": 0.005409599980339408,
+      "compress_seconds": 0.001004900026600808,
+      "decode_seconds": 0.005269500019494444
+    },
+    {
+      "split": "train",
+      "index": 13,
+      "level": 3,
+      "canonical_bytes": 359688,
+      "compressed_bytes": 14200,
+      "encode_seconds": 0.005409599980339408,
+      "compress_seconds": 0.0010590000310912728,
+      "decode_seconds": 0.00533959997119382
+    },
+    {
+      "split": "train",
+      "index": 19,
+      "level": 1,
+      "canonical_bytes": 364269,
+      "compressed_bytes": 16446,
+      "encode_seconds": 0.005099800007883459,
+      "compress_seconds": 0.001040700008161366,
+      "decode_seconds": 0.005540299986023456
+    },
+    {
+      "split": "train",
+      "index": 19,
+      "level": 3,
+      "canonical_bytes": 364269,
+      "compressed_bytes": 14408,
+      "encode_seconds": 0.005099800007883459,
+      "compress_seconds": 0.0011535999947227538,
+      "decode_seconds": 0.005167499999515712
+    },
+    {
+      "split": "train",
+      "index": 26,
+      "level": 1,
+      "canonical_bytes": 302134,
+      "compressed_bytes": 13619,
+      "encode_seconds": 0.0042972000082954764,
+      "compress_seconds": 0.0008731000125408173,
+      "decode_seconds": 0.004671600006986409
+    },
+    {
+      "split": "train",
+      "index": 26,
+      "level": 3,
+      "canonical_bytes": 302134,
+      "compressed_bytes": 11767,
+      "encode_seconds": 0.0042972000082954764,
+      "compress_seconds": 0.0012246000114828348,
+      "decode_seconds": 0.004346300032921135
+    },
+    {
+      "split": "train",
+      "index": 32,
+      "level": 1,
+      "canonical_bytes": 309408,
+      "compressed_bytes": 13671,
+      "encode_seconds": 0.004425299994181842,
+      "compress_seconds": 0.0008438999648205936,
+      "decode_seconds": 0.005293600028380752
+    },
+    {
+      "split": "train",
+      "index": 32,
+      "level": 3,
+      "canonical_bytes": 309408,
+      "compressed_bytes": 11812,
+      "encode_seconds": 0.004425299994181842,
+      "compress_seconds": 0.0009143000352196395,
+      "decode_seconds": 0.005355400033295155
+    },
+    {
+      "split": "train",
+      "index": 38,
+      "level": 1,
+      "canonical_bytes": 365945,
+      "compressed_bytes": 15999,
+      "encode_seconds": 0.005239199963398278,
+      "compress_seconds": 0.0010310999932698905,
+      "decode_seconds": 0.005862599995452911
+    },
+    {
+      "split": "train",
+      "index": 38,
+      "level": 3,
+      "canonical_bytes": 365945,
+      "compressed_bytes": 13848,
+      "encode_seconds": 0.005239199963398278,
+      "compress_seconds": 0.0011012000031769276,
+      "decode_seconds": 0.004974799987394363
+    },
+    {
+      "split": "train",
+      "index": 45,
+      "level": 1,
+      "canonical_bytes": 408305,
+      "compressed_bytes": 17604,
+      "encode_seconds": 0.0059717000112868845,
+      "compress_seconds": 0.0011341999634169042,
+      "decode_seconds": 0.006205600046087056
+    },
+    {
+      "split": "train",
+      "index": 45,
+      "level": 3,
+      "canonical_bytes": 408305,
+      "compressed_bytes": 15262,
+      "encode_seconds": 0.0059717000112868845,
+      "compress_seconds": 0.0011793000157922506,
+      "decode_seconds": 0.006202599965035915
+    },
+    {
+      "split": "train",
+      "index": 51,
+      "level": 1,
+      "canonical_bytes": 454827,
+      "compressed_bytes": 19447,
+      "encode_seconds": 0.006446100014727563,
+      "compress_seconds": 0.001302399963606149,
+      "decode_seconds": 0.008263399999123067
+    },
+    {
+      "split": "train",
+      "index": 51,
+      "level": 3,
+      "canonical_bytes": 454827,
+      "compressed_bytes": 16841,
+      "encode_seconds": 0.006446100014727563,
+      "compress_seconds": 0.0013018000172451138,
+      "decode_seconds": 0.006809299986343831
+    },
+    {
+      "split": "train",
+      "index": 58,
+      "level": 1,
+      "canonical_bytes": 401577,
+      "compressed_bytes": 17050,
+      "encode_seconds": 0.006005800038110465,
+      "compress_seconds": 0.001198299985844642,
+      "decode_seconds": 0.006333399971481413
+    },
+    {
+      "split": "train",
+      "index": 58,
+      "level": 3,
+      "canonical_bytes": 401577,
+      "compressed_bytes": 14930,
+      "encode_seconds": 0.006005800038110465,
+      "compress_seconds": 0.0012082000030204654,
+      "decode_seconds": 0.006346999958623201
+    },
+    {
+      "split": "train",
+      "index": 64,
+      "level": 1,
+      "canonical_bytes": 454826,
+      "compressed_bytes": 19551,
+      "encode_seconds": 0.006276800006162375,
+      "compress_seconds": 0.0012730999733321369,
+      "decode_seconds": 0.008238299982622266
+    },
+    {
+      "split": "train",
+      "index": 64,
+      "level": 3,
+      "canonical_bytes": 454826,
+      "compressed_bytes": 16847,
+      "encode_seconds": 0.006276800006162375,
+      "compress_seconds": 0.0013227000017650425,
+      "decode_seconds": 0.008054999983869493
+    },
+    {
+      "split": "train",
+      "index": 70,
+      "level": 1,
+      "canonical_bytes": 454828,
+      "compressed_bytes": 19444,
+      "encode_seconds": 0.006317899969872087,
+      "compress_seconds": 0.0012360999826341867,
+      "decode_seconds": 0.006978099991101772
+    },
+    {
+      "split": "train",
+      "index": 70,
+      "level": 3,
+      "canonical_bytes": 454828,
+      "compressed_bytes": 16840,
+      "encode_seconds": 0.006317899969872087,
+      "compress_seconds": 0.0013116999762132764,
+      "decode_seconds": 0.009326700004749
+    },
+    {
+      "split": "train",
+      "index": 77,
+      "level": 1,
+      "canonical_bytes": 454828,
+      "compressed_bytes": 19441,
+      "encode_seconds": 0.006270300014875829,
+      "compress_seconds": 0.0012939999578520656,
+      "decode_seconds": 0.00803329999325797
+    },
+    {
+      "split": "train",
+      "index": 77,
+      "level": 3,
+      "canonical_bytes": 454828,
+      "compressed_bytes": 16841,
+      "encode_seconds": 0.006270300014875829,
+      "compress_seconds": 0.0013322000158950686,
+      "decode_seconds": 0.00814289995469153
+    },
+    {
+      "split": "train",
+      "index": 83,
+      "level": 1,
+      "canonical_bytes": 401578,
+      "compressed_bytes": 17065,
+      "encode_seconds": 0.0057708999956958,
+      "compress_seconds": 0.0011287000379525125,
+      "decode_seconds": 0.0067408999893814325
+    },
+    {
+      "split": "train",
+      "index": 83,
+      "level": 3,
+      "canonical_bytes": 401578,
+      "compressed_bytes": 14932,
+      "encode_seconds": 0.0057708999956958,
+      "compress_seconds": 0.0011993999942205846,
+      "decode_seconds": 0.006308900017756969
+    },
+    {
+      "split": "train",
+      "index": 89,
+      "level": 1,
+      "canonical_bytes": 401578,
+      "compressed_bytes": 17120,
+      "encode_seconds": 0.005745099973864853,
+      "compress_seconds": 0.0011705000069923699,
+      "decode_seconds": 0.0063235999550670385
+    },
+    {
+      "split": "train",
+      "index": 89,
+      "level": 3,
+      "canonical_bytes": 401578,
+      "compressed_bytes": 14923,
+      "encode_seconds": 0.005745099973864853,
+      "compress_seconds": 0.0011748000397346914,
+      "decode_seconds": 0.006991199974436313
+    },
+    {
+      "split": "train",
+      "index": 96,
+      "level": 1,
+      "canonical_bytes": 401578,
+      "compressed_bytes": 17146,
+      "encode_seconds": 0.005761599983088672,
+      "compress_seconds": 0.001133000012487173,
+      "decode_seconds": 0.006631099968217313
+    },
+    {
+      "split": "train",
+      "index": 96,
+      "level": 3,
+      "canonical_bytes": 401578,
+      "compressed_bytes": 14870,
+      "encode_seconds": 0.005761599983088672,
+      "compress_seconds": 0.0011746999807655811,
+      "decode_seconds": 0.006438700016587973
+    },
+    {
+      "split": "train",
+      "index": 102,
+      "level": 1,
+      "canonical_bytes": 454828,
+      "compressed_bytes": 19555,
+      "encode_seconds": 0.006160599994473159,
+      "compress_seconds": 0.0013126999838277698,
+      "decode_seconds": 0.0074606999987736344
+    },
+    {
+      "split": "train",
+      "index": 102,
+      "level": 3,
+      "canonical_bytes": 454828,
+      "compressed_bytes": 16837,
+      "encode_seconds": 0.006160599994473159,
+      "compress_seconds": 0.0012904000468552113,
+      "decode_seconds": 0.00749389996053651
+    },
+    {
+      "split": "train",
+      "index": 109,
+      "level": 1,
+      "canonical_bytes": 454828,
+      "compressed_bytes": 19553,
+      "encode_seconds": 0.006361900013871491,
+      "compress_seconds": 0.0012720999657176435,
+      "decode_seconds": 0.007934600056614727
+    },
+    {
+      "split": "train",
+      "index": 109,
+      "level": 3,
+      "canonical_bytes": 454828,
+      "compressed_bytes": 16836,
+      "encode_seconds": 0.006361900013871491,
+      "compress_seconds": 0.001360700000077486,
+      "decode_seconds": 0.009088100050576031
+    },
+    {
+      "split": "train",
+      "index": 115,
+      "level": 1,
+      "canonical_bytes": 391811,
+      "compressed_bytes": 16512,
+      "encode_seconds": 0.0057002000394277275,
+      "compress_seconds": 0.00106229999801144,
+      "decode_seconds": 0.006814300024416298
+    },
+    {
+      "split": "train",
+      "index": 115,
+      "level": 3,
+      "canonical_bytes": 391811,
+      "compressed_bytes": 14639,
+      "encode_seconds": 0.0057002000394277275,
+      "compress_seconds": 0.001111400022637099,
+      "decode_seconds": 0.005982099974062294
+    },
+    {
+      "split": "train",
+      "index": 121,
+      "level": 1,
+      "canonical_bytes": 217079,
+      "compressed_bytes": 10398,
+      "encode_seconds": 0.003119400003924966,
+      "compress_seconds": 0.0006113999988883734,
+      "decode_seconds": 0.0037318000104278326
+    },
+    {
+      "split": "train",
+      "index": 121,
+      "level": 3,
+      "canonical_bytes": 217079,
+      "compressed_bytes": 9262,
+      "encode_seconds": 0.003119400003924966,
+      "compress_seconds": 0.0006757999653927982,
+      "decode_seconds": 0.004677099990658462
+    },
+    {
+      "split": "train",
+      "index": 128,
+      "level": 1,
+      "canonical_bytes": 305992,
+      "compressed_bytes": 13554,
+      "encode_seconds": 0.004859199980273843,
+      "compress_seconds": 0.0008920999825932086,
+      "decode_seconds": 0.005186000023968518
+    },
+    {
+      "split": "train",
+      "index": 128,
+      "level": 3,
+      "canonical_bytes": 305992,
+      "compressed_bytes": 11922,
+      "encode_seconds": 0.004859199980273843,
+      "compress_seconds": 0.0016656999941915274,
+      "decode_seconds": 0.005551500013098121
+    },
+    {
+      "split": "train",
+      "index": 134,
+      "level": 1,
+      "canonical_bytes": 279529,
+      "compressed_bytes": 12822,
+      "encode_seconds": 0.004481700016185641,
+      "compress_seconds": 0.0009031000081449747,
+      "decode_seconds": 0.005519400001503527
+    },
+    {
+      "split": "train",
+      "index": 134,
+      "level": 3,
+      "canonical_bytes": 279529,
+      "compressed_bytes": 11537,
+      "encode_seconds": 0.004481700016185641,
+      "compress_seconds": 0.0009169999975711107,
+      "decode_seconds": 0.00584789999993518
+    },
+    {
+      "split": "train",
+      "index": 141,
+      "level": 1,
+      "canonical_bytes": 317784,
+      "compressed_bytes": 13962,
+      "encode_seconds": 0.004730399989057332,
+      "compress_seconds": 0.000959400029387325,
+      "decode_seconds": 0.005070399958640337
+    },
+    {
+      "split": "train",
+      "index": 141,
+      "level": 3,
+      "canonical_bytes": 317784,
+      "compressed_bytes": 12385,
+      "encode_seconds": 0.004730399989057332,
+      "compress_seconds": 0.0009290000307373703,
+      "decode_seconds": 0.004974199982825667
+    },
+    {
+      "split": "train",
+      "index": 147,
+      "level": 1,
+      "canonical_bytes": 319283,
+      "compressed_bytes": 13823,
+      "encode_seconds": 0.00457380001898855,
+      "compress_seconds": 0.0009114999556913972,
+      "decode_seconds": 0.0048287000390701
+    },
+    {
+      "split": "train",
+      "index": 147,
+      "level": 3,
+      "canonical_bytes": 319283,
+      "compressed_bytes": 12329,
+      "encode_seconds": 0.00457380001898855,
+      "compress_seconds": 0.000920899969059974,
+      "decode_seconds": 0.005702800001017749
+    },
+    {
+      "split": "development",
+      "index": 0,
+      "level": 1,
+      "canonical_bytes": 317820,
+      "compressed_bytes": 13909,
+      "encode_seconds": 0.004686800006311387,
+      "compress_seconds": 0.0008756000315770507,
+      "decode_seconds": 0.0048714999575167894
+    },
+    {
+      "split": "development",
+      "index": 0,
+      "level": 3,
+      "canonical_bytes": 317820,
+      "compressed_bytes": 12206,
+      "encode_seconds": 0.004686800006311387,
+      "compress_seconds": 0.0009153999853879213,
+      "decode_seconds": 0.004835400031879544
+    },
+    {
+      "split": "development",
+      "index": 5,
+      "level": 1,
+      "canonical_bytes": 351774,
+      "compressed_bytes": 15279,
+      "encode_seconds": 0.005168800009414554,
+      "compress_seconds": 0.0009640000062063336,
+      "decode_seconds": 0.00600789999589324
+    },
+    {
+      "split": "development",
+      "index": 5,
+      "level": 3,
+      "canonical_bytes": 351774,
+      "compressed_bytes": 13437,
+      "encode_seconds": 0.005168800009414554,
+      "compress_seconds": 0.0010647000162862241,
+      "decode_seconds": 0.005970400001388043
+    },
+    {
+      "split": "development",
+      "index": 10,
+      "level": 1,
+      "canonical_bytes": 351776,
+      "compressed_bytes": 15261,
+      "encode_seconds": 0.005105999996885657,
+      "compress_seconds": 0.0009450000361539423,
+      "decode_seconds": 0.006780600000638515
+    },
+    {
+      "split": "development",
+      "index": 10,
+      "level": 3,
+      "canonical_bytes": 351776,
+      "compressed_bytes": 13536,
+      "encode_seconds": 0.005105999996885657,
+      "compress_seconds": 0.0010287999757565558,
+      "decode_seconds": 0.005346100020688027
+    },
+    {
+      "split": "development",
+      "index": 15,
+      "level": 1,
+      "canonical_bytes": 351775,
+      "compressed_bytes": 15263,
+      "encode_seconds": 0.005120599991641939,
+      "compress_seconds": 0.0010757999843917787,
+      "decode_seconds": 0.005674900021404028
+    },
+    {
+      "split": "development",
+      "index": 15,
+      "level": 3,
+      "canonical_bytes": 351775,
+      "compressed_bytes": 13543,
+      "encode_seconds": 0.005120599991641939,
+      "compress_seconds": 0.0010353000252507627,
+      "decode_seconds": 0.00533379998523742
+    },
+    {
+      "split": "development",
+      "index": 20,
+      "level": 1,
+      "canonical_bytes": 319994,
+      "compressed_bytes": 14407,
+      "encode_seconds": 0.004791599989403039,
+      "compress_seconds": 0.0008945000008679926,
+      "decode_seconds": 0.005177499959245324
+    },
+    {
+      "split": "development",
+      "index": 20,
+      "level": 3,
+      "canonical_bytes": 319994,
+      "compressed_bytes": 12604,
+      "encode_seconds": 0.004791599989403039,
+      "compress_seconds": 0.0009355000220239162,
+      "decode_seconds": 0.006002100009936839
+    },
+    {
+      "split": "development",
+      "index": 25,
+      "level": 1,
+      "canonical_bytes": 351773,
+      "compressed_bytes": 15448,
+      "encode_seconds": 0.0053329000365920365,
+      "compress_seconds": 0.0009796000085771084,
+      "decode_seconds": 0.005551800015382469
+    },
+    {
+      "split": "development",
+      "index": 25,
+      "level": 3,
+      "canonical_bytes": 351773,
+      "compressed_bytes": 13536,
+      "encode_seconds": 0.0053329000365920365,
+      "compress_seconds": 0.0010621999972499907,
+      "decode_seconds": 0.007339700008742511
+    },
+    {
+      "split": "development",
+      "index": 30,
+      "level": 1,
+      "canonical_bytes": 319993,
+      "compressed_bytes": 14401,
+      "encode_seconds": 0.004525399999693036,
+      "compress_seconds": 0.00088160001905635,
+      "decode_seconds": 0.006333899975288659
+    },
+    {
+      "split": "development",
+      "index": 30,
+      "level": 3,
+      "canonical_bytes": 319993,
+      "compressed_bytes": 12611,
+      "encode_seconds": 0.004525399999693036,
+      "compress_seconds": 0.0009565000073052943,
+      "decode_seconds": 0.00557079998543486
+    },
+    {
+      "split": "development",
+      "index": 35,
+      "level": 1,
+      "canonical_bytes": 321500,
+      "compressed_bytes": 14717,
+      "encode_seconds": 0.004667999979574233,
+      "compress_seconds": 0.0008965000160969794,
+      "decode_seconds": 0.004919799976050854
+    },
+    {
+      "split": "development",
+      "index": 35,
+      "level": 3,
+      "canonical_bytes": 321500,
+      "compressed_bytes": 12798,
+      "encode_seconds": 0.004667999979574233,
+      "compress_seconds": 0.0009481999441049993,
+      "decode_seconds": 0.004696100018918514
+    },
+    {
+      "split": "development",
+      "index": 40,
+      "level": 1,
+      "canonical_bytes": 356828,
+      "compressed_bytes": 15761,
+      "encode_seconds": 0.005322899960447103,
+      "compress_seconds": 0.0010325000039301813,
+      "decode_seconds": 0.005886300001293421
+    },
+    {
+      "split": "development",
+      "index": 40,
+      "level": 3,
+      "canonical_bytes": 356828,
+      "compressed_bytes": 13780,
+      "encode_seconds": 0.005322899960447103,
+      "compress_seconds": 0.0010158999939449131,
+      "decode_seconds": 0.006284100003540516
+    },
+    {
+      "split": "development",
+      "index": 45,
+      "level": 1,
+      "canonical_bytes": 347455,
+      "compressed_bytes": 15508,
+      "encode_seconds": 0.004923800006508827,
+      "compress_seconds": 0.0009799000108614564,
+      "decode_seconds": 0.006192800006829202
+    },
+    {
+      "split": "development",
+      "index": 45,
+      "level": 3,
+      "canonical_bytes": 347455,
+      "compressed_bytes": 13394,
+      "encode_seconds": 0.004923800006508827,
+      "compress_seconds": 0.0012380999978631735,
+      "decode_seconds": 0.006009200005792081
+    },
+    {
+      "split": "development",
+      "index": 50,
+      "level": 1,
+      "canonical_bytes": 362896,
+      "compressed_bytes": 15691,
+      "encode_seconds": 0.005147899966686964,
+      "compress_seconds": 0.0010180000099353492,
+      "decode_seconds": 0.0073417999665252864
+    },
+    {
+      "split": "development",
+      "index": 50,
+      "level": 3,
+      "canonical_bytes": 362896,
+      "compressed_bytes": 13766,
+      "encode_seconds": 0.005147899966686964,
+      "compress_seconds": 0.0011408000136725605,
+      "decode_seconds": 0.005882200028281659
+    },
+    {
+      "split": "development",
+      "index": 55,
+      "level": 1,
+      "canonical_bytes": 372167,
+      "compressed_bytes": 16101,
+      "encode_seconds": 0.0056640999973751605,
+      "compress_seconds": 0.0010323000024072826,
+      "decode_seconds": 0.006056800018996
+    },
+    {
+      "split": "development",
+      "index": 55,
+      "level": 3,
+      "canonical_bytes": 372167,
+      "compressed_bytes": 14189,
+      "encode_seconds": 0.0056640999973751605,
+      "compress_seconds": 0.0010989999864250422,
+      "decode_seconds": 0.007747100025881082
+    },
+    {
+      "split": "development",
+      "index": 61,
+      "level": 1,
+      "canonical_bytes": 388832,
+      "compressed_bytes": 16545,
+      "encode_seconds": 0.005357799993362278,
+      "compress_seconds": 0.0010457999887876213,
+      "decode_seconds": 0.007451200042851269
+    },
+    {
+      "split": "development",
+      "index": 61,
+      "level": 3,
+      "canonical_bytes": 388832,
+      "compressed_bytes": 14635,
+      "encode_seconds": 0.005357799993362278,
+      "compress_seconds": 0.0011483000125735998,
+      "decode_seconds": 0.006313599995337427
+    },
+    {
+      "split": "development",
+      "index": 66,
+      "level": 1,
+      "canonical_bytes": 400094,
+      "compressed_bytes": 17250,
+      "encode_seconds": 0.005735200014896691,
+      "compress_seconds": 0.0011045999708585441,
+      "decode_seconds": 0.006523700023535639
+    },
+    {
+      "split": "development",
+      "index": 66,
+      "level": 3,
+      "canonical_bytes": 400094,
+      "compressed_bytes": 15203,
+      "encode_seconds": 0.005735200014896691,
+      "compress_seconds": 0.0011870000162161887,
+      "decode_seconds": 0.006594099977519363
+    },
+    {
+      "split": "development",
+      "index": 71,
+      "level": 1,
+      "canonical_bytes": 399760,
+      "compressed_bytes": 17259,
+      "encode_seconds": 0.0055529999663122,
+      "compress_seconds": 0.0011406000121496618,
+      "decode_seconds": 0.008178299991413951
+    },
+    {
+      "split": "development",
+      "index": 71,
+      "level": 3,
+      "canonical_bytes": 399760,
+      "compressed_bytes": 15167,
+      "encode_seconds": 0.0055529999663122,
+      "compress_seconds": 0.0011792000150308013,
+      "decode_seconds": 0.006314400001429021
+    },
+    {
+      "split": "development",
+      "index": 76,
+      "level": 1,
+      "canonical_bytes": 399747,
+      "compressed_bytes": 17070,
+      "encode_seconds": 0.00584200001321733,
+      "compress_seconds": 0.0011306999949738383,
+      "decode_seconds": 0.006946499983314425
+    },
+    {
+      "split": "development",
+      "index": 76,
+      "level": 3,
+      "canonical_bytes": 399747,
+      "compressed_bytes": 15101,
+      "encode_seconds": 0.00584200001321733,
+      "compress_seconds": 0.0011574000236578286,
+      "decode_seconds": 0.006607099960092455
+    },
+    {
+      "split": "development",
+      "index": 81,
+      "level": 1,
+      "canonical_bytes": 399337,
+      "compressed_bytes": 16958,
+      "encode_seconds": 0.005512200004886836,
+      "compress_seconds": 0.0010979999788105488,
+      "decode_seconds": 0.007434499973896891
+    },
+    {
+      "split": "development",
+      "index": 81,
+      "level": 3,
+      "canonical_bytes": 399337,
+      "compressed_bytes": 14969,
+      "encode_seconds": 0.005512200004886836,
+      "compress_seconds": 0.001170800009276718,
+      "decode_seconds": 0.0065469000255689025
+    },
+    {
+      "split": "development",
+      "index": 86,
+      "level": 1,
+      "canonical_bytes": 232421,
+      "compressed_bytes": 10593,
+      "encode_seconds": 0.0032556999940425158,
+      "compress_seconds": 0.0006488999933935702,
+      "decode_seconds": 0.004818400018848479
+    },
+    {
+      "split": "development",
+      "index": 86,
+      "level": 3,
+      "canonical_bytes": 232421,
+      "compressed_bytes": 9499,
+      "encode_seconds": 0.0032556999940425158,
+      "compress_seconds": 0.0007526999688707292,
+      "decode_seconds": 0.0046684000408276916
+    },
+    {
+      "split": "development",
+      "index": 91,
+      "level": 1,
+      "canonical_bytes": 308423,
+      "compressed_bytes": 13627,
+      "encode_seconds": 0.004321299958974123,
+      "compress_seconds": 0.0008667000220157206,
+      "decode_seconds": 0.004752699984237552
+    },
+    {
+      "split": "development",
+      "index": 91,
+      "level": 3,
+      "canonical_bytes": 308423,
+      "compressed_bytes": 12040,
+      "encode_seconds": 0.004321299958974123,
+      "compress_seconds": 0.0009194999583996832,
+      "decode_seconds": 0.005027699982747436
+    },
+    {
+      "split": "development",
+      "index": 96,
+      "level": 1,
+      "canonical_bytes": 385480,
+      "compressed_bytes": 16452,
+      "encode_seconds": 0.005701000045519322,
+      "compress_seconds": 0.0010921000503003597,
+      "decode_seconds": 0.006553600018378347
+    },
+    {
+      "split": "development",
+      "index": 96,
+      "level": 3,
+      "canonical_bytes": 385480,
+      "compressed_bytes": 14513,
+      "encode_seconds": 0.005701000045519322,
+      "compress_seconds": 0.0011002999963238835,
+      "decode_seconds": 0.007313699985388666
+    },
+    {
+      "split": "development",
+      "index": 101,
+      "level": 1,
+      "canonical_bytes": 398646,
+      "compressed_bytes": 17155,
+      "encode_seconds": 0.005536600016057491,
+      "compress_seconds": 0.0011341000208631158,
+      "decode_seconds": 0.00686719996156171
+    },
+    {
+      "split": "development",
+      "index": 101,
+      "level": 3,
+      "canonical_bytes": 398646,
+      "compressed_bytes": 14978,
+      "encode_seconds": 0.005536600016057491,
+      "compress_seconds": 0.0012693999451585114,
+      "decode_seconds": 0.007888299995101988
+    },
+    {
+      "split": "development",
+      "index": 106,
+      "level": 1,
+      "canonical_bytes": 400528,
+      "compressed_bytes": 17200,
+      "encode_seconds": 0.006447500025387853,
+      "compress_seconds": 0.0012033999664708972,
+      "decode_seconds": 0.00637990003451705
+    },
+    {
+      "split": "development",
+      "index": 106,
+      "level": 3,
+      "canonical_bytes": 400528,
+      "compressed_bytes": 15099,
+      "encode_seconds": 0.006447500025387853,
+      "compress_seconds": 0.0011790000135079026,
+      "decode_seconds": 0.006633599987253547
+    },
+    {
+      "split": "development",
+      "index": 111,
+      "level": 1,
+      "canonical_bytes": 406230,
+      "compressed_bytes": 17285,
+      "encode_seconds": 0.0058111000107601285,
+      "compress_seconds": 0.001171999960206449,
+      "decode_seconds": 0.008633600024040788
+    },
+    {
+      "split": "development",
+      "index": 111,
+      "level": 3,
+      "canonical_bytes": 406230,
+      "compressed_bytes": 15311,
+      "encode_seconds": 0.0058111000107601285,
+      "compress_seconds": 0.0012514999834820628,
+      "decode_seconds": 0.006741699995473027
+    },
+    {
+      "split": "development",
+      "index": 116,
+      "level": 1,
+      "canonical_bytes": 415085,
+      "compressed_bytes": 17734,
+      "encode_seconds": 0.005995399958919734,
+      "compress_seconds": 0.0011431000311858952,
+      "decode_seconds": 0.007361099997069687
+    },
+    {
+      "split": "development",
+      "index": 116,
+      "level": 3,
+      "canonical_bytes": 415085,
+      "compressed_bytes": 15636,
+      "encode_seconds": 0.005995399958919734,
+      "compress_seconds": 0.0012518999865278602,
+      "decode_seconds": 0.011674700013827533
+    }
+  ],
+  "in_memory_sha256": {
+    "bytes": 761161,
+    "seconds": [
+      0.00024830002803355455,
+      0.0002264000358991325,
+      0.00022479996550828218,
+      0.0002245000214315951,
+      0.00022439996246248484
+    ]
+  },
+  "caveats": [
+    "48 evenly spaced P5 decisions from only four teacher games; not the full 16-team workload.",
+    "No shard files/reader were implemented; disk seeks, file hashing, validation and tensorization are excluded.",
+    "Size projections assume the previously estimated 10360 training and 1755 development decisions.",
+    "Compression time/ratio are exploratory single-record measurements, not a new data or training specification."
+  ]
+}

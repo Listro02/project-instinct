@@ -1,0 +1,102 @@
+{
+  "date": "2026-11-23",
+  "seed": 20261123,
+  "torch_version": "2.14.1+xpu",
+  "python_version": "3.12.11",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "scope": "Synthetic encoded rows and encoder/head only; no field/reference semantics, optimizer step, game or performance benchmark.",
+  "command": "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python scripts/check_encoder_design.py",
+  "script_sha256": "9fb2f17d7ea7b55dd828f1ee416b9a6b38f683cc12cd6b1fc5e2002982d024a9",
+  "adopted_core": {
+    "d_model": 128,
+    "layers": 3,
+    "heads": 4,
+    "feedforward": 512,
+    "pre_ln": true,
+    "positional_encoding": false
+  },
+  "auxiliary_settings_used": {
+    "activation": "relu",
+    "dropout": 0.1,
+    "final_layer_norm": true,
+    "eps": 1e-05,
+    "matrix_init": "xavier_uniform_gain1",
+    "bias_init": 0,
+    "layernorm_scale_init": 1
+  },
+  "results": [
+    {
+      "device": "cpu",
+      "status": "core_checks_passed",
+      "record_lengths": [
+        11,
+        19,
+        8
+      ],
+      "candidates_per_decision": [
+        3,
+        4,
+        2
+      ],
+      "eval_repeat_error": 0.0,
+      "padding_value_error": 0.0,
+      "row_permutation_error": 6.556510925292969e-07,
+      "cross_decision_error": 0.0,
+      "batch_vs_single_max_error": 5.960464477539062e-07,
+      "cross_decision_input_gradient": 0.0,
+      "padding_input_gradient": 0.0,
+      "finite_training_gradients": true,
+      "independent_layer_parameters": true,
+      "dropout_training_probability": 0.1,
+      "dropout_disabled_for_eval": true,
+      "device_boolean_index_matches_host": true,
+      "device_boolean_padding_values": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_padding_values": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "device": "xpu",
+      "status": "core_checks_passed_with_boolean_index_issue",
+      "record_lengths": [
+        11,
+        19,
+        8
+      ],
+      "candidates_per_decision": [
+        3,
+        4,
+        2
+      ],
+      "eval_repeat_error": 0.0,
+      "padding_value_error": 0.0,
+      "row_permutation_error": 7.152557373046875e-07,
+      "cross_decision_error": 0.0,
+      "batch_vs_single_max_error": 1.1920928955078125e-06,
+      "cross_decision_input_gradient": 0.0,
+      "padding_input_gradient": 0.0,
+      "finite_training_gradients": true,
+      "independent_layer_parameters": true,
+      "dropout_training_probability": 0.1,
+      "dropout_disabled_for_eval": true,
+      "device_boolean_index_matches_host": false,
+      "device_boolean_padding_values": [
+        0.7671860456466675,
+        0.0,
+        0.0
+      ],
+      "expected_padding_values": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cpu_eval_logit_max_error": 9.5367431640625e-07
+    }
+  ]
+}

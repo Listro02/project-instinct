@@ -1,0 +1,18 @@
+{
+  "team_catalogs": {
+    "docs/validation/2026-11-18-additional-team-candidates.json": "ac55fa60c63df41cbb1714b286b836bc5a960a796097fb431cc0c4767dd8f937",
+    "docs/validation/2026-11-18-team-catalog.json": "546956248145eaff879da401c999822a9d6f87b04b619af799848805dc65c0b6"
+  },
+  "frozen_bc": {
+    "dataset-selection.json": "98e6824785ef15f5537daa4af74388ce8b5d643bfcac79b826b3e838c8ccde9d",
+    "train/index.json": "3615991966571ea2a17df4dfc8c8f48f00a44a680fb457ec9d4300175f695724",
+    "train/manifest.json": "8f85892f2468a0aee1ca1ebe9c5d55b9b16c4b68f3936c87edee498f4e898e68",
+    "train/part-00000.zrec": "14c5e73c5a3c5fe661ed854abdc2cb4bb9534fdda85b4d9781e7582ae1f580f9",
+    "train/part-00001.zrec": "dfb74912362f5e360f6f947ec5ab48983a5b0dda44ccc246781b4b6200189865",
+    "train/part-00002.zrec": "61e7f1edac053718806d34566ab25ad9b6977c7f0155206a9b3a2cd508c33e10",
+    "train/part-00003.zrec": "b1d8105d59804235fd8b76788faff02d8a41dc2f2d77d3c0d531a5d5bcbc153f",
+    "development/index.json": "9d6d4194f0c9aa4b9ae8ca49235635cf40af2c2fe7cd43638ed8c78b7f8d8311",
+    "development/manifest.json": "2d62633c0a1cc726801a480177bf70bed64e692bf267d649ae6023c11814fb2d",
+    "development/part-00000.zrec": "b13856e1ab7e72083f16ff22f91c0b86bd4d2d918734992796164428188ae745"
+  }
+}

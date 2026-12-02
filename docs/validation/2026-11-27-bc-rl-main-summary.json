@@ -1,0 +1,282 @@
+{
+  "recorded_date": "2026-11-27",
+  "scope": "Read-only completion consolidation; no training, model forward, new battle, manuscript access, or checkpoint rewriting",
+  "training_lineage": {
+    "root_seed": 20261124,
+    "device": "cpu",
+    "dtype": "float32",
+    "cpu_threads": 2,
+    "number_of_lineages": 1
+  },
+  "completion": {
+    "rl_event": 41,
+    "collection_update_batches": 35,
+    "ppo_epochs_per_batch": 2,
+    "ppo_minibatch_updates": 640,
+    "logged_ppo_updates": 640,
+    "normal_episode_counts": {
+      "development_combat": 72,
+      "rl_train": 280
+    },
+    "unique_condition_counts": {
+      "development_combat": 12,
+      "rl_train": 280
+    },
+    "failed_attempts": [
+      {
+        "run": "20261126-215251-2c5e584a",
+        "phase": "rl_train",
+        "entry": {
+          "condition_id": "rl_train/c4/T18-T01/r1",
+          "attempt": 1,
+          "directory": "episode-0001-attempt-1",
+          "normal_completion": false,
+          "quarantined": true,
+          "reason": "implementation_error",
+          "selections": 20,
+          "forced": 0,
+          "accepted": 20,
+          "rejected": 0,
+          "elapsed_seconds": 8.922000000020489
+        }
+      },
+      {
+        "run": "20261126-234458-4be1ab31",
+        "phase": "rl_train",
+        "status": "halted_for_review",
+        "error": "RuntimeError('Server exited; inspect work\\\\learning-runs\\\\rl-main-v7-20261126\\\\battles\\\\20261126-234458-4be1ab31\\\\episode-0001-attempt-1\\\\server.log')"
+      }
+    ],
+    "final_evaluations_not_run": true
+  },
+  "bc_history": [
+    {
+      "epoch": 1,
+      "step": 248,
+      "ce": 1.114547287436792,
+      "accuracy": 0.3559850374064838,
+      "n": 1604,
+      "train_ce": 1.4218820127926821
+    },
+    {
+      "epoch": 2,
+      "step": 496,
+      "ce": 1.0198865920825493,
+      "accuracy": 0.5511221945137157,
+      "n": 1604,
+      "train_ce": 1.1651880869327305
+    },
+    {
+      "epoch": 3,
+      "step": 744,
+      "ce": 1.3910501458103817,
+      "accuracy": 0.48316708229426436,
+      "n": 1604,
+      "train_ce": 0.9496283850805893
+    },
+    {
+      "epoch": 4,
+      "step": 992,
+      "ce": 1.4049317444351843,
+      "accuracy": 0.4538653366583541,
+      "n": 1604,
+      "train_ce": 0.8316171260170189
+    },
+    {
+      "epoch": 5,
+      "step": 1240,
+      "ce": 1.398286309474127,
+      "accuracy": 0.4270573566084788,
+      "n": 1604,
+      "train_ce": 0.7555795291914118
+    },
+    {
+      "epoch": 6,
+      "step": 1488,
+      "ce": 1.8419733517187789,
+      "accuracy": 0.45760598503740646,
+      "n": 1604,
+      "train_ce": 0.7001576041428919
+    }
+  ],
+  "rl_development": [
+    {
+      "cycle": 0,
+      "checkpoint": "bc-selected",
+      "wins": 1,
+      "losses": 11,
+      "draws": 0,
+      "mean_return": -0.8333333333333334
+    },
+    {
+      "cycle": 1,
+      "checkpoint": "rl-c01-b07",
+      "wins": 1,
+      "losses": 11,
+      "draws": 0,
+      "mean_return": -0.8333333333333334
+    },
+    {
+      "cycle": 2,
+      "checkpoint": "rl-c02-b07",
+      "wins": 4,
+      "losses": 8,
+      "draws": 0,
+      "mean_return": -0.3333333333333333
+    },
+    {
+      "cycle": 3,
+      "checkpoint": "rl-c03-b07",
+      "wins": 0,
+      "losses": 12,
+      "draws": 0,
+      "mean_return": -1.0
+    },
+    {
+      "cycle": 4,
+      "checkpoint": "rl-c04-b07",
+      "wins": 2,
+      "losses": 9,
+      "draws": 1,
+      "mean_return": -0.5833333333333334
+    },
+    {
+      "cycle": 5,
+      "checkpoint": "rl-c05-b07",
+      "wins": 1,
+      "losses": 11,
+      "draws": 0,
+      "mean_return": -0.8333333333333334
+    }
+  ],
+  "weights_equal": {
+    "bc_original_vs_operational": true,
+    "rl_original_vs_operational": true,
+    "operational_best_vs_latest": true
+  },
+  "checkpoints": {
+    "bc_selected_original": {
+      "path": "work\\learning-runs\\bc-main-v7-20261126\\bc-selected.pt",
+      "sha256": "89dc17d7ed08b73150bef3b3e1fe6b0ddb32d7bd771decfe02235564824202c3",
+      "matches_final_receipt": true,
+      "raw_consumed_seconds": 4590.7029999999795,
+      "phase": "bc",
+      "identity_matches": true,
+      "source_mismatches": [
+        "instinct/public_state.py"
+      ]
+    },
+    "bc_selected_pressure_deriv": {
+      "path": "work\\learning-runs\\bc-main-v7-20261126\\bc-selected-pressure-repair-20261126.pt",
+      "sha256": "fb3fbe1ba6408222d62db7c5f4175b9324a2a9ce4ded27987390242ffaa314b9",
+      "matches_final_receipt": true,
+      "raw_consumed_seconds": 4590.7029999999795,
+      "phase": "bc",
+      "identity_matches": true,
+      "source_mismatches": []
+    },
+    "rl_latest": {
+      "path": "work\\learning-runs\\rl-main-v7-20261126\\latest.pt",
+      "sha256": "30b35fa0866e048d44c0c240a4f811b5eda3317e7585e26f26b832ad15974e55",
+      "matches_final_receipt": true,
+      "raw_consumed_seconds": 16228.395000000019,
+      "phase": "rl",
+      "identity_matches": true,
+      "source_mismatches": []
+    },
+    "rl_selected": {
+      "path": "work\\learning-runs\\rl-main-v7-20261126\\rl-selected.pt",
+      "sha256": "222fce7f0e451c96153c869bc72c7c4637febef2423d2664edae3d6024d50665",
+      "matches_final_receipt": true,
+      "raw_consumed_seconds": 4334.9550000000745,
+      "phase": "rl",
+      "identity_matches": true,
+      "source_mismatches": [
+        "instinct/public_state.py"
+      ]
+    },
+    "rl_selected_pressure_deriv": {
+      "path": "work\\learning-runs\\rl-main-v7-20261126\\rl-selected-pressure-repair-20261126.pt",
+      "sha256": "2ebf813927ed8567242a2c9aae9bd8646f67a01264067e85114ba59b14424cc1",
+      "matches_final_receipt": true,
+      "raw_consumed_seconds": 4334.9550000000745,
+      "phase": "rl",
+      "identity_matches": true,
+      "source_mismatches": []
+    },
+    "rl_cycle_01": {
+      "path": "work\\learning-runs\\rl-main-v7-20261126\\rl-cycle-01.pt",
+      "sha256": "d70565f3e757556d1a02cc310e56d01ea8ceb69bdb55acdabc3600dc9f4f0cc8",
+      "matches_final_receipt": true
+    },
+    "rl_cycle_02": {
+      "path": "work\\learning-runs\\rl-main-v7-20261126\\rl-cycle-02.pt",
+      "sha256": "6b17b6ef8d6349b2bfb412f8f21f0c10968a7e83f49838672d208797942edb57",
+      "matches_final_receipt": true
+    },
+    "rl_cycle_03": {
+      "path": "work\\learning-runs\\rl-main-v7-20261126\\rl-cycle-03.pt",
+      "sha256": "3534c10bf8ed9a337dff587187df69362397f28cc2a255dafa9a01aef030f4ae",
+      "matches_final_receipt": true
+    },
+    "rl_cycle_04": {
+      "path": "work\\learning-runs\\rl-main-v7-20261126\\rl-cycle-04.pt",
+      "sha256": "9ffa015eba4cfa6c48d9387da5e7e0c38b0b4b63d60bed222cc003dfbb1f886d",
+      "matches_final_receipt": true
+    },
+    "rl_cycle_05": {
+      "path": "work\\learning-runs\\rl-main-v7-20261126\\rl-cycle-05.pt",
+      "sha256": "fe4c2851d3b252ff75db9b9f5e7084c43f663729d098165ccdf2f8ebe425fe72",
+      "matches_final_receipt": true
+    }
+  },
+  "costs": {
+    "time_values_seconds": {
+      "bc_checkpoint": 16760.39100000006,
+      "rl_checkpoint": 16228.395000000019,
+      "rl_stdout": 16233.176,
+      "rl_verification_report": 16246.957000000053
+    },
+    "bc_final_stdout_seconds": 16761.907,
+    "rl_remaining_from_final_stdout_seconds": 5366.8240000000005,
+    "reported_resource_snapshot": {
+      "peak_rss_gib": 3.103,
+      "min_avail_ram_gib": 4.132,
+      "rl_run_dir_gib": 6.034,
+      "combined_gib": 14.959,
+      "remaining_storage_gib": 20.041,
+      "disk_free_gib": 320.134
+    },
+    "time_discrepancy": "Final verification JSON labels 16246.957 as checkpoint time, but raw checkpoint contains 16228.395; final stdout records 16233.176. Original evidence preserved; difference not reconciled."
+  },
+  "evidence": [
+    {
+      "path": "work/learning-runs/rl-main-v7-20261126/operator-logs/final-completion-verification.json",
+      "sha256": "2505acdab9161565cb9496ecb96a9a37657121aef53515cc1f853ee521a89fdf"
+    },
+    {
+      "path": "work/diagnostics/pp-repair-20261126/revision.json",
+      "sha256": "b42436b452758187b8fc27c97e4699022d66497a12fbb57c00cccd1eef6693c0"
+    },
+    {
+      "path": "work/diagnostics/pp-repair-20261126/historical-input-impact.json",
+      "sha256": "856fadddc9ef60bad65d7d1ae096b84cd750b7d35b42f753304d64de7e0969c0"
+    },
+    {
+      "path": "work/diagnostics/pp-repair-20261126/episode-0001-reattach-audit.json",
+      "sha256": "9089f8f28a04936782764d9160e7295827280b3393746edc667c6da83ae6bd67"
+    },
+    {
+      "path": "work/diagnostics/pressure-repair-20261126/revision.json",
+      "sha256": "9474dd114814390987fc969fe1b9392605e8a354722567441230f27bdf5e1550"
+    },
+    {
+      "path": "work/diagnostics/pressure-repair-20261126/historical-input-impact.json",
+      "sha256": "5e0febb4185ea738db5bf5a670c0c9ef56a40fba87fabf062bffcc0b8d26a807"
+    },
+    {
+      "path": "work/diagnostics/rl-server-exit-20261126/server-probe/probe-result.json",
+      "sha256": "12fa083ae7766b78892a813d44f7fa0bc7ccd42fcb98b3134cd093eb2b632c66"
+    }
+  ]
+}

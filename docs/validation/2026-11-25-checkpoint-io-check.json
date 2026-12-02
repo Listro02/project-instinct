@@ -1,0 +1,353 @@
+{
+  "date": "2026-11-25",
+  "status": "passed_external_data_and_inference_snapshot",
+  "command": "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python scripts/check_checkpoint_io.py --live --resume-paired-rl",
+  "paired_rl_measurement_provenance": {
+    "reused_completed_pair_check": true,
+    "log": "work/learning-runs/checkpoint-io-20261125/run-output.txt",
+    "executed_script_sha256": "c8ed7071be320887d14db957b1c914a89f4d0acb2d00ee87ea735631c2ed2587"
+  },
+  "diagnostic_bindings": [
+    {
+      "original": "work\\learning-runs\\p5-20261125\\bc\\latest.pt",
+      "differences": {
+        "instinct/observation_input.py": {
+          "old": "890f611b9477444024c640cd06ff45ad5ee9b18d13f6bf5d559f3a5a82a6ebea",
+          "current": "cd1141fc9e3e481bbf758cfd17e7ebf4b825040b729d71c9b6b2d9b144ae82a0"
+        },
+        "instinct/visibility.py": {
+          "old": "6bc07636150a1e94d5208df978c1c70e960324cd695443131296bf84c419acbf",
+          "current": "8ae777d10e86c944682e240eaf34d72d4fb617c622db26de084447241bb0a62a"
+        }
+      },
+      "evidence": "docs/p5-live-validation.md#3",
+      "all_265_bc_inputs_revalidated": true
+    }
+  ],
+  "original_source_archive": {
+    "path": "work\\learning-runs\\checkpoint-io-20261125\\source-before\\learning.py",
+    "sha256": "bbcc5dcd874b9ed9b53319b678cea6419bee1761deb440567a2a82e70e235d81"
+  },
+  "source_sha256": {
+    "config/research/run-v2.json": "41b21739c55c395d81ff5329dda2a87c08a926cad5af41b96ad44dda60ac1312",
+    "config/showdown.json": "8a9336e1c58b890fd2faf59b19a35ad32e56f480a4b7f8c45c3af1a0472a32fd",
+    "config/research/teams-v1.json": "03d3e9732708ff71fdcff44ff312c9528742e20c1ca623e94b7fcf794dff7f58",
+    "config/research/method-v2.json": "448704d3ee82be049bba7cecfc468185092cf732047a91a5f7153a5440712348",
+    "docs/input-contract-v0.6.json": "55ef354c36a24fe69b0539866e5f14fb83456db91106c585bcfab34603243cc1",
+    "docs/input-effects-schema-v0.6.json": "d64fab792dd64581ab029c5b2fc13296b58d28f984b16ece006060e5268c7643",
+    "docs/input-effect-definitions-v0.6.json": "0ba7c0bc0e91eca930843cb886b0985a4d9a585ae21a032122dfa48d6eed17db",
+    "docs/record-vectorization-v1.2.json": "c1030d024d38c5c5feb7961df4c7cf317f52c750b8d9fad8df6a452ae1cd028c",
+    "docs/encoder-config-v1.1.json": "95c423778fed336c9a078c8da12ffefa6e67caa7edd9e0d506208d373bbab821",
+    "config/research/input-runtime-v2.json": "df12a258abe05ec0f89aa02ad613a2024db807cc48dcc0083ef8c41197331605",
+    "work/team-review/2026-11-18/a-original.txt": "1f72af0ac1b51e49af820983bd34fc90c44e9d9461acfb0de8dd2ba426040367",
+    "docs/validation/2026-11-18-team-catalog.json": "546956248145eaff879da401c999822a9d6f87b04b619af799848805dc65c0b6",
+    "work/team-review/2026-11-18/additional/t26-excal-balance.txt": "87d4252c3f54ed0f3b485df637c5b2442d050e3f8b49aa73d4158d614149eb4c",
+    "docs/validation/2026-11-18-additional-team-candidates.json": "ac55fa60c63df41cbb1714b286b836bc5a960a796097fb431cc0c4767dd8f937",
+    "work/team-review/2026-11-18/expanded/10-nidomilo.txt": "a2e561b7f722ae397835873c68d86c7a6daf4c2dd7b87ce3e92c7137c97b765b",
+    "work/team-review/2026-11-18/expanded/18-blue-heaven.txt": "a39b608dcb4312522ffed5c95c0d74a59414c5cb31309db2034fc3395d209d3b",
+    "work/team-review/2026-11-18/c-original.txt": "cc577dea484c9d1374c2a652023b137ed59344baa1507eb41ee569b553dc3860",
+    "work/team-review/2026-11-18/expanded/15-sd-scizor.txt": "e2a3f0afba284650b8c7d7b63e245dfdd6c39182c94904d78f90525aeda6afd0",
+    "work/team-review/2026-11-18/expanded/11-i-crawled.txt": "dc9a09ca129a5cf77f8f996bd242c20dfee5b08538d9e81118e0f56c806b491a",
+    "work/team-review/2026-11-18/additional/t27-withering-away.txt": "febe7f238496a6c85cdc7522b304570da410e0850cc7671524951454f3d958d6",
+    "work/team-review/2026-11-18/expanded/09-uxie-zapmie.txt": "4350f88b79baada308fe0cad95bd0818ba21e84e5bc52854b43364657c1670d9",
+    "work/team-review/2026-11-18/additional/t29-hippowdon-milotic-gengar.txt": "8ec634af167a27dac6c15943ef41efc74f9f3a4ba7a9da92985e158f063d9003",
+    "work/team-review/2026-11-18/expanded/16-zapdos-ho.txt": "f2e136e8235c94ee2eb441a664cbad927d0566eed2dd163e48f7d6bc35a9dc4b",
+    "work/team-review/2026-11-18/d-original.txt": "269da048c6e54ab33cb1fb82941618c7978d07652889ab6e1605d944d3815fc2",
+    "work/team-review/2026-11-18/additional/t22-forretress-zapdos.txt": "828e5a417e7486922a7004817ec7da3090296f8cdb064b322f3f96612f9694bf",
+    "work/team-review/2026-11-18/b-original.txt": "8fbb9e957d1bdab31afc92bbc9102041f9e829c7aaf822281845910329c395c4",
+    "work/team-review/2026-11-18/expanded/19-dragonite-boom.txt": "219bd24501f98b13a387a901b4808d83345c3a58f5b795e6bb802c77ce1a9f74",
+    "work/team-review/2026-11-18/expanded/08-double-water.txt": "0360489fa6e98b9b8a4cea2554b065c9f4077a71e15a1d04a707d3309eb8b3b3",
+    "instinct/__init__.py": "ff49ee2a8dcf6766fd4b6c4dccd438b3363a96d3f7c7683d600465c096b1c69e",
+    "instinct/arena.py": "9d6e19a932951c82cb0c9a258251fdb1002979ad28685328a42c986f5b722ae3",
+    "instinct/candidate_model.py": "64d04a6a179e1626c462439dc48aba813d64b6dadc9ac0a4c62202417d47a65f",
+    "instinct/checkpoint_storage.py": "2905f9411677e73a8d7c589b3dd1b9d2326d5e975708540b17f71d50310c76e2",
+    "instinct/control.py": "4e7471ae5c0d91b7b532a8b042dc949c187a25664e9e598e0363ee1881b0e713",
+    "instinct/doctor.py": "fbde5b83c2e7d26a5c25d74ce69efae5358e895894420eb026f30836465270da",
+    "instinct/learning.py": "7fca0d50470127b3cdf4dff8977b899c078d0c87d039468152aa150458c38a2c",
+    "instinct/learning_data.py": "f3565216edf6590d0f6d6d5d4fa8460acf1b47d1fc3735dbb754f872fc5ed501",
+    "instinct/learning_resources.py": "b4641298acb9ee3372b5e3eae826bf102807d2532684256ef17581c9a62a2037",
+    "instinct/learning_run.py": "81a8ab5f0fb5bc600a38a60a82f986240b6e917de63568cb174b559d4791bc4a",
+    "instinct/lifecycle.py": "c81d01c33870e6dbf273400cc1dc1351a177596a66510691b51e2f869e5f2b50",
+    "instinct/model_input.py": "46d621482dcc242220d04c9923b3690282155550c77609c76cf5d62776d52275",
+    "instinct/observation_input.py": "cd1141fc9e3e481bbf758cfd17e7ebf4b825040b729d71c9b6b2d9b144ae82a0",
+    "instinct/public_state.py": "1319531d9d4af4a1513e0626d9902d705621d9a287f860d3d7719acca285973a",
+    "instinct/records.py": "66d289c33f8fb4eeb3ef71263ceb25999018699f391c10098190a60dcfb646f7",
+    "instinct/repro.py": "0b2397ecd8c1d74c2107d9c2203b4572c2a34223a36340320d0afb97c3cc10e6",
+    "instinct/research.py": "7e12c2960a9f321c5fcabb10249a2f6698986ed5dccd00271c3f3aee0dcb7de2",
+    "instinct/research_run.py": "8d6857a62ee686ebae9e91cf286cc9d7d75fd704c8fb390a7db78a99acccc794",
+    "instinct/seeded-server.cjs": "74020a959fac8ca08288bbe8be2a6141ea5b67603083e41b400542212f2910f4",
+    "instinct/server.py": "23d138817e942fcbcf61a1414014eea7c79f3f4168cd7ff755dc5049fe3ca171",
+    "instinct/smoke.py": "e16f47ab281f2e6d900758a1718416d4cd986ef40e91cb6fb32b661b996dd638",
+    "instinct/teacher.py": "22b3ced4996a7583eff1dcfb455b38234011ea431224a6699398fb5bfe245a40",
+    "instinct/visibility.py": "8ae777d10e86c944682e240eaf34d72d4fb617c622db26de084447241bb0a62a",
+    "tests/test_checkpoint_storage.py": "c46ba36d01f826f62ec72809b843620117d27d4078a6aa53af650d590ac899f9",
+    "tests/test_control.py": "bd48ed05b73d5199f758940e7dfe1be9dc035c33a5e222f7043ea4d8cc326363",
+    "tests/test_input_v2.py": "9b314dd17435e9045cf07ca527be4f8660610b453408f217c34122def43bef2a",
+    "tests/test_learning.py": "805e0143a86179223895c664b35f2491b6136c096b78a6c6f97664982c21e78b",
+    "tests/test_lifecycle.py": "5537aaeb44da5a9722c9b6d3182368bf6936f8e1f52294c0f78cf7486dd6af46",
+    "tests/test_model_pipeline.py": "59b4133554e2b3fd45ea1958495706346bf8fcd3f395952d176c9feae67b349b",
+    "tests/test_research.py": "f46df8c4a5ca9d00c333b4b50c2db8d924f13ff6952dcdd10cff3db4ce1c8a1d",
+    "tests/test_teacher.py": "311584816e23f81e7be523941733b885119ce3e5195ab633b58499523ea1fbf5",
+    "tests/test_visibility.py": "0677ae507de632ed5c0f208521de612556af69ef3c6b841693ad1bf03e1ae31d",
+    "pyproject.toml": "d74715e45c6ad6a58e586888f95e39c4fb29a473da5a23a7b751761bf7d7f027",
+    "uv.lock": "2b85cdd1ecd4539fe810e194a2491b6417cba15ca953a92fb16e2491a308fb5b",
+    "config/showdown-local.cjs": "a229d1af454325b41592da0c66eb5be946a9ac6a5215901d7a53f7a300fb87fc",
+    "docs/action-selection-proposal.md": "0d59877ccc0fdd6440509bfd69b75c222411da8b37fe4d8744bf284d1d34fd98",
+    "docs/rl-training-procedure-proposal.md": "f878021d1eb42f25c80458155a8d9cf55eff74827f9d1f2dc2ca96913bbfd6d7",
+    "docs/decisions.md": "c74a671ea62630604298c650c704edf62cfd858953a24b521fa86e57df26565f",
+    "docs/iv-implementation-validation-plan.md": "1004d6c6c2e2cf55f85570deba6e57bdda31225457069cda1bfa13484f6ae63d",
+    "docs/imitation-policy-discussion.md": "50373c922a46ba60be4227600342933f5fbea9a853ce879d71fa60892e9797fd",
+    "docs/research-plan.md": "0e3f5786551001e76a410debf4f7bdf273084b49adc4147c90753beb0a0b8606",
+    "scripts/check_checkpoint_io.py": "a66bf10b25381b55f1d49e79e169956a1f89ae43299d501cda4e2832551ad2a0"
+  },
+  "originals_preserved_sha256": {
+    "work\\learning-runs\\p5-20261125\\rl\\ppo-start.pt": "527c3c2939bc488883260db3d80712c8ba007598fd651dd93a96564ae4edc044",
+    "work\\learning-runs\\p5-20261125\\rl\\latest.pt": "e92cea66c253fdef9e86128d7312d9ffa6aea43466cea1468ab1ace880e961df",
+    "work\\learning-runs\\p5-20261125\\bc\\latest.pt": "72d93a6386edbaaa159140508e5ccc2610b0f871bba4316bb5e62bfd2144b67e",
+    "docs\\validation\\2026-11-25-p5-check.json": "81a938749693638036478015b178c86887ddeefd1b5a1b3ceee0a319e1a34bd9",
+    "docs\\validation\\2026-11-25-learning-cost-review.json": "2bb52c01d5deb335793093781513c1b48c15fe8bb457772805548391c2305095"
+  },
+  "preserved_historical_files": 69,
+  "settings": {
+    "cpu_threads": 2,
+    "device": "cpu",
+    "existing_design_and_7200_second_budget_unchanged": true
+  },
+  "rl": {
+    "first_reference_setup_seconds": null,
+    "rounds": [
+      {
+        "index": 1,
+        "legacy_update": 4.709408900002018,
+        "legacy_save": 9.63404969999101,
+        "compact_update": 4.714977900031954,
+        "compact_save": 3.253264200000558,
+        "weights_and_optimizer_state_exact": true
+      },
+      {
+        "index": 2,
+        "legacy_update": 4.88396519998787,
+        "legacy_save": 9.14765240001725,
+        "compact_update": 4.840196600009222,
+        "compact_save": 3.231688799976837,
+        "weights_and_optimizer_state_exact": true
+      },
+      {
+        "index": 3,
+        "legacy_update": 4.325662599992938,
+        "legacy_save": 9.596562699996866,
+        "compact_update": 4.226693800010253,
+        "compact_save": 2.9998932000016794,
+        "weights_and_optimizer_state_exact": true
+      }
+    ],
+    "legacy_update_seconds": {
+      "n": 3,
+      "mean": 4.6396788999942755,
+      "min": 4.325662599992938,
+      "max": 4.88396519998787
+    },
+    "legacy_save_seconds": {
+      "n": 3,
+      "mean": 9.45942160000171,
+      "min": 9.14765240001725,
+      "max": 9.63404969999101
+    },
+    "compact_update_seconds": {
+      "n": 3,
+      "mean": 4.5939561000171425,
+      "min": 4.226693800010253,
+      "max": 4.840196600009222
+    },
+    "compact_save_seconds": {
+      "n": 3,
+      "mean": 3.1616153999930248,
+      "min": 2.9998932000016794,
+      "max": 3.253264200000558
+    },
+    "legacy_bytes": 159729989,
+    "compact_bytes": 25010511,
+    "referenced_episode_files": 8,
+    "data_files_present_before": 8,
+    "data_files_created_in_reference_setup": 0,
+    "data_artifacts_unchanged_across_optimizer_steps": true,
+    "weights_match_prechange_cost_review_after_three_updates": true
+  },
+  "bc": {
+    "first_reference_setup_seconds": 8.122440300008748,
+    "rounds": [
+      {
+        "legacy_save": 5.842441999993753,
+        "compact_save": 2.1542226999881677
+      },
+      {
+        "legacy_save": 8.24365509999916,
+        "compact_save": 2.2541792999836616
+      },
+      {
+        "legacy_save": 6.003241800004616,
+        "compact_save": 2.4933705999865197
+      }
+    ],
+    "legacy_save_seconds": {
+      "n": 3,
+      "mean": 6.6964462999991765,
+      "min": 5.842441999993753,
+      "max": 8.24365509999916
+    },
+    "compact_save_seconds": {
+      "n": 3,
+      "mean": 2.300590866652783,
+      "min": 2.1542226999881677,
+      "max": 2.4933705999865197
+    },
+    "legacy_bytes": 110920341,
+    "compact_bytes": 24985555
+  },
+  "inference": {
+    "rounds": [
+      {
+        "legacy_dual_load": 6.353763199993409,
+        "inference_snapshot_load": 0.06039709999458864
+      },
+      {
+        "legacy_dual_load": 8.088695300044492,
+        "inference_snapshot_load": 0.05739609996089712
+      },
+      {
+        "legacy_dual_load": 8.2021451999899,
+        "inference_snapshot_load": 0.0660811000270769
+      }
+    ],
+    "legacy_dual_load_seconds": {
+      "n": 3,
+      "mean": 7.5482012333426,
+      "min": 6.353763199993409,
+      "max": 8.2021451999899
+    },
+    "snapshot_load_seconds": {
+      "n": 3,
+      "mean": 0.061291433327520885,
+      "min": 0.05739609996089712,
+      "max": 0.0660811000270769
+    },
+    "snapshot_bytes": 6347095,
+    "logits_and_values_exact": true
+  },
+  "live": {
+    "output": "work\\learning-runs\\checkpoint-io-20261125\\live-battles\\20261125-140450-ff559d25",
+    "normal_games": 2,
+    "comparisons": [
+      {
+        "condition_id": "development_combat/c0/T09-T29/r1",
+        "action_and_result_signature_exact": true
+      },
+      {
+        "condition_id": "development_combat/c0/T09-T29/r2",
+        "action_and_result_signature_exact": true
+      }
+    ],
+    "note": "Same P5 final weights/teams/engine and opponent seeds; validation only, no live training."
+  },
+  "retained_checks": [
+    "Full frozen-target digest every PPO minibatch",
+    "Record validation/deserialization every use",
+    "Full raw-data content checks at save; artifact byte/logical checks at load",
+    "Original episode re-audit and public-prefix replay",
+    "Per-minibatch atomic restart save and cumulative time"
+  ],
+  "deferred": [
+    "3 validation-boundary/immutability changes",
+    "4 encoded-input/audit-result cache",
+    "Revised full-training timing/budget decision"
+  ],
+  "activity": {
+    "diagnostic_actor_steps": 6,
+    "diagnostic_value_steps": 6,
+    "new_validation_battles": 2,
+    "original_models_or_research_data_modified": false,
+    "full_research_training": false
+  },
+  "limits": [
+    "Three minibatches/save/load repetitions on one fixed P5 workload and local cache conditions.",
+    "Reference setup includes writing only when artifacts were absent; warm-save improvements are not full-run speedup estimates.",
+    "Source-rebound states exist only in this diagnostic directory after model/input/method equality checks.",
+    "External raw data are still materialized in memory; this step does not implement lazy tensor/audit caches."
+  ],
+  "post_documentation_checks": {
+    "production_source_hashes_match": true,
+    "authority_docs_updated_after_manifest_capture": {
+      "docs/decisions.md": {
+        "execution_manifest": "c74a671ea62630604298c650c704edf62cfd858953a24b521fa86e57df26565f",
+        "current": "10b2b794b55fcd372f0c04617a77b477264856ddb7bc87e105e8933e235d771a"
+      },
+      "docs/research-plan.md": {
+        "execution_manifest": "0e3f5786551001e76a410debf4f7bdf273084b49adc4147c90753beb0a0b8606",
+        "current": "40e86450fc081a8e2092cc8c17c14cb053d4e54e09a53bc9227d4ba12c5414cb"
+      }
+    },
+    "original_artifacts_preserved": true,
+    "historical_files_preserved": 69,
+    "manifest_valid": true,
+    "unit_tests_passed": 108,
+    "documentation_sha256": {
+      "docs/checkpoint-io-update.md": "01439f398e4421895426441df2ce242e54998ab3c7fd7abeab809f2765ef47e7",
+      "docs/decisions.md": "10b2b794b55fcd372f0c04617a77b477264856ddb7bc87e105e8933e235d771a",
+      "docs/research-plan.md": "40e86450fc081a8e2092cc8c17c14cb053d4e54e09a53bc9227d4ba12c5414cb",
+      "docs/learning-runtime.md": "8e7e90a4d988d1d255c30f4d4c52c8661d3d3e2d8ba8f7ec9009bb99444493c4",
+      "docs/research-client.md": "75c479d239f597a1c9bcf442cdaeac34a26c86aa2f52ee5350e87c9060b406bd",
+      "docs/learning-cost-budget-review.md": "d2292664312989ddb171b335487e75aeb7a24703a8dfbaca44d89aacc2189538",
+      "README.md": "b4168234665f5a62bc955ce3c4b1eb6a7cc76282e35b4aba58bd8352892fe621"
+    },
+    "input_and_method_components": {
+      "teams": {
+        "path": "config/research/teams-v1.json",
+        "sha256": "03d3e9732708ff71fdcff44ff312c9528742e20c1ca623e94b7fcf794dff7f58",
+        "version_key": "version",
+        "version": "research-teams-1"
+      },
+      "method": {
+        "path": "config/research/method-v2.json",
+        "sha256": "448704d3ee82be049bba7cecfc468185092cf732047a91a5f7153a5440712348",
+        "version_key": "version",
+        "version": "research-method-2"
+      },
+      "input": {
+        "path": "docs/input-contract-v0.6.json",
+        "sha256": "55ef354c36a24fe69b0539866e5f14fb83456db91106c585bcfab34603243cc1",
+        "version_key": "schema_version",
+        "version": "input-contract-0.6"
+      },
+      "effect_schema": {
+        "path": "docs/input-effects-schema-v0.6.json",
+        "sha256": "d64fab792dd64581ab029c5b2fc13296b58d28f984b16ece006060e5268c7643",
+        "version_key": "schema_version",
+        "version": "input-effects-0.6"
+      },
+      "effects": {
+        "path": "docs/input-effect-definitions-v0.6.json",
+        "sha256": "0ba7c0bc0e91eca930843cb886b0985a4d9a585ae21a032122dfa48d6eed17db",
+        "version_key": "schema_version",
+        "version": "input-effects-0.6"
+      },
+      "vectorization": {
+        "path": "docs/record-vectorization-v1.2.json",
+        "sha256": "c1030d024d38c5c5feb7961df4c7cf317f52c750b8d9fad8df6a452ae1cd028c",
+        "version_key": "version",
+        "version": "record-vectorization-1.2"
+      },
+      "encoder": {
+        "path": "docs/encoder-config-v1.1.json",
+        "sha256": "95c423778fed336c9a078c8da12ffefa6e67caa7edd9e0d506208d373bbab821",
+        "version_key": "version",
+        "version": "encoder-1.1"
+      },
+      "runtime": {
+        "path": "config/research/input-runtime-v2.json",
+        "sha256": "df12a258abe05ec0f89aa02ad613a2024db807cc48dcc0083ef8c41197331605",
+        "version_key": "version",
+        "version": "input-runtime-2"
+      }
+    }
+  }
+}

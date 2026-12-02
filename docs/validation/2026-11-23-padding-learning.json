@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-23",
+  "scope": "synthetic padding loss/gradient equivalence only",
+  "command": "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python scripts/check_padding_learning.py",
+  "python": "3.12.11",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.14.1+xpu",
+  "seed": 0,
+  "tolerance": {
+    "atol": 5e-06,
+    "rtol": 0.0002
+  },
+  "probe_configuration_not_adopted": {
+    "record_lengths": [
+      7,
+      11,
+      9
+    ],
+    "candidate_counts": [
+      2,
+      3,
+      4
+    ],
+    "d_model": 16,
+    "heads": 2,
+    "layers": 1,
+    "feedforward": 32,
+    "dropout": 0,
+    "norm_first": true,
+    "positions_refs_real_records": "not included"
+  },
+  "results": [
+    {
+      "device": "cpu",
+      "device_name": "Intel64 Family 6 Model 189 Stepping 1, GenuineIntel",
+      "status": "targeted_padding_learning_checks_passed",
+      "reference_mean_individual_loss": 0.9708215594291687,
+      "padded_batch_loss": 0.9708215594291687,
+      "extended_padding_value_100_loss": 0.9708215594291687,
+      "padded_vs_reference_gradient_max_abs": 2.2351741790771484e-07,
+      "extended_vs_reference_gradient_max_abs": 2.8312206268310547e-07,
+      "padded_input_gradient_max_abs": 0.0,
+      "extended_padded_input_gradient_max_abs": 0.0,
+      "unmasked_negative_control": {
+        "loss": 0.971551239490509,
+        "parameter_gradient_max_abs_difference": 0.0571620911359787,
+        "padded_input_gradient_max_abs": 0.08856289833784103
+      }
+    },
+    {
+      "device": "xpu",
+      "device_name": "Intel(R) Arc(TM) 140V GPU (16GB)",
+      "status": "targeted_padding_learning_checks_passed",
+      "reference_mean_individual_loss": 0.9708215594291687,
+      "padded_batch_loss": 0.9708215594291687,
+      "extended_padding_value_100_loss": 0.9708215594291687,
+      "padded_vs_reference_gradient_max_abs": 1.4901161193847656e-08,
+      "extended_vs_reference_gradient_max_abs": 1.7881393432617188e-07,
+      "padded_input_gradient_max_abs": 0.0,
+      "extended_padded_input_gradient_max_abs": 0.0,
+      "unmasked_negative_control": {
+        "loss": 0.971551239490509,
+        "parameter_gradient_max_abs_difference": 0.05716210603713989,
+        "padded_input_gradient_max_abs": 0.08856281638145447
+      }
+    }
+  ],
+  "source_sha256": {
+    "check_padding_learning.py": "b7d3a514ddf88e5124ad898175aba87f9a6083b7ca65104f867d8a3835e06cbf",
+    "check_variable_length_model.py": "51a92d5f5dbfa3a96f923eeb6e41c8df6e3be3685f2c9a6463dee9015a5d4581"
+  },
+  "limitations": "No optimizer update/convergence, battle/RL training, real observation/ref pipeline, dropout behavior, length/latency limits, or NPU/export validation. Prior local XPU boolean-index discrepancy remains unresolved and is avoided in validation."
+}

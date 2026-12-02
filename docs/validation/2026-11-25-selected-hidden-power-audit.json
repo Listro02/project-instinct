@@ -1,0 +1,133 @@
+{
+  "date": "2026-11-25",
+  "scope": "selected set validation and Hidden Power check; no battles",
+  "command": "node scripts/audit_selected_hidden_power.cjs",
+  "node_version": "v24.15.0",
+  "showdown_revision": "c0845f33d381402dfcb18ce324c20a94f18af075",
+  "source_sha256": {
+    "work/team-review/2026-11-18/a-original.txt": "1f72af0ac1b51e49af820983bd34fc90c44e9d9461acfb0de8dd2ba426040367",
+    "work/team-review/2026-11-18/additional/t26-excal-balance.txt": "87d4252c3f54ed0f3b485df637c5b2442d050e3f8b49aa73d4158d614149eb4c",
+    "work/team-review/2026-11-18/expanded/10-nidomilo.txt": "a2e561b7f722ae397835873c68d86c7a6daf4c2dd7b87ce3e92c7137c97b765b",
+    "work/team-review/2026-11-18/expanded/18-blue-heaven.txt": "a39b608dcb4312522ffed5c95c0d74a59414c5cb31309db2034fc3395d209d3b",
+    "work/team-review/2026-11-18/c-original.txt": "cc577dea484c9d1374c2a652023b137ed59344baa1507eb41ee569b553dc3860",
+    "work/team-review/2026-11-18/expanded/15-sd-scizor.txt": "e2a3f0afba284650b8c7d7b63e245dfdd6c39182c94904d78f90525aeda6afd0",
+    "work/team-review/2026-11-18/expanded/11-i-crawled.txt": "dc9a09ca129a5cf77f8f996bd242c20dfee5b08538d9e81118e0f56c806b491a",
+    "work/team-review/2026-11-18/additional/t27-withering-away.txt": "febe7f238496a6c85cdc7522b304570da410e0850cc7671524951454f3d958d6",
+    "work/team-review/2026-11-18/expanded/09-uxie-zapmie.txt": "4350f88b79baada308fe0cad95bd0818ba21e84e5bc52854b43364657c1670d9",
+    "work/team-review/2026-11-18/additional/t29-hippowdon-milotic-gengar.txt": "8ec634af167a27dac6c15943ef41efc74f9f3a4ba7a9da92985e158f063d9003",
+    "work/team-review/2026-11-18/expanded/16-zapdos-ho.txt": "f2e136e8235c94ee2eb441a664cbad927d0566eed2dd163e48f7d6bc35a9dc4b",
+    "work/team-review/2026-11-18/d-original.txt": "269da048c6e54ab33cb1fb82941618c7978d07652889ab6e1605d944d3815fc2",
+    "work/team-review/2026-11-18/additional/t22-forretress-zapdos.txt": "828e5a417e7486922a7004817ec7da3090296f8cdb064b322f3f96612f9694bf",
+    "work/team-review/2026-11-18/b-original.txt": "8fbb9e957d1bdab31afc92bbc9102041f9e829c7aaf822281845910329c395c4",
+    "work/team-review/2026-11-18/expanded/19-dragonite-boom.txt": "219bd24501f98b13a387a901b4808d83345c3a58f5b795e6bb802c77ce1a9f74",
+    "work/team-review/2026-11-18/expanded/08-double-water.txt": "0360489fa6e98b9b8a4cea2554b065c9f4077a71e15a1d04a707d3309eb8b3b3",
+    "config/research/teams-v1.json": "03d3e9732708ff71fdcff44ff312c9528742e20c1ca623e94b7fcf794dff7f58",
+    "scripts/audit_selected_hidden_power.cjs": "6b4d3ee9e85c33d22233f8db09ab52b1693583f673a316dcab74d5ad88031cce"
+  },
+  "count": 17,
+  "rows": [
+    {
+      "team": "T01",
+      "species": "Zapdos",
+      "type": "Ice",
+      "power": 70
+    },
+    {
+      "team": "T26",
+      "species": "Celebi",
+      "type": "Fire",
+      "power": 70
+    },
+    {
+      "team": "T10",
+      "species": "Magnezone",
+      "type": "Fire",
+      "power": 70
+    },
+    {
+      "team": "T18",
+      "species": "Magnezone",
+      "type": "Fire",
+      "power": 70
+    },
+    {
+      "team": "T15",
+      "species": "Infernape",
+      "type": "Ice",
+      "power": 70
+    },
+    {
+      "team": "T15",
+      "species": "Rotom-Wash",
+      "type": "Ice",
+      "power": 70
+    },
+    {
+      "team": "T11",
+      "species": "Rotom-Heat",
+      "type": "Ice",
+      "power": 70
+    },
+    {
+      "team": "T27",
+      "species": "Shaymin",
+      "type": "Ice",
+      "power": 70
+    },
+    {
+      "team": "T09",
+      "species": "Zapdos",
+      "type": "Ice",
+      "power": 70
+    },
+    {
+      "team": "T29",
+      "species": "Magnezone",
+      "type": "Fire",
+      "power": 70
+    },
+    {
+      "team": "T16",
+      "species": "Zapdos",
+      "type": "Grass",
+      "power": 70
+    },
+    {
+      "team": "T16",
+      "species": "Jirachi",
+      "type": "Ground",
+      "power": 70
+    },
+    {
+      "team": "T22",
+      "species": "Zapdos",
+      "type": "Ice",
+      "power": 70
+    },
+    {
+      "team": "T22",
+      "species": "Latias",
+      "type": "Fire",
+      "power": 70
+    },
+    {
+      "team": "T02",
+      "species": "Magneton",
+      "type": "Ice",
+      "power": 70
+    },
+    {
+      "team": "T19",
+      "species": "Magnezone",
+      "type": "Grass",
+      "power": 70
+    },
+    {
+      "team": "T08",
+      "species": "Rotom-Wash",
+      "type": "Ice",
+      "power": 70
+    }
+  ],
+  "all_power_70": true
+}

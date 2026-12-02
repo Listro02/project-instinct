@@ -1,0 +1,1455 @@
+{
+  "date": "2026-11-18",
+  "method": "manual static review of collected original sets, EVs and current teacher code",
+  "purpose": "Exclusive single-group candidate assessment against user-defined A/B/C/D; not final adoption",
+  "criteria": {
+    "A": {
+      "direction": "공격과 방어를 섞은 균형형",
+      "decisions": "기술 선택과 불리한 상성에서의 교체"
+    },
+    "B": {
+      "direction": "다른 포켓몬·기술 조합의 균형형",
+      "decisions": "특정 로스터에만 의존하는지 확인"
+    },
+    "C": {
+      "direction": "공격·능력치 강화 중심",
+      "decisions": "바로 공격할지, 강화 후 공격할지 선택"
+    },
+    "D": {
+      "direction": "설치기와 교체를 활용하는 구성",
+      "decisions": "설치·제거·교체와 공격 사이의 선택"
+    }
+  },
+  "target_under_discussion": {
+    "per_group": {
+      "train": 2,
+      "development_validation": 1,
+      "final_test": 1
+    }
+  },
+  "assignment_status": "reviewer proposal, one group per included candidate; held candidate has no group",
+  "rating_definition": {
+    "적합": "팀 구조가 해당 군의 주된 판단 목적에 맞음. 정책 실행이나 전체 행동 커버리지의 검증은 아님",
+    "조건부": "가장 가까운 군은 제안하되 경계·추가 운용이 있어 확정 수량에서 제외",
+    "보류": "이번 네 군에서 주된 목적 적합성이 부족하여 모집 수량에서 제외"
+  },
+  "source_catalog": "docs/validation/2026-11-18-team-catalog.json",
+  "source_catalog_sha256": "546956248145eaff879da401c999822a9d6f87b04b619af799848805dc65c0b6",
+  "teacher_sha256": "22b3ced4996a7583eff1dcfb455b38234011ea431224a6699398fb5bfe245a40",
+  "review_script_sha256": "f95e3935b8439fc06f6c08d49ec44fbb2ed489bd8d3d3feba8b9382f739cd3f5",
+  "review_input_sha256": "4f9fcd453d807e8f0e9f4dc15eef0888f329ebdf4d20bcd867533131ec380b47",
+  "showdown_revision": "c0845f33d381402dfcb18ce324c20a94f18af075",
+  "prior_rule_checks": "All 19 passed in the source catalog; not rerun in this static review",
+  "new_battles": 0,
+  "training_started": false,
+  "counts": {
+    "total": 19,
+    "ratings": {
+      "적합": 16,
+      "조건부": 2,
+      "보류": 1
+    },
+    "groups": {
+      "A": {
+        "fit": 2,
+        "conditional": 0
+      },
+      "B": {
+        "fit": 3,
+        "conditional": 1
+      },
+      "C": {
+        "fit": 4,
+        "conditional": 1
+      },
+      "D": {
+        "fit": 7,
+        "conditional": 0
+      }
+    }
+  },
+  "d_removal_coverage": {
+    "candidates": [
+      "T04",
+      "T07",
+      "T08",
+      "T11",
+      "T12",
+      "T13",
+      "T17"
+    ],
+    "removal_capable": [],
+    "gap": "No proposed D team has Rapid Spin; installation/switching fit does not satisfy removal coverage"
+  },
+  "all_removal_capable": [
+    "T01",
+    "T09",
+    "T14"
+  ],
+  "prior_pilot": {
+    "source": "docs/validation/2026-11-18-team-candidates.json",
+    "teacher_sha256": "22b3ced4996a7583eff1dcfb455b38234011ea431224a6699398fb5bfe245a40",
+    "teams": {
+      "T01": {
+        "team_sha256": "1f72af0ac1b51e49af820983bd34fc90c44e9d9461acfb0de8dd2ba426040367",
+        "completed_battles": 6,
+        "teacher_decisions": 134,
+        "teacher_moves": {
+          "hiddenpowerice": 52,
+          "thunderbolt": 11,
+          "swordsdance": 18,
+          "earthquake": 13,
+          "ironhead": 17,
+          "firepunch": 9,
+          "surf": 3
+        },
+        "distinct_moves": 7,
+        "voluntary_switches": 3,
+        "forced_switches": 8
+      },
+      "T02": {
+        "team_sha256": "8fbb9e957d1bdab31afc92bbc9102041f9e829c7aaf822281845910329c395c4",
+        "completed_battles": 6,
+        "teacher_decisions": 114,
+        "teacher_moves": {
+          "stealthrock": 6,
+          "earthquake": 30,
+          "dragonpulse": 37,
+          "firefang": 22,
+          "thunderbolt": 5
+        },
+        "distinct_moves": 5,
+        "voluntary_switches": 0,
+        "forced_switches": 14
+      },
+      "T03": {
+        "team_sha256": "cc577dea484c9d1374c2a652023b137ed59344baa1507eb41ee569b553dc3860",
+        "completed_battles": 6,
+        "teacher_decisions": 103,
+        "teacher_moves": {
+          "stealthrock": 6,
+          "explosion": 11,
+          "outrage": 14,
+          "earthquake": 2,
+          "crunch": 2,
+          "dragondance": 18,
+          "firepunch": 6,
+          "icefang": 4,
+          "swordsdance": 4,
+          "drillpeck": 5,
+          "waterfall": 4,
+          "aquatail": 3
+        },
+        "distinct_moves": 12,
+        "voluntary_switches": 0,
+        "forced_switches": 24
+      },
+      "T04": {
+        "team_sha256": "269da048c6e54ab33cb1fb82941618c7978d07652889ab6e1605d944d3815fc2",
+        "completed_battles": 6,
+        "teacher_decisions": 201,
+        "teacher_moves": {
+          "spikes": 6,
+          "stealthrock": 6,
+          "icywind": 106,
+          "dracometeor": 17,
+          "closecombat": 1,
+          "overheat": 13,
+          "superpower": 5,
+          "explosion": 2,
+          "thunderbolt": 15,
+          "fireblast": 3,
+          "earthpower": 1
+        },
+        "distinct_moves": 11,
+        "voluntary_switches": 7,
+        "forced_switches": 19
+      }
+    }
+  },
+  "candidates": [
+    {
+      "id": "T01",
+      "group": "A",
+      "fit": "적합",
+      "basis": "Zapdos·Celebi·Starmie의 내구·회복과 Choice Band Tyranitar·Swords Dance Rhyperior의 공격을 함께 갖춘다. 원래 A의 기술 선택·불리한 상성 교체를 검토할 균형형 기준으로 유지할 수 있다.",
+      "evidence": [
+        [
+          "Zapdos",
+          "Roost"
+        ],
+        [
+          "Celebi",
+          "Recover"
+        ],
+        [
+          "Starmie",
+          "Rapid Spin"
+        ],
+        [
+          "Rhyperior",
+          "Swords Dance"
+        ]
+      ],
+      "caveat": "설치·제거·강화 기능도 있지만 주된 균형형 역할로 A 한 군에 둔다. T09와 네 종 및 Starmie 세트가 같아 두 팀만으로 A의 다양성이 충분하지 않다.",
+      "teacher": "원래 6전에서 자발 교체 3회·Swords Dance 18회가 있었으나 회복·Thunder Wave는 선택되지 않았다. 구조적 적합성과 지원 행동 모방 가능성을 구분한다.",
+      "next": "A의 기준 후보 유지. 추가 A 후보는 Zapdos·Starmie를 필수로 요구하지 말고 다른 균형형도 조사.",
+      "name": "Rhyperior + Celebi ZapMie",
+      "source": "https://pokepast.es/47f6e794a017744d",
+      "source_forum": "https://www.smogon.com/forums/threads/dpp-ou-sample-teams-v2.3767939/",
+      "authors": "Philip7086; Excal revamp; Fakes edit",
+      "original_baseline": "A",
+      "team_file": "work/team-review/2026-11-18/a-original.txt",
+      "sha256": "1f72af0ac1b51e49af820983bd34fc90c44e9d9461acfb0de8dd2ba426040367",
+      "roster": [
+        "Zapdos",
+        "Celebi",
+        "Starmie",
+        "Tyranitar",
+        "Rhyperior",
+        "Jirachi"
+      ],
+      "features": {
+        "setup": [
+          {
+            "species": "Rhyperior",
+            "move": "Swords Dance"
+          }
+        ],
+        "hazards": [
+          {
+            "species": "Celebi",
+            "move": "Stealth Rock"
+          }
+        ],
+        "removal": [
+          {
+            "species": "Starmie",
+            "move": "Rapid Spin"
+          }
+        ],
+        "pivots": [],
+        "phazing": []
+      },
+      "split": "unassigned"
+    },
+    {
+      "id": "T02",
+      "group": "B",
+      "fit": "적합",
+      "basis": "Hippowdon·Gliscor·Latias의 내구, Jirachi의 Wish 지원, Magneton의 공격이 결합된 방어 비중 높은 균형형이다. A의 ZapMie·Rhyperior 조합과 포켓몬·기술 구성이 다르므로 B 기준 후보로 타당하다.",
+      "evidence": [
+        [
+          "Hippowdon",
+          "Slack Off"
+        ],
+        [
+          "Jirachi",
+          "Wish"
+        ],
+        [
+          "Gliscor",
+          "Roost"
+        ],
+        [
+          "Magneton",
+          "Thunderbolt"
+        ]
+      ],
+      "caveat": "B는 Mag를 의무로 하는 군이 아니다. 이 팀의 지원·회복·고정 피해 의존도가 높다는 점을 별도로 남긴다. Stealth Rock·Roar가 있다는 이유만으로 D에 중복 배정하지 않는다.",
+      "teacher": "원래 6전에서 자발 교체 0회, 회복·Wish·Protect·Toxic·Seismic Toss 선택 0회였다. 현재 교사로는 원문 운영의 상당 부분이 행동 라벨에 나타나지 않을 위험이 크다.",
+      "next": "구조상 B 기준으로 유지하되, 현재 교사 학습용 채택 여부는 지원 행동 한계를 고려해 별도로 결정.",
+      "name": "Double Ground Mag Balance",
+      "source": "https://pokepast.es/894af897a657f7fa",
+      "source_forum": "https://www.smogon.com/forums/threads/dpp-ou-sample-teams-v2.3767939/",
+      "authors": "crayon pop",
+      "original_baseline": "B",
+      "team_file": "work/team-review/2026-11-18/b-original.txt",
+      "sha256": "8fbb9e957d1bdab31afc92bbc9102041f9e829c7aaf822281845910329c395c4",
+      "roster": [
+        "Hippowdon",
+        "Jirachi",
+        "Magneton",
+        "Gliscor",
+        "Clefable",
+        "Latias"
+      ],
+      "features": {
+        "setup": [],
+        "hazards": [
+          {
+            "species": "Hippowdon",
+            "move": "Stealth Rock"
+          }
+        ],
+        "removal": [],
+        "pivots": [],
+        "phazing": [
+          {
+            "species": "Hippowdon",
+            "move": "Roar"
+          }
+        ]
+      },
+      "split": "unassigned"
+    },
+    {
+      "id": "T03",
+      "group": "C",
+      "fit": "적합",
+      "basis": "Gyarados·Dragonite·Tyranitar의 Dragon Dance, Metagross의 Agility, Empoleon의 Swords Dance로 공격과 강화의 선택을 여러 포켓몬에서 다룰 수 있다.",
+      "evidence": [
+        [
+          "Gyarados",
+          "Dragon Dance"
+        ],
+        [
+          "Dragonite",
+          "Dragon Dance"
+        ],
+        [
+          "Tyranitar",
+          "Dragon Dance"
+        ],
+        [
+          "Metagross",
+          "Agility"
+        ],
+        [
+          "Empoleon",
+          "Swords Dance"
+        ]
+      ],
+      "caveat": "Azelf의 Stealth Rock은 지원 수단이고 강화 공격이 C 소속의 주된 근거다. Explosion의 자멸 비용과 선제기·실제 속도 변화는 교사가 정밀 평가하지 않는다.",
+      "teacher": "원래 6전에서 Dragon Dance 18회·Swords Dance 4회가 실제 선택됐다. 자발 교체는 0회였으므로 교체 다양성을 보장하는 팀으로 해석하지 않는다.",
+      "next": "C의 기준 후보 유지. 현재 네 기준 팀 중 공격/강화 행동 라벨이 확인된 대표 후보.",
+      "name": "Azelf + Triple DD + Swords Dance Empoleon",
+      "source": "https://pokepast.es/21c8fb9054102af8",
+      "source_forum": "https://www.smogon.com/forums/threads/dpp-ou-sample-teams-v2.3767939/",
+      "authors": "Excal",
+      "original_baseline": "C",
+      "team_file": "work/team-review/2026-11-18/c-original.txt",
+      "sha256": "cc577dea484c9d1374c2a652023b137ed59344baa1507eb41ee569b553dc3860",
+      "roster": [
+        "Azelf",
+        "Gyarados",
+        "Dragonite",
+        "Tyranitar",
+        "Metagross",
+        "Empoleon"
+      ],
+      "features": {
+        "setup": [
+          {
+            "species": "Gyarados",
+            "move": "Dragon Dance"
+          },
+          {
+            "species": "Dragonite",
+            "move": "Dragon Dance"
+          },
+          {
+            "species": "Tyranitar",
+            "move": "Dragon Dance"
+          },
+          {
+            "species": "Metagross",
+            "move": "Agility"
+          },
+          {
+            "species": "Empoleon",
+            "move": "Swords Dance"
+          }
+        ],
+        "hazards": [
+          {
+            "species": "Azelf",
+            "move": "Stealth Rock"
+          }
+        ],
+        "removal": [],
+        "pivots": [],
+        "phazing": []
+      },
+      "split": "unassigned"
+    },
+    {
+      "id": "T04",
+      "group": "D",
+      "fit": "적합",
+      "basis": "Skarmory가 Stealth Rock·Spikes를 제공하고 Scizor·Infernape의 U-turn이 교체와 공격을 연결한다. 설치와 교체 활용이라는 D의 핵심에 맞는다.",
+      "evidence": [
+        [
+          "Skarmory",
+          "Stealth Rock"
+        ],
+        [
+          "Skarmory",
+          "Spikes"
+        ],
+        [
+          "Scizor",
+          "U-turn"
+        ],
+        [
+          "Infernape",
+          "U-turn"
+        ]
+      ],
+      "caveat": "설치기 제거 기술이 없다. D의 설치·제거·교체 전부를 이 팀 하나로 검토할 수는 없다. 제거까지 각 팀에 필수로 요구한다면 조건부로 낮춰야 한다.",
+      "teacher": "원래 6전에서 두 설치기 각각 6회와 자발 교체 7회가 있었지만 U-turn·Trick은 0회였다. 기술 선택 175회 중 Icy Wind 106회로 편중됐다.",
+      "next": "D 기준 후보 유지. 제거 가능 팀을 별도로 확보하고 원래 정책의 U-turn·편중 문제는 팀 분류와 분리해 검토.",
+      "name": "Skarmory Lead + Infernape",
+      "source": "https://pokepast.es/c907e0088d9e9678",
+      "source_forum": "https://www.smogon.com/forums/threads/dpp-ou-sample-teams-v2.3767939/",
+      "authors": "Sakito; Student of Sinnoh revamp",
+      "original_baseline": "D",
+      "team_file": "work/team-review/2026-11-18/d-original.txt",
+      "sha256": "269da048c6e54ab33cb1fb82941618c7978d07652889ab6e1605d944d3815fc2",
+      "roster": [
+        "Skarmory",
+        "Heatran",
+        "Rotom-Heat",
+        "Scizor",
+        "Infernape",
+        "Latias"
+      ],
+      "features": {
+        "setup": [],
+        "hazards": [
+          {
+            "species": "Skarmory",
+            "move": "Spikes"
+          },
+          {
+            "species": "Skarmory",
+            "move": "Stealth Rock"
+          }
+        ],
+        "removal": [],
+        "pivots": [
+          {
+            "species": "Scizor",
+            "move": "U-turn"
+          },
+          {
+            "species": "Infernape",
+            "move": "U-turn"
+          }
+        ],
+        "phazing": []
+      },
+      "split": "unassigned"
+    },
+    {
+      "id": "T05",
+      "group": "B",
+      "fit": "조건부",
+      "basis": "특방에 투자한 Metagross(HP 252·SpD 180 EV), Flygon의 U-turn, Gengar의 Substitute/Pain Split, Magnezone의 지원을 갖춰 공격과 일부 방어·교체를 혼합한다. A와 다른 로스터라는 점에서 B의 경계 후보로만 둔다.",
+      "evidence": [
+        [
+          "Metagross",
+          "Stealth Rock"
+        ],
+        [
+          "Flygon",
+          "U-turn"
+        ],
+        [
+          "Gengar",
+          "Substitute"
+        ],
+        [
+          "Gengar",
+          "Pain Split"
+        ]
+      ],
+      "caveat": "Metagross 외 대부분이 공격·속도에 크게 투자하고 내구·반복 회복의 비중은 원래 균형형보다 작다. Magnezone이 있다는 이유로 B 적합을 확정하지 않는다. Tyranitar의 Dragon Dance 한 개만으로 C 중심 팀으로 분류하지 않는다.",
+      "teacher": "Substitute/Pain Split·Magnet Rise·Healing Wish·구속 특성의 운용을 직접 평가하지 않는다. 신규 대전으로 행동을 확인한 적은 없다.",
+      "next": "B의 확정 수량에 세지 않고, 더 명확한 균형형 대안과 원문 운영을 비교한 뒤 유지 여부 판단.",
+      "name": "SubSplit Gengar + Magnezone",
+      "source": "https://pokepast.es/27aa68f16cecfa7c",
+      "source_forum": "https://www.smogon.com/forums/threads/dpp-ou-sample-teams-v2.3767939/",
+      "authors": "Student of Sinnoh",
+      "original_baseline": null,
+      "team_file": "work/team-review/2026-11-18/expanded/05-gengar-magnezone.txt",
+      "sha256": "47f574d67baaa1cfa164f24bc751450800353f086d2037405f0da194f4eae009",
+      "roster": [
+        "Latias",
+        "Flygon",
+        "Magnezone",
+        "Metagross",
+        "Gengar",
+        "Tyranitar"
+      ],
+      "features": {
+        "setup": [
+          {
+            "species": "Tyranitar",
+            "move": "Dragon Dance"
+          }
+        ],
+        "hazards": [
+          {
+            "species": "Metagross",
+            "move": "Stealth Rock"
+          }
+        ],
+        "removal": [],
+        "pivots": [
+          {
+            "species": "Flygon",
+            "move": "U-turn"
+          }
+        ],
+        "phazing": []
+      },
+      "split": "unassigned"
+    },
+    {
+      "id": "T06",
+      "group": null,
+      "fit": "보류",
+      "basis": "Empoleon·Kingdra·Gyarados 등의 즉시 공격과 Choice 도구 운용이 중심이다. 강화기가 없고 설치는 Metagross의 Stealth Rock 하나이며, 반복적인 방어·회복 조합은 기존 균형형보다 약하다.",
+      "evidence": [
+        [
+          "Kingdra",
+          "Hydro Pump"
+        ],
+        [
+          "Gyarados",
+          "Waterfall"
+        ],
+        [
+          "Metagross",
+          "Stealth Rock"
+        ],
+        [
+          "Latias",
+          "Healing Wish"
+        ]
+      ],
+      "caveat": "합법적이고 완성된 공격형 팀이지만 현재 네 구성군 중 어느 군의 목적도 뚜렷하게 대표하지 못한다. Water Spam을 C의 강화 중심 팀이나 D의 설치 중심 팀으로 억지 배정하지 않는다.",
+      "teacher": "일반 공격 라벨은 얻을 수 있으나 그것만으로 네 구성군의 목적 적합성이 생기지는 않는다. 팀 자체의 강도가 낮다는 판정이 아니다.",
+      "next": "이번 네 구성군 모집에서는 보류하고 그 자리를 목적이 더 명확한 균형형 또는 제거 가능 D 팀 조사로 보완.",
+      "name": "Empoleon Lead Specs Kingdra Water Spam",
+      "source": "https://pokepast.es/1ae4374fc842887d",
+      "source_forum": "https://www.smogon.com/forums/threads/dpp-ou-sample-teams-v2.3767939/",
+      "authors": "BKC",
+      "original_baseline": null,
+      "team_file": "work/team-review/2026-11-18/expanded/06-water-spam.txt",
+      "sha256": "206efe163e99d9451288ad5bcd9bd3be3eda90d770c34d781bdf97951d131c52",
+      "roster": [
+        "Empoleon",
+        "Kingdra",
+        "Gyarados",
+        "Metagross",
+        "Latias",
+        "Tyranitar"
+      ],
+      "features": {
+        "setup": [],
+        "hazards": [
+          {
+            "species": "Metagross",
+            "move": "Stealth Rock"
+          }
+        ],
+        "removal": [],
+        "pivots": [],
+        "phazing": []
+      },
+      "split": "unassigned"
+    },
+    {
+      "id": "T07",
+      "group": "D",
+      "fit": "적합",
+      "basis": "Skarmory의 Stealth Rock·Spikes를 중심으로 Gengar와 공격수들을 결합한 구성이다. Tyranitar의 Dragon Dance도 있지만 복수 설치 수단과 설치 피해 활용을 주된 D 근거로 본다.",
+      "evidence": [
+        [
+          "Skarmory",
+          "Stealth Rock"
+        ],
+        [
+          "Skarmory",
+          "Spikes"
+        ],
+        [
+          "Gengar",
+          "Shadow Ball"
+        ],
+        [
+          "Jirachi",
+          "Doom Desire"
+        ]
+      ],
+      "caveat": "제거기와 U-turn·Roar·Whirlwind는 없다. 교체 판단은 일반 교체에 의존하며 Doom Desire의 지연 타격이라는 추가 요소가 있다.",
+      "teacher": "설치 분기는 있으나 Doom Desire의 미래 가치·상태이상·Healing Wish·Trick의 운용 가치를 직접 평가하지 않는다.",
+      "next": "D 후보로 유지. 제거와 교체 수단이 더 풍부한 다른 후보와 비교.",
+      "name": "Mixed Flygon + Doom Desire Jirachi",
+      "source": "https://pokepast.es/cda4a09aefd3fd2a",
+      "source_forum": "https://www.smogon.com/forums/threads/dpp-ou-sample-teams-v2.3767939/",
+      "authors": "BKC",
+      "original_baseline": null,
+      "team_file": "work/team-review/2026-11-18/expanded/07-doom-desire.txt",
+      "sha256": "a4b8357c7a9edfdbe7c5881afa481913e4852348f8429b67e07a38fd454a6b5b",
+      "roster": [
+        "Skarmory",
+        "Gengar",
+        "Jirachi",
+        "Flygon",
+        "Latias",
+        "Tyranitar"
+      ],
+      "features": {
+        "setup": [
+          {
+            "species": "Tyranitar",
+            "move": "Dragon Dance"
+          }
+        ],
+        "hazards": [
+          {
+            "species": "Skarmory",
+            "move": "Stealth Rock"
+          },
+          {
+            "species": "Skarmory",
+            "move": "Spikes"
+          }
+        ],
+        "removal": [],
+        "pivots": [],
+        "phazing": []
+      },
+      "split": "unassigned"
+    },
+    {
+      "id": "T08",
+      "group": "D",
+      "fit": "적합",
+      "basis": "Skarmory가 Stealth Rock·Spikes를 제공하고 여러 Choice 공격수와 Rotom-Wash를 결합한다. Suicune의 Calm Mind가 있으나 전체를 강화 중심 C보다 설치 활용 D로 판단한다.",
+      "evidence": [
+        [
+          "Skarmory",
+          "Stealth Rock"
+        ],
+        [
+          "Skarmory",
+          "Spikes"
+        ],
+        [
+          "Suicune",
+          "Calm Mind"
+        ],
+        [
+          "Rotom-Wash",
+          "Trick"
+        ]
+      ],
+      "caveat": "제거기·U-turn·강제교체기는 없다. Choice 도구의 기술 고정과 일반 교체 운용에 따라 실제 D 판단 분포가 달라질 수 있다.",
+      "teacher": "일반 공격·설치·조건부 Calm Mind 분기는 가능하지만 Choice 도구·Protect·Trick의 전략적 가치를 충분히 평가하지 않는다.",
+      "next": "D 후보로 유지. 설치기 제거·교체 유형의 부족은 별도 후보로 보완.",
+      "name": "Double Water",
+      "source": "https://pokepast.es/8a2a39746a1d6e46",
+      "source_forum": "https://www.smogon.com/forums/threads/dpp-ou-sample-teams-v2.3767939/",
+      "authors": "Pkel SweeTforU",
+      "original_baseline": null,
+      "team_file": "work/team-review/2026-11-18/expanded/08-double-water.txt",
+      "sha256": "0360489fa6e98b9b8a4cea2554b065c9f4077a71e15a1d04a707d3309eb8b3b3",
+      "roster": [
+        "Skarmory",
+        "Dragonite",
+        "Suicune",
+        "Rotom-Wash",
+        "Swampert",
+        "Heatran"
+      ],
+      "features": {
+        "setup": [
+          {
+            "species": "Suicune",
+            "move": "Calm Mind"
+          }
+        ],
+        "hazards": [
+          {
+            "species": "Skarmory",
+            "move": "Stealth Rock"
+          },
+          {
+            "species": "Skarmory",
+            "move": "Spikes"
+          }
+        ],
+        "removal": [],
+        "pivots": [],
+        "phazing": []
+      },
+      "split": "unassigned"
+    },
+    {
+      "id": "T09",
+      "group": "A",
+      "fit": "적합",
+      "basis": "Zapdos·Starmie의 내구·회복, Tyranitar·Swampert의 공격, Uxie·Jirachi의 지원으로 공격과 방어를 혼합한다. 원래 A와 가까운 균형형이다.",
+      "evidence": [
+        [
+          "Uxie",
+          "U-turn"
+        ],
+        [
+          "Starmie",
+          "Rapid Spin"
+        ],
+        [
+          "Starmie",
+          "Recover"
+        ],
+        [
+          "Zapdos",
+          "Roost"
+        ]
+      ],
+      "caveat": "원래 A와 네 종 및 Starmie 세트가 같아서 ‘다른 조합의 균형형’ B를 채우는 데 사용하지 않는다. A 안의 새 팀 전이도 가까운 코어라는 한계를 남긴다.",
+      "teacher": "회복·Trick·마비·U-turn 효과를 직접 평가하지 않는다. Rapid Spin은 제거 분기의 대상이지만 실제 선택은 미측정이다.",
+      "next": "A 후보 유지. 원본·변형 관계를 추가 확인한 뒤 데이터 분할 검토.",
+      "name": "TrickScarf Uxie ZapMie",
+      "source": "https://pokepast.es/b811cb4727ce6a21",
+      "source_forum": "https://www.smogon.com/forums/threads/dpp-ou-sample-teams-v2.3767939/",
+      "authors": "Tamahome; Kristyl edit",
+      "original_baseline": null,
+      "team_file": "work/team-review/2026-11-18/expanded/09-uxie-zapmie.txt",
+      "sha256": "4350f88b79baada308fe0cad95bd0818ba21e84e5bc52854b43364657c1670d9",
+      "roster": [
+        "Uxie",
+        "Tyranitar",
+        "Starmie",
+        "Swampert",
+        "Zapdos",
+        "Jirachi"
+      ],
+      "features": {
+        "setup": [],
+        "hazards": [
+          {
+            "species": "Uxie",
+            "move": "Stealth Rock"
+          }
+        ],
+        "removal": [
+          {
+            "species": "Starmie",
+            "move": "Rapid Spin"
+          }
+        ],
+        "pivots": [
+          {
+            "species": "Uxie",
+            "move": "U-turn"
+          },
+          {
+            "species": "Zapdos",
+            "move": "U-turn"
+          }
+        ],
+        "phazing": []
+      },
+      "split": "unassigned"
+    },
+    {
+      "id": "T10",
+      "group": "B",
+      "fit": "적합",
+      "basis": "Bronzong·Nidoqueen·Milotic 등의 내구와 Latias·Clefable의 Calm Mind 공격을 결합한다. T01/T09와 공통 종이 없어 균형형을 다른 로스터에서 검토한다는 B 목적에 맞는다.",
+      "evidence": [
+        [
+          "Milotic",
+          "Recover"
+        ],
+        [
+          "Latias",
+          "Calm Mind"
+        ],
+        [
+          "Clefable",
+          "Calm Mind"
+        ],
+        [
+          "Nidoqueen",
+          "Toxic Spikes"
+        ]
+      ],
+      "caveat": "여러 포켓몬이 내구에 투자하고 회복·지원이 함께 중요하므로 강화기가 둘 있다는 이유만으로 C로 옮기지 않는다. 두 설치 수단만으로 D로 옮기지도 않는다.",
+      "teacher": "Calm Mind는 조건부 강화 분기 대상이지만 회복·Haze·독·Protect·구속 특성의 가치는 직접 평가하지 않는다.",
+      "next": "B 후보 유지. 교사의 지원 행동 제한은 명시하고 결과를 해석.",
+      "name": "NidoMilo + Calm Mind Clef Mag Balance",
+      "source": "https://pokepast.es/ff31d647b6bf3a6a",
+      "source_forum": "https://www.smogon.com/forums/threads/dpp-ou-sample-teams-v2.3767939/",
+      "authors": "crayon pop",
+      "original_baseline": null,
+      "team_file": "work/team-review/2026-11-18/expanded/10-nidomilo.txt",
+      "sha256": "a2e561b7f722ae397835873c68d86c7a6daf4c2dd7b87ce3e92c7137c97b765b",
+      "roster": [
+        "Bronzong",
+        "Nidoqueen",
+        "Magnezone",
+        "Milotic",
+        "Latias",
+        "Clefable"
+      ],
+      "features": {
+        "setup": [
+          {
+            "species": "Latias",
+            "move": "Calm Mind"
+          },
+          {
+            "species": "Clefable",
+            "move": "Calm Mind"
+          }
+        ],
+        "hazards": [
+          {
+            "species": "Bronzong",
+            "move": "Stealth Rock"
+          },
+          {
+            "species": "Nidoqueen",
+            "move": "Toxic Spikes"
+          }
+        ],
+        "removal": [],
+        "pivots": [],
+        "phazing": []
+      },
+      "split": "unassigned"
+    },
+    {
+      "id": "T11",
+      "group": "D",
+      "fit": "적합",
+      "basis": "Stealth Rock·Spikes·Toxic Spikes 세 설치 수단과 Tyranitar/Nidoqueen의 Roar·Skarmory의 Whirlwind가 결합된다. 설치 후 교체를 유도하는 판단을 다룰 구조가 뚜렷하다.",
+      "evidence": [
+        [
+          "Tyranitar",
+          "Stealth Rock"
+        ],
+        [
+          "Skarmory",
+          "Spikes"
+        ],
+        [
+          "Nidoqueen",
+          "Toxic Spikes"
+        ],
+        [
+          "Tyranitar",
+          "Roar"
+        ],
+        [
+          "Skarmory",
+          "Whirlwind"
+        ],
+        [
+          "Nidoqueen",
+          "Roar"
+        ]
+      ],
+      "caveat": "출처의 Semi-Stall이라는 이름만으로 제외하지 않는다. 사용자의 D에는 공격형이라는 제한이 없다. 제거기는 없고 Wish·회복·소모전 의존도가 높다.",
+      "teacher": "Roar·Whirlwind·Wish·Protect·고정 피해의 전략을 직접 평가하지 않는다. 설치 후 강제교체 운용이 실제 행동 라벨로 생긴다고 보장하지 못한다.",
+      "next": "D 구조 후보로 재편입. 현재 교사의 모방 데이터용으로는 주의가 큰 후보이며 제거 공백은 보완 필요.",
+      "name": "I Crawled",
+      "source": "https://pokepast.es/465e02ce29a9f2a2",
+      "source_forum": "https://www.smogon.com/forums/threads/dpp-ou-sample-teams-v2.3767939/",
+      "authors": "BKC",
+      "original_baseline": null,
+      "team_file": "work/team-review/2026-11-18/expanded/11-i-crawled.txt",
+      "sha256": "dc9a09ca129a5cf77f8f996bd242c20dfee5b08538d9e81118e0f56c806b491a",
+      "roster": [
+        "Tyranitar",
+        "Skarmory",
+        "Nidoqueen",
+        "Clefable",
+        "Jirachi",
+        "Rotom-Heat"
+      ],
+      "features": {
+        "setup": [],
+        "hazards": [
+          {
+            "species": "Tyranitar",
+            "move": "Stealth Rock"
+          },
+          {
+            "species": "Skarmory",
+            "move": "Spikes"
+          },
+          {
+            "species": "Nidoqueen",
+            "move": "Toxic Spikes"
+          }
+        ],
+        "removal": [],
+        "pivots": [],
+        "phazing": [
+          {
+            "species": "Tyranitar",
+            "move": "Roar"
+          },
+          {
+            "species": "Skarmory",
+            "move": "Whirlwind"
+          },
+          {
+            "species": "Nidoqueen",
+            "move": "Roar"
+          }
+        ]
+      },
+      "split": "unassigned"
+    },
+    {
+      "id": "T12",
+      "group": "D",
+      "fit": "적합",
+      "basis": "Hippowdon의 Stealth Rock/Roar, Skarmory의 Spikes/Whirlwind와 여러 회복 수단을 결합한다. 단순 균형형 B보다 반복 설치·교체 활용을 D 소속의 주된 이유로 본다.",
+      "evidence": [
+        [
+          "Hippowdon",
+          "Stealth Rock"
+        ],
+        [
+          "Hippowdon",
+          "Roar"
+        ],
+        [
+          "Skarmory",
+          "Spikes"
+        ],
+        [
+          "Skarmory",
+          "Whirlwind"
+        ]
+      ],
+      "caveat": "제거기는 없다. T11과 네 종이 겹치며 회복·마비·RestTalk의 비중이 커 독립성과 상태 다양성을 함께 검토해야 한다.",
+      "teacher": "회복·상태이상·강제교체·RestTalk를 전략적으로 평가하지 않는다. 실제 반복 교체와 장기전 길이는 신규 측정하지 않았다.",
+      "next": "D 구조 후보로 재편입. T11과 함께 자동 채택하지 말고 유사성과 교사 적합성을 비교.",
+      "name": "Standard Hippo",
+      "source": "https://pokepast.es/4584054e0ddee773",
+      "source_forum": "https://www.smogon.com/forums/threads/dpp-ou-sample-teams-v2.3767939/",
+      "authors": "Excal",
+      "original_baseline": null,
+      "team_file": "work/team-review/2026-11-18/expanded/12-standard-hippo.txt",
+      "sha256": "1ba0ab31e91b877286eb4b97595ea4ff3c51073fbbabf7defea288cc4be778c8",
+      "roster": [
+        "Hippowdon",
+        "Latias",
+        "Skarmory",
+        "Clefable",
+        "Rotom-Heat",
+        "Jirachi"
+      ],
+      "features": {
+        "setup": [],
+        "hazards": [
+          {
+            "species": "Hippowdon",
+            "move": "Stealth Rock"
+          },
+          {
+            "species": "Skarmory",
+            "move": "Spikes"
+          }
+        ],
+        "removal": [],
+        "pivots": [],
+        "phazing": [
+          {
+            "species": "Hippowdon",
+            "move": "Roar"
+          },
+          {
+            "species": "Skarmory",
+            "move": "Whirlwind"
+          }
+        ]
+      },
+      "split": "unassigned"
+    },
+    {
+      "id": "T13",
+      "group": "D",
+      "fit": "적합",
+      "basis": "Bronzong의 Stealth Rock, Skarmory의 Spikes/Whirlwind, Gliscor의 Taunt와 여러 회복 수단을 결합한다. 설치 피해와 교체·방해 운영을 검토할 수 있는 D 구조다.",
+      "evidence": [
+        [
+          "Bronzong",
+          "Stealth Rock"
+        ],
+        [
+          "Skarmory",
+          "Spikes"
+        ],
+        [
+          "Skarmory",
+          "Whirlwind"
+        ],
+        [
+          "Gliscor",
+          "Taunt"
+        ]
+      ],
+      "caveat": "제거기가 없고 Encore·Knock Off·Toxic·회복 의존성이 크다. 장기전 계열이라는 이유 자체는 D 부적합 사유가 아니다.",
+      "teacher": "강제교체·Encore·Taunt·회복·고정 피해를 전략적으로 평가하지 않는다. 원문의 설치·교체 운영을 현재 교사가 재현한다고 가정하지 않는다.",
+      "next": "D 구조 후보로 재편입. 다른 D 후보와 지원·교체 수단 차이를 비교.",
+      "name": "Tyranitar + Gliscor Superman",
+      "source": "https://pokepast.es/7274b5a44ad767b1",
+      "source_forum": "https://www.smogon.com/forums/threads/dpp-ou-sample-teams-v2.3767939/",
+      "authors": "ABR; Pideous revamp",
+      "original_baseline": null,
+      "team_file": "work/team-review/2026-11-18/expanded/13-superman.txt",
+      "sha256": "2cf872fa48b454e73e0014b8e9e663d8494622b6923cb9918aaececfbd8fac3d",
+      "roster": [
+        "Latias",
+        "Bronzong",
+        "Skarmory",
+        "Gliscor",
+        "Clefable",
+        "Tyranitar"
+      ],
+      "features": {
+        "setup": [],
+        "hazards": [
+          {
+            "species": "Bronzong",
+            "move": "Stealth Rock"
+          },
+          {
+            "species": "Skarmory",
+            "move": "Spikes"
+          }
+        ],
+        "removal": [],
+        "pivots": [],
+        "phazing": [
+          {
+            "species": "Skarmory",
+            "move": "Whirlwind"
+          }
+        ]
+      },
+      "split": "unassigned"
+    },
+    {
+      "id": "T14",
+      "group": "C",
+      "fit": "조건부",
+      "basis": "Jirachi의 Calm Mind와 Dragonite의 Dragon Dance가 있어 공격과 강화의 선택을 제공한다. 공격수와 Rapid Spin Starmie도 갖지만 C를 단일 주된 소속으로 제안한다.",
+      "evidence": [
+        [
+          "Jirachi",
+          "Calm Mind"
+        ],
+        [
+          "Dragonite",
+          "Dragon Dance"
+        ],
+        [
+          "Bronzong",
+          "Trick Room"
+        ],
+        [
+          "Starmie",
+          "Rapid Spin"
+        ]
+      ],
+      "caveat": "Trick Room·Macho Brace·Gyro Ball이 추가 속도 운용을 요구한다. 제거기가 있다는 이유로 D에 옮기면 원래 강화·속도 조작 중심을 놓친다.",
+      "teacher": "Trick Room의 속도 반전과 Gyro Ball 위력을 상황별로 평가하지 않는다. 원래 세트를 보존한 채 이 추가 요소를 허용할지 검토가 필요하다.",
+      "next": "C 확정 수량에 세지 않는 예비 후보. 현재의 더 직접적인 강화 팀보다 우선순위를 낮춤.",
+      "name": "OTR Bronzong + Choice Band Tyranitar Offense",
+      "source": "https://pokepast.es/61e17abc97da45dc",
+      "source_forum": "https://www.smogon.com/forums/threads/dpp-ou-sample-teams.3687351/",
+      "authors": "crayon pop",
+      "original_baseline": null,
+      "team_file": "work/team-review/2026-11-18/expanded/14-otr-bronzong.txt",
+      "sha256": "c19704bd50938b08c4afe845556741b80916614610f5dab2871e7f7bd008c31c",
+      "roster": [
+        "Empoleon",
+        "Jirachi",
+        "Starmie",
+        "Bronzong",
+        "Tyranitar",
+        "Dragonite"
+      ],
+      "features": {
+        "setup": [
+          {
+            "species": "Jirachi",
+            "move": "Calm Mind"
+          },
+          {
+            "species": "Dragonite",
+            "move": "Dragon Dance"
+          }
+        ],
+        "hazards": [
+          {
+            "species": "Empoleon",
+            "move": "Stealth Rock"
+          }
+        ],
+        "removal": [
+          {
+            "species": "Starmie",
+            "move": "Rapid Spin"
+          }
+        ],
+        "pivots": [],
+        "phazing": []
+      },
+      "split": "unassigned"
+    },
+    {
+      "id": "T15",
+      "group": "C",
+      "fit": "적합",
+      "basis": "Scizor가 Swords Dance·Bullet Punch·Brick Break·Roost를 함께 갖고 다른 공격수들이 지원한다. 공격과 강화 중 선택하는 상황이 명시되어 C에 맞는다.",
+      "evidence": [
+        [
+          "Scizor",
+          "Swords Dance"
+        ],
+        [
+          "Scizor",
+          "Bullet Punch"
+        ],
+        [
+          "Scizor",
+          "Brick Break"
+        ],
+        [
+          "Scizor",
+          "Roost"
+        ]
+      ],
+      "caveat": "강화 판단은 Scizor 한 마리에 한정된다. 여러 강화 포켓몬을 의무로 정한 것은 아니므로 구조상 적합으로 보되 T03/T16과 같은 판단 빈도를 기대하지 않는다.",
+      "teacher": "Swords Dance 분기는 가능하지만 Roost·선제기·Custap Berry·Trick·Grass Knot의 가치는 충분히 평가하지 않는다. 실제 강화 선택 빈도는 미측정이다.",
+      "next": "C 후보 유지. 여러 강화 공격수 팀과 구분하여 강화 행동이 한 포켓몬에 집중되는 한계를 기록.",
+      "name": "Metagross + Swords Dance Scizor Offense",
+      "source": "https://pokepast.es/581711bc6989f34a",
+      "source_forum": "https://www.smogon.com/forums/threads/dpp-ou-sample-teams.3687351/",
+      "authors": "Vay",
+      "original_baseline": null,
+      "team_file": "work/team-review/2026-11-18/expanded/15-sd-scizor.txt",
+      "sha256": "e2a3f0afba284650b8c7d7b63e245dfdd6c39182c94904d78f90525aeda6afd0",
+      "roster": [
+        "Metagross",
+        "Scizor",
+        "Tyranitar",
+        "Infernape",
+        "Rotom-Wash",
+        "Latias"
+      ],
+      "features": {
+        "setup": [
+          {
+            "species": "Scizor",
+            "move": "Swords Dance"
+          }
+        ],
+        "hazards": [
+          {
+            "species": "Tyranitar",
+            "move": "Stealth Rock"
+          }
+        ],
+        "removal": [],
+        "pivots": [],
+        "phazing": []
+      },
+      "split": "unassigned"
+    },
+    {
+      "id": "T16",
+      "group": "C",
+      "fit": "적합",
+      "basis": "Gyarados·Tyranitar의 Dragon Dance, Zapdos의 Agility, Jirachi의 Calm Mind로 여러 공격수에게 강화와 공격 선택이 있다.",
+      "evidence": [
+        [
+          "Gyarados",
+          "Dragon Dance"
+        ],
+        [
+          "Tyranitar",
+          "Dragon Dance"
+        ],
+        [
+          "Zapdos",
+          "Agility"
+        ],
+        [
+          "Jirachi",
+          "Calm Mind"
+        ]
+      ],
+      "caveat": "T03과 Azelf·Gyarados·Metagross·Tyranitar 네 종을 공유한다. 세트가 다르더라도 코어 중복을 남겨야 한다.",
+      "teacher": "강화 분기는 가능하지만 Agility 후 실제 속도 우위·Iron Ball/Trick·Explosion 비용은 정밀 평가하지 않는다.",
+      "next": "C 후보 유지. T03과의 유사성·원본 계보를 데이터 분할 전에 검토.",
+      "name": "Zapdos Hyperoffense",
+      "source": "https://pokepast.es/b5cfc8cc9aedd2b5",
+      "source_forum": "https://www.smogon.com/forums/threads/dpp-ou-sample-teams.3687351/",
+      "authors": "Sakito",
+      "original_baseline": null,
+      "team_file": "work/team-review/2026-11-18/expanded/16-zapdos-ho.txt",
+      "sha256": "f2e136e8235c94ee2eb441a664cbad927d0566eed2dd163e48f7d6bc35a9dc4b",
+      "roster": [
+        "Azelf",
+        "Gyarados",
+        "Zapdos",
+        "Metagross",
+        "Tyranitar",
+        "Jirachi"
+      ],
+      "features": {
+        "setup": [
+          {
+            "species": "Gyarados",
+            "move": "Dragon Dance"
+          },
+          {
+            "species": "Zapdos",
+            "move": "Agility"
+          },
+          {
+            "species": "Tyranitar",
+            "move": "Dragon Dance"
+          },
+          {
+            "species": "Jirachi",
+            "move": "Calm Mind"
+          }
+        ],
+        "hazards": [
+          {
+            "species": "Azelf",
+            "move": "Stealth Rock"
+          }
+        ],
+        "removal": [],
+        "pivots": [],
+        "phazing": []
+      },
+      "split": "unassigned"
+    },
+    {
+      "id": "T17",
+      "group": "D",
+      "fit": "적합",
+      "basis": "Skarmory의 Stealth Rock·Spikes를 선행 지원으로 두고 Gyarados의 Dragon Dance·Lucario의 Swords Dance 공격을 결합한다. 복수 설치를 활용하는 팀으로 D 한 군에 배정한다.",
+      "evidence": [
+        [
+          "Skarmory",
+          "Stealth Rock"
+        ],
+        [
+          "Skarmory",
+          "Spikes"
+        ],
+        [
+          "Gyarados",
+          "Dragon Dance"
+        ],
+        [
+          "Lucario",
+          "Swords Dance"
+        ]
+      ],
+      "caveat": "C의 강화 특성도 있지만 중복 소속으로 세지 않는다. 제거기·U-turn·강제교체기는 없으며 일반 교체와 공격 압박에 의존한다.",
+      "teacher": "설치·강화 분기는 가능하지만 Substitute/Focus Punch·Roost·Trick의 운용을 직접 평가하지 않는다.",
+      "next": "D 후보 유지. 강화도 함께 있는 D의 사례로 기록하되 제거 공백은 다른 후보로 보완.",
+      "name": "Skarmory + Lucario Offense",
+      "source": "https://pokepast.es/9a4e6ddd1af3e502",
+      "source_forum": "https://www.smogon.com/forums/threads/dpp-ou-sample-teams.3687351/",
+      "authors": "DeepBlueC; Excal",
+      "original_baseline": null,
+      "team_file": "work/team-review/2026-11-18/expanded/17-skarm-lucario.txt",
+      "sha256": "a6c28c4bb5ce2107f4b182f5e760185002577d9136a5f9721bbc01dfe9cda560",
+      "roster": [
+        "Skarmory",
+        "Flygon",
+        "Tyranitar",
+        "Gyarados",
+        "Lucario",
+        "Rotom-Heat"
+      ],
+      "features": {
+        "setup": [
+          {
+            "species": "Gyarados",
+            "move": "Dragon Dance"
+          },
+          {
+            "species": "Lucario",
+            "move": "Swords Dance"
+          }
+        ],
+        "hazards": [
+          {
+            "species": "Skarmory",
+            "move": "Stealth Rock"
+          },
+          {
+            "species": "Skarmory",
+            "move": "Spikes"
+          }
+        ],
+        "removal": [],
+        "pivots": [],
+        "phazing": []
+      },
+      "split": "unassigned"
+    },
+    {
+      "id": "T18",
+      "group": "B",
+      "fit": "적합",
+      "basis": "Jirachi의 Wish/Protect, Milotic·Gliscor·Clefable의 내구·회복과 Flygon·Magnezone의 공격·교체를 결합한다. A와 다른 포켓몬·기술 조합을 갖는 균형형이다.",
+      "evidence": [
+        [
+          "Jirachi",
+          "Wish"
+        ],
+        [
+          "Milotic",
+          "Recover"
+        ],
+        [
+          "Gliscor",
+          "Roost"
+        ],
+        [
+          "Flygon",
+          "U-turn"
+        ]
+      ],
+      "caveat": "T02와 Jirachi·Gliscor·Clefable 세 종을 공유하며 T10과도 Milotic·Clefable·Magnezone이 겹친다. A/B 차이와 B 안의 다양성을 모두 살펴야 한다.",
+      "teacher": "Wish·Protect·회복·Haze·고정 피해·구속 특성·U-turn 효과의 가치를 직접 평가하지 않는다.",
+      "next": "B 후보 유지. B가 모두 Mag 조합으로만 채워지는 편향을 보완할 비 Mag 균형형도 조사할 필요가 있다.",
+      "name": "My Blue Heaven Magnezone Balance",
+      "source": "https://pokepast.es/677d87b2b0d89161",
+      "source_forum": "https://www.smogon.com/forums/threads/dpp-ou-sample-teams.3687351/",
+      "authors": "august",
+      "original_baseline": null,
+      "team_file": "work/team-review/2026-11-18/expanded/18-blue-heaven.txt",
+      "sha256": "a39b608dcb4312522ffed5c95c0d74a59414c5cb31309db2034fc3395d209d3b",
+      "roster": [
+        "Jirachi",
+        "Flygon",
+        "Milotic",
+        "Gliscor",
+        "Clefable",
+        "Magnezone"
+      ],
+      "features": {
+        "setup": [],
+        "hazards": [
+          {
+            "species": "Clefable",
+            "move": "Stealth Rock"
+          }
+        ],
+        "removal": [],
+        "pivots": [
+          {
+            "species": "Flygon",
+            "move": "U-turn"
+          }
+        ],
+        "phazing": []
+      },
+      "split": "unassigned"
+    },
+    {
+      "id": "T19",
+      "group": "C",
+      "fit": "적합",
+      "basis": "Dragonite·Tyranitar의 Dragon Dance와 Metagross의 Agility가 있어 공격·강화 중심에 맞는다. 여러 Explosion이 공격 전개를 보조한다.",
+      "evidence": [
+        [
+          "Dragonite",
+          "Dragon Dance"
+        ],
+        [
+          "Tyranitar",
+          "Dragon Dance"
+        ],
+        [
+          "Metagross",
+          "Agility"
+        ],
+        [
+          "Gengar",
+          "Explosion"
+        ],
+        [
+          "Bronzong",
+          "Explosion"
+        ],
+        [
+          "Metagross",
+          "Explosion"
+        ],
+        [
+          "Magnezone",
+          "Explosion"
+        ]
+      ],
+      "caveat": "네 마리의 Explosion이 행동 분포를 치우치게 할 수 있다. Magnezone이 있어도 균형형 B가 아니라 강화·공격을 주된 C 근거로 둔다.",
+      "teacher": "강화 분기는 가능하나 자멸 비용과 Gyro Ball의 실제 위력을 평가하지 않는다. Explosion 편중은 현재 팀으로 새로 측정하지 않았다.",
+      "next": "C 후보 유지. 강화 표본과 자폭 행동의 비중은 추후 필요하다고 합의한 실행에서 확인.",
+      "name": "Dragonite Lead Boom Offense",
+      "source": "https://pokepast.es/3c1583eda59976b5",
+      "source_forum": "https://www.smogon.com/forums/threads/dpp-ou-sample-teams.3687351/",
+      "authors": "crayon pop",
+      "original_baseline": null,
+      "team_file": "work/team-review/2026-11-18/expanded/19-dragonite-boom.txt",
+      "sha256": "219bd24501f98b13a387a901b4808d83345c3a58f5b795e6bb802c77ce1a9f74",
+      "roster": [
+        "Dragonite",
+        "Gengar",
+        "Bronzong",
+        "Metagross",
+        "Magnezone",
+        "Tyranitar"
+      ],
+      "features": {
+        "setup": [
+          {
+            "species": "Dragonite",
+            "move": "Dragon Dance"
+          },
+          {
+            "species": "Metagross",
+            "move": "Agility"
+          },
+          {
+            "species": "Tyranitar",
+            "move": "Dragon Dance"
+          }
+        ],
+        "hazards": [
+          {
+            "species": "Bronzong",
+            "move": "Stealth Rock"
+          }
+        ],
+        "removal": [],
+        "pivots": [],
+        "phazing": []
+      },
+      "split": "unassigned"
+    }
+  ]
+}

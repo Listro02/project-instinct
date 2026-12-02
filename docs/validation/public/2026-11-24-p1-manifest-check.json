@@ -1,0 +1,330 @@
+{
+  "_publication": {
+    "scope": "public_reading_copy",
+    "original_file_sha256": "bf6ae45b3ec274c4815b226c549795c9551aa41f35c3946716c29bf0bcd3fb70",
+    "note": "작성자 PC 경로를 자리표지로 바꿨다. 기록의 시드와 측정값 및 원본 해시 인용을 보존했다."
+  },
+  "schema_version": 1,
+  "date": "2026-11-24",
+  "stage": "P1",
+  "status": "passed_configuration_checks_only",
+  "outer_command": "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python work/check-p1.py",
+  "commands": [
+    [
+      "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ],
+    [
+      "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "-m",
+      "instinct.research",
+      "--output",
+      "work/research/p1-20261124/manifest.json"
+    ],
+    [
+      "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "-m",
+      "instinct.research"
+    ]
+  ],
+  "test_results": {
+    "returncode": 0,
+    "tests_passed": 35,
+    "new_p1_tests": 6,
+    "log": "work/research/p1-20261124/tests.txt"
+  },
+  "manifest": "work/research/p1-20261124/manifest.json",
+  "manifest_sha256": "35925964aad66e4e5af42cd9d6eca53b9f3c4f566e11404b4909058f322a2288",
+  "plan_id": "research-v1-seed20261124",
+  "counts": {
+    "teams": 16,
+    "train_teams": 8,
+    "development_teams": 4,
+    "final_teams": 4,
+    "bc_train_battles": 140,
+    "bc_development_battles": 30,
+    "rl_roles_per_cycle": 56,
+    "rl_batches": 35,
+    "rl_training_battles_max": 280,
+    "development_battles_per_round": 24,
+    "development_rounds_max": 6,
+    "development_battles_max": 144
+  },
+  "versions": {
+    "python": "3.12.11",
+    "poke_env": "0.16.1",
+    "torch": "2.14.1+xpu",
+    "node": "v24.15.0",
+    "showdown_revision": "c0845f33d381402dfcb18ce324c20a94f18af075",
+    "showdown_tracked_clean": true,
+    "original_baselines_sha256": "8e5812fa9bbb879aaeec32c706f3eee9bd8bf7de0ae102eff0be3d1c0f6a8e85",
+    "project_commit": null,
+    "project_status": [
+      "?? .gitignore",
+      "?? .python-version",
+      "?? AGENTS.md",
+      "?? LICENSES/",
+      "?? README.md",
+      "?? THIRD_PARTY.md",
+      "?? config/",
+      "?? docs/",
+      "?? fixtures/",
+      "?? instinct/",
+      "?? pyproject.toml",
+      "?? scripts/",
+      "?? tests/",
+      "?? uv.lock"
+    ],
+    "note": "Observed package versions and source hashes; not a device or model readiness check"
+  },
+  "component_pins": {
+    "teams": {
+      "path": "config/research/teams-v1.json",
+      "sha256": "03d3e9732708ff71fdcff44ff312c9528742e20c1ca623e94b7fcf794dff7f58",
+      "version_key": "version",
+      "version": "research-teams-1"
+    },
+    "method": {
+      "path": "config/research/method-v1.json",
+      "sha256": "2eb311d94d8dd38c063a9e5f8656538b10a3c63bc2bc046d3e0d7f388afcf49a",
+      "version_key": "version",
+      "version": "research-method-1"
+    },
+    "input": {
+      "path": "docs/input-contract-v0.5.json",
+      "sha256": "6ff7b3f863ec498b43fdb2b9bcdd77625af4604f9e9409659b2e1a29acd3cd80",
+      "version_key": "schema_version",
+      "version": "input-contract-0.5"
+    },
+    "effect_schema": {
+      "path": "docs/input-effects-schema-v0.5.json",
+      "sha256": "a770b2ac47e9cfbe6db5fb1f2bee88992fd08a000ea2dbcbc202b723f067fb2a",
+      "version_key": "schema_version",
+      "version": "input-effects-0.5"
+    },
+    "effects": {
+      "path": "docs/input-effect-definitions-v0.5.json",
+      "sha256": "d052a9dc4cc53dceaf1fa4a73512599b4b2652596340ff0b7bfacd5d506fe960",
+      "version_key": "schema_version",
+      "version": "input-effects-0.5"
+    },
+    "vectorization": {
+      "path": "docs/record-vectorization-v1.1.json",
+      "sha256": "f64643dbf89ab3ce89fe1d18626aa8c5bb71d089b98508cced2376dbb6e732d4",
+      "version_key": "version",
+      "version": "record-vectorization-1.1"
+    },
+    "encoder": {
+      "path": "docs/encoder-config-v1.json",
+      "sha256": "21aea80bedaade89505b193f725add4e271acbd7a3450a3b2449e1ebbddf5a6f",
+      "version_key": "version",
+      "version": "encoder-1"
+    }
+  },
+  "seed": {
+    "root": 20261124,
+    "algorithm": "sha256-json-v1",
+    "status": "P1 engineering reproducibility seed; not evidence of multiple-training-seed robustness"
+  },
+  "team_checks": [
+    {
+      "id": "T01",
+      "group": "A",
+      "split": "train",
+      "team_file": "work/team-review/2026-11-18/a-original.txt",
+      "sha256": "1f72af0ac1b51e49af820983bd34fc90c44e9d9461acfb0de8dd2ba426040367",
+      "lead_slot": 1,
+      "lead": "Zapdos"
+    },
+    {
+      "id": "T26",
+      "group": "A",
+      "split": "train",
+      "team_file": "work/team-review/2026-11-18/additional/t26-excal-balance.txt",
+      "sha256": "87d4252c3f54ed0f3b485df637c5b2442d050e3f8b49aa73d4158d614149eb4c",
+      "lead_slot": 1,
+      "lead": "Hippowdon"
+    },
+    {
+      "id": "T10",
+      "group": "B",
+      "split": "train",
+      "team_file": "work/team-review/2026-11-18/expanded/10-nidomilo.txt",
+      "sha256": "a2e561b7f722ae397835873c68d86c7a6daf4c2dd7b87ce3e92c7137c97b765b",
+      "lead_slot": 1,
+      "lead": "Bronzong"
+    },
+    {
+      "id": "T18",
+      "group": "B",
+      "split": "train",
+      "team_file": "work/team-review/2026-11-18/expanded/18-blue-heaven.txt",
+      "sha256": "a39b608dcb4312522ffed5c95c0d74a59414c5cb31309db2034fc3395d209d3b",
+      "lead_slot": 1,
+      "lead": "Jirachi"
+    },
+    {
+      "id": "T03",
+      "group": "C",
+      "split": "train",
+      "team_file": "work/team-review/2026-11-18/c-original.txt",
+      "sha256": "cc577dea484c9d1374c2a652023b137ed59344baa1507eb41ee569b553dc3860",
+      "lead_slot": 1,
+      "lead": "Azelf"
+    },
+    {
+      "id": "T15",
+      "group": "C",
+      "split": "train",
+      "team_file": "work/team-review/2026-11-18/expanded/15-sd-scizor.txt",
+      "sha256": "e2a3f0afba284650b8c7d7b63e245dfdd6c39182c94904d78f90525aeda6afd0",
+      "lead_slot": 1,
+      "lead": "Metagross"
+    },
+    {
+      "id": "T11",
+      "group": "D",
+      "split": "train",
+      "team_file": "work/team-review/2026-11-18/expanded/11-i-crawled.txt",
+      "sha256": "dc9a09ca129a5cf77f8f996bd242c20dfee5b08538d9e81118e0f56c806b491a",
+      "lead_slot": 1,
+      "lead": "Tyranitar"
+    },
+    {
+      "id": "T27",
+      "group": "D",
+      "split": "train",
+      "team_file": "work/team-review/2026-11-18/additional/t27-withering-away.txt",
+      "sha256": "febe7f238496a6c85cdc7522b304570da410e0850cc7671524951454f3d958d6",
+      "lead_slot": 1,
+      "lead": "Forretress"
+    },
+    {
+      "id": "T09",
+      "group": "A",
+      "split": "development",
+      "team_file": "work/team-review/2026-11-18/expanded/09-uxie-zapmie.txt",
+      "sha256": "4350f88b79baada308fe0cad95bd0818ba21e84e5bc52854b43364657c1670d9",
+      "lead_slot": 1,
+      "lead": "Uxie"
+    },
+    {
+      "id": "T29",
+      "group": "B",
+      "split": "development",
+      "team_file": "work/team-review/2026-11-18/additional/t29-hippowdon-milotic-gengar.txt",
+      "sha256": "8ec634af167a27dac6c15943ef41efc74f9f3a4ba7a9da92985e158f063d9003",
+      "lead_slot": 1,
+      "lead": "Hippowdon"
+    },
+    {
+      "id": "T16",
+      "group": "C",
+      "split": "development",
+      "team_file": "work/team-review/2026-11-18/expanded/16-zapdos-ho.txt",
+      "sha256": "f2e136e8235c94ee2eb441a664cbad927d0566eed2dd163e48f7d6bc35a9dc4b",
+      "lead_slot": 1,
+      "lead": "Azelf"
+    },
+    {
+      "id": "T04",
+      "group": "D",
+      "split": "development",
+      "team_file": "work/team-review/2026-11-18/d-original.txt",
+      "sha256": "269da048c6e54ab33cb1fb82941618c7978d07652889ab6e1605d944d3815fc2",
+      "lead_slot": 1,
+      "lead": "Skarmory"
+    },
+    {
+      "id": "T22",
+      "group": "A",
+      "split": "final",
+      "team_file": "work/team-review/2026-11-18/additional/t22-forretress-zapdos.txt",
+      "sha256": "828e5a417e7486922a7004817ec7da3090296f8cdb064b322f3f96612f9694bf",
+      "lead_slot": 1,
+      "lead": "Zapdos"
+    },
+    {
+      "id": "T02",
+      "group": "B",
+      "split": "final",
+      "team_file": "work/team-review/2026-11-18/b-original.txt",
+      "sha256": "8fbb9e957d1bdab31afc92bbc9102041f9e829c7aaf822281845910329c395c4",
+      "lead_slot": 1,
+      "lead": "Hippowdon"
+    },
+    {
+      "id": "T19",
+      "group": "C",
+      "split": "final",
+      "team_file": "work/team-review/2026-11-18/expanded/19-dragonite-boom.txt",
+      "sha256": "219bd24501f98b13a387a901b4808d83345c3a58f5b795e6bb802c77ce1a9f74",
+      "lead_slot": 1,
+      "lead": "Dragonite"
+    },
+    {
+      "id": "T08",
+      "group": "D",
+      "split": "final",
+      "team_file": "work/team-review/2026-11-18/expanded/08-double-water.txt",
+      "sha256": "0360489fa6e98b9b8a4cea2554b065c9f4077a71e15a1d04a707d3309eb8b3b3",
+      "lead_slot": 1,
+      "lead": "Skarmory"
+    }
+  ],
+  "checks": {
+    "team_bytes_match_earlier_catalogs": 16,
+    "team_order_and_initial_lead_preserved": 16,
+    "split_sizes": [
+      8,
+      4,
+      4
+    ],
+    "rl_each_batch_balanced_both_roles": true,
+    "rl_each_cycle_56_distinct_nonself_roles": true,
+    "final_teams_in_training_or_development_jobs": 0,
+    "engine_and_scalar_seed_collisions": 0,
+    "fresh_seeds_across_rl_cycles": true,
+    "same_24_conditions_for_all_development_checkpoints": true,
+    "checkpoint_collection_update_chain_valid": true,
+    "manifest_same_across_two_separate_processes": true,
+    "pinned_component_versions_hashes_and_dependencies_match": true,
+    "original_teacher_alias_and_wrapper_checked_without_instantiating_player": true,
+    "negative_checks": [
+      "wrong_split",
+      "wrong_lead",
+      "changed_team_hash_or_order",
+      "component_hash_or_version_drift",
+      "legacy_modified_teacher",
+      "unknown_profile_option",
+      "boolean_seed",
+      "duplicate_bc_condition",
+      "broken_checkpoint_chain"
+    ]
+  },
+  "activity": {
+    "new_battles": 0,
+    "team_validator_rerun": false,
+    "model_training": false,
+    "model_inference_benchmark": false,
+    "server_or_installed_package_modified": false
+  },
+  "pending": [
+    "P2 common client and lifecycle enforcement",
+    "P3 runtime adapter/reference capacities/full model",
+    "P4 BC/PPO/evaluation/checkpoint and budget enforcement",
+    "P5 small integration/resource measurements",
+    "V final evaluation schedule and independent training repetitions; no final-team jobs generated",
+    "Selected raw teams remain in ignored work paths; restore exact bytes for another environment"
+  ],
+  "limits": [
+    "Configuration matches adopted design; runtime enforcement and sample eligibility remain P2-P4.",
+    "Existing client behavior tests do not validate the newly adopted P2 rejection/warning behavior.",
+    "No resource/performance claims; no final evaluation schedule or multiple-training-seed robustness claim."
+  ]
+}

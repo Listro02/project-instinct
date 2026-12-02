@@ -1,0 +1,8 @@
+{
+  "repository": "https://github.com/smogon/pokemon-showdown.git",
+  "revision": "c0845f33d381402dfcb18ce324c20a94f18af075",
+  "directory": "work/pokemon-showdown",
+  "host": "127.0.0.1",
+  "port": 8000,
+  "format": "gen4ou"
+}

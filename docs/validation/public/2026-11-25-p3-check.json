@@ -1,0 +1,283 @@
+{
+  "_publication": {
+    "scope": "public_reading_copy",
+    "original_file_sha256": "1d375a78a214e4e78d96a72d26c89378e4bd4ae301dfeb84b23c5cc518b08aa2",
+    "note": "작성자 PC 경로를 자리표지로 바꿨다. 기록의 시드와 측정값 및 원본 해시 인용을 보존했다."
+  },
+  "schema_version": 1,
+  "date": "2026-11-25",
+  "stage": "P3",
+  "status": "passed_existing_fields_cpu_pipeline_weather_deferred",
+  "command": "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python work/check-p3.py",
+  "commands": [
+    [
+      "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ],
+    [
+      "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "scripts/check_model_pipeline.py",
+      "--observations",
+      "work/research-runs/20261124-231753-69784da2/episode-0001-attempt-1/observations.jsonl",
+      "--output",
+      "docs/validation/2026-11-25-p3-model-check.json",
+      "--skip-xpu"
+    ]
+  ],
+  "tests": {
+    "passed": 61,
+    "new_model_tests": 14,
+    "log": "work/p3-validation/20261125/tests.txt"
+  },
+  "cpu_validation": "docs/validation/2026-11-25-p3-model-check.json",
+  "cpu": {
+    "schema_version": 1,
+    "date": "2026-11-25",
+    "stage": "P3",
+    "status": "passed_cpu_pipeline_weather_deferred",
+    "command": [
+      "<PROJECT_ROOT>\\.venv\\Scripts\\python.exe",
+      "scripts/check_model_pipeline.py",
+      "--observations",
+      "work/research-runs/20261124-231753-69784da2/episode-0001-attempt-1/observations.jsonl",
+      "--output",
+      "docs/validation/2026-11-25-p3-model-check.json",
+      "--skip-xpu"
+    ],
+    "platform": "Windows-11-10.0.26300-SP0",
+    "torch": "2.14.1+xpu",
+    "seed": 8876169900366156013,
+    "torch_cpu_threads": 2,
+    "observation_file": "work/research-runs/20261124-231753-69784da2/episode-0001-attempt-1/observations.jsonl",
+    "observation_sha256": "cf40a831053444d64e75a28b3b15ee3db75a4f742f0b5bde1ff44bbf79491d1e",
+    "actual_observations": 122,
+    "record_lengths": {
+      "min": 133,
+      "max": 304
+    },
+    "candidate_counts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "reference_capacities": {
+      "CONTEXT": 1,
+      "ENTITY": 12,
+      "CURRENT_EFFECT": 254,
+      "ACTION": 9,
+      "MOVE": 61,
+      "SIDE": 2,
+      "BATTLE_SLOT": 2,
+      "EFFECT": 3729,
+      "CONDITION": 3729,
+      "RELATION": 4407,
+      "SET": 1017
+    },
+    "semantic_record_upper_bound": 12202,
+    "parameters": {
+      "total": 1451286,
+      "actor": 1451157,
+      "value": 129,
+      "encoder": 595072
+    },
+    "checks": {
+      "all_inputs_validate": true,
+      "all_valid_logits_finite": true,
+      "all_probability_sums_one": true,
+      "candidate_output_command_mapping": true,
+      "padding_and_independent_batch": true,
+      "row_permutation_logical_reference_invariance": true,
+      "serialized_normalized_input_roundtrip": true
+    },
+    "max_padding_error": 9.5367431640625e-07,
+    "max_permutation_error": 9.5367431640625e-07,
+    "xpu": {
+      "status": "not_requested",
+      "device": "xpu"
+    },
+    "runtime_errata": [
+      {
+        "record": "MOVE",
+        "field": "current_nominal_power_upper",
+        "serialized_divisor": 40,
+        "effective_divisor": 250,
+        "reason": "Historical generator used includes('pp'), which also matches 'upper'; adopted power unit is /250."
+      }
+    ],
+    "deferred": [
+      "weather representation: no existing field/category; user explicitly deferred discussion"
+    ],
+    "sample_artifact": "work/p3-inputs/3c95826e579b44dcb87b3382e6ac014f/sample.json",
+    "source_sha256": {
+      "config/research/run-v1.json": "4eec7345d917e2a451106883a550b483f357a5dda417fe7d7464bade3f68abb8",
+      "config/showdown.json": "8a9336e1c58b890fd2faf59b19a35ad32e56f480a4b7f8c45c3af1a0472a32fd",
+      "config/research/teams-v1.json": "03d3e9732708ff71fdcff44ff312c9528742e20c1ca623e94b7fcf794dff7f58",
+      "config/research/method-v1.json": "2eb311d94d8dd38c063a9e5f8656538b10a3c63bc2bc046d3e0d7f388afcf49a",
+      "docs/input-contract-v0.5.json": "6ff7b3f863ec498b43fdb2b9bcdd77625af4604f9e9409659b2e1a29acd3cd80",
+      "docs/input-effects-schema-v0.5.json": "a770b2ac47e9cfbe6db5fb1f2bee88992fd08a000ea2dbcbc202b723f067fb2a",
+      "docs/input-effect-definitions-v0.5.json": "d052a9dc4cc53dceaf1fa4a73512599b4b2652596340ff0b7bfacd5d506fe960",
+      "docs/record-vectorization-v1.1.json": "f64643dbf89ab3ce89fe1d18626aa8c5bb71d089b98508cced2376dbb6e732d4",
+      "docs/encoder-config-v1.json": "21aea80bedaade89505b193f725add4e271acbd7a3450a3b2449e1ebbddf5a6f",
+      "config/research/input-runtime-v1.json": "8dd1d61df3eb51f2794d3035ecf1dbd6864820aa0c518db1bfc555e24a472408",
+      "work/team-review/2026-11-18/a-original.txt": "1f72af0ac1b51e49af820983bd34fc90c44e9d9461acfb0de8dd2ba426040367",
+      "docs/validation/2026-11-18-team-catalog.json": "546956248145eaff879da401c999822a9d6f87b04b619af799848805dc65c0b6",
+      "work/team-review/2026-11-18/additional/t26-excal-balance.txt": "87d4252c3f54ed0f3b485df637c5b2442d050e3f8b49aa73d4158d614149eb4c",
+      "docs/validation/2026-11-18-additional-team-candidates.json": "ac55fa60c63df41cbb1714b286b836bc5a960a796097fb431cc0c4767dd8f937",
+      "work/team-review/2026-11-18/expanded/10-nidomilo.txt": "a2e561b7f722ae397835873c68d86c7a6daf4c2dd7b87ce3e92c7137c97b765b",
+      "work/team-review/2026-11-18/expanded/18-blue-heaven.txt": "a39b608dcb4312522ffed5c95c0d74a59414c5cb31309db2034fc3395d209d3b",
+      "work/team-review/2026-11-18/c-original.txt": "cc577dea484c9d1374c2a652023b137ed59344baa1507eb41ee569b553dc3860",
+      "work/team-review/2026-11-18/expanded/15-sd-scizor.txt": "e2a3f0afba284650b8c7d7b63e245dfdd6c39182c94904d78f90525aeda6afd0",
+      "work/team-review/2026-11-18/expanded/11-i-crawled.txt": "dc9a09ca129a5cf77f8f996bd242c20dfee5b08538d9e81118e0f56c806b491a",
+      "work/team-review/2026-11-18/additional/t27-withering-away.txt": "febe7f238496a6c85cdc7522b304570da410e0850cc7671524951454f3d958d6",
+      "work/team-review/2026-11-18/expanded/09-uxie-zapmie.txt": "4350f88b79baada308fe0cad95bd0818ba21e84e5bc52854b43364657c1670d9",
+      "work/team-review/2026-11-18/additional/t29-hippowdon-milotic-gengar.txt": "8ec634af167a27dac6c15943ef41efc74f9f3a4ba7a9da92985e158f063d9003",
+      "work/team-review/2026-11-18/expanded/16-zapdos-ho.txt": "f2e136e8235c94ee2eb441a664cbad927d0566eed2dd163e48f7d6bc35a9dc4b",
+      "work/team-review/2026-11-18/d-original.txt": "269da048c6e54ab33cb1fb82941618c7978d07652889ab6e1605d944d3815fc2",
+      "work/team-review/2026-11-18/additional/t22-forretress-zapdos.txt": "828e5a417e7486922a7004817ec7da3090296f8cdb064b322f3f96612f9694bf",
+      "work/team-review/2026-11-18/b-original.txt": "8fbb9e957d1bdab31afc92bbc9102041f9e829c7aaf822281845910329c395c4",
+      "work/team-review/2026-11-18/expanded/19-dragonite-boom.txt": "219bd24501f98b13a387a901b4808d83345c3a58f5b795e6bb802c77ce1a9f74",
+      "work/team-review/2026-11-18/expanded/08-double-water.txt": "0360489fa6e98b9b8a4cea2554b065c9f4077a71e15a1d04a707d3309eb8b3b3",
+      "instinct/__init__.py": "ff49ee2a8dcf6766fd4b6c4dccd438b3363a96d3f7c7683d600465c096b1c69e",
+      "instinct/arena.py": "8c994225880be5cadc4cade6e4ea7d2b91c0c1c305b514656582975146243b23",
+      "instinct/candidate_model.py": "64d04a6a179e1626c462439dc48aba813d64b6dadc9ac0a4c62202417d47a65f",
+      "instinct/control.py": "4e7471ae5c0d91b7b532a8b042dc949c187a25664e9e598e0363ee1881b0e713",
+      "instinct/doctor.py": "fbde5b83c2e7d26a5c25d74ce69efae5358e895894420eb026f30836465270da",
+      "instinct/lifecycle.py": "f2adedebc974302a492db8a45d8b5de3f27e13eee5c4f447e050e78ac6030dcb",
+      "instinct/model_input.py": "24e8f7f8a1b76b275697575147e0d120cf27fcf064aa720347d9a80bb3293c71",
+      "instinct/observation_input.py": "10ef94bc9fa4f00cbf42ab35ca9bf2f2391d8b249deda22b990df50d019d3ee5",
+      "instinct/records.py": "1d3d15164bbf72d4271a51fb0b3289d26ed669fab18d481e3d9057c0f046dbf0",
+      "instinct/repro.py": "0b2397ecd8c1d74c2107d9c2203b4572c2a34223a36340320d0afb97c3cc10e6",
+      "instinct/research.py": "9dae46b8d2de4b82e7da995bc3ac5d9c56a00e347583f5740c5c081de56f20be",
+      "instinct/research_run.py": "24efc5ca3c6cdea616ce81887e8c96275d17c4e2dcc26764ece2fff4be0b17e7",
+      "instinct/seeded-server.cjs": "74020a959fac8ca08288bbe8be2a6141ea5b67603083e41b400542212f2910f4",
+      "instinct/server.py": "23d138817e942fcbcf61a1414014eea7c79f3f4168cd7ff755dc5049fe3ca171",
+      "instinct/smoke.py": "e16f47ab281f2e6d900758a1718416d4cd986ef40e91cb6fb32b661b996dd638",
+      "instinct/teacher.py": "22b3ced4996a7583eff1dcfb455b38234011ea431224a6699398fb5bfe245a40",
+      "instinct/visibility.py": "7202793a41b229858d9f976782d5e7df093767073c16fe88cc4cc181121c36ba",
+      "tests/test_control.py": "bd48ed05b73d5199f758940e7dfe1be9dc035c33a5e222f7043ea4d8cc326363",
+      "tests/test_lifecycle.py": "5537aaeb44da5a9722c9b6d3182368bf6936f8e1f52294c0f78cf7486dd6af46",
+      "tests/test_model_pipeline.py": "7cbeb82e24430983bb5cb92b5ce8d83acd7cb351eba0a2d4605cb49860806616",
+      "tests/test_research.py": "f46df8c4a5ca9d00c333b4b50c2db8d924f13ff6952dcdd10cff3db4ce1c8a1d",
+      "tests/test_teacher.py": "311584816e23f81e7be523941733b885119ce3e5195ab633b58499523ea1fbf5",
+      "tests/test_visibility.py": "a0509ce96edeb43c2884c380363e2ca11543174650e829e6d9e8ebd1e1597f8c",
+      "pyproject.toml": "d74715e45c6ad6a58e586888f95e39c4fb29a473da5a23a7b751761bf7d7f027",
+      "uv.lock": "2b85cdd1ecd4539fe810e194a2491b6417cba15ca953a92fb16e2491a308fb5b",
+      "config/showdown-local.cjs": "a229d1af454325b41592da0c66eb5be946a9ac6a5215901d7a53f7a300fb87fc",
+      "docs/research-plan.md": "bdff32f5d7f7ec88cc3a0f8bd47aa2e7fccd3ea7af2ef4d81d94490da6404505",
+      "docs/iv-implementation-validation-plan.md": "d15c9a2c592b2c4cb28bc5f4f3b3e5c9e91482877c3cd9ee1f96367de4457b74",
+      "docs/decisions.md": "afdd3cc46913c23a709330008555e0baab05274a94b11b3754a2c6f14961e3be",
+      "docs/action-selection-proposal.md": "0d59877ccc0fdd6440509bfd69b75c222411da8b37fe4d8744bf284d1d34fd98",
+      "docs/imitation-policy-discussion.md": "50373c922a46ba60be4227600342933f5fbea9a853ce879d71fa60892e9797fd",
+      "docs/rl-training-procedure-proposal.md": "f878021d1eb42f25c80458155a8d9cf55eff74827f9d1f2dc2ca96913bbfd6d7"
+    },
+    "versions": {
+      "python": "3.12.11",
+      "poke_env": "0.16.1",
+      "torch": "2.14.1+xpu",
+      "node": "v24.15.0",
+      "showdown_revision": "c0845f33d381402dfcb18ce324c20a94f18af075",
+      "showdown_tracked_clean": true,
+      "original_baselines_sha256": "8e5812fa9bbb879aaeec32c706f3eee9bd8bf7de0ae102eff0be3d1c0f6a8e85",
+      "project_commit": null,
+      "project_status": [
+        "?? .gitignore",
+        "?? .python-version",
+        "?? AGENTS.md",
+        "?? LICENSES/",
+        "?? README.md",
+        "?? THIRD_PARTY.md",
+        "?? config/",
+        "?? docs/",
+        "?? fixtures/",
+        "?? instinct/",
+        "?? pyproject.toml",
+        "?? scripts/",
+        "?? tests/",
+        "?? uv.lock"
+      ],
+      "note": "Observed package versions and source hashes; not a device or model readiness check"
+    },
+    "script_sha256": "4641c686a22d0252d47c3cefe1418e44d15ebcafbadc2892b2296dc6987c92b6",
+    "data_source": {
+      "observations": "<PROJECT_ROOT>\\work\\research-runs\\20261124-231753-69784da2\\episode-0001-attempt-1\\observations.jsonl",
+      "sha256": "cf40a831053444d64e75a28b3b15ee3db75a4f742f0b5bde1ff44bbf79491d1e",
+      "public_protocol_sha256": {
+        "protocol-p1.jsonl": "ed7de59a1344e26135a636fb3679c6f8668a467c750db82182cb7ced07602057",
+        "protocol-p2.jsonl": "c60f79269ae427a97366a82f5fa3320474c94d2f4bf21353ba2e0092dc5d383d"
+      },
+      "pending_summaries_from_same_player_prefix_only": true
+    },
+    "activity": {
+      "new_battles": 0,
+      "optimizer_steps": 0,
+      "backward_diagnostics": true,
+      "performance_benchmark": false
+    },
+    "limitations": [
+      "Untrained initialization, not evidence of battle performance, convergence or learned rule understanding.",
+      "XPU gate covers only two real inputs and selected gradients; full training/resource validation remains P4/P5.",
+      "Reference/record upper bounds are semantic capacity bounds, not a guarantee a maximal batch fits RAM.",
+      "Unit fixtures for 83+1 moves and 21 reactions complement these actual observations; not all moves occurred here."
+    ]
+  },
+  "prior_xpu_validation": "docs/validation/2026-11-24-p3-xpu-attempt.json",
+  "prior_xpu": {
+    "status": "failed_cpu_remains_reference",
+    "error": "level_zero backend failed with error: 40 (UR_RESULT_ERROR_OUT_OF_RESOURCES)",
+    "device": "xpu"
+  },
+  "coverage": {
+    "held_moves": 83,
+    "generated_struggle": 1,
+    "selected_reactions": 21,
+    "static_coverage_source": "self-contained public API fixtures, not all observed in a real battle",
+    "actual_saved_observations": 122
+  },
+  "adopted_design_preserved": {
+    "record_kinds": 8,
+    "embedding_widths": [
+      32,
+      4,
+      32
+    ],
+    "d_model": 128,
+    "layers": 3,
+    "heads": 4,
+    "ffn": 512,
+    "pre_ln": true,
+    "positional_encoding": false,
+    "shared_candidate_score": true,
+    "value_head_zero_initialized_detached": true,
+    "field_divisors_except_explicit_erratum_unchanged": true
+  },
+  "exact_input_roundtrip": true,
+  "public_pending_summaries_only": true,
+  "source_hashes_match_final_cpu_verification": true,
+  "deferred": [
+    "Weather: user chose existing fields and a later discussion; no new weather category/field.",
+    "XPU resource error unresolved; CPU is the verified reference path.",
+    "P4 BC/PPO/optimizer/checkpoint/full learning budget and trained-model rollout integration.",
+    "P5 bounded learning integration and actual training memory/latency measurements."
+  ],
+  "activity": {
+    "new_battles": 0,
+    "optimizer_updates": 0,
+    "training_started": false,
+    "backward_diagnostics": true,
+    "data_reused_from_p2": true,
+    "live_model_battle_performance_measured": false
+  },
+  "original_seven_component_pins_unchanged": true,
+  "runtime_addition_has_explicit_power_upper_erratum": true
+}

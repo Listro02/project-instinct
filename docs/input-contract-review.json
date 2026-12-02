@@ -1,0 +1,71 @@
+{
+  "schema_version": "input-review-0.1",
+  "status": "review draft; accepted semantics consolidated; not a frozen runtime encoder contract",
+  "format": "gen4ou",
+  "revision": "c0845f33d381402dfcb18ce324c20a94f18af075",
+  "scope_decisions": {
+    "D1": "omit extra detailed status mechanics; retain selected status observations and move effects",
+    "D2": "core related item/ability reactions only; enumerate correspondence during integration review",
+    "D3": "omit separate initial/current substitute HP fields and remaining-HP tracker",
+    "D4": "omit extra history/calculators solely for exact history-dependent success probability"
+  },
+  "accepted": {
+    "identity_embedding_excluded": ["move_name", "species_name"],
+    "value_states": ["KNOWN", "UNKNOWN", "NOT_APPLICABLE"],
+    "unknown_reasons": ["missing_required_observation", "unresolved_execution_branch"],
+    "move_flags": ["protect_blockable", "bypasses_substitute", "makes_contact"],
+    "raw_flag_mapping": ["protect", "bypasssub", "contact"],
+    "stat_columns": ["atk", "def", "spa", "spd", "spe", "accuracy", "evasion"],
+    "cure_columns": ["BRN", "PAR", "PSN", "TOX", "SLP", "FRZ"],
+    "normalization_divisors": {
+      "move_power": 250,
+      "hp_amount": 100,
+      "priority": 7,
+      "stat_stage_delta": 6,
+      "layers": 3,
+      "time_turns": 5,
+      "own_pp": 40,
+      "percentage": 100
+    },
+    "clip_to_unit_interval": false,
+    "unknown_numeric_placeholder": 0,
+    "not_applicable_numeric_placeholder": 0,
+    "masks_are_distinct": ["field_value_state", "record_padding", "action_legality"],
+    "variable_record_count": true,
+    "rebuild_related_snapshot_each_decision": true,
+    "record_internal_semantic_order_consistent": true,
+    "scope_document_is_model_input": false
+  },
+  "field_groups_review": {
+    "move_categorical": ["move_type", "category", "damage_mode", "power_rule", "fixed_damage_rule", "accuracy_mode", "move_target", "critical_mode"],
+    "move_numeric": ["fixed_power", "conditional_base_power", "current_nominal_power", "current_nominal_power_lower", "current_nominal_power_upper", "nominal_fixed_damage_hp", "nominal_accuracy", "priority", "own_current_pp", "own_max_pp"],
+    "effect_common": ["effect_kind", "operation", "source_ref", "target_ref", "target_scope", "trigger", "timing", "nominal_probability", "condition_ref", "argument_refs", "selection_rule"],
+    "stat_payload": ["stat_operation", "stage_delta"],
+    "hp_payload": ["hp_effect_kind", "basis_ref", "basis_measure", "ratio", "nominal_hp_amount", "current_hp_limited_heal"],
+    "status_payload": ["status_operation", "status_scope", "status_kind", "cure_set"],
+    "side_payload": ["side_effect_kind", "layer_delta", "layer_count", "layer_cap"],
+    "time_payload": ["duration_rule", "duration_lower", "duration_upper", "expiry_turn_offset", "expiry_lower", "expiry_upper", "expiry_phase"],
+    "relation": ["relation_kind", "source_effect_ref", "target_effect_ref", "owner_ref"],
+    "current_effect": ["effect_kind", "holder_ref", "present", "parameters_ref", "expiry_turn_offset", "expiry_lower", "expiry_upper", "expiry_phase"]
+  },
+  "field_group_notes": {
+    "status": "logical field names/order for review, not final tensor column order",
+    "conditional_base_power": "only if the selected rule has a known baseline parameter; not a final power prediction",
+    "value_state": "attach per applicable field; not one state for an entire candidate",
+    "probability": "original nominal probability is distinct from modified or history-dependent success probability",
+    "references": "local typed references, not normalized integer magnitudes or independent move/species embeddings",
+    "counts": "no maximum token count or embedding dimension is fixed here"
+  },
+  "inclusion_policy": {
+    "always": ["current_request_context", "own_active_and_opponent_active_selected_observations", "engine_action_candidates_and_mapping"],
+    "related": ["own_switch_candidate_observations", "related_revealed_entities", "move_attributes", "effect_definitions", "conditions_and_relations", "current_side_and_entity_effects", "pending_effect_public_summaries", "known_related_item_ability_reactions", "own_move_call_pools"],
+    "exclude": ["opponent_private_team_files", "opponent_exact_private_hp_stats_ivs_evs", "opponent_unrevealed_moves_items_abilities", "opponent_future_action", "server_hidden_duration_and_randomness", "teacher_scores_or_labels", "split_and_team_source_identifiers", "full_battle_history_as_sequence", "all_83_move_library_each_decision", "D1_extra_status_rule_library", "D3_substitute_hp_fields", "D4_extra_success_history_calculator"]
+  },
+  "pending_user_choices": {
+    "global_record_order": ["CONTEXT", "ENTITY_AND_CURRENT_STATE", "ACTION", "EFFECT_AND_CONDITION", "RELATION"],
+    "record_type_marker": "reuse record_kind/type embedding without a duplicate part channel; shared cross-part attention proposed",
+    "out_of_vocabulary": "report unsupported/schema error rather than silently treating as observation UNKNOWN; no final UNK policy adopted"
+  },
+  "not_frozen": ["pending_user_choices", "final_complete_category_dictionaries_and_ids", "final_field_dtypes_and_tensor_order", "reference_encoding", "D2_parameter_binding", "entity_stat_normalization", "token_capacity_and_batch_padding", "III-C_special_requests_and_action_masks", "IV_dimensions_layers_heads_and_training"],
+  "runtime_implemented": false
+}

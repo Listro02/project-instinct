@@ -1,0 +1,714 @@
+{
+  "schema_version": "input-semantic-0.3",
+  "status": "consistency_clarifications_applied; not_complete_runtime_schema",
+  "date": "2026-11-20",
+  "format": "gen4ou",
+  "revision": "c0845f33d381402dfcb18ce324c20a94f18af075",
+  "scope": "Move/effect semantics from tasks 1-6 and adopted choices 1-4; numeric dictionary IDs below are serialization assignments, not learned meanings.",
+  "previous_contract": {
+    "path": "docs/input-contract-v0.2.json",
+    "sha256": "4317cba75e2bc498eb7b892c45bbf6b0dd981e21f15547bf6b9c9a6b172e2bd8"
+  },
+  "scope_decisions": {
+    "D1": "omit extra detailed status mechanics; retain selected status observations and move effects",
+    "D2": "core related item/ability reactions only; enumerate correspondence during integration review",
+    "D3": "omit separate initial/current substitute HP fields and remaining-HP tracker",
+    "D4": "omit extra history/calculators solely for exact history-dependent success probability"
+  },
+  "accepted": {
+    "identity_embedding_excluded": [
+      "move_name",
+      "species_name"
+    ],
+    "value_states": [
+      "KNOWN",
+      "UNKNOWN",
+      "NOT_APPLICABLE"
+    ],
+    "unknown_reasons": [
+      "missing_required_observation",
+      "unresolved_execution_branch"
+    ],
+    "move_flags": [
+      "protect_blockable",
+      "bypasses_substitute",
+      "makes_contact"
+    ],
+    "raw_flag_mapping": [
+      "protect",
+      "bypasssub",
+      "contact"
+    ],
+    "stat_columns": [
+      "atk",
+      "def",
+      "spa",
+      "spd",
+      "spe",
+      "accuracy",
+      "evasion"
+    ],
+    "cure_columns": [
+      "BRN",
+      "PAR",
+      "PSN",
+      "TOX",
+      "SLP",
+      "FRZ"
+    ],
+    "normalization_divisors": {
+      "move_power": 250,
+      "hp_amount": 100,
+      "priority": 7,
+      "stat_stage_delta": 6,
+      "layers": 3,
+      "time_turns": 5,
+      "own_pp": 40,
+      "percentage": 100,
+      "additional_pp_cost": 40,
+      "multiplicative_factor": 1
+    },
+    "clip_to_unit_interval": false,
+    "unknown_numeric_placeholder": 0,
+    "not_applicable_numeric_placeholder": 0,
+    "masks_are_distinct": [
+      "field_value_state",
+      "record_padding",
+      "action_legality"
+    ],
+    "variable_record_count": true,
+    "rebuild_related_snapshot_each_decision": true,
+    "record_internal_semantic_order_consistent": true,
+    "scope_document_is_model_input": false,
+    "record_kinds": [
+      "CONTEXT",
+      "ENTITY",
+      "CURRENT_EFFECT",
+      "ACTION",
+      "MOVE",
+      "EFFECT",
+      "CONDITION",
+      "RELATION"
+    ],
+    "duplicate_part_embedding": false,
+    "section_boundary_tokens": false,
+    "relation_lookup_mode": "learned_local_reference_representation; no automatic target_vector_gather",
+    "new_modifier_input": "original_value_and_linked_rule; retain_previously_adopted_derived_fields",
+    "base_pp_cost": "PP_COST SET at eligible base consumption; additional cost is PP_COST ADD; not remaining PP assignment",
+    "explosion_defense_rounding": "omit_floor_and_minimum_from_model_rule; preserve_exact_engine_calculation_and_audit",
+    "numeric_value_not_applicable": {
+      "value": 0,
+      "state": "NOT_APPLICABLE",
+      "reasons": [
+        0,
+        0
+      ]
+    }
+  },
+  "group_order": [
+    [
+      "CONTEXT"
+    ],
+    [
+      "ENTITY",
+      "CURRENT_EFFECT"
+    ],
+    [
+      "ACTION",
+      "MOVE"
+    ],
+    [
+      "EFFECT",
+      "CONDITION"
+    ],
+    [
+      "RELATION"
+    ]
+  ],
+  "sort_keys": {
+    "CONTEXT": [
+      "registered_context_kind"
+    ],
+    "ENTITY": [
+      "own_original_team_slot_or_opponent_first_public_order"
+    ],
+    "CURRENT_EFFECT": [
+      "holder_key",
+      "registered_effect_kind",
+      "instance"
+    ],
+    "ACTION": [
+      "move_slot_then_switch_team_slot; special_requests_in_III-C"
+    ],
+    "MOVE": [
+      "holder_key",
+      "own_slot_or_opponent_public_move_order"
+    ],
+    "EFFECT": [
+      "owner_key",
+      "specification_order"
+    ],
+    "CONDITION": [
+      "owner_key",
+      "specification_order"
+    ],
+    "RELATION": [
+      "owner_key",
+      "source_key",
+      "relation_kind",
+      "target_key"
+    ]
+  },
+  "field_groups": {
+    "move_categorical": [
+      "move_type",
+      "category",
+      "damage_mode",
+      "power_rule",
+      "fixed_damage_rule",
+      "accuracy_mode",
+      "move_target",
+      "critical_mode"
+    ],
+    "move_numeric": [
+      "fixed_power",
+      "conditional_base_power",
+      "current_nominal_power",
+      "current_nominal_power_lower",
+      "current_nominal_power_upper",
+      "nominal_fixed_damage_hp",
+      "nominal_accuracy",
+      "priority",
+      "own_current_pp",
+      "own_max_pp"
+    ],
+    "effect_common": [
+      "effect_kind",
+      "operation",
+      "source_ref",
+      "target_ref",
+      "target_scope",
+      "trigger",
+      "timing",
+      "nominal_probability",
+      "numeric_value",
+      "condition_ref",
+      "argument_refs",
+      "selection_rule"
+    ],
+    "stat_payload": [
+      "stage_delta"
+    ],
+    "hp_payload": [
+      "hp_effect_kind",
+      "basis_ref",
+      "basis_measure",
+      "ratio",
+      "nominal_hp_amount",
+      "current_hp_limited_heal"
+    ],
+    "status_payload": [
+      "status_scope",
+      "status_kind",
+      "cure_set"
+    ],
+    "side_payload": [
+      "side_effect_kind",
+      "layer_delta",
+      "layer_count",
+      "layer_cap"
+    ],
+    "time_payload": [
+      "duration_rule",
+      "duration_lower",
+      "duration_upper",
+      "expiry_turn_offset",
+      "expiry_lower",
+      "expiry_upper",
+      "expiry_phase"
+    ],
+    "relation": [
+      "relation_kind",
+      "source_ref",
+      "target_ref",
+      "owner_ref"
+    ],
+    "current_effect": [
+      "effect_kind",
+      "holder_ref",
+      "present",
+      "parameters_ref",
+      "expiry_turn_offset",
+      "expiry_lower",
+      "expiry_upper",
+      "expiry_phase"
+    ]
+  },
+  "field_order_status": "ordered_logical_field_groups; complete_per_record_tensor_layout_not_frozen",
+  "selected_column_order": {
+    "flags": [
+      "protect_blockable",
+      "bypasses_substitute",
+      "makes_contact"
+    ],
+    "stat_delta": [
+      "atk",
+      "def",
+      "spa",
+      "spd",
+      "spe",
+      "accuracy",
+      "evasion"
+    ],
+    "cure_set": [
+      "BRN",
+      "PAR",
+      "PSN",
+      "TOX",
+      "SLP",
+      "FRZ"
+    ]
+  },
+  "categorical_encoding": {
+    "mode": "field_specific_trainable_tables",
+    "unknown_category": "fail_input_generation; no automatic UNK",
+    "registered_but_unseen": "normal_id; record_exposure_limitation",
+    "placeholder_zero_is_not_unknown_category": true,
+    "non_known_representation": {
+      "value": 0,
+      "state": "UNKNOWN or NOT_APPLICABLE",
+      "interpretation": "placeholder only; not the KNOWN category with id zero",
+      "normal_dictionary_contains_no_unknown_or_not_applicable_categories": true,
+      "field_projection_and_state_combination": "IV implementation detail; semantic distinction must be preserved"
+    }
+  },
+  "dictionaries": {
+    "record_kind": [
+      {
+        "id": 0,
+        "value": "CONTEXT"
+      },
+      {
+        "id": 1,
+        "value": "ENTITY"
+      },
+      {
+        "id": 2,
+        "value": "CURRENT_EFFECT"
+      },
+      {
+        "id": 3,
+        "value": "ACTION"
+      },
+      {
+        "id": 4,
+        "value": "MOVE"
+      },
+      {
+        "id": 5,
+        "value": "EFFECT"
+      },
+      {
+        "id": 6,
+        "value": "CONDITION"
+      },
+      {
+        "id": 7,
+        "value": "RELATION"
+      }
+    ],
+    "value_state": [
+      {
+        "id": 0,
+        "value": "KNOWN"
+      },
+      {
+        "id": 1,
+        "value": "UNKNOWN"
+      },
+      {
+        "id": 2,
+        "value": "NOT_APPLICABLE"
+      }
+    ],
+    "move_type": [
+      {
+        "id": 0,
+        "value": "BUG"
+      },
+      {
+        "id": 1,
+        "value": "DARK"
+      },
+      {
+        "id": 2,
+        "value": "DRAGON"
+      },
+      {
+        "id": 3,
+        "value": "ELECTRIC"
+      },
+      {
+        "id": 4,
+        "value": "FIGHTING"
+      },
+      {
+        "id": 5,
+        "value": "FIRE"
+      },
+      {
+        "id": 6,
+        "value": "FLYING"
+      },
+      {
+        "id": 7,
+        "value": "GHOST"
+      },
+      {
+        "id": 8,
+        "value": "GRASS"
+      },
+      {
+        "id": 9,
+        "value": "GROUND"
+      },
+      {
+        "id": 10,
+        "value": "ICE"
+      },
+      {
+        "id": 11,
+        "value": "NORMAL"
+      },
+      {
+        "id": 12,
+        "value": "POISON"
+      },
+      {
+        "id": 13,
+        "value": "PSYCHIC"
+      },
+      {
+        "id": 14,
+        "value": "ROCK"
+      },
+      {
+        "id": 15,
+        "value": "STEEL"
+      },
+      {
+        "id": 16,
+        "value": "WATER"
+      }
+    ],
+    "category": [
+      {
+        "id": 0,
+        "value": "PHYSICAL"
+      },
+      {
+        "id": 1,
+        "value": "SPECIAL"
+      },
+      {
+        "id": 2,
+        "value": "STATUS"
+      }
+    ],
+    "damage_mode": [
+      {
+        "id": 0,
+        "value": "FIXED_DAMAGE"
+      },
+      {
+        "id": 1,
+        "value": "NORMAL_FORMULA"
+      },
+      {
+        "id": 2,
+        "value": "NO_DIRECT_DAMAGE"
+      }
+    ],
+    "power_rule": [
+      {
+        "id": 0,
+        "value": "ACTION_ORDER"
+      },
+      {
+        "id": 1,
+        "value": "FIXED"
+      },
+      {
+        "id": 2,
+        "value": "SPEED_RATIO"
+      },
+      {
+        "id": 3,
+        "value": "TARGET_SWITCH"
+      },
+      {
+        "id": 4,
+        "value": "TARGET_WEIGHT"
+      }
+    ],
+    "fixed_damage_rule": [
+      {
+        "id": 0,
+        "value": "USER_LEVEL"
+      }
+    ],
+    "move_target": [
+      {
+        "id": 0,
+        "value": "all"
+      },
+      {
+        "id": 1,
+        "value": "allAdjacent"
+      },
+      {
+        "id": 2,
+        "value": "allAdjacentFoes"
+      },
+      {
+        "id": 3,
+        "value": "allySide"
+      },
+      {
+        "id": 4,
+        "value": "allyTeam"
+      },
+      {
+        "id": 5,
+        "value": "any"
+      },
+      {
+        "id": 6,
+        "value": "foeSide"
+      },
+      {
+        "id": 7,
+        "value": "normal"
+      },
+      {
+        "id": 8,
+        "value": "randomNormal"
+      },
+      {
+        "id": 9,
+        "value": "self"
+      }
+    ],
+    "accuracy_mode": [
+      {
+        "id": 0,
+        "value": "BYPASS_STANDARD_CHECK"
+      },
+      {
+        "id": 1,
+        "value": "NUMBER_CHECK"
+      }
+    ],
+    "critical_mode": [
+      {
+        "id": 0,
+        "value": "HIGH"
+      },
+      {
+        "id": 1,
+        "value": "NORMAL"
+      }
+    ]
+  },
+  "dictionary_scope": "record_kind/value_state/current move attributes only; full effect/condition/relation argument dictionaries are not yet compiled",
+  "modifier_bindings": [
+    {
+      "effect_kind": "SECONDARY_PROBABILITY_MODIFIER",
+      "operations": [
+        "MULTIPLY"
+      ],
+      "target_kinds": [
+        "EFFECT"
+      ],
+      "affected_quantity": "nominal_probability",
+      "unit": "dimensionless",
+      "divisor": 1,
+      "source_example": "serenegrace",
+      "example_raw": 2
+    },
+    {
+      "effect_kind": "DAMAGE_MODIFIER",
+      "operations": [
+        "MULTIPLY"
+      ],
+      "target_kinds": [
+        "SIDE"
+      ],
+      "affected_quantity": "incoming_damage_on_selected_path",
+      "unit": "dimensionless",
+      "divisor": 1,
+      "source_example": "reflect",
+      "example_raw": 0.5
+    },
+    {
+      "effect_kind": "DEFENSE_FOR_DAMAGE_MODIFIER",
+      "operations": [
+        "MULTIPLY"
+      ],
+      "target_kinds": [
+        "ENTITY"
+      ],
+      "affected_quantity": "defense_in_linked_move_damage_calculation",
+      "unit": "dimensionless",
+      "divisor": 1,
+      "source_example": "explosion",
+      "example_raw": 0.5
+    },
+    {
+      "effect_kind": "PP_COST",
+      "operations": [
+        "SET",
+        "ADD"
+      ],
+      "target_kinds": [
+        "MOVE"
+      ],
+      "affected_quantity": "cost_per_eligible_use_not_remaining_pp",
+      "unit": "PP",
+      "divisor": 40,
+      "source_example": "pressure",
+      "example_raw": 1
+    }
+  ],
+  "value_state_rules": {
+    "status": "logical field names/order for review, not final tensor column order",
+    "conditional_base_power": "only if the selected rule has a known baseline parameter; not a final power prediction",
+    "value_state": "attach per applicable field; not one state for an entire candidate",
+    "probability": "original nominal probability is distinct from modified or history-dependent success probability",
+    "references": "local typed references, not normalized integer magnitudes or independent move/species embeddings",
+    "counts": "no maximum token count or embedding dimension is fixed here",
+    "UNKNOWN": "zero placeholder; one or both registered reason bits required",
+    "NOT_APPLICABLE": "zero placeholder; both reason bits zero",
+    "KNOWN": "finite value; both reason bits zero; known zero remains valid",
+    "selected_nominal_value": "known rule probability or factor can coexist with unresolved applicability or outcome"
+  },
+  "reference_rules": {
+    "scope": "player plus decision input",
+    "typed": true,
+    "allow_forward_reference": true,
+    "entity_identity": "own original team slot / opponent first public reveal; preserve battle identity",
+    "move_identity": "holder entity plus own slot / public reveal order",
+    "effect_identity": "owner plus local specification order",
+    "self_and_target_use_consistent_reference_table": true,
+    "rebuild_after_sort": true,
+    "namespaces": [
+      "ENTITY",
+      "SIDE",
+      "BATTLE_SLOT",
+      "ACTION",
+      "MOVE",
+      "EFFECT",
+      "CONDITION",
+      "CURRENT_EFFECT",
+      "SET"
+    ],
+    "errors": [
+      "missing_target",
+      "wrong_kind",
+      "wrong_owner",
+      "duplicate_key",
+      "cross_decision_reference",
+      "unsupported_capacity"
+    ],
+    "on_error": "fail_input_generation; preserve legal candidate audit; do not hide as observation UNKNOWN",
+    "zero_state_rule": "KNOWN id 0 can be valid; NOT_APPLICABLE placeholder 0 must not resolve to it",
+    "record_backed_namespaces": [
+      "ENTITY",
+      "ACTION",
+      "MOVE",
+      "EFFECT",
+      "CONDITION",
+      "CURRENT_EFFECT"
+    ],
+    "non_record_namespaces": [
+      "SIDE",
+      "BATTLE_SLOT",
+      "SET"
+    ],
+    "address_rule": "array positions apply to record-backed targets; non-record targets validate against the typed local target registry",
+    "non_record_input_rule": "side/slot roles or known set membership must also be represented by existing content/relations; an external registry alone is not model input"
+  },
+  "inclusion_policy": {
+    "always": [
+      "current_request_context",
+      "own_active_and_opponent_active_selected_observations",
+      "engine_action_candidates_and_mapping"
+    ],
+    "related": [
+      "own_switch_candidate_observations",
+      "related_revealed_entities",
+      "move_attributes",
+      "effect_definitions",
+      "conditions_and_relations",
+      "current_side_and_entity_effects",
+      "pending_effect_public_summaries",
+      "known_related_item_ability_reactions",
+      "own_move_call_pools"
+    ],
+    "exclude": [
+      "opponent_private_team_files",
+      "opponent_exact_private_hp_stats_ivs_evs",
+      "opponent_unrevealed_moves_items_abilities",
+      "opponent_future_action",
+      "server_hidden_duration_and_randomness",
+      "teacher_scores_or_labels",
+      "split_and_team_source_identifiers",
+      "full_battle_history_as_sequence",
+      "all_83_move_library_each_decision",
+      "D1_extra_status_rule_library",
+      "D3_substitute_hp_fields",
+      "D4_extra_success_history_calculator"
+    ]
+  },
+  "model_flow": [
+    "attributes/value_states/typed_refs",
+    "per_record_projection_plus_record_kind_embedding",
+    "ordered_variable_length_matrix",
+    "shared_transformer",
+    "candidate_scores",
+    "engine_legal_choice"
+  ],
+  "learning_interpretation": "behavior cloning directly supervises teacher actions, not correct relation or arithmetic interpretation; alternatives only if learning is insufficient",
+  "pending_runtime_schema": [
+    "complete_effect_condition_relation_dictionaries_and_argument_layouts",
+    "selected_entity_numeric_transforms",
+    "complete_CONTEXT_ENTITY_ACTION_field_layouts_after_III-C",
+    "reference_capacity_and_tensor_dtypes",
+    "III-C_request_action_mapping_and_special_candidates",
+    "IV_dimensions_positions_projection_and_batch_padding"
+  ],
+  "freeze": {
+    "semantic_version_assigned": true,
+    "complete_runtime_contract": false,
+    "encoder_implemented": false,
+    "change_policy": "version_and_hash_changes; train/dev/test_same_encoding; no evaluation_time_vocab_growth"
+  },
+  "legacy_aliases_not_independent_model_fields": {
+    "relation.source_effect_ref": "relation.source_ref; only valid for an effect-to-effect relation",
+    "relation.target_effect_ref": "relation.target_ref; only valid for an effect-to-effect relation",
+    "stat_payload.stat_operation": "effect_common.operation",
+    "status_payload.status_operation": "effect_common.operation",
+    "conflict_policy": "reject_conflicting_alias_and_canonical_values; never_silently_override"
+  },
+  "relation_endpoint_rules": {
+    "encoding": "typed_local_reference; role from source_ref/target_ref retained",
+    "validation": "relation_kind determines allowed source/target namespaces; not arbitrary all-to-all permission",
+    "effect_dependency": "effect-to-effect relation requires EFFECT source and EFFECT target",
+    "other_relations": "use only registered owner/candidate/entity/move relations already selected in scope; complete relation dictionary pending"
+  },
+  "reference_field_semantics": {
+    "source_ref/target_ref/owner_ref/argument_refs": "typed local object references in their declared record context",
+    "hp_payload.basis_ref": "legacy name for a categorical basis role (USER, EFFECT_RECIPIENT, LINKED_DAMAGE_EVENT, etc.); not itself a local object id",
+    "hp_payload.basis_measure": "categorical quantity such as MAX_HP or ACTUAL_DAMAGE_HP"
+  }
+}

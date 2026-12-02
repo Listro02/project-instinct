@@ -1,0 +1,196 @@
+{
+  "version": "research-method-1",
+  "scope": "Adopted design settings; runtime enforcement is pending P2-P4.",
+  "authorities": [
+    "docs/imitation-policy-discussion.md",
+    "docs/rl-training-procedure-proposal.md",
+    "docs/action-selection-proposal.md",
+    "docs/decisions.md"
+  ],
+  "schedule": {
+    "bc_train_repeats": 5,
+    "bc_development_repeats": 5,
+    "rl_cycles_max": 5,
+    "rl_completed_battles_per_batch": 8,
+    "rl_update_epochs": 2,
+    "development_role_repeats": 2
+  },
+  "input": {
+    "contract": "input-contract-0.5",
+    "effects": "input-effects-0.5",
+    "vectorization": "record-vectorization-1.1",
+    "encoder": "encoder-1",
+    "dimensions": {
+      "category": 32,
+      "value_state": 4,
+      "reference": 32,
+      "record": 128
+    },
+    "position_encoding": false,
+    "teacher_label_in_input": false,
+    "field_encoding_authority": "docs/record-vectorization-v1.1.json: records and numeric_rule; reuse field-level transforms",
+    "runtime_reference_capacities": null,
+    "runtime_record_length_budget": null
+  },
+  "selection": {
+    "score": "shared_linear_ACTION_to_scalar",
+    "probability": "valid_candidate_softmax",
+    "main_evaluation": "argmax_logits",
+    "exact_tie": "first_canonical_candidate",
+    "round_logits": false,
+    "rl_collection": "categorical_current_distribution",
+    "forced_one_candidate": "execute_without_policy_call_or_training_sample",
+    "wait_or_end": "no_selection",
+    "normal_rule_rejection": "updated_observation_reselection",
+    "implementation_error_or_zero_candidates": "record_and_halt"
+  },
+  "bc": {
+    "loss": "mean_cross_entropy",
+    "sample_weight": 1,
+    "update_scope": "entire_actor",
+    "optimizer": {
+      "name": "AdamW",
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "gradient_l2_norm_max": 1.0,
+      "lr": 0.0001,
+      "weight_decay": 0.0001,
+      "decay_exclude": [
+        "bias",
+        "LayerNorm"
+      ]
+    },
+    "batch_decisions": 32,
+    "keep_last_batch": true,
+    "shuffle_each_epoch": true,
+    "warmup": "lr(t)=1e-4*min(t/ceil(N/32),1), t>=1",
+    "warmup_epochs": 1,
+    "max_epochs": 30,
+    "dropout_enabled": true,
+    "dropout_probability": 0.1,
+    "validation_each_epoch": true,
+    "validation_dropout": false,
+    "checkpoint": "lowest_raw_development_CE_then_earlier",
+    "early_stopping": {
+      "patience": 5,
+      "min_absolute_improvement": 0.0001,
+      "reference": "last_meaningful_improvement_not_raw_best"
+    },
+    "samples": {
+      "teacher_sides": "both",
+      "require_two_or_more_candidates": true,
+      "accepted_teacher_choice": true,
+      "rejected_choice": "exclude",
+      "incomplete_battle": "retain_validated_samples_quarantine_suspect",
+      "win_weighting": false
+    },
+    "data_expansion": "not_automatic; conditional 140_to_280_fresh_initialization_same_seed"
+  },
+  "rl": {
+    "algorithm": "PPO-Clip",
+    "initial_actor": "bc-selected",
+    "fixed_opponent": "simple_heuristics",
+    "actor_loss": "negative_mean_min(ratio*A,clip(ratio,1-epsilon,1+epsilon)*A)",
+    "epsilon": 0.2,
+    "gamma": 1,
+    "intermediate_reward": 0,
+    "terminal_rewards": {
+      "win": 1,
+      "loss": -1,
+      "draw": 0
+    },
+    "return": "G_t=terminal_R",
+    "advantage": "terminal_R-frozen_old_value",
+    "value": {
+      "input": "detach(final_CONTEXT_hidden_128)",
+      "linear_out": 1,
+      "bias": true,
+      "activation": null,
+      "weight_init": 0,
+      "bias_init": 0,
+      "loss": "mean_squared_error_actual_R",
+      "updates_actor": false
+    },
+    "actor_optimizer": {
+      "name": "AdamW",
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "gradient_l2_norm_max": 1.0,
+      "lr": 3e-05,
+      "weight_decay": 0
+    },
+    "value_optimizer": {
+      "name": "AdamW",
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "gradient_l2_norm_max": 1.0,
+      "lr": 0.001,
+      "weight_decay": 0
+    },
+    "fresh_optimizer_states": true,
+    "lr_schedule": "constant",
+    "dropout_collection": false,
+    "dropout_update": false,
+    "update_scope": "entire_actor_policy_loss_and_value_head_only_value_loss",
+    "old_logp_value_advantage": "frozen_for_collection_batch_and_both_epochs",
+    "batch_decisions": 32,
+    "keep_last_batch": true,
+    "shuffle_each_epoch": true,
+    "extra_losses": [],
+    "advantage_normalization": false,
+    "GAE": false,
+    "value_clipping": false,
+    "sample_reduction": "equal_included_decision_mean_not_equal_battle_mean",
+    "samples": {
+      "learner_side": "p1_only",
+      "normal_completed_battles_only": true,
+      "incomplete_battle": "preserve_exclude_from_both_losses",
+      "forced_single_candidate": "exclude_from_both_losses",
+      "normal_rule_rejected_choice": "include_if_input_probability_followup_result_intact"
+    },
+    "live_development": {
+      "before_rl_and_each_cycle": true,
+      "learning": false,
+      "same_conditions_each_checkpoint": true,
+      "metric": "(wins-losses)/24",
+      "select": "highest_mean_return_among_trained_RL_checkpoints",
+      "exact_tie": "earlier_cycle",
+      "bc_cycle_zero": "reference_only",
+      "incomplete_round": "not_comparable"
+    },
+    "automatic_score_plateau_stop": false
+  },
+  "limits": {
+    "battle_seconds": 600,
+    "engine_turn_limit": 1000,
+    "external_early_turn_cap": null,
+    "engine_turn_limit_draw_reward": 0,
+    "transient_connection_additional_attempts": 1,
+    "retry": "same_role_model_seed; reuse_battle_spec; do_not_reset_action_rng_on_normal_reselection",
+    "timeout": "preserve_incomplete_and_review_no_blind_retry",
+    "retry_exhausted": "halt_current_collection_or_evaluation_for_review",
+    "rl_cumulative_seconds": 7200,
+    "budget_includes": [
+      "collection",
+      "updates",
+      "development_combat"
+    ],
+    "budget_boundary": "no_new_work_or_retry; ongoing_battle_keeps_original_600s_deadline; preserve_then_checkpoint",
+    "resume_resets_budget": false,
+    "bc_collection_review_seconds": 7200,
+    "bc_training_review_seconds": 7200,
+    "research_memory_target_gib": 16,
+    "system_available_memory_target_gib": 8,
+    "new_bc_rl_artifacts_limit_gib": 20,
+    "memory_targets_are_measured_guidance_not_verified_capacity": true
+  }
+}

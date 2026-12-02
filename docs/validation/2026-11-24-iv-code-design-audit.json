@@ -1,0 +1,274 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-24",
+  "kind": "READ_ONLY_CODE_AND_DESIGN_AUDIT_FOR_IV_PLAN",
+  "plan": "docs/iv-implementation-validation-plan.md",
+  "activity": {
+    "source_read": true,
+    "team_hashes_checked": 16,
+    "existing_tests_rerun": false,
+    "new_battles": 0,
+    "model_training_started": false,
+    "model_inference_benchmarks_started": false,
+    "runtime_code_modified": false
+  },
+  "source_snapshot": [
+    {
+      "path": "instinct/arena.py",
+      "sha256": "99dfc73d5ba95bd6489e5f4937e6fe465b6b7e04d82a4f1b5ebd8e986a0e0d4c"
+    },
+    {
+      "path": "instinct/control.py",
+      "sha256": "4e7471ae5c0d91b7b532a8b042dc949c187a25664e9e598e0363ee1881b0e713"
+    },
+    {
+      "path": "instinct/records.py",
+      "sha256": "03e3e6268c06bfdc358434ddd5a78748f0d47ce88e5be0c8115beeb292bab98a"
+    },
+    {
+      "path": "instinct/visibility.py",
+      "sha256": "2218be3b85eda8325992c2214a4db92cfc78b398a8ba9f76f19705283b1f0b3f"
+    },
+    {
+      "path": "instinct/teacher.py",
+      "sha256": "22b3ced4996a7583eff1dcfb455b38234011ea431224a6699398fb5bfe245a40"
+    },
+    {
+      "path": "instinct/repro.py",
+      "sha256": "0b2397ecd8c1d74c2107d9c2203b4572c2a34223a36340320d0afb97c3cc10e6"
+    },
+    {
+      "path": "config/battles/rules-check.json",
+      "sha256": "3ce8697e7ddabc3a21f97db7ed9d371eb51991a9b5ea92de9db37bed504f8522"
+    },
+    {
+      "path": "config/showdown.json",
+      "sha256": "8a9336e1c58b890fd2faf59b19a35ad32e56f480a4b7f8c45c3af1a0472a32fd"
+    },
+    {
+      "path": "tests/test_control.py",
+      "sha256": "bd48ed05b73d5199f758940e7dfe1be9dc035c33a5e222f7043ea4d8cc326363"
+    },
+    {
+      "path": "tests/test_visibility.py",
+      "sha256": "a0509ce96edeb43c2884c380363e2ca11543174650e829e6d9e8ebd1e1597f8c"
+    },
+    {
+      "path": "scripts/check_encoder_design.py",
+      "sha256": "9fb2f17d7ea7b55dd828f1ee416b9a6b38f683cc12cd6b1fc5e2002982d024a9"
+    },
+    {
+      "path": "scripts/check_padding_learning.py",
+      "sha256": "b7d3a514ddf88e5124ad898175aba87f9a6083b7ca65104f867d8a3835e06cbf"
+    },
+    {
+      "path": "docs/record-vectorization-v1.1.json",
+      "sha256": "f64643dbf89ab3ce89fe1d18626aa8c5bb71d089b98508cced2376dbb6e732d4"
+    },
+    {
+      "path": "docs/encoder-config-v1.json",
+      "sha256": "21aea80bedaade89505b193f725add4e271acbd7a3450a3b2449e1ebbddf5a6f"
+    },
+    {
+      "path": "docs/input-contract-v0.5.json",
+      "sha256": "6ff7b3f863ec498b43fdb2b9bcdd77625af4604f9e9409659b2e1a29acd3cd80"
+    },
+    {
+      "path": "docs/input-effect-definitions-v0.5.json",
+      "sha256": "d052a9dc4cc53dceaf1fa4a73512599b4b2652596340ff0b7bfacd5d506fe960"
+    }
+  ],
+  "selected_team_source_check": [
+    {
+      "id": "T01",
+      "split": "train",
+      "file": "work/team-review/2026-11-18/a-original.txt",
+      "sha256": "1f72af0ac1b51e49af820983bd34fc90c44e9d9461acfb0de8dd2ba426040367",
+      "catalog": "docs/validation/2026-11-18-team-catalog.json",
+      "recorded_validator_status": "passed",
+      "validator_rerun": false
+    },
+    {
+      "id": "T26",
+      "split": "train",
+      "file": "work/team-review/2026-11-18/additional/t26-excal-balance.txt",
+      "sha256": "87d4252c3f54ed0f3b485df637c5b2442d050e3f8b49aa73d4158d614149eb4c",
+      "catalog": "docs/validation/2026-11-18-additional-team-candidates.json",
+      "recorded_validator_status": "passed",
+      "validator_rerun": false
+    },
+    {
+      "id": "T10",
+      "split": "train",
+      "file": "work/team-review/2026-11-18/expanded/10-nidomilo.txt",
+      "sha256": "a2e561b7f722ae397835873c68d86c7a6daf4c2dd7b87ce3e92c7137c97b765b",
+      "catalog": "docs/validation/2026-11-18-team-catalog.json",
+      "recorded_validator_status": "passed",
+      "validator_rerun": false
+    },
+    {
+      "id": "T18",
+      "split": "train",
+      "file": "work/team-review/2026-11-18/expanded/18-blue-heaven.txt",
+      "sha256": "a39b608dcb4312522ffed5c95c0d74a59414c5cb31309db2034fc3395d209d3b",
+      "catalog": "docs/validation/2026-11-18-team-catalog.json",
+      "recorded_validator_status": "passed",
+      "validator_rerun": false
+    },
+    {
+      "id": "T03",
+      "split": "train",
+      "file": "work/team-review/2026-11-18/c-original.txt",
+      "sha256": "cc577dea484c9d1374c2a652023b137ed59344baa1507eb41ee569b553dc3860",
+      "catalog": "docs/validation/2026-11-18-team-catalog.json",
+      "recorded_validator_status": "passed",
+      "validator_rerun": false
+    },
+    {
+      "id": "T15",
+      "split": "train",
+      "file": "work/team-review/2026-11-18/expanded/15-sd-scizor.txt",
+      "sha256": "e2a3f0afba284650b8c7d7b63e245dfdd6c39182c94904d78f90525aeda6afd0",
+      "catalog": "docs/validation/2026-11-18-team-catalog.json",
+      "recorded_validator_status": "passed",
+      "validator_rerun": false
+    },
+    {
+      "id": "T11",
+      "split": "train",
+      "file": "work/team-review/2026-11-18/expanded/11-i-crawled.txt",
+      "sha256": "dc9a09ca129a5cf77f8f996bd242c20dfee5b08538d9e81118e0f56c806b491a",
+      "catalog": "docs/validation/2026-11-18-team-catalog.json",
+      "recorded_validator_status": "passed",
+      "validator_rerun": false
+    },
+    {
+      "id": "T27",
+      "split": "train",
+      "file": "work/team-review/2026-11-18/additional/t27-withering-away.txt",
+      "sha256": "febe7f238496a6c85cdc7522b304570da410e0850cc7671524951454f3d958d6",
+      "catalog": "docs/validation/2026-11-18-additional-team-candidates.json",
+      "recorded_validator_status": "passed",
+      "validator_rerun": false
+    },
+    {
+      "id": "T09",
+      "split": "development",
+      "file": "work/team-review/2026-11-18/expanded/09-uxie-zapmie.txt",
+      "sha256": "4350f88b79baada308fe0cad95bd0818ba21e84e5bc52854b43364657c1670d9",
+      "catalog": "docs/validation/2026-11-18-team-catalog.json",
+      "recorded_validator_status": "passed",
+      "validator_rerun": false
+    },
+    {
+      "id": "T29",
+      "split": "development",
+      "file": "work/team-review/2026-11-18/additional/t29-hippowdon-milotic-gengar.txt",
+      "sha256": "8ec634af167a27dac6c15943ef41efc74f9f3a4ba7a9da92985e158f063d9003",
+      "catalog": "docs/validation/2026-11-18-additional-team-candidates.json",
+      "recorded_validator_status": "passed",
+      "validator_rerun": false
+    },
+    {
+      "id": "T16",
+      "split": "development",
+      "file": "work/team-review/2026-11-18/expanded/16-zapdos-ho.txt",
+      "sha256": "f2e136e8235c94ee2eb441a664cbad927d0566eed2dd163e48f7d6bc35a9dc4b",
+      "catalog": "docs/validation/2026-11-18-team-catalog.json",
+      "recorded_validator_status": "passed",
+      "validator_rerun": false
+    },
+    {
+      "id": "T04",
+      "split": "development",
+      "file": "work/team-review/2026-11-18/d-original.txt",
+      "sha256": "269da048c6e54ab33cb1fb82941618c7978d07652889ab6e1605d944d3815fc2",
+      "catalog": "docs/validation/2026-11-18-team-catalog.json",
+      "recorded_validator_status": "passed",
+      "validator_rerun": false
+    },
+    {
+      "id": "T22",
+      "split": "final",
+      "file": "work/team-review/2026-11-18/additional/t22-forretress-zapdos.txt",
+      "sha256": "828e5a417e7486922a7004817ec7da3090296f8cdb064b322f3f96612f9694bf",
+      "catalog": "docs/validation/2026-11-18-additional-team-candidates.json",
+      "recorded_validator_status": "passed",
+      "validator_rerun": false
+    },
+    {
+      "id": "T02",
+      "split": "final",
+      "file": "work/team-review/2026-11-18/b-original.txt",
+      "sha256": "8fbb9e957d1bdab31afc92bbc9102041f9e829c7aaf822281845910329c395c4",
+      "catalog": "docs/validation/2026-11-18-team-catalog.json",
+      "recorded_validator_status": "passed",
+      "validator_rerun": false
+    },
+    {
+      "id": "T19",
+      "split": "final",
+      "file": "work/team-review/2026-11-18/expanded/19-dragonite-boom.txt",
+      "sha256": "219bd24501f98b13a387a901b4808d83345c3a58f5b795e6bb802c77ce1a9f74",
+      "catalog": "docs/validation/2026-11-18-team-catalog.json",
+      "recorded_validator_status": "passed",
+      "validator_rerun": false
+    },
+    {
+      "id": "T08",
+      "split": "final",
+      "file": "work/team-review/2026-11-18/expanded/08-double-water.txt",
+      "sha256": "0360489fa6e98b9b8a4cea2554b065c9f4077a71e15a1d04a707d3309eb8b3b3",
+      "catalog": "docs/validation/2026-11-18-team-catalog.json",
+      "recorded_validator_status": "passed",
+      "validator_rerun": false
+    }
+  ],
+  "findings": [
+    {
+      "id": "original_policy_alias_exists",
+      "source": "instinct/arena.py",
+      "remaining": "Bind research manifests to simple_heuristics; do not reimplement upstream teacher"
+    },
+    {
+      "id": "environment_check_config_not_research_config",
+      "source": "config/battles/rules-check.json",
+      "remaining": "Research splits, schedules, versions and seeds; retain legacy check purpose"
+    },
+    {
+      "id": "rejection_and_warning_handling_conflicts_with_adopted_design",
+      "source": "instinct/arena.py",
+      "remaining": "Common request lifecycle, forced single candidate, normal reselect, warning classification, watchdog"
+    },
+    {
+      "id": "selected_log_is_not_server_acceptance",
+      "source": "instinct/arena.py",
+      "remaining": "Per-decision send/accept/reject and per-episode eligibility evidence"
+    },
+    {
+      "id": "snapshots_not_model_records",
+      "source": "instinct/records.py",
+      "remaining": "Live selected-field/ECR/reference adapter and tensor batches"
+    },
+    {
+      "id": "probe_not_runtime_model",
+      "source": "scripts/check_encoder_design.py",
+      "remaining": "Full trainable vectorizer, encoder/head/value model and candidate command mapping"
+    },
+    {
+      "id": "learners_and_checkpoint_pipeline_absent",
+      "source": "instinct/",
+      "remaining": "BC, PPO, evaluation, checkpoint and resume integration"
+    },
+    {
+      "id": "xpu_boolean_issue_not_resolved_by_encoder_checks",
+      "source": "docs/encoder-adoption-review.md",
+      "remaining": "Use verified gather/masks and compare new runtime/loss/statistics paths against CPU"
+    }
+  ],
+  "limitations": [
+    "Static source audit and selected-team hash comparison only",
+    "Existing validation reports were referenced, not rerun",
+    "Proposed task gates and preflight sizes are planning choices, not new research results or adopted hyperparameters"
+  ]
+}

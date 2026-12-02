@@ -1,0 +1,423 @@
+{
+  "date": "2026-11-25",
+  "status": "cost_review_only_no_design_change",
+  "command": "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python scripts/review_learning_cost.py",
+  "source_sha256": {
+    "config/research/run-v2.json": "41b21739c55c395d81ff5329dda2a87c08a926cad5af41b96ad44dda60ac1312",
+    "config/showdown.json": "8a9336e1c58b890fd2faf59b19a35ad32e56f480a4b7f8c45c3af1a0472a32fd",
+    "config/research/teams-v1.json": "03d3e9732708ff71fdcff44ff312c9528742e20c1ca623e94b7fcf794dff7f58",
+    "config/research/method-v2.json": "448704d3ee82be049bba7cecfc468185092cf732047a91a5f7153a5440712348",
+    "docs/input-contract-v0.6.json": "55ef354c36a24fe69b0539866e5f14fb83456db91106c585bcfab34603243cc1",
+    "docs/input-effects-schema-v0.6.json": "d64fab792dd64581ab029c5b2fc13296b58d28f984b16ece006060e5268c7643",
+    "docs/input-effect-definitions-v0.6.json": "0ba7c0bc0e91eca930843cb886b0985a4d9a585ae21a032122dfa48d6eed17db",
+    "docs/record-vectorization-v1.2.json": "c1030d024d38c5c5feb7961df4c7cf317f52c750b8d9fad8df6a452ae1cd028c",
+    "docs/encoder-config-v1.1.json": "95c423778fed336c9a078c8da12ffefa6e67caa7edd9e0d506208d373bbab821",
+    "config/research/input-runtime-v2.json": "df12a258abe05ec0f89aa02ad613a2024db807cc48dcc0083ef8c41197331605",
+    "work/team-review/2026-11-18/a-original.txt": "1f72af0ac1b51e49af820983bd34fc90c44e9d9461acfb0de8dd2ba426040367",
+    "docs/validation/2026-11-18-team-catalog.json": "546956248145eaff879da401c999822a9d6f87b04b619af799848805dc65c0b6",
+    "work/team-review/2026-11-18/additional/t26-excal-balance.txt": "87d4252c3f54ed0f3b485df637c5b2442d050e3f8b49aa73d4158d614149eb4c",
+    "docs/validation/2026-11-18-additional-team-candidates.json": "ac55fa60c63df41cbb1714b286b836bc5a960a796097fb431cc0c4767dd8f937",
+    "work/team-review/2026-11-18/expanded/10-nidomilo.txt": "a2e561b7f722ae397835873c68d86c7a6daf4c2dd7b87ce3e92c7137c97b765b",
+    "work/team-review/2026-11-18/expanded/18-blue-heaven.txt": "a39b608dcb4312522ffed5c95c0d74a59414c5cb31309db2034fc3395d209d3b",
+    "work/team-review/2026-11-18/c-original.txt": "cc577dea484c9d1374c2a652023b137ed59344baa1507eb41ee569b553dc3860",
+    "work/team-review/2026-11-18/expanded/15-sd-scizor.txt": "e2a3f0afba284650b8c7d7b63e245dfdd6c39182c94904d78f90525aeda6afd0",
+    "work/team-review/2026-11-18/expanded/11-i-crawled.txt": "dc9a09ca129a5cf77f8f996bd242c20dfee5b08538d9e81118e0f56c806b491a",
+    "work/team-review/2026-11-18/additional/t27-withering-away.txt": "febe7f238496a6c85cdc7522b304570da410e0850cc7671524951454f3d958d6",
+    "work/team-review/2026-11-18/expanded/09-uxie-zapmie.txt": "4350f88b79baada308fe0cad95bd0818ba21e84e5bc52854b43364657c1670d9",
+    "work/team-review/2026-11-18/additional/t29-hippowdon-milotic-gengar.txt": "8ec634af167a27dac6c15943ef41efc74f9f3a4ba7a9da92985e158f063d9003",
+    "work/team-review/2026-11-18/expanded/16-zapdos-ho.txt": "f2e136e8235c94ee2eb441a664cbad927d0566eed2dd163e48f7d6bc35a9dc4b",
+    "work/team-review/2026-11-18/d-original.txt": "269da048c6e54ab33cb1fb82941618c7978d07652889ab6e1605d944d3815fc2",
+    "work/team-review/2026-11-18/additional/t22-forretress-zapdos.txt": "828e5a417e7486922a7004817ec7da3090296f8cdb064b322f3f96612f9694bf",
+    "work/team-review/2026-11-18/b-original.txt": "8fbb9e957d1bdab31afc92bbc9102041f9e829c7aaf822281845910329c395c4",
+    "work/team-review/2026-11-18/expanded/19-dragonite-boom.txt": "219bd24501f98b13a387a901b4808d83345c3a58f5b795e6bb802c77ce1a9f74",
+    "work/team-review/2026-11-18/expanded/08-double-water.txt": "0360489fa6e98b9b8a4cea2554b065c9f4077a71e15a1d04a707d3309eb8b3b3",
+    "instinct/__init__.py": "ff49ee2a8dcf6766fd4b6c4dccd438b3363a96d3f7c7683d600465c096b1c69e",
+    "instinct/arena.py": "9d6e19a932951c82cb0c9a258251fdb1002979ad28685328a42c986f5b722ae3",
+    "instinct/candidate_model.py": "64d04a6a179e1626c462439dc48aba813d64b6dadc9ac0a4c62202417d47a65f",
+    "instinct/control.py": "4e7471ae5c0d91b7b532a8b042dc949c187a25664e9e598e0363ee1881b0e713",
+    "instinct/doctor.py": "fbde5b83c2e7d26a5c25d74ce69efae5358e895894420eb026f30836465270da",
+    "instinct/learning.py": "bbcc5dcd874b9ed9b53319b678cea6419bee1761deb440567a2a82e70e235d81",
+    "instinct/learning_data.py": "f3565216edf6590d0f6d6d5d4fa8460acf1b47d1fc3735dbb754f872fc5ed501",
+    "instinct/learning_resources.py": "b4641298acb9ee3372b5e3eae826bf102807d2532684256ef17581c9a62a2037",
+    "instinct/learning_run.py": "6741c02815362a6877d023cc81ba182dd5f9c445341d4514d294c7da4102145b",
+    "instinct/lifecycle.py": "c81d01c33870e6dbf273400cc1dc1351a177596a66510691b51e2f869e5f2b50",
+    "instinct/model_input.py": "46d621482dcc242220d04c9923b3690282155550c77609c76cf5d62776d52275",
+    "instinct/observation_input.py": "cd1141fc9e3e481bbf758cfd17e7ebf4b825040b729d71c9b6b2d9b144ae82a0",
+    "instinct/public_state.py": "1319531d9d4af4a1513e0626d9902d705621d9a287f860d3d7719acca285973a",
+    "instinct/records.py": "66d289c33f8fb4eeb3ef71263ceb25999018699f391c10098190a60dcfb646f7",
+    "instinct/repro.py": "0b2397ecd8c1d74c2107d9c2203b4572c2a34223a36340320d0afb97c3cc10e6",
+    "instinct/research.py": "7e12c2960a9f321c5fcabb10249a2f6698986ed5dccd00271c3f3aee0dcb7de2",
+    "instinct/research_run.py": "8d6857a62ee686ebae9e91cf286cc9d7d75fd704c8fb390a7db78a99acccc794",
+    "instinct/seeded-server.cjs": "74020a959fac8ca08288bbe8be2a6141ea5b67603083e41b400542212f2910f4",
+    "instinct/server.py": "23d138817e942fcbcf61a1414014eea7c79f3f4168cd7ff755dc5049fe3ca171",
+    "instinct/smoke.py": "e16f47ab281f2e6d900758a1718416d4cd986ef40e91cb6fb32b661b996dd638",
+    "instinct/teacher.py": "22b3ced4996a7583eff1dcfb455b38234011ea431224a6699398fb5bfe245a40",
+    "instinct/visibility.py": "8ae777d10e86c944682e240eaf34d72d4fb617c622db26de084447241bb0a62a",
+    "tests/test_control.py": "bd48ed05b73d5199f758940e7dfe1be9dc035c33a5e222f7043ea4d8cc326363",
+    "tests/test_input_v2.py": "9b314dd17435e9045cf07ca527be4f8660610b453408f217c34122def43bef2a",
+    "tests/test_learning.py": "fa7f632b23284b14153dbfc37b26396d62a64cc79f9e442722c4811eda972fa6",
+    "tests/test_lifecycle.py": "5537aaeb44da5a9722c9b6d3182368bf6936f8e1f52294c0f78cf7486dd6af46",
+    "tests/test_model_pipeline.py": "59b4133554e2b3fd45ea1958495706346bf8fcd3f395952d176c9feae67b349b",
+    "tests/test_research.py": "f46df8c4a5ca9d00c333b4b50c2db8d924f13ff6952dcdd10cff3db4ce1c8a1d",
+    "tests/test_teacher.py": "311584816e23f81e7be523941733b885119ce3e5195ab633b58499523ea1fbf5",
+    "tests/test_visibility.py": "0677ae507de632ed5c0f208521de612556af69ef3c6b841693ad1bf03e1ae31d",
+    "pyproject.toml": "d74715e45c6ad6a58e586888f95e39c4fb29a473da5a23a7b751761bf7d7f027",
+    "uv.lock": "2b85cdd1ecd4539fe810e194a2491b6417cba15ca953a92fb16e2491a308fb5b",
+    "config/showdown-local.cjs": "a229d1af454325b41592da0c66eb5be946a9ac6a5215901d7a53f7a300fb87fc",
+    "docs/imitation-policy-discussion.md": "50373c922a46ba60be4227600342933f5fbea9a853ce879d71fa60892e9797fd",
+    "docs/research-plan.md": "3551390acbaeb8526b461458ed7ed468b6a7ef3e108e1ef8172a76cad6727541",
+    "docs/action-selection-proposal.md": "0d59877ccc0fdd6440509bfd69b75c222411da8b37fe4d8744bf284d1d34fd98",
+    "docs/iv-implementation-validation-plan.md": "1004d6c6c2e2cf55f85570deba6e57bdda31225457069cda1bfa13484f6ae63d",
+    "docs/rl-training-procedure-proposal.md": "f878021d1eb42f25c80458155a8d9cf55eff74827f9d1f2dc2ca96913bbfd6d7",
+    "docs/decisions.md": "c74a671ea62630604298c650c704edf62cfd858953a24b521fa86e57df26565f",
+    "scripts/review_learning_cost.py": "ae052cf8643eb960f0788bdc627c21dcc874e04b01477590ccc36cba2313bf26"
+  },
+  "original_artifacts_sha256": {
+    "work/learning-runs/p5-20261125/rl/ppo-start.pt": "527c3c2939bc488883260db3d80712c8ba007598fd651dd93a96564ae4edc044",
+    "work/learning-runs/p5-20261125/rl/latest.pt": "e92cea66c253fdef9e86128d7312d9ffa6aea43466cea1468ab1ace880e961df",
+    "work/learning-runs/p5-20261125/bc/latest.pt": "72d93a6386edbaaa159140508e5ccc2610b0f871bba4316bb5e62bfd2144b67e",
+    "docs/validation/2026-11-25-p5-check.json": "81a938749693638036478015b178c86887ddeefd1b5a1b3ceee0a319e1a34bd9",
+    "config/research/method-v2.json": "448704d3ee82be049bba7cecfc468185092cf732047a91a5f7153a5440712348",
+    "config/research/run-v2.json": "41b21739c55c395d81ff5329dda2a87c08a926cad5af41b96ad44dda60ac1312"
+  },
+  "originals_unchanged": true,
+  "device": "cpu",
+  "cpu_threads": 2,
+  "rounds": [
+    {
+      "index": 1,
+      "n": 32,
+      "wall_seconds": 13.410677600011695,
+      "checkpoint_bytes": 159739157,
+      "exclusive_seconds": {
+        "validation.full_batch_digest": 2.2771093999617733,
+        "validation.record_schema": 0.44298890023492277,
+        "input_restore": 0.15879459987627342,
+        "learning.forward": 0.5177311999141239,
+        "learning.backward_clip_optimizers": 1.0032407999970019,
+        "update.other": 0.017719199997372925,
+        "validation.model_hash": 0.0053878999897278845,
+        "checkpoint.snapshot_build": 0.0017446000128984451,
+        "checkpoint.serialize_write": 8.69168389996048,
+        "checkpoint.filesystem_checks_replace": 0.2942390000098385
+      },
+      "inclusive_seconds": {
+        "validation.full_batch_digest": 2.2771093999617733,
+        "validation.record_schema": 0.44298890023492277,
+        "input_restore": 0.37929549999535084,
+        "learning.forward": 0.7402192000299692,
+        "learning.backward_clip_optimizers": 1.0032407999970019,
+        "update.other": 4.417584099981468,
+        "validation.model_hash": 0.0053878999897278845,
+        "checkpoint.snapshot_build": 0.00713250000262633,
+        "checkpoint.serialize_write": 8.69168389996048,
+        "checkpoint.filesystem_checks_replace": 8.993055399972945
+      },
+      "calls": {
+        "validation.full_batch_digest": 1,
+        "validation.record_schema": 64,
+        "input_restore": 1,
+        "learning.forward": 1,
+        "learning.backward_clip_optimizers": 1,
+        "update.other": 1,
+        "validation.model_hash": 1,
+        "checkpoint.snapshot_build": 1,
+        "checkpoint.serialize_write": 1,
+        "checkpoint.filesystem_checks_replace": 1
+      }
+    },
+    {
+      "index": 2,
+      "n": 32,
+      "wall_seconds": 12.83803149999585,
+      "checkpoint_bytes": 159739157,
+      "exclusive_seconds": {
+        "validation.full_batch_digest": 2.2928863000124693,
+        "validation.record_schema": 0.44458829978248104,
+        "input_restore": 0.16438340011518449,
+        "learning.forward": 0.5520120001165196,
+        "learning.backward_clip_optimizers": 0.6921147999819368,
+        "update.other": 0.016484999970998615,
+        "validation.model_hash": 0.004578899999614805,
+        "checkpoint.snapshot_build": 0.0011282000341452658,
+        "checkpoint.serialize_write": 8.457771299988963,
+        "checkpoint.filesystem_checks_replace": 0.21205229999031872
+      },
+      "inclusive_seconds": {
+        "validation.full_batch_digest": 2.2928863000124693,
+        "validation.record_schema": 0.44458829978248104,
+        "input_restore": 0.38852729997597635,
+        "learning.forward": 0.7724564000382088,
+        "learning.backward_clip_optimizers": 0.6921147999819368,
+        "update.other": 4.16246979997959,
+        "validation.model_hash": 0.004578899999614805,
+        "checkpoint.snapshot_build": 0.005707100033760071,
+        "checkpoint.serialize_write": 8.457771299988963,
+        "checkpoint.filesystem_checks_replace": 8.675530700013041
+      },
+      "calls": {
+        "validation.full_batch_digest": 1,
+        "validation.record_schema": 64,
+        "input_restore": 1,
+        "learning.forward": 1,
+        "learning.backward_clip_optimizers": 1,
+        "update.other": 1,
+        "validation.model_hash": 1,
+        "checkpoint.snapshot_build": 1,
+        "checkpoint.serialize_write": 1,
+        "checkpoint.filesystem_checks_replace": 1
+      }
+    },
+    {
+      "index": 3,
+      "n": 32,
+      "wall_seconds": 12.927526900020894,
+      "checkpoint_bytes": 159739157,
+      "exclusive_seconds": {
+        "validation.full_batch_digest": 2.317984900029842,
+        "validation.record_schema": 0.4048368997173384,
+        "input_restore": 0.15008000016678125,
+        "learning.forward": 0.4910508000757545,
+        "learning.backward_clip_optimizers": 0.5666783000342548,
+        "update.other": 0.014943299989681691,
+        "validation.model_hash": 0.004653299984056503,
+        "checkpoint.snapshot_build": 0.0012419000267982483,
+        "checkpoint.serialize_write": 8.765654300048482,
+        "checkpoint.filesystem_checks_replace": 0.2103702999302186
+      },
+      "inclusive_seconds": {
+        "validation.full_batch_digest": 2.317984900029842,
+        "validation.record_schema": 0.4048368997173384,
+        "input_restore": 0.35397110000485554,
+        "learning.forward": 0.6919965999550186,
+        "learning.backward_clip_optimizers": 0.5666783000342548,
+        "update.other": 3.9455742000136524,
+        "validation.model_hash": 0.004653299984056503,
+        "checkpoint.snapshot_build": 0.005895200010854751,
+        "checkpoint.serialize_write": 8.765654300048482,
+        "checkpoint.filesystem_checks_replace": 8.981919799989555
+      },
+      "calls": {
+        "validation.full_batch_digest": 1,
+        "validation.record_schema": 64,
+        "input_restore": 1,
+        "learning.forward": 1,
+        "learning.backward_clip_optimizers": 1,
+        "update.other": 1,
+        "validation.model_hash": 1,
+        "checkpoint.snapshot_build": 1,
+        "checkpoint.serialize_write": 1,
+        "checkpoint.filesystem_checks_replace": 1
+      }
+    }
+  ],
+  "exclusive_category_seconds": {
+    "checkpoint.filesystem_checks_replace": {
+      "n": 3,
+      "mean": 0.23888719997679195,
+      "median": 0.21205229999031872,
+      "min": 0.2103702999302186,
+      "max": 0.2942390000098385
+    },
+    "checkpoint.serialize_write": {
+      "n": 3,
+      "mean": 8.638369833332641,
+      "median": 8.69168389996048,
+      "min": 8.457771299988963,
+      "max": 8.765654300048482
+    },
+    "checkpoint.snapshot_build": {
+      "n": 3,
+      "mean": 0.001371566691280653,
+      "median": 0.0012419000267982483,
+      "min": 0.0011282000341452658,
+      "max": 0.0017446000128984451
+    },
+    "input_restore": {
+      "n": 3,
+      "mean": 0.15775266671941304,
+      "median": 0.15879459987627342,
+      "min": 0.15008000016678125,
+      "max": 0.16438340011518449
+    },
+    "learning.backward_clip_optimizers": {
+      "n": 3,
+      "mean": 0.7540113000043979,
+      "median": 0.6921147999819368,
+      "min": 0.5666783000342548,
+      "max": 1.0032407999970019
+    },
+    "learning.forward": {
+      "n": 3,
+      "mean": 0.5202646667021327,
+      "median": 0.5177311999141239,
+      "min": 0.4910508000757545,
+      "max": 0.5520120001165196
+    },
+    "update.other": {
+      "n": 3,
+      "mean": 0.016382499986017745,
+      "median": 0.016484999970998615,
+      "min": 0.014943299989681691,
+      "max": 0.017719199997372925
+    },
+    "validation.full_batch_digest": {
+      "n": 3,
+      "mean": 2.295993533334695,
+      "median": 2.2928863000124693,
+      "min": 2.2771093999617733,
+      "max": 2.317984900029842
+    },
+    "validation.model_hash": {
+      "n": 3,
+      "mean": 0.004873366657799731,
+      "median": 0.004653299984056503,
+      "min": 0.004578899999614805,
+      "max": 0.0053878999897278845
+    },
+    "validation.record_schema": {
+      "n": 3,
+      "mean": 0.4308046999115807,
+      "median": 0.44298890023492277,
+      "min": 0.4048368997173384,
+      "max": 0.44458829978248104
+    }
+  },
+  "inclusive_category_seconds": {
+    "checkpoint.filesystem_checks_replace": {
+      "n": 3,
+      "mean": 8.883501966658514,
+      "median": 8.981919799989555,
+      "min": 8.675530700013041,
+      "max": 8.993055399972945
+    },
+    "checkpoint.serialize_write": {
+      "n": 3,
+      "mean": 8.638369833332641,
+      "median": 8.69168389996048,
+      "min": 8.457771299988963,
+      "max": 8.765654300048482
+    },
+    "checkpoint.snapshot_build": {
+      "n": 3,
+      "mean": 0.006244933349080384,
+      "median": 0.005895200010854751,
+      "min": 0.005707100033760071,
+      "max": 0.00713250000262633
+    },
+    "input_restore": {
+      "n": 3,
+      "mean": 0.37393129999206093,
+      "median": 0.37929549999535084,
+      "min": 0.35397110000485554,
+      "max": 0.38852729997597635
+    },
+    "learning.backward_clip_optimizers": {
+      "n": 3,
+      "mean": 0.7540113000043979,
+      "median": 0.6921147999819368,
+      "min": 0.5666783000342548,
+      "max": 1.0032407999970019
+    },
+    "learning.forward": {
+      "n": 3,
+      "mean": 0.7348907333410656,
+      "median": 0.7402192000299692,
+      "min": 0.6919965999550186,
+      "max": 0.7724564000382088
+    },
+    "update.other": {
+      "n": 3,
+      "mean": 4.175209366658237,
+      "median": 4.16246979997959,
+      "min": 3.9455742000136524,
+      "max": 4.417584099981468
+    },
+    "validation.full_batch_digest": {
+      "n": 3,
+      "mean": 2.295993533334695,
+      "median": 2.2928863000124693,
+      "min": 2.2771093999617733,
+      "max": 2.317984900029842
+    },
+    "validation.model_hash": {
+      "n": 3,
+      "mean": 0.004873366657799731,
+      "median": 0.004653299984056503,
+      "min": 0.004578899999614805,
+      "max": 0.0053878999897278845
+    },
+    "validation.record_schema": {
+      "n": 3,
+      "mean": 0.4308046999115807,
+      "median": 0.44298890023492277,
+      "min": 0.4048368997173384,
+      "max": 0.44458829978248104
+    }
+  },
+  "checkpoint_load_seconds": 8.800109100004192,
+  "bc_plain_load_seconds": 2.198792399954982,
+  "bc_plain_save_seconds": {
+    "n": 3,
+    "mean": 5.22755293334679,
+    "median": 5.216591300035361,
+    "min": 5.16162039997289,
+    "max": 5.304447100032121
+  },
+  "artifact_sizes_bytes": {
+    "work/learning-runs/p5-20261125/rl/ppo-start.pt": 147299221,
+    "work/learning-runs/p5-20261125/rl/latest.pt": 24998439,
+    "work/learning-runs/p5-20261125/bc/latest.pt": 110915611
+  },
+  "historical_P5": {
+    "bc_with_checkpoint_validation_and_resume": 95.68699999997625,
+    "initial_development_with_recovery": 336.4530000000377,
+    "rl_collection_and_old_policy_verification": 306.35899999999674,
+    "ppo_primary_with_checkpoint_and_resume": 243.6250000000582,
+    "ppo_reference_comparison_overhead": 102.85899999999674,
+    "rl_budget_used_before_post_probe": 989.2960000000894
+  },
+  "linear_planning_scenarios": {
+    "batch_seconds": 549.984000000055,
+    "development_round_seconds": 336.4530000000377,
+    "cycles": [
+      {
+        "cycles": 1,
+        "training_battles": 56,
+        "development_battles": 48,
+        "seconds": 4522.79400000046,
+        "minutes": 75.37990000000767
+      },
+      {
+        "cycles": 2,
+        "training_battles": 112,
+        "development_battles": 72,
+        "seconds": 8709.135000000882,
+        "minutes": 145.1522500000147
+      },
+      {
+        "cycles": 5,
+        "training_battles": 280,
+        "development_battles": 144,
+        "seconds": 21268.15800000215,
+        "minutes": 354.46930000003584
+      }
+    ],
+    "max_batch_seconds_for_five_cycles_in_7200": 148.0366285714221
+  },
+  "activity": {
+    "new_battles": 0,
+    "diagnostic_PPO_minibatch_updates": 3,
+    "diagnostic_actor_steps": 3,
+    "diagnostic_value_steps": 3,
+    "production_checkpoints_or_code_changed": false,
+    "budget_or_method_changed": false
+  },
+  "limits": [
+    "Only three consecutive minibatches from one fixed 411-decision P5 batch; cache and system load affect timings.",
+    "CPU nested wrapper attribution is wall-time instrumentation, not a proof of hardware compute utilization.",
+    "BC write measurements cover torch serialization/write/replace, not full BC session validation or filesystem scan.",
+    "Linear budget estimates assume repeated P5 costs, include its checkpoint/recovery overhead and exclude extra reference replay; not measured full-run results.",
+    "Optimization candidates have not been implemented or adopted; no runtime saving guarantee is inferred."
+  ]
+}

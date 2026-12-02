@@ -1,0 +1,984 @@
+{
+  "date": "2026-11-25",
+  "status": "passed_three_state_public_replay_with_audited_historical_provenance",
+  "command": "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python scripts/check_observation_replay.py --output work\\research\\f1-replay-v3-20261125",
+  "sources": [
+    {
+      "directory": "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1",
+      "condition_id": "bc_development/c0/T09-T29/r1"
+    },
+    {
+      "directory": "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1",
+      "condition_id": "bc_development/c0/T16-T04/r1"
+    }
+  ],
+  "current_manifest_sha256": "f4170c36d86e278698b5d93549e76450bd5fb522f7866fac69c197e05802df6a",
+  "input_fingerprint": "539bd1b3499afa980a10e2d53ee97b1c6817602d2cb2c1efa43c6c2d935c2da6",
+  "script_sha256": "0b12470f40b43870306e73a234172c9cf23eead68ffa381ea4b14abd1053b4a0",
+  "source_replay_sha256": "6a6149578c03ed8776a5c7264e9c566f74d012efa86739ab75a258e6ef6cc7b2",
+  "cases": [
+    {
+      "label": "initial_normal",
+      "player": "p1",
+      "decision_id": "p1-000001",
+      "turn": 1,
+      "forced_switch": false,
+      "candidates": [
+        "/choose switch Tyranitar",
+        "/choose switch Starmie",
+        "/choose switch Swampert",
+        "/choose switch Zapdos",
+        "/choose switch Jirachi",
+        "/choose move trick",
+        "/choose move stealthrock",
+        "/choose move thunderwave",
+        "/choose move uturn"
+      ],
+      "original_action": "/choose move stealthrock",
+      "prefix_messages": 32,
+      "prefix_decisions": 1,
+      "prefix_action_trace": [
+        {
+          "decision_id": "p1-000001",
+          "kind": "selected",
+          "action": "/choose move stealthrock",
+          "rng_before": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_after": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_consumed": false
+        }
+      ],
+      "raw_json_exact": true,
+      "raw_target_differences": [],
+      "historical_status_provenance_differences": [],
+      "canonical_model_input_sha256": "a5d8c7c310efe6516e769d5ee94c81b6b0cd72b22ad76df67d19a46eea28f08a",
+      "model_record_count": 225,
+      "rng_before_sha256": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+      "rng_after_sha256": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+      "global_rng_preserved": true,
+      "repeat_exact": true,
+      "future_poison_has_no_effect": true,
+      "replay_source_sha256": {
+        "config.resolved.json": "25d680a0f32b7a1cc0b13cf76f2bc243e8291139c43bb6daad41bd6a039b501c",
+        "observations.jsonl": "8d6d03627c438aea478d72e6dac17e592a3ab372b0fe17098e0497092d116166",
+        "decisions.jsonl": "5cc7fd7023881a8f160656115fa43c50fdfac4c7994cfb60a5e4a43c92ec8a92",
+        "protocol-p1.jsonl": "0a964588551ea92e8a528f0f4bb6d44f8efa9932b167011e2093f8e59f2b8c3b",
+        "../research-manifest.json": "6d44810716bc14d8f5f83768e196605fa2456b13f27eacc801995465ff4a8a0a"
+      },
+      "visibility_source_sha256": {
+        "historical": "6bc07636150a1e94d5208df978c1c70e960324cd695443131296bf84c419acbf",
+        "current": "8ae777d10e86c944682e240eaf34d72d4fb617c622db26de084447241bb0a62a"
+      }
+    },
+    {
+      "label": "forced_switch",
+      "player": "p1",
+      "decision_id": "p1-000018",
+      "turn": 17,
+      "forced_switch": true,
+      "candidates": [
+        "/choose switch Tyranitar",
+        "/choose switch Starmie",
+        "/choose switch Swampert",
+        "/choose switch Zapdos",
+        "/choose switch Jirachi"
+      ],
+      "original_action": "/choose switch Starmie",
+      "prefix_messages": 236,
+      "prefix_decisions": 18,
+      "prefix_action_trace": [
+        {
+          "decision_id": "p1-000001",
+          "kind": "selected",
+          "action": "/choose move stealthrock",
+          "rng_before": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_after": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p1-000002",
+          "kind": "selected",
+          "action": "/choose move stealthrock",
+          "rng_before": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_after": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p1-000003",
+          "kind": "selected",
+          "action": "/choose move stealthrock",
+          "rng_before": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_after": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p1-000004",
+          "kind": "selected",
+          "action": "/choose move stealthrock",
+          "rng_before": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_after": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p1-000005",
+          "kind": "selected",
+          "action": "/choose move stealthrock",
+          "rng_before": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_after": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p1-000006",
+          "kind": "selected",
+          "action": "/choose move stealthrock",
+          "rng_before": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_after": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p1-000007",
+          "kind": "selected",
+          "action": "/choose move stealthrock",
+          "rng_before": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_after": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p1-000008",
+          "kind": "selected",
+          "action": "/choose move stealthrock",
+          "rng_before": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_after": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p1-000009",
+          "kind": "selected",
+          "action": "/choose move stealthrock",
+          "rng_before": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_after": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p1-000010",
+          "kind": "selected",
+          "action": "/choose move stealthrock",
+          "rng_before": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_after": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p1-000011",
+          "kind": "selected",
+          "action": "/choose move stealthrock",
+          "rng_before": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_after": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p1-000012",
+          "kind": "selected",
+          "action": "/choose move stealthrock",
+          "rng_before": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_after": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p1-000013",
+          "kind": "selected",
+          "action": "/choose move stealthrock",
+          "rng_before": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_after": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p1-000014",
+          "kind": "selected",
+          "action": "/choose move stealthrock",
+          "rng_before": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_after": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p1-000015",
+          "kind": "selected",
+          "action": "/choose move stealthrock",
+          "rng_before": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_after": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p1-000016",
+          "kind": "selected",
+          "action": "/choose move stealthrock",
+          "rng_before": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_after": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p1-000017",
+          "kind": "selected",
+          "action": "/choose move stealthrock",
+          "rng_before": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_after": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p1-000018",
+          "kind": "selected",
+          "action": "/choose switch Starmie",
+          "rng_before": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_after": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+          "rng_consumed": false
+        }
+      ],
+      "raw_json_exact": true,
+      "raw_target_differences": [],
+      "historical_status_provenance_differences": [],
+      "canonical_model_input_sha256": "a0c7e257e2294062153b3c07be1398315de5259267ce4ab052788a00a32a8453",
+      "model_record_count": 245,
+      "rng_before_sha256": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+      "rng_after_sha256": "1a3c64b9a8cd93d1246bed9bfb79ff1b0d0cd683db74e691b87170cba0dc3d3d",
+      "global_rng_preserved": true,
+      "repeat_exact": true,
+      "future_poison_has_no_effect": true,
+      "replay_source_sha256": {
+        "config.resolved.json": "25d680a0f32b7a1cc0b13cf76f2bc243e8291139c43bb6daad41bd6a039b501c",
+        "observations.jsonl": "8d6d03627c438aea478d72e6dac17e592a3ab372b0fe17098e0497092d116166",
+        "decisions.jsonl": "5cc7fd7023881a8f160656115fa43c50fdfac4c7994cfb60a5e4a43c92ec8a92",
+        "protocol-p1.jsonl": "0a964588551ea92e8a528f0f4bb6d44f8efa9932b167011e2093f8e59f2b8c3b",
+        "../research-manifest.json": "6d44810716bc14d8f5f83768e196605fa2456b13f27eacc801995465ff4a8a0a"
+      },
+      "visibility_source_sha256": {
+        "historical": "6bc07636150a1e94d5208df978c1c70e960324cd695443131296bf84c419acbf",
+        "current": "8ae777d10e86c944682e240eaf34d72d4fb617c622db26de084447241bb0a62a"
+      }
+    },
+    {
+      "label": "opposite_perspective_middle",
+      "player": "p2",
+      "decision_id": "p2-000022",
+      "turn": 22,
+      "forced_switch": false,
+      "candidates": [
+        "/choose switch Jirachi",
+        "/choose switch Magnezone",
+        "/choose switch Milotic",
+        "/choose switch Clefable",
+        "/choose switch Gengar",
+        "/choose move stealthrock",
+        "/choose move slackoff",
+        "/choose move icefang"
+      ],
+      "original_action": "/choose move icefang",
+      "prefix_messages": 303,
+      "prefix_decisions": 22,
+      "prefix_action_trace": [
+        {
+          "decision_id": "p2-000001",
+          "kind": "selected",
+          "action": "/choose move stealthrock",
+          "rng_before": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_after": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p2-000002",
+          "kind": "selected",
+          "action": "/choose move earthquake",
+          "rng_before": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_after": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p2-000003",
+          "kind": "selected",
+          "action": "/choose move earthquake",
+          "rng_before": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_after": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p2-000004",
+          "kind": "selected",
+          "action": "/choose move earthquake",
+          "rng_before": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_after": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p2-000005",
+          "kind": "selected",
+          "action": "/choose move earthquake",
+          "rng_before": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_after": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p2-000006",
+          "kind": "selected",
+          "action": "/choose move earthquake",
+          "rng_before": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_after": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p2-000007",
+          "kind": "selected",
+          "action": "/choose move earthquake",
+          "rng_before": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_after": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p2-000008",
+          "kind": "selected",
+          "action": "/choose move earthquake",
+          "rng_before": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_after": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p2-000009",
+          "kind": "selected",
+          "action": "/choose move earthquake",
+          "rng_before": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_after": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p2-000010",
+          "kind": "selected",
+          "action": "/choose move earthquake",
+          "rng_before": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_after": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p2-000011",
+          "kind": "selected",
+          "action": "/choose move earthquake",
+          "rng_before": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_after": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p2-000012",
+          "kind": "selected",
+          "action": "/choose move earthquake",
+          "rng_before": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_after": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p2-000013",
+          "kind": "selected",
+          "action": "/choose move earthquake",
+          "rng_before": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_after": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p2-000014",
+          "kind": "selected",
+          "action": "/choose move earthquake",
+          "rng_before": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_after": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p2-000015",
+          "kind": "selected",
+          "action": "/choose move earthquake",
+          "rng_before": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_after": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p2-000016",
+          "kind": "selected",
+          "action": "/choose move earthquake",
+          "rng_before": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_after": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p2-000017",
+          "kind": "selected",
+          "action": "/choose move earthquake",
+          "rng_before": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_after": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p2-000018",
+          "kind": "selected",
+          "action": "/choose move icefang",
+          "rng_before": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_after": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p2-000019",
+          "kind": "selected",
+          "action": "/choose move stealthrock",
+          "rng_before": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_after": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p2-000020",
+          "kind": "selected",
+          "action": "/choose move icefang",
+          "rng_before": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_after": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p2-000021",
+          "kind": "selected",
+          "action": "/choose move stealthrock",
+          "rng_before": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_after": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_consumed": false
+        },
+        {
+          "decision_id": "p2-000022",
+          "kind": "selected",
+          "action": "/choose move icefang",
+          "rng_before": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_after": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+          "rng_consumed": false
+        }
+      ],
+      "raw_json_exact": false,
+      "raw_target_differences": [
+        {
+          "path": "/opponent_team/p1: Starmie/status_evidence/batch_sequence",
+          "actual": 449,
+          "expected": 377
+        },
+        {
+          "path": "/opponent_team/p1: Starmie/status_evidence/message_index",
+          "actual": 11,
+          "expected": 3
+        },
+        {
+          "path": "/opponent_team/p1: Starmie/status_evidence/turn",
+          "actual": 21,
+          "expected": 17
+        }
+      ],
+      "historical_status_provenance_differences": [
+        {
+          "decision_id": "p2-000002",
+          "path": "/opponent_team/p1: Uxie/status_evidence/batch_sequence",
+          "actual": 76,
+          "expected": 64
+        },
+        {
+          "decision_id": "p2-000002",
+          "path": "/opponent_team/p1: Uxie/status_evidence/message_index",
+          "actual": 9,
+          "expected": 20
+        },
+        {
+          "decision_id": "p2-000002",
+          "path": "/opponent_team/p1: Uxie/status_evidence/turn",
+          "actual": 1,
+          "expected": 0
+        },
+        {
+          "decision_id": "p2-000003",
+          "path": "/opponent_team/p1: Uxie/status_evidence/batch_sequence",
+          "actual": 93,
+          "expected": 64
+        },
+        {
+          "decision_id": "p2-000003",
+          "path": "/opponent_team/p1: Uxie/status_evidence/message_index",
+          "actual": 9,
+          "expected": 20
+        },
+        {
+          "decision_id": "p2-000003",
+          "path": "/opponent_team/p1: Uxie/status_evidence/turn",
+          "actual": 2,
+          "expected": 0
+        },
+        {
+          "decision_id": "p2-000004",
+          "path": "/opponent_team/p1: Uxie/status_evidence/batch_sequence",
+          "actual": 110,
+          "expected": 64
+        },
+        {
+          "decision_id": "p2-000004",
+          "path": "/opponent_team/p1: Uxie/status_evidence/message_index",
+          "actual": 9,
+          "expected": 20
+        },
+        {
+          "decision_id": "p2-000004",
+          "path": "/opponent_team/p1: Uxie/status_evidence/turn",
+          "actual": 3,
+          "expected": 0
+        },
+        {
+          "decision_id": "p2-000005",
+          "path": "/opponent_team/p1: Uxie/status_evidence/batch_sequence",
+          "actual": 129,
+          "expected": 64
+        },
+        {
+          "decision_id": "p2-000005",
+          "path": "/opponent_team/p1: Uxie/status_evidence/message_index",
+          "actual": 9,
+          "expected": 20
+        },
+        {
+          "decision_id": "p2-000005",
+          "path": "/opponent_team/p1: Uxie/status_evidence/turn",
+          "actual": 4,
+          "expected": 0
+        },
+        {
+          "decision_id": "p2-000006",
+          "path": "/opponent_team/p1: Uxie/status_evidence/batch_sequence",
+          "actual": 146,
+          "expected": 64
+        },
+        {
+          "decision_id": "p2-000006",
+          "path": "/opponent_team/p1: Uxie/status_evidence/message_index",
+          "actual": 9,
+          "expected": 20
+        },
+        {
+          "decision_id": "p2-000006",
+          "path": "/opponent_team/p1: Uxie/status_evidence/turn",
+          "actual": 5,
+          "expected": 0
+        },
+        {
+          "decision_id": "p2-000007",
+          "path": "/opponent_team/p1: Uxie/status_evidence/batch_sequence",
+          "actual": 165,
+          "expected": 64
+        },
+        {
+          "decision_id": "p2-000007",
+          "path": "/opponent_team/p1: Uxie/status_evidence/message_index",
+          "actual": 9,
+          "expected": 20
+        },
+        {
+          "decision_id": "p2-000007",
+          "path": "/opponent_team/p1: Uxie/status_evidence/turn",
+          "actual": 6,
+          "expected": 0
+        },
+        {
+          "decision_id": "p2-000008",
+          "path": "/opponent_team/p1: Uxie/status_evidence/batch_sequence",
+          "actual": 183,
+          "expected": 64
+        },
+        {
+          "decision_id": "p2-000008",
+          "path": "/opponent_team/p1: Uxie/status_evidence/message_index",
+          "actual": 9,
+          "expected": 20
+        },
+        {
+          "decision_id": "p2-000008",
+          "path": "/opponent_team/p1: Uxie/status_evidence/turn",
+          "actual": 7,
+          "expected": 0
+        },
+        {
+          "decision_id": "p2-000009",
+          "path": "/opponent_team/p1: Uxie/status_evidence/batch_sequence",
+          "actual": 200,
+          "expected": 64
+        },
+        {
+          "decision_id": "p2-000009",
+          "path": "/opponent_team/p1: Uxie/status_evidence/message_index",
+          "actual": 9,
+          "expected": 20
+        },
+        {
+          "decision_id": "p2-000009",
+          "path": "/opponent_team/p1: Uxie/status_evidence/turn",
+          "actual": 8,
+          "expected": 0
+        },
+        {
+          "decision_id": "p2-000010",
+          "path": "/opponent_team/p1: Uxie/status_evidence/batch_sequence",
+          "actual": 219,
+          "expected": 64
+        },
+        {
+          "decision_id": "p2-000010",
+          "path": "/opponent_team/p1: Uxie/status_evidence/message_index",
+          "actual": 9,
+          "expected": 20
+        },
+        {
+          "decision_id": "p2-000010",
+          "path": "/opponent_team/p1: Uxie/status_evidence/turn",
+          "actual": 9,
+          "expected": 0
+        },
+        {
+          "decision_id": "p2-000011",
+          "path": "/opponent_team/p1: Uxie/status_evidence/batch_sequence",
+          "actual": 237,
+          "expected": 64
+        },
+        {
+          "decision_id": "p2-000011",
+          "path": "/opponent_team/p1: Uxie/status_evidence/message_index",
+          "actual": 9,
+          "expected": 20
+        },
+        {
+          "decision_id": "p2-000011",
+          "path": "/opponent_team/p1: Uxie/status_evidence/turn",
+          "actual": 10,
+          "expected": 0
+        },
+        {
+          "decision_id": "p2-000012",
+          "path": "/opponent_team/p1: Uxie/status_evidence/batch_sequence",
+          "actual": 255,
+          "expected": 64
+        },
+        {
+          "decision_id": "p2-000012",
+          "path": "/opponent_team/p1: Uxie/status_evidence/message_index",
+          "actual": 9,
+          "expected": 20
+        },
+        {
+          "decision_id": "p2-000012",
+          "path": "/opponent_team/p1: Uxie/status_evidence/turn",
+          "actual": 11,
+          "expected": 0
+        },
+        {
+          "decision_id": "p2-000013",
+          "path": "/opponent_team/p1: Uxie/status_evidence/batch_sequence",
+          "actual": 273,
+          "expected": 64
+        },
+        {
+          "decision_id": "p2-000013",
+          "path": "/opponent_team/p1: Uxie/status_evidence/message_index",
+          "actual": 9,
+          "expected": 20
+        },
+        {
+          "decision_id": "p2-000013",
+          "path": "/opponent_team/p1: Uxie/status_evidence/turn",
+          "actual": 12,
+          "expected": 0
+        },
+        {
+          "decision_id": "p2-000014",
+          "path": "/opponent_team/p1: Uxie/status_evidence/batch_sequence",
+          "actual": 291,
+          "expected": 64
+        },
+        {
+          "decision_id": "p2-000014",
+          "path": "/opponent_team/p1: Uxie/status_evidence/message_index",
+          "actual": 9,
+          "expected": 20
+        },
+        {
+          "decision_id": "p2-000014",
+          "path": "/opponent_team/p1: Uxie/status_evidence/turn",
+          "actual": 13,
+          "expected": 0
+        },
+        {
+          "decision_id": "p2-000015",
+          "path": "/opponent_team/p1: Uxie/status_evidence/batch_sequence",
+          "actual": 309,
+          "expected": 64
+        },
+        {
+          "decision_id": "p2-000015",
+          "path": "/opponent_team/p1: Uxie/status_evidence/message_index",
+          "actual": 9,
+          "expected": 20
+        },
+        {
+          "decision_id": "p2-000015",
+          "path": "/opponent_team/p1: Uxie/status_evidence/turn",
+          "actual": 14,
+          "expected": 0
+        },
+        {
+          "decision_id": "p2-000016",
+          "path": "/opponent_team/p1: Uxie/status_evidence/batch_sequence",
+          "actual": 327,
+          "expected": 64
+        },
+        {
+          "decision_id": "p2-000016",
+          "path": "/opponent_team/p1: Uxie/status_evidence/message_index",
+          "actual": 9,
+          "expected": 20
+        },
+        {
+          "decision_id": "p2-000016",
+          "path": "/opponent_team/p1: Uxie/status_evidence/turn",
+          "actual": 15,
+          "expected": 0
+        },
+        {
+          "decision_id": "p2-000017",
+          "path": "/opponent_team/p1: Uxie/status_evidence/batch_sequence",
+          "actual": 344,
+          "expected": 64
+        },
+        {
+          "decision_id": "p2-000017",
+          "path": "/opponent_team/p1: Uxie/status_evidence/message_index",
+          "actual": 9,
+          "expected": 20
+        },
+        {
+          "decision_id": "p2-000017",
+          "path": "/opponent_team/p1: Uxie/status_evidence/turn",
+          "actual": 16,
+          "expected": 0
+        },
+        {
+          "decision_id": "p2-000018",
+          "path": "/opponent_team/p1: Starmie/status_evidence/message_index",
+          "actual": 4,
+          "expected": 3
+        },
+        {
+          "decision_id": "p2-000019",
+          "path": "/opponent_team/p1: Starmie/status_evidence/batch_sequence",
+          "actual": 395,
+          "expected": 377
+        },
+        {
+          "decision_id": "p2-000019",
+          "path": "/opponent_team/p1: Starmie/status_evidence/message_index",
+          "actual": 12,
+          "expected": 3
+        },
+        {
+          "decision_id": "p2-000019",
+          "path": "/opponent_team/p1: Starmie/status_evidence/turn",
+          "actual": 18,
+          "expected": 17
+        },
+        {
+          "decision_id": "p2-000020",
+          "path": "/opponent_team/p1: Starmie/status_evidence/batch_sequence",
+          "actual": 412,
+          "expected": 377
+        },
+        {
+          "decision_id": "p2-000020",
+          "path": "/opponent_team/p1: Starmie/status_evidence/message_index",
+          "actual": 11,
+          "expected": 3
+        },
+        {
+          "decision_id": "p2-000020",
+          "path": "/opponent_team/p1: Starmie/status_evidence/turn",
+          "actual": 19,
+          "expected": 17
+        },
+        {
+          "decision_id": "p2-000021",
+          "path": "/opponent_team/p1: Starmie/status_evidence/batch_sequence",
+          "actual": 431,
+          "expected": 377
+        },
+        {
+          "decision_id": "p2-000021",
+          "path": "/opponent_team/p1: Starmie/status_evidence/message_index",
+          "actual": 12,
+          "expected": 3
+        },
+        {
+          "decision_id": "p2-000021",
+          "path": "/opponent_team/p1: Starmie/status_evidence/turn",
+          "actual": 20,
+          "expected": 17
+        },
+        {
+          "decision_id": "p2-000022",
+          "path": "/opponent_team/p1: Starmie/status_evidence/batch_sequence",
+          "actual": 449,
+          "expected": 377
+        },
+        {
+          "decision_id": "p2-000022",
+          "path": "/opponent_team/p1: Starmie/status_evidence/message_index",
+          "actual": 11,
+          "expected": 3
+        },
+        {
+          "decision_id": "p2-000022",
+          "path": "/opponent_team/p1: Starmie/status_evidence/turn",
+          "actual": 21,
+          "expected": 17
+        }
+      ],
+      "canonical_model_input_sha256": "e3d3190226b90f2289f6d1796a7019bfbc54636601caef960e81be0b4978d840",
+      "model_record_count": 237,
+      "rng_before_sha256": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+      "rng_after_sha256": "96e973eb2a70d54e5d4b2d00ea9dd0bdf562863b6acf7732da5fbfc9ca835bef",
+      "global_rng_preserved": true,
+      "repeat_exact": true,
+      "future_poison_has_no_effect": true,
+      "replay_source_sha256": {
+        "config.resolved.json": "25d680a0f32b7a1cc0b13cf76f2bc243e8291139c43bb6daad41bd6a039b501c",
+        "observations.jsonl": "8d6d03627c438aea478d72e6dac17e592a3ab372b0fe17098e0497092d116166",
+        "decisions.jsonl": "5cc7fd7023881a8f160656115fa43c50fdfac4c7994cfb60a5e4a43c92ec8a92",
+        "protocol-p2.jsonl": "904a7dcf57fd81ef0db655a2ef48d20efcb4b98f67d27c404b2eecbd9e5bdca6",
+        "../research-manifest.json": "6d44810716bc14d8f5f83768e196605fa2456b13f27eacc801995465ff4a8a0a"
+      },
+      "visibility_source_sha256": {
+        "historical": "6bc07636150a1e94d5208df978c1c70e960324cd695443131296bf84c419acbf",
+        "current": "8ae777d10e86c944682e240eaf34d72d4fb617c622db26de084447241bb0a62a"
+      }
+    }
+  ],
+  "sample_catalog": {
+    "path": "work\\research\\f1-replay-v3-20261125\\sample-catalog.json",
+    "sha256": "5994c1bc33299b685bb063f7e1d544cf02552cb1d3c5cd587d486cc49c85af6f",
+    "states": 8,
+    "roles": 4,
+    "missing_roles": [
+      [
+        "T04",
+        "T09"
+      ],
+      [
+        "T04",
+        "T29"
+      ],
+      [
+        "T09",
+        "T04"
+      ],
+      [
+        "T09",
+        "T16"
+      ],
+      [
+        "T16",
+        "T09"
+      ],
+      [
+        "T16",
+        "T29"
+      ],
+      [
+        "T29",
+        "T04"
+      ],
+      [
+        "T29",
+        "T16"
+      ]
+    ]
+  },
+  "synthetic_random_fallback": {
+    "purpose": "RNG isolation check only, not a recorded battle state",
+    "action": "/choose switch Milotic",
+    "reset_repeat_exact": true,
+    "rng_consumed": true,
+    "global_rng_preserved": true
+  },
+  "evidence_unchanged": true,
+  "evidence_sha256": {
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\audit.json": "8b0800089a1f37aa7acaac2e7fcd9d7a0c115a90c96f731a200a472c19097f12",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\config.resolved.json": "25d680a0f32b7a1cc0b13cf76f2bc243e8291139c43bb6daad41bd6a039b501c",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\control.jsonl": "f4adf724c7c8f9fc097ecb4e4207882f4179f77f2e6e004d75e567dce3e9c0df",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\decision-timing.jsonl": "1ff0655a749737014fad6f53f14664fa46f8b95a50c0a1d4f654caf8b925d4eb",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\decisions.jsonl": "5cc7fd7023881a8f160656115fa43c50fdfac4c7994cfb60a5e4a43c92ec8a92",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\lifecycle.jsonl": "b1dbe26e3cd3e4cf837d50f7c36ed4246a2ed9b39331bd35dc800d7febdbfb74",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\normal-result.json": "213cbdb8e433ca8ac83c2006cfbcf86529911e50188b3ac97c20693238644a21",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\observations.jsonl": "8d6d03627c438aea478d72e6dac17e592a3ab372b0fe17098e0497092d116166",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\protocol-p1.jsonl": "0a964588551ea92e8a528f0f4bb6d44f8efa9932b167011e2093f8e59f2b8c3b",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\protocol-p2.jsonl": "904a7dcf57fd81ef0db655a2ef48d20efcb4b98f67d27c404b2eecbd9e5bdca6",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\results.jsonl": "06f1df50e5b2c3c28610df400daedf41351c1ff787b972c4f36741c87a762286",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\server.log": "c31f51201330fe8e69b861c8587a72d6e85975f146ab34f0c3c48c4b3efe77b6",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\worker-result.json": "dd1850086a6247e31ce21aa6cf5fd89e825ec9be9ed80f05d32d76b7f1f01b46",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\worker.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\engine\\battle-gen4ou-342.json": "bb62cd910cc56ab8ad84e740a2afbcb64d5edd36ac82ce3847757f91c2683813",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\engine\\events.jsonl": "bf2529a87a524218d673574c4bcd100494dc20fa7e5daec4425977d0dd021aad",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\engine\\plan.json": "6c842bc478c24b8a2f7153362f07cd1adef837e0c3a2e06f9d893a7a481947b4",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\engine\\ready.json": "b342fc286d0216cc212e0d7ba234894e2e7283ddf14f959adf0fe7fd5924308a",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\replays\\Instttempt-1p1 - battle-gen4ou-342.html": "f7a433f5b432a79f138bec404117a7db9d366e06a37996dc8a4e11c32bdf8032",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\replays\\Instttempt-1p2 - battle-gen4ou-342.html": "3c2882b98e26d0429fe45e3b290632a4a32244d85e122151190fa22f1f5086b0",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\teams\\p1.txt": "4350f88b79baada308fe0cad95bd0818ba21e84e5bc52854b43364657c1670d9",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0001-attempt-1\\teams\\p2.txt": "8ec634af167a27dac6c15943ef41efc74f9f3a4ba7a9da92985e158f063d9003",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\audit.json": "7b0c621354c927813f0e00dd4d67e4d3cef7e7deff8aab10135a22e18881bbd1",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\config.resolved.json": "95bdc9ad1b4a63b6ca121da5a205bcc091f2a50cc49ccc03dd8b75855bec2f24",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\control.jsonl": "afdcd26fa556df1f6c3f36130c536da668d5c508bccb1606699177354616055e",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\decision-timing.jsonl": "c6ccb35969bef7a74242db106e8cb3a5a9901087252ee13429b2fa75049079b1",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\decisions.jsonl": "e7b5cf607c126359e64e855049070820fa7964fd09f582098b74534258d641c3",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\lifecycle.jsonl": "c34d09760e5b82f0b8fc1823d6535f345a472eac76afa14d8a2d49e3c1ce090a",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\normal-result.json": "4daf895d4cdcdc197eb99458d1b52c658784e47fdf181764e71966605361ceb6",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\observations.jsonl": "eca5913af20dbcfebe066b0c5fd775fa183e78c21729e3b0296486b77f596f57",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\protocol-p1.jsonl": "f4933120a003e5d00c27f4b2b4700ebdc375df6bd8a20363b82d3e5a8b39bf53",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\protocol-p2.jsonl": "3268c9379669a0603062a6f76dcbf6c1724610bca1d7e945e615fac8d1ac1742",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\results.jsonl": "ca95d2c217b031b26aa961383cb2dcee91606eadbd181bcea02b7a8fd0bdd72f",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\server.log": "c31f51201330fe8e69b861c8587a72d6e85975f146ab34f0c3c48c4b3efe77b6",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\worker-result.json": "33e0dc9ef9296f148a63e8ba2ed81dd0f9c9a0ffab31b2405131309fd82bc25a",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\worker.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\engine\\battle-gen4ou-353.json": "29cdaf69545f90694e96073cac5556320eb187b3f4a9a1cf03488fcf7a7bb0c4",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\engine\\events.jsonl": "fbfc56c6ddf185ae309688924fe4ac35a12b6b6dd4dcf25591edfaed3fa4c9a3",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\engine\\plan.json": "0512af93bdd8fcd7634b82978f144bfea480a853c635c5db9c6bd3256729868d",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\engine\\ready.json": "b342fc286d0216cc212e0d7ba234894e2e7283ddf14f959adf0fe7fd5924308a",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\replays\\Instttempt-1p1 - battle-gen4ou-353.html": "9f56dbd442cee821d0376f420b45c1317d37e99fe30f3765832c8b879f6d5234",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\replays\\Instttempt-1p2 - battle-gen4ou-353.html": "6174185076aa4a6e6c33c9cb705c994842398a9ef71dd13f05ae9621be6309e1",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\teams\\p1.txt": "f2e136e8235c94ee2eb441a664cbad927d0566eed2dd163e48f7d6bc35a9dc4b",
+    "work\\learning-runs\\p5-20261125\\teacher\\20261125-123613-7741c790\\episode-0002-attempt-1\\teams\\p2.txt": "269da048c6e54ab33cb1fb82941618c7978d07652889ab6e1605d944d3815fc2"
+  },
+  "resource": {
+    "diagnostic_wall_seconds": 2.1490122000104748,
+    "memory": {
+      "platform": "Windows-11-10.0.26300-SP0",
+      "pid": 11924,
+      "measured": true,
+      "process_rss_bytes": 106110976,
+      "process_peak_rss_bytes": 118091776,
+      "available_system_bytes": 10454593536,
+      "total_system_bytes": 33834049536,
+      "warnings": [],
+      "memory_targets_are_guidance": true
+    },
+    "not_policy_latency_benchmark": true
+  },
+  "scope": {
+    "new_battles": 0,
+    "optimizer_updates": 0,
+    "model_weight_loads": 0,
+    "network_player_initializations": 0,
+    "installed_package_edits": false,
+    "manuscript_read_or_modified": false
+  },
+  "limitations": [
+    "Two existing P5 validation teacher games cover four of twelve ordered roles, eight of twenty-four states",
+    "Recorded cases consume no teacher RNG; native random fallback separately verified synthetically",
+    "Historical status evidence coordinates differ; both origins must match earlier public status and all input values must match",
+    "Per-decision isolation UUID is alpha-renamed for model-input equality; no record/reference field is dropped",
+    "Full teacher-side Battle internals not serialized in original logs; validated public observations/candidates, raw teacher actions and model records",
+    "No full F2/F3 latency benchmark or final execution performed"
+  ]
+}

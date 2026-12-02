@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-25",
+  "status": "passed",
+  "passed": 182,
+  "seconds": 145.032,
+  "command": "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python -m unittest discover -s tests -v",
+  "log": "work\\research\\f4-live-tests-20261125.log",
+  "log_sha256": "09e295077c7f02c291642a891e39be5e2e6c781749aed2b9eae290449e28c7d4",
+  "live_result_sha256": "809d7113e98da7e8ecf2bf88a38f491fa2cad2e82de95548d625fffd51407229",
+  "current_source_sha256": {
+    "instinct/final_transport.py": "3ea5786c7516a08c19c9723857ea5c957834a7214d02565220a4ce4ccdee9941",
+    "instinct/final_execution.py": "281b10c12a3ec1f3165d32e066f65e3396fc8faf7e1b45d9173ea76ac8e105e2",
+    "instinct/learning_run.py": "b1899722fe954060f4107d604bf9a86e6dd27940304de093131cca38eb0440ed",
+    "tests/test_final_transport.py": "c3984bebbdb04740ac87e18d4bc296e5f1294973b28296564ca6318d7f4e6960"
+  },
+  "checks": "4 distinct new transport/cleanup checks plus 4 inherited controller regressions; actual two development games and synthetic retry fault recorded separately",
+  "scope": "No main training/final108; existing synthetic optimizer tests remain isolated"
+}

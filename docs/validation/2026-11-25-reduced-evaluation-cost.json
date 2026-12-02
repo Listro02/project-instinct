@@ -1,0 +1,94 @@
+{
+  "status": "conditional_arithmetic_not_new_performance_measurement",
+  "command": "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python scripts/review_reduced_evaluation.py",
+  "adopted_counts": {
+    "training_lineages": 1,
+    "bc_train": 140,
+    "bc_development": 30,
+    "rl_max": 280,
+    "development_per_round": 12,
+    "development_rounds_max": 6,
+    "final_per_method": 36,
+    "final_total": 108
+  },
+  "unchanged_limits": {
+    "battle_seconds": 600,
+    "engine_turn_limit": 1000,
+    "external_early_turn_cap": null,
+    "engine_turn_limit_draw_reward": 0,
+    "transient_connection_additional_attempts": 1,
+    "retry": "same_role_model_seed; reuse_battle_spec; do_not_reset_action_rng_on_normal_reselection",
+    "timeout": "preserve_incomplete_and_review_no_blind_retry",
+    "retry_exhausted": "halt_current_collection_or_evaluation_for_review",
+    "rl_cumulative_seconds": 21600,
+    "budget_includes": [
+      "collection",
+      "updates",
+      "development_combat"
+    ],
+    "budget_boundary": "no_new_work_or_retry; ongoing_battle_keeps_original_600s_deadline; preserve_then_checkpoint",
+    "resume_resets_budget": false,
+    "bc_collection_review_seconds": 7200,
+    "bc_training_review_seconds": 108000,
+    "research_memory_target_gib": 16,
+    "system_available_memory_target_gib": 8,
+    "new_bc_rl_artifacts_limit_gib": 35,
+    "memory_targets_are_measured_guidance_not_verified_capacity": true,
+    "artifact_total_roots": [
+      "work/learning-runs",
+      "work/research-runs"
+    ],
+    "new_lineage_artifacts_planning_gib": 25,
+    "artifact_allowance_semantics": "35 GiB combined roots including existing diagnostics and pending files; 25 GiB new lineage planning envelope, not an additional allowance",
+    "time_budget_scope": "one BC-to-RL lineage; separate BC collection, BC training and RL totals; resume retains cumulative time"
+  },
+  "time": {
+    "bc_seconds_per_epoch": 3046.295430714286,
+    "teacher_collection_seconds": 742.0850000000792,
+    "bc_generation_seconds_scenario": 1202.5775173696225,
+    "rl_five_cycles_hours_scenarios": [
+      3.5021147920558,
+      3.8102805646944145
+    ],
+    "final_seconds_scenario": 1255.2000493498344,
+    "total_hours_by_bc_epochs": {
+      "6": [
+        9.468124556223923,
+        9.776290328862538
+      ],
+      "10": [
+        12.852897257017576,
+        13.16106302965619
+      ],
+      "20": [
+        21.314829009001706,
+        21.622994781640323
+      ],
+      "30": [
+        29.77676076098583,
+        30.084926533624447
+      ]
+    }
+  },
+  "storage": {
+    "final_logs_gib_scenario": 2.0621330472640693,
+    "reduced_dev_logs_saved_gib_scenario": 1.3747553648427129,
+    "updated_total_with_final_gib_scenario": 20.25705631164834
+  },
+  "limitations": [
+    "BC rows assumed 10360/1755 from small P5 data; full run not measured",
+    "RL scenarios mix old full block and later partial observations; not a confidence interval",
+    "final estimate applies model-vs-teacher development average to all methods, including teacher-vs-teacher",
+    "generation source predates CPU preparation repairs; linear count scenario only",
+    "total excludes extra recovery, controlled latency experiments and manual pauses; no completion guarantee",
+    "one training lineage does not estimate between-training variance; three games/role has limited resolution"
+  ],
+  "source_sha256": {
+    "docs/validation/2026-11-25-cpu-only-budget.json": "d24c930d444f57100e16e2eb6e07181af2448f1ad3006dc11b28fdd6b994b168",
+    "docs/validation/2026-11-25-resource-budget.json": "900c24605f985360238585fa6c0a7b0c92b945a1c9bb8348528570ab3957a643",
+    "docs/validation/2026-11-25-p5-check.json": "81a938749693638036478015b178c86887ddeefd1b5a1b3ceee0a319e1a34bd9",
+    "docs/validation/2026-11-25-bc-shard-generation.json": "f47144ac26bbd6610f032c88303b8313b7381cb0855532a7edda7745c3e32cab",
+    "config/research/method-v4.json": "0d627c2ff1a2a4bc8ce83bf2fd08b94e9261e10a2e1bf40396785ac44e3a1627",
+    "scripts/review_reduced_evaluation.py": "3a133de4cc34d5f2a61f79edf03f21a5bce866f1295b955673c52953182cb594"
+  }
+}

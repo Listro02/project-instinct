@@ -1,0 +1,413 @@
+{
+  "_publication": {
+    "scope": "public_reading_copy",
+    "original_file_sha256": "67be27785125c3a363214e2d90d1e06efe6e9578d06798c14ba4320d8f5888fd",
+    "path_token": "<PROJECT_ROOT>",
+    "note": "작성 환경의 프로젝트 절대경로를 자리표지로 바꿨다. 본문에 인용한 해시는 당시 기록을 가리킨다."
+  },
+  "checked_at": "2026-11-25T20:03:52.387129+09:00",
+  "status": "read_only_analysis_alternate_environments_not_installed",
+  "scope": {
+    "new_environments": 0,
+    "packages_installed_or_changed": false,
+    "driver_changed": false,
+    "production_code_changed": false,
+    "xpu_initialization_for_inventory": true,
+    "new_model_or_gradient_operations": false,
+    "optimizer_steps": 0,
+    "manuscript_accessed": false
+  },
+  "preserved_file_sha256": {
+    "pyproject.toml": "d74715e45c6ad6a58e586888f95e39c4fb29a473da5a23a7b751761bf7d7f027",
+    "uv.lock": "2b85cdd1ecd4539fe810e194a2491b6417cba15ca953a92fb16e2491a308fb5b",
+    "instinct/candidate_model.py": "303ce0728f29ac96212cdb91d0a494ef12347de62360d28f7d24ee1485a317d3",
+    "instinct/learning.py": "4ee2df1f3a7a4488a8228400d1ab4b9622ef5a7d66335cdf5a0fd1b29f0fd7f0",
+    "instinct/learning_run.py": "6550d82b0bf1125fea4cd8bf185e72d823ecb1db1c244f87678ba7f7dd607697",
+    ".venv/pyvenv.cfg": "cfc9a3c8e0badbc3062b17059020b6d3d55316fad2be472634d50fc9a98e7aca"
+  },
+  "installed_package_metadata_unchanged": true,
+  "baseline": {
+    "python": "3.12.11 (main, Aug  8 2025, 17:05:04) [MSC v.1944 64 bit (AMD64)]",
+    "os": "Windows-11-10.0.26300-SP0",
+    "windows_registry": {
+      "ProductName": "Windows 10 Home",
+      "DisplayVersion": "26H2",
+      "CurrentBuildNumber": "26300",
+      "UBR": 10075,
+      "BuildBranch": "ge_release",
+      "BuildLabEx": "26100.1.amd64fre.ge_release.240331-1435"
+    },
+    "device": "Intel(R) Arc(TM) 140V GPU (16GB)",
+    "torch_commit": "5c4886908584029761b579af026dcfb627c84070",
+    "display_drivers": [
+      {
+        "DriverDesc": "Intel(R) Arc(TM) 140V GPU (16GB)",
+        "DriverVersion": "32.0.101.8626",
+        "DriverDate": "3-11-2026",
+        "ProviderName": "Intel Corporation"
+      }
+    ],
+    "packages": {
+      "dpcpp-cpp-rt": {
+        "version": "2026.1.0",
+        "location": "<PROJECT_ROOT>\\.venv\\Lib\\site-packages",
+        "requires": [
+          "intel-openmp ==2026.1.0",
+          "intel-opencl-rt ==2026.1.0",
+          "intel-sycl-rt ==2026.1.0"
+        ],
+        "metadata_sha256": "a637e03e59f95760369f8da603f56901ef9a691ae0610b09ebe27d5dd63330ca"
+      },
+      "intel-cmplr-lib-rt": {
+        "version": "2026.1.0",
+        "location": "<PROJECT_ROOT>\\.venv\\Lib\\site-packages",
+        "requires": null,
+        "metadata_sha256": "95967691c81631f5993ae85ca8064aef4183103d68ef7f087102c539fd48a71f"
+      },
+      "intel-cmplr-lib-ur": {
+        "version": "2026.1.0",
+        "location": "<PROJECT_ROOT>\\.venv\\Lib\\site-packages",
+        "requires": [
+          "umf ==1.1.*"
+        ],
+        "metadata_sha256": "4fa5e91588cb6bea268a73f998729350fbd8addd3647d450fdf88f2eb08cf692"
+      },
+      "intel-cmplr-lic-rt": {
+        "version": "2026.1.0",
+        "location": "<PROJECT_ROOT>\\.venv\\Lib\\site-packages",
+        "requires": null,
+        "metadata_sha256": "2809ef3836c768930edae66fb6014fc4531e9c0716739082bb00e041f24340b5"
+      },
+      "intel-opencl-rt": {
+        "version": "2026.1.0",
+        "location": "<PROJECT_ROOT>\\.venv\\Lib\\site-packages",
+        "requires": [
+          "tbb ==2023.*",
+          "intel-cmplr-lic-rt ==2026.1.0"
+        ],
+        "metadata_sha256": "2c4649d4b5861aee4faaab274d577c7f7c64839c221d1d342d261608d4f1c13f"
+      },
+      "intel-openmp": {
+        "version": "2026.1.0",
+        "location": "<PROJECT_ROOT>\\.venv\\Lib\\site-packages",
+        "requires": [
+          "intel-cmplr-lib-ur ==2026.1.0"
+        ],
+        "metadata_sha256": "3ec3d2f6a820a724000d455c1e9b590447c44be894289765c0a8ef7a4021fe7f"
+      },
+      "intel-pti": {
+        "version": "1.0.1",
+        "location": "<PROJECT_ROOT>\\.venv\\Lib\\site-packages",
+        "requires": null,
+        "metadata_sha256": "93a874c5c33a989f78f413a2a797277815eaeeb02410ea657959e586754d7a47"
+      },
+      "intel-sycl-rt": {
+        "version": "2026.1.0",
+        "location": "<PROJECT_ROOT>\\.venv\\Lib\\site-packages",
+        "requires": [
+          "intel-cmplr-lic-rt ==2026.1.0",
+          "intel-cmplr-lib-rt ==2026.1.0",
+          "intel-cmplr-lib-ur ==2026.1.0"
+        ],
+        "metadata_sha256": "0b6cb8849c97fcba87ebd0d692e6fc839c2b6d901fa7aeff094a51bda14210e5"
+      },
+      "mkl": {
+        "version": "2026.1.0",
+        "location": "<PROJECT_ROOT>\\.venv\\Lib\\site-packages",
+        "requires": [
+          "onemkl-license ==2026.1.0",
+          "intel-openmp <2027,>=2025",
+          "tbb ==2023.*"
+        ],
+        "metadata_sha256": "82158df3c3107174ce77df49f08e0d36b6d3556bee19a02a32c2b063d6f156b4"
+      },
+      "numpy": {
+        "version": "2.5.4",
+        "location": "<PROJECT_ROOT>\\.venv\\Lib\\site-packages",
+        "requires": null,
+        "metadata_sha256": "e2b909d6a37d76c2bc130f528d7fed0c517322bce16dc7846b6a6df30e200403"
+      },
+      "onemkl-license": {
+        "version": "2026.1.0",
+        "location": "<PROJECT_ROOT>\\.venv\\Lib\\site-packages",
+        "requires": null,
+        "metadata_sha256": "54c76f6246c54aad569a6082b78d0b7bb47760fe356938fd721d4a00635f83dc"
+      },
+      "onemkl-sycl-blas": {
+        "version": "2026.1.0",
+        "location": "<PROJECT_ROOT>\\.venv\\Lib\\site-packages",
+        "requires": [
+          "dpcpp-cpp-rt ==2026.*",
+          "intel-opencl-rt ==2026.*",
+          "mkl ==2026.1.0"
+        ],
+        "metadata_sha256": "eeeb6e788ea49223b1dd07e4bd24e97e5fde395fb984b83ff172e759757037da"
+      },
+      "onemkl-sycl-dft": {
+        "version": "2026.1.0",
+        "location": "<PROJECT_ROOT>\\.venv\\Lib\\site-packages",
+        "requires": [
+          "dpcpp-cpp-rt ==2026.*",
+          "intel-opencl-rt ==2026.*",
+          "mkl ==2026.1.0"
+        ],
+        "metadata_sha256": "514b420dccfb158925dd7e611f37a1eedfc77d07a49d29cf6f6f3ab2eeaed03f"
+      },
+      "onemkl-sycl-lapack": {
+        "version": "2026.1.0",
+        "location": "<PROJECT_ROOT>\\.venv\\Lib\\site-packages",
+        "requires": [
+          "dpcpp-cpp-rt ==2026.*",
+          "intel-opencl-rt ==2026.*",
+          "mkl ==2026.1.0",
+          "onemkl-sycl-blas ==2026.1.0"
+        ],
+        "metadata_sha256": "691034c667739efeb3c5354375e847cb2778a0fc8857547fb6de1ef8d698585a"
+      },
+      "onemkl-sycl-rng": {
+        "version": "2026.1.0",
+        "location": "<PROJECT_ROOT>\\.venv\\Lib\\site-packages",
+        "requires": [
+          "dpcpp-cpp-rt ==2026.*",
+          "intel-opencl-rt ==2026.*",
+          "mkl ==2026.1.0"
+        ],
+        "metadata_sha256": "f39ef19d3008a4e2349a066f6fa33cf4ccf935667586280e1b86a45033057d37"
+      },
+      "onemkl-sycl-sparse": {
+        "version": "2026.1.0",
+        "location": "<PROJECT_ROOT>\\.venv\\Lib\\site-packages",
+        "requires": [
+          "dpcpp-cpp-rt ==2026.*",
+          "intel-opencl-rt ==2026.*",
+          "mkl ==2026.1.0",
+          "onemkl-sycl-blas ==2026.1.0"
+        ],
+        "metadata_sha256": "04ee26b391d6b65c7439a1ba49be94d57fb99f435041d3d3871b6b13604e080d"
+      },
+      "tbb": {
+        "version": "2023.1.0",
+        "location": "<PROJECT_ROOT>\\.venv\\Lib\\site-packages",
+        "requires": [
+          "tcmlib ==1.*"
+        ],
+        "metadata_sha256": "4e1813acb13d1f91fad627e9da6643c0b0614416c8b58f6cd5f57f1618631723"
+      },
+      "tcmlib": {
+        "version": "1.5.0",
+        "location": "<PROJECT_ROOT>\\.venv\\Lib\\site-packages",
+        "requires": null,
+        "metadata_sha256": "396823d42c3f4fe188812eea3f6a9c42b91c314bbba2e5822e3c58d8cf174ff3"
+      },
+      "torch": {
+        "version": "2.14.1+xpu",
+        "location": "<PROJECT_ROOT>\\.venv\\Lib\\site-packages",
+        "requires": [
+          "filelock",
+          "typing-extensions>=4.10.0",
+          "setuptools>=77.0.3",
+          "sympy>=1.13.3",
+          "networkx>=2.5.1",
+          "jinja2",
+          "fsspec>=0.8.5",
+          "intel-cmplr-lib-rt==2026.1.0",
+          "intel-cmplr-lib-ur==2026.1.0",
+          "intel-cmplr-lic-rt==2026.1.0",
+          "intel-sycl-rt==2026.1.0",
+          "oneccl-devel==2022.1.1; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "oneccl==2022.1.1; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "impi-rt==2021.18.1; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "onemkl-license==2026.1.0",
+          "onemkl-sycl-blas==2026.1.0",
+          "onemkl-sycl-dft==2026.1.0",
+          "onemkl-sycl-lapack==2026.1.0",
+          "onemkl-sycl-rng==2026.1.0",
+          "onemkl-sycl-sparse==2026.1.0",
+          "dpcpp-cpp-rt==2026.1.0",
+          "intel-opencl-rt==2026.1.0",
+          "mkl==2026.1.0",
+          "intel-openmp==2026.1.0",
+          "tbb==2023.1.0",
+          "tcmlib==1.5.0",
+          "umf==1.1.0",
+          "intel-pti==1.0.1",
+          "pyzes==0.1.2; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "triton-xpu~=3.8.0; python_version < \"3.15\"",
+          "optree>=0.13.0; extra == \"optree\"",
+          "opt-einsum>=3.3; extra == \"opt-einsum\"",
+          "pyyaml; extra == \"pyyaml\""
+        ],
+        "metadata_sha256": "abebc051bf4b37764eed813d75d37cdff5ebe1c4ceb0efd5bf839c247362ebf5"
+      },
+      "triton-xpu": {
+        "version": "3.8.0",
+        "location": "<PROJECT_ROOT>\\.venv\\Lib\\site-packages",
+        "requires": [
+          "pyelftools",
+          "importlib-metadata; python_version < \"3.10\""
+        ],
+        "metadata_sha256": "6f188598c38dafa6926108962772d3965f17013909b046412f2114c5106d8fc4"
+      },
+      "umf": {
+        "version": "1.1.0",
+        "location": "<PROJECT_ROOT>\\.venv\\Lib\\site-packages",
+        "requires": [
+          "tcmlib >=1.5"
+        ],
+        "metadata_sha256": "ab714559088c653a61b197ead84329e9e6f38b4d4af3ecda6ee61e50d9ee9630"
+      }
+    },
+    "relevant_environment": {
+      "ONEAPI_ROOT": null,
+      "SYCL_DEVICE_FILTER": null,
+      "ONEAPI_DEVICE_SELECTOR": null,
+      "SYCL_CACHE_DIR": null,
+      "ZE_AFFINITY_MASK": null
+    },
+    "path_intel_entries": [],
+    "loaded_modules": [
+      {
+        "Path": "<PROJECT_ROOT>\\.venv\\Library\\bin\\sycl9.dll",
+        "FileVersion": "2026.1.0.0",
+        "ProductVersion": "2026.1.0"
+      },
+      {
+        "Path": "<PROJECT_ROOT>\\.venv\\Library\\bin\\ur_loader.dll",
+        "FileVersion": "0.12.0",
+        "ProductVersion": "0.12.0"
+      },
+      {
+        "Path": "<PROJECT_ROOT>\\.venv\\Library\\bin\\ur_adapter_opencl.dll",
+        "FileVersion": "2026.1.0.0",
+        "ProductVersion": "2026.1.0"
+      },
+      {
+        "Path": "<PROJECT_ROOT>\\.venv\\Library\\bin\\ur_adapter_level_zero.dll",
+        "FileVersion": "2026.1.0.0",
+        "ProductVersion": "2026.1.0"
+      },
+      {
+        "Path": "<PROJECT_ROOT>\\.venv\\Library\\bin\\ur_adapter_level_zero_v2.dll",
+        "FileVersion": "2026.1.0.0",
+        "ProductVersion": "2026.1.0"
+      },
+      {
+        "Path": "C:\\WINDOWS\\SYSTEM32\\ze_loader.dll",
+        "FileVersion": "1.27.0",
+        "ProductVersion": "1.27.0"
+      },
+      {
+        "Path": "<PROJECT_ROOT>\\.venv\\Lib\\site-packages\\torch\\lib\\torch_xpu.dll",
+        "FileVersion": null,
+        "ProductVersion": null
+      },
+      {
+        "Path": "<PROJECT_ROOT>\\.venv\\Library\\bin\\mkl_sycl_dft.6.dll",
+        "FileVersion": "2026.1.0",
+        "ProductVersion": "2026.1"
+      },
+      {
+        "Path": "<PROJECT_ROOT>\\.venv\\Library\\bin\\mkl_sycl_lapack.6.dll",
+        "FileVersion": "2026.1.0",
+        "ProductVersion": "2026.1"
+      },
+      {
+        "Path": "<PROJECT_ROOT>\\.venv\\Library\\bin\\mkl_sycl_blas.6.dll",
+        "FileVersion": "2026.1.0",
+        "ProductVersion": "2026.1"
+      },
+      {
+        "Path": "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_47da1e1f7c9fcebf\\ze_intel_gpu64.dll",
+        "FileVersion": "32.0.101.8626",
+        "ProductVersion": "32.0.101.8626"
+      },
+      {
+        "Path": "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_47da1e1f7c9fcebf\\igdfcl64.dll",
+        "FileVersion": "32.0.101.8626",
+        "ProductVersion": "32.0.101.8626"
+      },
+      {
+        "Path": "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_47da1e1f7c9fcebf\\igc64.dll",
+        "FileVersion": "32.0.101.8626",
+        "ProductVersion": "32.0.101.8626"
+      }
+    ]
+  },
+  "inventory": {
+    "path": "work\\gpu-environment-review-20261125\\inventory.json",
+    "sha256": "1dfe74afda00e3444c1e64cca99c45acd2282f014837865479a17c852734b32d"
+  },
+  "loaded_module_versions": {
+    "path": "work\\gpu-environment-review-20261125\\loaded-module-versions.json",
+    "sha256": "459c15b60be92026423d6118acaa75d6179fcbcb59435eb8e5620ee3c5cf0a5a"
+  },
+  "sources": [
+    {
+      "url": "https://www.intel.com/content/www/us/en/developer/articles/tool/pytorch-prerequisites-for-intel-gpu/2-14.html",
+      "access": "official search-index excerpt; full page cache miss",
+      "finding": "Windows installation guide says driver32.0.101.8801 or higher; Lunar Lake listed",
+      "interpretation": "Guidance discrepancy with local8626, not proof of root cause or a certified fix version"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/developer/articles/tool/pytorch-prerequisites-for-intel-gpu/2-12.html",
+      "access": "full text",
+      "finding": "Windows guide says8724 or higher; wheels install runtime dependencies"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/developer/articles/tool/pytorch-prerequisites-for-intel-gpu/2-11.html",
+      "access": "full text",
+      "finding": "Windows guide lists32.0.101.6127_101.6044 and Lunar Lake"
+    },
+    {
+      "url": "https://download.pytorch.org/whl/xpu/torch/",
+      "access": "official index cached content",
+      "finding": "cp312 Windows2.11.0+xpu wheel listed; cached index did not expose current2.14.1 wheel"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/stable/notes/get_start_xpu.html",
+      "access": "official search-index excerpt",
+      "finding": "Use official xpu wheel index and pinned versions for previous releases"
+    },
+    {
+      "url": "https://github.com/intel/torch-xpu-ops/issues/4772",
+      "access": "GitHub issue and all5 comments",
+      "state": "closed",
+      "finding": "Reported FP32 softmax backward failures at257..384 on B70/Linux with Torch2.13.0;323 is within band",
+      "caveat": "Different hardware/OS/version; not proven identical to local failure; no Windows fix version established",
+      "followup_url": "https://github.com/intel/torch-xpu-ops/issues/4772#issuecomment-5378031854",
+      "followup": "Another B70/Linux report with same Torch2.13.0 and newer driver26.27.39122.14 passed; not a local controlled driver-only experiment"
+    },
+    {
+      "url": "https://community.intel.com/t/graphics-driver-32-0-101-8626-issue-with-training-ai-models/137604",
+      "access": "indexed first-party user report and Intel support replies",
+      "finding": "8626/oneAPI change associated with DEVICE_LOST; reporter says8509 worked",
+      "caveat": "Incomplete framework/runtime controls and different error; does not justify rolling back our driver"
+    }
+  ],
+  "proposed_comparisons": [
+    {
+      "id": "A",
+      "torch": "2.14.1+xpu exact official wheel/dependencies in a clean environment",
+      "driver": "32.0.101.8626 unchanged",
+      "purpose": "installation/DLL selection control",
+      "adopted": false
+    },
+    {
+      "id": "B",
+      "torch": "2.11.0+xpu with its own wheel-required runtimes",
+      "driver": "32.0.101.8626 unchanged",
+      "purpose": "software-bundle comparison candidate; not a proven solution",
+      "adopted": false
+    },
+    {
+      "id": "C",
+      "torch": "same A/B environments preserved",
+      "driver": "one separately reviewed change",
+      "purpose": "driver-only causal comparison; outside current preserve-host scope",
+      "adopted": false
+    }
+  ],
+  "interpretation": "Compatibility of driver/runtime is now a priority hypothesis; exact root cause remains unproven. Python environments do not isolate the host driver.",
+  "next_gate": "Discuss/pin isolated wheel bundles; native embedding and masked FP32 softmax CPU/analytic gradient checks before any actual model/BC update.",
+  "xpu_bc_stays_blocked": true
+}

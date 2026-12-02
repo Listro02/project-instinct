@@ -1,0 +1,4186 @@
+{
+  "schema_version": 1,
+  "sources": {
+    "training_summary": {
+      "project_path": "docs/validation/2026-11-27-bc-rl-main-summary.json",
+      "sha256": "9cb737229e2e63525cf56b120214b351fe40234e5b4330362c90e6b7c4a684a2"
+    },
+    "collection_state": {
+      "project_path": "work/research-runs/bc-formal-v2-20261125/state.json",
+      "sha256": "b26524868ab7d822fa4fde6fc04ccea27f957aa3dfd574b6fd337f3600a7fd28"
+    },
+    "final_plan": {
+      "project_path": "work/research-runs/final-main-v7-healbellfix-20261127/plan.json",
+      "sha256": "4d76b2461bb4d70780b3303c7f97eb566bfa3be03e888fe9a31c7a102f0f6aa8"
+    },
+    "final_state": {
+      "project_path": "work/research-runs/final-main-v7-healbellfix-20261127/state.json",
+      "sha256": "6d02e47b77bdc6b17d3ddf46dc9dd81f97e821002ed49046ab7e658f3e473c84"
+    },
+    "evaluation_summary": {
+      "project_path": "work/research-runs/final-main-v7-healbellfix-20261127/post-budget-latency-continuation/combined-evaluation-summary.json",
+      "sha256": "d740380b76829a01555e25c7cc36602ac6b667ad446fb5e8eb9c174c721d9a7f"
+    }
+  },
+  "team_order": [
+    "T22",
+    "T02",
+    "T19",
+    "T08"
+  ],
+  "bc_history": [
+    {
+      "epoch": 1,
+      "train_cross_entropy": "1.4218820127926821",
+      "development_cross_entropy": "1.114547287436792",
+      "teacher_agreement_rate": "0.3559850374064838"
+    },
+    {
+      "epoch": 2,
+      "train_cross_entropy": "1.1651880869327305",
+      "development_cross_entropy": "1.0198865920825493",
+      "teacher_agreement_rate": "0.5511221945137157"
+    },
+    {
+      "epoch": 3,
+      "train_cross_entropy": "0.9496283850805893",
+      "development_cross_entropy": "1.3910501458103817",
+      "teacher_agreement_rate": "0.48316708229426436"
+    },
+    {
+      "epoch": 4,
+      "train_cross_entropy": "0.8316171260170189",
+      "development_cross_entropy": "1.4049317444351843",
+      "teacher_agreement_rate": "0.4538653366583541"
+    },
+    {
+      "epoch": 5,
+      "train_cross_entropy": "0.7555795291914118",
+      "development_cross_entropy": "1.398286309474127",
+      "teacher_agreement_rate": "0.4270573566084788"
+    },
+    {
+      "epoch": 6,
+      "train_cross_entropy": "0.7001576041428919",
+      "development_cross_entropy": "1.8419733517187789",
+      "teacher_agreement_rate": "0.45760598503740646"
+    }
+  ],
+  "rl_development": [
+    {
+      "cycle": 0,
+      "wins": 1,
+      "losses": 11,
+      "ties": 0
+    },
+    {
+      "cycle": 1,
+      "wins": 1,
+      "losses": 11,
+      "ties": 0
+    },
+    {
+      "cycle": 2,
+      "wins": 4,
+      "losses": 8,
+      "ties": 0
+    },
+    {
+      "cycle": 3,
+      "wins": 0,
+      "losses": 12,
+      "ties": 0
+    },
+    {
+      "cycle": 4,
+      "wins": 2,
+      "losses": 9,
+      "ties": 1
+    },
+    {
+      "cycle": 5,
+      "wins": 1,
+      "losses": 11,
+      "ties": 0
+    }
+  ],
+  "combat": [
+    {
+      "condition_id": "final_combat/original/T22-T02/r1",
+      "policy": "original",
+      "p1_team": "T22",
+      "p2_team": "T02",
+      "repeat": 1,
+      "outcome": "win",
+      "process_peak_rss_bytes": 85966848,
+      "available_system_bytes": 11445153792,
+      "worker_result_sha256": "b890b0fc85636330faa85ce32bd1eadc2876f717b1e7d7be3b5c93f98a842c44"
+    },
+    {
+      "condition_id": "final_combat/bc/T22-T02/r1",
+      "policy": "bc",
+      "p1_team": "T22",
+      "p2_team": "T02",
+      "repeat": 1,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 388517888,
+      "available_system_bytes": 11495464960,
+      "worker_result_sha256": "4e59b9c93f498d201e1201b773b84671cc27b7f21f9c91b31f12a4a2343cf78d"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T22-T02/r1",
+      "policy": "bc_rl",
+      "p1_team": "T22",
+      "p2_team": "T02",
+      "repeat": 1,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 388464640,
+      "available_system_bytes": 11405828096,
+      "worker_result_sha256": "1bb7d49f3860ed4f59a414df151da4762cdc0456beca834d9b2ad6a358383973"
+    },
+    {
+      "condition_id": "final_combat/original/T22-T02/r2",
+      "policy": "original",
+      "p1_team": "T22",
+      "p2_team": "T02",
+      "repeat": 2,
+      "outcome": "win",
+      "process_peak_rss_bytes": 86409216,
+      "available_system_bytes": 11664158720,
+      "worker_result_sha256": "29946b545f1e0c21abee4b77de58123390b3e34b9af8bb29088cb936f50ce23d"
+    },
+    {
+      "condition_id": "final_combat/bc/T22-T02/r2",
+      "policy": "bc",
+      "p1_team": "T22",
+      "p2_team": "T02",
+      "repeat": 2,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 389046272,
+      "available_system_bytes": 11557359616,
+      "worker_result_sha256": "0133313bc6a84d909d2febe5bca6d1d242d85914a2e29d9f8ce5471edb824a8d"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T22-T02/r2",
+      "policy": "bc_rl",
+      "p1_team": "T22",
+      "p2_team": "T02",
+      "repeat": 2,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 388136960,
+      "available_system_bytes": 11560456192,
+      "worker_result_sha256": "316b02e3816c44213a0a80b0c7bc6fe501e261154391aee06b98b5a710d1b180"
+    },
+    {
+      "condition_id": "final_combat/original/T22-T02/r3",
+      "policy": "original",
+      "p1_team": "T22",
+      "p2_team": "T02",
+      "repeat": 3,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 86130688,
+      "available_system_bytes": 11766108160,
+      "worker_result_sha256": "58d20aa725c94acd4e460c87d4c8ef576a2bfe0f3eb144aa80b4135e96c6c891"
+    },
+    {
+      "condition_id": "final_combat/bc/T22-T02/r3",
+      "policy": "bc",
+      "p1_team": "T22",
+      "p2_team": "T02",
+      "repeat": 3,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 388825088,
+      "available_system_bytes": 11532439552,
+      "worker_result_sha256": "84c9a6d09f22cb9043a11ae05b9c0041f31307f0bab12ba3e1d3962793edc576"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T22-T02/r3",
+      "policy": "bc_rl",
+      "p1_team": "T22",
+      "p2_team": "T02",
+      "repeat": 3,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 386785280,
+      "available_system_bytes": 11774775296,
+      "worker_result_sha256": "40a63f3abdd5e1d255cec1432cbffcc2c72057d9768c5c4d94f476a10c06a3b4"
+    },
+    {
+      "condition_id": "final_combat/original/T22-T19/r1",
+      "policy": "original",
+      "p1_team": "T22",
+      "p2_team": "T19",
+      "repeat": 1,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 86106112,
+      "available_system_bytes": 13332287488,
+      "worker_result_sha256": "2f9ae19bc6855f4051ea7e63ff3cf2fdb46b8d5aff860ebc97c87eb697346b59"
+    },
+    {
+      "condition_id": "final_combat/bc/T22-T19/r1",
+      "policy": "bc",
+      "p1_team": "T22",
+      "p2_team": "T19",
+      "repeat": 1,
+      "outcome": "win",
+      "process_peak_rss_bytes": 387158016,
+      "available_system_bytes": 13159620608,
+      "worker_result_sha256": "97530e771201d80c1f5ca2929954b7d0582f838f5bbe4f1a6fe6aa52bb115c28"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T22-T19/r1",
+      "policy": "bc_rl",
+      "p1_team": "T22",
+      "p2_team": "T19",
+      "repeat": 1,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387055616,
+      "available_system_bytes": 13206953984,
+      "worker_result_sha256": "abb9e7dda754d314880abda9654b8da073467da814f49e3a49aa6e471c074831"
+    },
+    {
+      "condition_id": "final_combat/original/T22-T19/r2",
+      "policy": "original",
+      "p1_team": "T22",
+      "p2_team": "T19",
+      "repeat": 2,
+      "outcome": "win",
+      "process_peak_rss_bytes": 86200320,
+      "available_system_bytes": 13275721728,
+      "worker_result_sha256": "1b38a36c7f09e5c0be22bf018501fdb7c743577bb4bbbca1ea74dbcd029a3814"
+    },
+    {
+      "condition_id": "final_combat/bc/T22-T19/r2",
+      "policy": "bc",
+      "p1_team": "T22",
+      "p2_team": "T19",
+      "repeat": 2,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 386822144,
+      "available_system_bytes": 13166268416,
+      "worker_result_sha256": "1bc001ef4a88bbb0b5fa67f29feee4ebb061b8729a80346d41579cf572d68a41"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T22-T19/r2",
+      "policy": "bc_rl",
+      "p1_team": "T22",
+      "p2_team": "T19",
+      "repeat": 2,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387129344,
+      "available_system_bytes": 13131513856,
+      "worker_result_sha256": "834cb4fd9c006b0c5bb413208193286c11073abafa9039f012f297aec141f4db"
+    },
+    {
+      "condition_id": "final_combat/original/T22-T19/r3",
+      "policy": "original",
+      "p1_team": "T22",
+      "p2_team": "T19",
+      "repeat": 3,
+      "outcome": "win",
+      "process_peak_rss_bytes": 86011904,
+      "available_system_bytes": 13363879936,
+      "worker_result_sha256": "a88b4ba811d4c30ee6d30ff2f55a039f6a369602bfbfceba7b157dd01601395d"
+    },
+    {
+      "condition_id": "final_combat/bc/T22-T19/r3",
+      "policy": "bc",
+      "p1_team": "T22",
+      "p2_team": "T19",
+      "repeat": 3,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387620864,
+      "available_system_bytes": 13167923200,
+      "worker_result_sha256": "7318a09f40606b367e875a679ad4344041d651b634ab76f90c293e64c2eaf684"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T22-T19/r3",
+      "policy": "bc_rl",
+      "p1_team": "T22",
+      "p2_team": "T19",
+      "repeat": 3,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387051520,
+      "available_system_bytes": 13194256384,
+      "worker_result_sha256": "c49d8216c5c80bfacb18dea6810dac3354aef9a164a8f13a7a8c5c99702625c5"
+    },
+    {
+      "condition_id": "final_combat/original/T22-T08/r1",
+      "policy": "original",
+      "p1_team": "T22",
+      "p2_team": "T08",
+      "repeat": 1,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 86257664,
+      "available_system_bytes": 13413294080,
+      "worker_result_sha256": "ab815f19820c5267b97bcd7e502a91b121a0033facfa6fcb4b17c475bf6799e6"
+    },
+    {
+      "condition_id": "final_combat/bc/T22-T08/r1",
+      "policy": "bc",
+      "p1_team": "T22",
+      "p2_team": "T08",
+      "repeat": 1,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 388239360,
+      "available_system_bytes": 13216321536,
+      "worker_result_sha256": "8172f76160f3f42b3c936ebed2ce33ddb1dbf7518e20733d2f1d650ae28c436c"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T22-T08/r1",
+      "policy": "bc_rl",
+      "p1_team": "T22",
+      "p2_team": "T08",
+      "repeat": 1,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 386138112,
+      "available_system_bytes": 12983627776,
+      "worker_result_sha256": "469f9f63871c3cbf45ff9efad47042348718c49800ca0cab57b427f1b0069934"
+    },
+    {
+      "condition_id": "final_combat/original/T22-T08/r2",
+      "policy": "original",
+      "p1_team": "T22",
+      "p2_team": "T08",
+      "repeat": 2,
+      "outcome": "win",
+      "process_peak_rss_bytes": 86077440,
+      "available_system_bytes": 13556363264,
+      "worker_result_sha256": "8d3d2a6d3d37ab9b3aa77b854d536ba7425f5bd1f0264b57ae58a549f0298f34"
+    },
+    {
+      "condition_id": "final_combat/bc/T22-T08/r2",
+      "policy": "bc",
+      "p1_team": "T22",
+      "p2_team": "T08",
+      "repeat": 2,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387018752,
+      "available_system_bytes": 13311705088,
+      "worker_result_sha256": "c35a5aaef4817adc91d6aa008b12ec3fd41cfdd9605d9eeb4edefe37c3e21115"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T22-T08/r2",
+      "policy": "bc_rl",
+      "p1_team": "T22",
+      "p2_team": "T08",
+      "repeat": 2,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387756032,
+      "available_system_bytes": 13318053888,
+      "worker_result_sha256": "32e080ca6b9fd144e0632c97e565c3cca790eb42b9002c47a33693213c42ba86"
+    },
+    {
+      "condition_id": "final_combat/original/T22-T08/r3",
+      "policy": "original",
+      "p1_team": "T22",
+      "p2_team": "T08",
+      "repeat": 3,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 86069248,
+      "available_system_bytes": 13544337408,
+      "worker_result_sha256": "7a6c9195470ad9c1f02d7373263021f2bbc1ea4b46359cd3bead807098538c3b"
+    },
+    {
+      "condition_id": "final_combat/bc/T22-T08/r3",
+      "policy": "bc",
+      "p1_team": "T22",
+      "p2_team": "T08",
+      "repeat": 3,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387514368,
+      "available_system_bytes": 13316222976,
+      "worker_result_sha256": "367571ff70a5fe1320a297fd3f418c84cc6efba83aef354c9c8ff05feb84ce35"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T22-T08/r3",
+      "policy": "bc_rl",
+      "p1_team": "T22",
+      "p2_team": "T08",
+      "repeat": 3,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 388472832,
+      "available_system_bytes": 13180538880,
+      "worker_result_sha256": "e32e447d7786b95a1d1b6a6556565c16ddfce03dbe40d6429c8647bdf18d6e0d"
+    },
+    {
+      "condition_id": "final_combat/original/T02-T22/r1",
+      "policy": "original",
+      "p1_team": "T02",
+      "p2_team": "T22",
+      "repeat": 1,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 86286336,
+      "available_system_bytes": 13415886848,
+      "worker_result_sha256": "71e173d3bde1998dcffc0ab7df2dc08a6591ed1b51004674f0a545722153c440"
+    },
+    {
+      "condition_id": "final_combat/bc/T02-T22/r1",
+      "policy": "bc",
+      "p1_team": "T02",
+      "p2_team": "T22",
+      "repeat": 1,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387174400,
+      "available_system_bytes": 13130072064,
+      "worker_result_sha256": "ec13ec4bc69285d982d366d5badcc0310fd7f5dba7bd654aa1e5751d66026c2d"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T02-T22/r1",
+      "policy": "bc_rl",
+      "p1_team": "T02",
+      "p2_team": "T22",
+      "repeat": 1,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 388079616,
+      "available_system_bytes": 13071077376,
+      "worker_result_sha256": "62db62b7c4382a50b03fd4257538ec200244ac5867ef40d08552e0db6a60138a"
+    },
+    {
+      "condition_id": "final_combat/original/T02-T22/r2",
+      "policy": "original",
+      "p1_team": "T02",
+      "p2_team": "T22",
+      "repeat": 2,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 86056960,
+      "available_system_bytes": 13342375936,
+      "worker_result_sha256": "931fe525988fb097c3ae5f07b5163c3b8da540cc90c63f448744744459626747"
+    },
+    {
+      "condition_id": "final_combat/bc/T02-T22/r2",
+      "policy": "bc",
+      "p1_team": "T02",
+      "p2_team": "T22",
+      "repeat": 2,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 386904064,
+      "available_system_bytes": 13301284864,
+      "worker_result_sha256": "8c447505dd4d19e278c815dce41b2762f1a73306e476c431e543bd9b7b8a1e77"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T02-T22/r2",
+      "policy": "bc_rl",
+      "p1_team": "T02",
+      "p2_team": "T22",
+      "repeat": 2,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 385511424,
+      "available_system_bytes": 13409579008,
+      "worker_result_sha256": "4d16604e958de374c172b108edbbf89f4281318712859f6c0330cb074993766e"
+    },
+    {
+      "condition_id": "final_combat/original/T02-T22/r3",
+      "policy": "original",
+      "p1_team": "T02",
+      "p2_team": "T22",
+      "repeat": 3,
+      "outcome": "win",
+      "process_peak_rss_bytes": 86097920,
+      "available_system_bytes": 13637828608,
+      "worker_result_sha256": "c0321c877f9c9b6650dc04167a79d194231f39d8a91768eadc34cc8d72619bfa"
+    },
+    {
+      "condition_id": "final_combat/bc/T02-T22/r3",
+      "policy": "bc",
+      "p1_team": "T02",
+      "p2_team": "T22",
+      "repeat": 3,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 385568768,
+      "available_system_bytes": 13245677568,
+      "worker_result_sha256": "fd3d0ceb022812fafedfe07affbe5fd8cf4aaee690d6ea70e75004aef1ce7112"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T02-T22/r3",
+      "policy": "bc_rl",
+      "p1_team": "T02",
+      "p2_team": "T22",
+      "repeat": 3,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387309568,
+      "available_system_bytes": 9863647232,
+      "worker_result_sha256": "412de89c4556d8d2d54797f7b47732f83fb98cd6e5f15b38c12615e2866d8db7"
+    },
+    {
+      "condition_id": "final_combat/original/T02-T19/r1",
+      "policy": "original",
+      "p1_team": "T02",
+      "p2_team": "T19",
+      "repeat": 1,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 86061056,
+      "available_system_bytes": 10284457984,
+      "worker_result_sha256": "182a8f32b383ef03868ea850f1d0803c3a834730e5b0d68c546d1c82aa1e575a"
+    },
+    {
+      "condition_id": "final_combat/bc/T02-T19/r1",
+      "policy": "bc",
+      "p1_team": "T02",
+      "p2_team": "T19",
+      "repeat": 1,
+      "outcome": "win",
+      "process_peak_rss_bytes": 387379200,
+      "available_system_bytes": 9921048576,
+      "worker_result_sha256": "cbd42538d547a88daa72f787606ab5dd67fa0a7ed7bb8bae3efc0f4fc88f68a4"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T02-T19/r1",
+      "policy": "bc_rl",
+      "p1_team": "T02",
+      "p2_team": "T19",
+      "repeat": 1,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387416064,
+      "available_system_bytes": 9989689344,
+      "worker_result_sha256": "00783383cd78a207cb43ae1f0064b93e374fa989652a66901e643d9370f116a8"
+    },
+    {
+      "condition_id": "final_combat/original/T02-T19/r2",
+      "policy": "original",
+      "p1_team": "T02",
+      "p2_team": "T19",
+      "repeat": 2,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 86097920,
+      "available_system_bytes": 10258829312,
+      "worker_result_sha256": "f5f7ed5f8c6db6bb10a55694a32988d3a59e67f7fd6011874e0fc9bc42dfccbe"
+    },
+    {
+      "condition_id": "final_combat/bc/T02-T19/r2",
+      "policy": "bc",
+      "p1_team": "T02",
+      "p2_team": "T19",
+      "repeat": 2,
+      "outcome": "win",
+      "process_peak_rss_bytes": 386957312,
+      "available_system_bytes": 10164867072,
+      "worker_result_sha256": "b998df6feb1ff8d802395e3f098f5a356df2bfae2fca2e371e955fc37254c3fb"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T02-T19/r2",
+      "policy": "bc_rl",
+      "p1_team": "T02",
+      "p2_team": "T19",
+      "repeat": 2,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387801088,
+      "available_system_bytes": 10086797312,
+      "worker_result_sha256": "95d8de002bc4ff9b714214d4f87c54e0e956b5bbf13e47171e489190d87068ad"
+    },
+    {
+      "condition_id": "final_combat/original/T02-T19/r3",
+      "policy": "original",
+      "p1_team": "T02",
+      "p2_team": "T19",
+      "repeat": 3,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 86102016,
+      "available_system_bytes": 10192769024,
+      "worker_result_sha256": "f41d7460f28c1551f1234391b83f3ff89fbf01dd7eee54ae6a22a8903df3f76d"
+    },
+    {
+      "condition_id": "final_combat/bc/T02-T19/r3",
+      "policy": "bc",
+      "p1_team": "T02",
+      "p2_team": "T19",
+      "repeat": 3,
+      "outcome": "win",
+      "process_peak_rss_bytes": 388579328,
+      "available_system_bytes": 10138673152,
+      "worker_result_sha256": "8c898aa3080600bdcc669528d50da978f3c71b1d0bad39c6c8db3dd4aef319fe"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T02-T19/r3",
+      "policy": "bc_rl",
+      "p1_team": "T02",
+      "p2_team": "T19",
+      "repeat": 3,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387653632,
+      "available_system_bytes": 10109497344,
+      "worker_result_sha256": "0f230f522c5b866923e93110e5c4dd288b0448f06ae753eb0e5c2adf38c76294"
+    },
+    {
+      "condition_id": "final_combat/original/T02-T08/r1",
+      "policy": "original",
+      "p1_team": "T02",
+      "p2_team": "T08",
+      "repeat": 1,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 86163456,
+      "available_system_bytes": 10343694336,
+      "worker_result_sha256": "dcf8609073e5775e91b9e7efc1a22656d56f0cefca98dac07670632ff9def6fb"
+    },
+    {
+      "condition_id": "final_combat/bc/T02-T08/r1",
+      "policy": "bc",
+      "p1_team": "T02",
+      "p2_team": "T08",
+      "repeat": 1,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387485696,
+      "available_system_bytes": 10180575232,
+      "worker_result_sha256": "19e3a8b7a6f9dc37f1828b387bf3ad3e3709a24b2b152c1e725a1e19700c538e"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T02-T08/r1",
+      "policy": "bc_rl",
+      "p1_team": "T02",
+      "p2_team": "T08",
+      "repeat": 1,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387563520,
+      "available_system_bytes": 9880338432,
+      "worker_result_sha256": "5c5a6273a0971146a7af3b19f8095214551d9fbef9cd0e492dc03ef08f0bd0ac"
+    },
+    {
+      "condition_id": "final_combat/original/T02-T08/r2",
+      "policy": "original",
+      "p1_team": "T02",
+      "p2_team": "T08",
+      "repeat": 2,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 86056960,
+      "available_system_bytes": 9914011648,
+      "worker_result_sha256": "c2512215a15551474b13eaa6297c2393e93c186aa7e89c6817d84ad08dc02b9b"
+    },
+    {
+      "condition_id": "final_combat/bc/T02-T08/r2",
+      "policy": "bc",
+      "p1_team": "T02",
+      "p2_team": "T08",
+      "repeat": 2,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387514368,
+      "available_system_bytes": 10448433152,
+      "worker_result_sha256": "dd81ba4fed85814c4d74324cc0070dfe63f741f4df6a00377c0ee8b874f93cb7"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T02-T08/r2",
+      "policy": "bc_rl",
+      "p1_team": "T02",
+      "p2_team": "T08",
+      "repeat": 2,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 384733184,
+      "available_system_bytes": 10181865472,
+      "worker_result_sha256": "2e397bd7e4abf7bccef38bd65315f7c0fdadb312849cb2117247cae536b381be"
+    },
+    {
+      "condition_id": "final_combat/original/T02-T08/r3",
+      "policy": "original",
+      "p1_team": "T02",
+      "p2_team": "T08",
+      "repeat": 3,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 86269952,
+      "available_system_bytes": 10464755712,
+      "worker_result_sha256": "9935dfa8a866d2350364888c8fd37081c6b7c00abacc870a82c65b8570735b6c"
+    },
+    {
+      "condition_id": "final_combat/bc/T02-T08/r3",
+      "policy": "bc",
+      "p1_team": "T02",
+      "p2_team": "T08",
+      "repeat": 3,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387747840,
+      "available_system_bytes": 10164297728,
+      "worker_result_sha256": "518aa27578ac1b918dfad5c5f5af3cd82c1ff48120953207e2fe770a30633b36"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T02-T08/r3",
+      "policy": "bc_rl",
+      "p1_team": "T02",
+      "p2_team": "T08",
+      "repeat": 3,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 385728512,
+      "available_system_bytes": 9921409024,
+      "worker_result_sha256": "e30b54641714282be6c4762d934b2a8178d913c654183f54063b7ff408cc9548"
+    },
+    {
+      "condition_id": "final_combat/original/T19-T22/r1",
+      "policy": "original",
+      "p1_team": "T19",
+      "p2_team": "T22",
+      "repeat": 1,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 86237184,
+      "available_system_bytes": 10394636288,
+      "worker_result_sha256": "a7f06622c97a7f01c8ac24d4246fcf4edacf0f92a910bb9bc3d0a04eba3ef219"
+    },
+    {
+      "condition_id": "final_combat/bc/T19-T22/r1",
+      "policy": "bc",
+      "p1_team": "T19",
+      "p2_team": "T22",
+      "repeat": 1,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 386564096,
+      "available_system_bytes": 10266267648,
+      "worker_result_sha256": "d72499f4e2a1f7267b75741dc9655bb798b382eb900898e96e6e387b8bce735d"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T19-T22/r1",
+      "policy": "bc_rl",
+      "p1_team": "T19",
+      "p2_team": "T22",
+      "repeat": 1,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 385183744,
+      "available_system_bytes": 9086799872,
+      "worker_result_sha256": "df280bc6f915ff96b700b3899683685295a815be48d8d7235326b92126391588"
+    },
+    {
+      "condition_id": "final_combat/original/T19-T22/r2",
+      "policy": "original",
+      "p1_team": "T19",
+      "p2_team": "T22",
+      "repeat": 2,
+      "outcome": "win",
+      "process_peak_rss_bytes": 85938176,
+      "available_system_bytes": 9653325824,
+      "worker_result_sha256": "4754ddebf052141c801ea7c08f58b7be34ef8cbb7eab37b56966af6dc91f0267"
+    },
+    {
+      "condition_id": "final_combat/bc/T19-T22/r2",
+      "policy": "bc",
+      "p1_team": "T19",
+      "p2_team": "T22",
+      "repeat": 2,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387059712,
+      "available_system_bytes": 9638903808,
+      "worker_result_sha256": "6a457a4b66b1013d914381635f00125739e10d78f427724c83d864271f61c979"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T19-T22/r2",
+      "policy": "bc_rl",
+      "p1_team": "T19",
+      "p2_team": "T22",
+      "repeat": 2,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 384544768,
+      "available_system_bytes": 9788407808,
+      "worker_result_sha256": "f7fb6aea9ef0d93af8163fc18fb6eee6e6b4a7ca9226c688c4f7bbb3ef73a333"
+    },
+    {
+      "condition_id": "final_combat/original/T19-T22/r3",
+      "policy": "original",
+      "p1_team": "T19",
+      "p2_team": "T22",
+      "repeat": 3,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 86093824,
+      "available_system_bytes": 9575362560,
+      "worker_result_sha256": "c1cdcdfdf26127dde0a9a53ffdc1e6cbd6c60d64d38eb37b4a4a50ac04d94b47"
+    },
+    {
+      "condition_id": "final_combat/bc/T19-T22/r3",
+      "policy": "bc",
+      "p1_team": "T19",
+      "p2_team": "T22",
+      "repeat": 3,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387440640,
+      "available_system_bytes": 9453670400,
+      "worker_result_sha256": "4beb682686198cc8f598d37c2cab25985420f652da390097601320e9cb39b6f8"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T19-T22/r3",
+      "policy": "bc_rl",
+      "p1_team": "T19",
+      "p2_team": "T22",
+      "repeat": 3,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 385540096,
+      "available_system_bytes": 9468862464,
+      "worker_result_sha256": "9757f62fc2230a19912ecb9cdc450aecf11fc662fac70079a9c9d966d8859c6c"
+    },
+    {
+      "condition_id": "final_combat/original/T19-T02/r1",
+      "policy": "original",
+      "p1_team": "T19",
+      "p2_team": "T02",
+      "repeat": 1,
+      "outcome": "win",
+      "process_peak_rss_bytes": 86089728,
+      "available_system_bytes": 9707655168,
+      "worker_result_sha256": "f8bbb7491f524358af1e1b554a49f2f2382d688afab3546c9812e614676cf1df"
+    },
+    {
+      "condition_id": "final_combat/bc/T19-T02/r1",
+      "policy": "bc",
+      "p1_team": "T19",
+      "p2_team": "T02",
+      "repeat": 1,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387522560,
+      "available_system_bytes": 9530556416,
+      "worker_result_sha256": "9da21f514d9e1c7b6ee105d60375ba88993960cd2d03cef34cb87d946b17fdfc"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T19-T02/r1",
+      "policy": "bc_rl",
+      "p1_team": "T19",
+      "p2_team": "T02",
+      "repeat": 1,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 386854912,
+      "available_system_bytes": 9567784960,
+      "worker_result_sha256": "b44192db718344625eda4eef8f9801ff86e888110d0dc75304a4ac64001b91a8"
+    },
+    {
+      "condition_id": "final_combat/original/T19-T02/r2",
+      "policy": "original",
+      "p1_team": "T19",
+      "p2_team": "T02",
+      "repeat": 2,
+      "outcome": "win",
+      "process_peak_rss_bytes": 86122496,
+      "available_system_bytes": 9687166976,
+      "worker_result_sha256": "bbc47cb07d8813cb3f57ebbf3a25b317bd94633a0a9a7a9f761bce6a4cb105a1"
+    },
+    {
+      "condition_id": "final_combat/bc/T19-T02/r2",
+      "policy": "bc",
+      "p1_team": "T19",
+      "p2_team": "T02",
+      "repeat": 2,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387448832,
+      "available_system_bytes": 9448349696,
+      "worker_result_sha256": "aa684d88521cefb2a2ac82cfb9eba7ea423f13913598da702a25123cf4e47bcd"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T19-T02/r2",
+      "policy": "bc_rl",
+      "p1_team": "T19",
+      "p2_team": "T02",
+      "repeat": 2,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387514368,
+      "available_system_bytes": 9447809024,
+      "worker_result_sha256": "5935c1463426708e476fe487b4257c223546e4b3026e2b7e05a855d6e7931d88"
+    },
+    {
+      "condition_id": "final_combat/original/T19-T02/r3",
+      "policy": "original",
+      "p1_team": "T19",
+      "p2_team": "T02",
+      "repeat": 3,
+      "outcome": "win",
+      "process_peak_rss_bytes": 86093824,
+      "available_system_bytes": 9730277376,
+      "worker_result_sha256": "78fdcb5971f6d8c6ad1dff589fad3ea88ac0331f7b1372beda600a28ac42d8aa"
+    },
+    {
+      "condition_id": "final_combat/bc/T19-T02/r3",
+      "policy": "bc",
+      "p1_team": "T19",
+      "p2_team": "T02",
+      "repeat": 3,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 386940928,
+      "available_system_bytes": 9464721408,
+      "worker_result_sha256": "a616a03b2012d528675f38da48eaea89ab295b4424212dc37828449b945acf2a"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T19-T02/r3",
+      "policy": "bc_rl",
+      "p1_team": "T19",
+      "p2_team": "T02",
+      "repeat": 3,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387878912,
+      "available_system_bytes": 9477554176,
+      "worker_result_sha256": "b1782d17bbc50848a115fc44d2843d81192a8b57e53e79776ca11093be05de55"
+    },
+    {
+      "condition_id": "final_combat/original/T19-T08/r1",
+      "policy": "original",
+      "p1_team": "T19",
+      "p2_team": "T08",
+      "repeat": 1,
+      "outcome": "tie",
+      "process_peak_rss_bytes": 86339584,
+      "available_system_bytes": 9697419264,
+      "worker_result_sha256": "3b8cc70e35bdb86ad4de92abcd48d0550af05712351bede55a0aa4d03267c222"
+    },
+    {
+      "condition_id": "final_combat/bc/T19-T08/r1",
+      "policy": "bc",
+      "p1_team": "T19",
+      "p2_team": "T08",
+      "repeat": 1,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 386908160,
+      "available_system_bytes": 9485791232,
+      "worker_result_sha256": "eea079c8909b5c8f3db7a55fa7d26fc6a8c699f8809e00e3f0ad1fa0d98e0e4f"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T19-T08/r1",
+      "policy": "bc_rl",
+      "p1_team": "T19",
+      "p2_team": "T08",
+      "repeat": 1,
+      "outcome": "tie",
+      "process_peak_rss_bytes": 388059136,
+      "available_system_bytes": 9449897984,
+      "worker_result_sha256": "7176a787b10ab5d227b43cd1b901019ae63ca8a8bdfedb7b81939bc53a6e4ebe"
+    },
+    {
+      "condition_id": "final_combat/original/T19-T08/r2",
+      "policy": "original",
+      "p1_team": "T19",
+      "p2_team": "T08",
+      "repeat": 2,
+      "outcome": "tie",
+      "process_peak_rss_bytes": 86163456,
+      "available_system_bytes": 9492258816,
+      "worker_result_sha256": "9a68a42715b53e896b9962b4a471d22242163d96452f3e7ff748e6249860abf1"
+    },
+    {
+      "condition_id": "final_combat/bc/T19-T08/r2",
+      "policy": "bc",
+      "p1_team": "T19",
+      "p2_team": "T08",
+      "repeat": 2,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387268608,
+      "available_system_bytes": 9514319872,
+      "worker_result_sha256": "16b445a3f934e60f0588b662a7fc70b7cb3915ef0c75e4e5d8b5c6cd697e5ddd"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T19-T08/r2",
+      "policy": "bc_rl",
+      "p1_team": "T19",
+      "p2_team": "T08",
+      "repeat": 2,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387596288,
+      "available_system_bytes": 9507074048,
+      "worker_result_sha256": "bfb7cfcb9d73e49c46d7c66f6670774b5ba6a7ad7ca26fd9155c906d5daeddd6"
+    },
+    {
+      "condition_id": "final_combat/original/T19-T08/r3",
+      "policy": "original",
+      "p1_team": "T19",
+      "p2_team": "T08",
+      "repeat": 3,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 86102016,
+      "available_system_bytes": 10025279488,
+      "worker_result_sha256": "bee3fac890b1b526437ec69581c167594e7948fb5b68772154a13e42779df685"
+    },
+    {
+      "condition_id": "final_combat/bc/T19-T08/r3",
+      "policy": "bc",
+      "p1_team": "T19",
+      "p2_team": "T08",
+      "repeat": 3,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 386621440,
+      "available_system_bytes": 9799299072,
+      "worker_result_sha256": "e5e5040f8e3b5a87fab775aab275abda9901b57d4e143e3caa55776c6b083c9a"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T19-T08/r3",
+      "policy": "bc_rl",
+      "p1_team": "T19",
+      "p2_team": "T08",
+      "repeat": 3,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387489792,
+      "available_system_bytes": 10035486720,
+      "worker_result_sha256": "c82804311a92bf3462e3aa0af9e27b8ddb4902df24bd75b62560780651f5f963"
+    },
+    {
+      "condition_id": "final_combat/original/T08-T22/r1",
+      "policy": "original",
+      "p1_team": "T08",
+      "p2_team": "T22",
+      "repeat": 1,
+      "outcome": "win",
+      "process_peak_rss_bytes": 86249472,
+      "available_system_bytes": 10079416320,
+      "worker_result_sha256": "ac11733405e08367109b17ae6943b000f5d6a45c08e089cda54c7aa8139bf949"
+    },
+    {
+      "condition_id": "final_combat/bc/T08-T22/r1",
+      "policy": "bc",
+      "p1_team": "T08",
+      "p2_team": "T22",
+      "repeat": 1,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387538944,
+      "available_system_bytes": 9871314944,
+      "worker_result_sha256": "5d2d643126f6c5a910bb23a5dfe161dcddc75fdd216c471da0d01c817b6236a5"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T08-T22/r1",
+      "policy": "bc_rl",
+      "p1_team": "T08",
+      "p2_team": "T22",
+      "repeat": 1,
+      "outcome": "win",
+      "process_peak_rss_bytes": 387256320,
+      "available_system_bytes": 10118664192,
+      "worker_result_sha256": "12264420e42b3427ca16a477fe7ad91fba44ca477b64be3ac78890b36f6c10a4"
+    },
+    {
+      "condition_id": "final_combat/original/T08-T22/r2",
+      "policy": "original",
+      "p1_team": "T08",
+      "p2_team": "T22",
+      "repeat": 2,
+      "outcome": "win",
+      "process_peak_rss_bytes": 86183936,
+      "available_system_bytes": 10174328832,
+      "worker_result_sha256": "10391e688d5f539d552158fa12c2848ac4dc176f89fefaf73b28d93ee80594b8"
+    },
+    {
+      "condition_id": "final_combat/bc/T08-T22/r2",
+      "policy": "bc",
+      "p1_team": "T08",
+      "p2_team": "T22",
+      "repeat": 2,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 385519616,
+      "available_system_bytes": 10076250112,
+      "worker_result_sha256": "77ca48e3d7e5f87225474ff99ae71ba46d3a2d5011e23763698e5e7a9032b658"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T08-T22/r2",
+      "policy": "bc_rl",
+      "p1_team": "T08",
+      "p2_team": "T22",
+      "repeat": 2,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387325952,
+      "available_system_bytes": 9829617664,
+      "worker_result_sha256": "3b699d6abdd6645868b1a29d9a1f7fc0e20a3f16a24c5bebc9b4753f962add60"
+    },
+    {
+      "condition_id": "final_combat/original/T08-T22/r3",
+      "policy": "original",
+      "p1_team": "T08",
+      "p2_team": "T22",
+      "repeat": 3,
+      "outcome": "win",
+      "process_peak_rss_bytes": 86302720,
+      "available_system_bytes": 10069114880,
+      "worker_result_sha256": "ec635c01cce05e899c8e28dda2367f4d5266955e078c2b2e9e83542b6c8eb94d"
+    },
+    {
+      "condition_id": "final_combat/bc/T08-T22/r3",
+      "policy": "bc",
+      "p1_team": "T08",
+      "p2_team": "T22",
+      "repeat": 3,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387477504,
+      "available_system_bytes": 9953714176,
+      "worker_result_sha256": "de88fdda08d66da6ba7333e4eed41e38f310c1aa2280cac0ea0476a373f68cfd"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T08-T22/r3",
+      "policy": "bc_rl",
+      "p1_team": "T08",
+      "p2_team": "T22",
+      "repeat": 3,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387223552,
+      "available_system_bytes": 9900335104,
+      "worker_result_sha256": "d8bdee5a16f98ad7b621e6a772a7ac4851c6262530474ecb9c442abf51eb6913"
+    },
+    {
+      "condition_id": "final_combat/original/T08-T02/r1",
+      "policy": "original",
+      "p1_team": "T08",
+      "p2_team": "T02",
+      "repeat": 1,
+      "outcome": "win",
+      "process_peak_rss_bytes": 86151168,
+      "available_system_bytes": 10133913600,
+      "worker_result_sha256": "1685973c7812804880670e67ada34c391650d3b42b23bd602311aef0105b4630"
+    },
+    {
+      "condition_id": "final_combat/bc/T08-T02/r1",
+      "policy": "bc",
+      "p1_team": "T08",
+      "p2_team": "T02",
+      "repeat": 1,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 386564096,
+      "available_system_bytes": 10044424192,
+      "worker_result_sha256": "05ee9e04c3da77ddaa9cb392938236beeed1c49be94a72050f0305b2b87e9933"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T08-T02/r1",
+      "policy": "bc_rl",
+      "p1_team": "T08",
+      "p2_team": "T02",
+      "repeat": 1,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 386834432,
+      "available_system_bytes": 10042777600,
+      "worker_result_sha256": "75803cb8de0bcad926783860dadd1816533e34ce483f2a539c6629f8d86910d9"
+    },
+    {
+      "condition_id": "final_combat/original/T08-T02/r2",
+      "policy": "original",
+      "p1_team": "T08",
+      "p2_team": "T02",
+      "repeat": 2,
+      "outcome": "win",
+      "process_peak_rss_bytes": 86126592,
+      "available_system_bytes": 10334326784,
+      "worker_result_sha256": "45bf537a683481daa2ab7d717e11fef7a9db60e6505ce86881a605b52fbf0afd"
+    },
+    {
+      "condition_id": "final_combat/bc/T08-T02/r2",
+      "policy": "bc",
+      "p1_team": "T08",
+      "p2_team": "T02",
+      "repeat": 2,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387375104,
+      "available_system_bytes": 10054758400,
+      "worker_result_sha256": "1034817aedffc46f948f46ef8a8593ec24d181da27a6d98e2de18c08742053e4"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T08-T02/r2",
+      "policy": "bc_rl",
+      "p1_team": "T08",
+      "p2_team": "T02",
+      "repeat": 2,
+      "outcome": "win",
+      "process_peak_rss_bytes": 387272704,
+      "available_system_bytes": 10111696896,
+      "worker_result_sha256": "c1c6e209c6d7f449ebe142a594b60d21a92561da00b22712217052c93b54c89c"
+    },
+    {
+      "condition_id": "final_combat/original/T08-T02/r3",
+      "policy": "original",
+      "p1_team": "T08",
+      "p2_team": "T02",
+      "repeat": 3,
+      "outcome": "win",
+      "process_peak_rss_bytes": 86126592,
+      "available_system_bytes": 10248871936,
+      "worker_result_sha256": "e836c36c2e7374c84cb4fa511785c9abcdef3ca2ce37bc8dda7c4d14f1984c20"
+    },
+    {
+      "condition_id": "final_combat/bc/T08-T02/r3",
+      "policy": "bc",
+      "p1_team": "T08",
+      "p2_team": "T02",
+      "repeat": 3,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387948544,
+      "available_system_bytes": 9956106240,
+      "worker_result_sha256": "ce3ea314e9b782de74e1e47048033fdff200082bd19ede0aeeb6fd44401c2c9f"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T08-T02/r3",
+      "policy": "bc_rl",
+      "p1_team": "T08",
+      "p2_team": "T02",
+      "repeat": 3,
+      "outcome": "win",
+      "process_peak_rss_bytes": 387792896,
+      "available_system_bytes": 10039648256,
+      "worker_result_sha256": "b9e562c959713db7a8204e9b7c66e0605b62635cd003f5e9ed9d8ac5ab0afb15"
+    },
+    {
+      "condition_id": "final_combat/original/T08-T19/r1",
+      "policy": "original",
+      "p1_team": "T08",
+      "p2_team": "T19",
+      "repeat": 1,
+      "outcome": "tie",
+      "process_peak_rss_bytes": 86298624,
+      "available_system_bytes": 10163421184,
+      "worker_result_sha256": "3520b3a8e31e08740d480a775f7e0f64802687c5322cd1364b49030ff2748b47"
+    },
+    {
+      "condition_id": "final_combat/bc/T08-T19/r1",
+      "policy": "bc",
+      "p1_team": "T08",
+      "p2_team": "T19",
+      "repeat": 1,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387674112,
+      "available_system_bytes": 10018349056,
+      "worker_result_sha256": "448e1ea2a3b85cbe235d7f7cd29c2bc8fb211e1469916b2bc6799b425772456e"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T08-T19/r1",
+      "policy": "bc_rl",
+      "p1_team": "T08",
+      "p2_team": "T19",
+      "repeat": 1,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387858432,
+      "available_system_bytes": 10057285632,
+      "worker_result_sha256": "124679acff7ead6ea1a5da4cfcfe974731d8d042142c4164869ae4fa21ee92fe"
+    },
+    {
+      "condition_id": "final_combat/original/T08-T19/r2",
+      "policy": "original",
+      "p1_team": "T08",
+      "p2_team": "T19",
+      "repeat": 2,
+      "outcome": "win",
+      "process_peak_rss_bytes": 86323200,
+      "available_system_bytes": 10276544512,
+      "worker_result_sha256": "d9b874efa80514889e2796730e5b0ba8b333a22753f89a10dd8630757bda14f6"
+    },
+    {
+      "condition_id": "final_combat/bc/T08-T19/r2",
+      "policy": "bc",
+      "p1_team": "T08",
+      "p2_team": "T19",
+      "repeat": 2,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387469312,
+      "available_system_bytes": 10061791232,
+      "worker_result_sha256": "09cc96c4e283553a2b396b7c9b1af7cb3c6cf5ac7e4ce55a9847ed294b88135d"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T08-T19/r2",
+      "policy": "bc_rl",
+      "p1_team": "T08",
+      "p2_team": "T19",
+      "repeat": 2,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 387063808,
+      "available_system_bytes": 10018140160,
+      "worker_result_sha256": "0115e0194f18fcbaaf0be30cbe593944f70afb75ece61727f59d8911d26495ca"
+    },
+    {
+      "condition_id": "final_combat/original/T08-T19/r3",
+      "policy": "original",
+      "p1_team": "T08",
+      "p2_team": "T19",
+      "repeat": 3,
+      "outcome": "win",
+      "process_peak_rss_bytes": 86261760,
+      "available_system_bytes": 10274906112,
+      "worker_result_sha256": "a8d76504e41d1d1812879ac23d028f11f156443763891f199eb08fc5f9070eb5"
+    },
+    {
+      "condition_id": "final_combat/bc/T08-T19/r3",
+      "policy": "bc",
+      "p1_team": "T08",
+      "p2_team": "T19",
+      "repeat": 3,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 386990080,
+      "available_system_bytes": 9177894912,
+      "worker_result_sha256": "93e79b786685dd114af2e2dfb83769a69db161c1c9ebfac6771d77b11421f6a6"
+    },
+    {
+      "condition_id": "final_combat/bc_rl/T08-T19/r3",
+      "policy": "bc_rl",
+      "p1_team": "T08",
+      "p2_team": "T19",
+      "repeat": 3,
+      "outcome": "loss",
+      "process_peak_rss_bytes": 388247552,
+      "available_system_bytes": 9979777024,
+      "worker_result_sha256": "6666953a91c22a6d9de2de2721a949fd523770ab95f2f41e5bf47a42f655abd1"
+    }
+  ],
+  "latency": [
+    {
+      "job_id": "99729dfb2e2a6497460d3cea41a270bd74cd58212c59a5d3ac8a8bf7c36df7cd",
+      "state_id": "ba401a77901644638f035a0987ba6647a1f5858e7f086ff830620146d932836f",
+      "policy": "original",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 89900,
+      "receipt_sha256": "b42bf0af94c2b3b679589ffa1c086b1b757f20170f426d708407c12839724891"
+    },
+    {
+      "job_id": "1a58473ed33533bbfa5f2c390235dabfd09647a71115c24580404ca1aea699ea",
+      "state_id": "ba401a77901644638f035a0987ba6647a1f5858e7f086ff830620146d932836f",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 88000,
+      "receipt_sha256": "0e9b784fdc8d41f81f56b427af5964ac563dbd5ac80b8e6f1ba16069c50369f3"
+    },
+    {
+      "job_id": "36ec6e1797a3d43373849dbb929604957ba0914d8872557e6d61ff4f4fc9d661",
+      "state_id": "ba401a77901644638f035a0987ba6647a1f5858e7f086ff830620146d932836f",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 71100,
+      "receipt_sha256": "ad3b83a6ce249f69581355bdec0caf27020d828d5da7bd0df1c0c37673c221ae"
+    },
+    {
+      "job_id": "130a8e179bc173465abae375b746395c1dec39fb235aac2a899aaa16c6ec6fef",
+      "state_id": "ba401a77901644638f035a0987ba6647a1f5858e7f086ff830620146d932836f",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 67800,
+      "receipt_sha256": "33a9ca3036fbf350bf3739c75126456bf4a43de938e1c7044f3bf8fad69414c9"
+    },
+    {
+      "job_id": "11332ff94058b659843f3aa609260bb207c2d56e8e86538ef6c64408dd2a7a61",
+      "state_id": "7f61e333c17d7eb1877181e5ef5850e468f7e11137af631e0184854fa3c8d337",
+      "policy": "original",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 108500,
+      "receipt_sha256": "6d4d5270ea8ded33ac37559c6197a148f1661984f33e89bd43344b707eac7a8c"
+    },
+    {
+      "job_id": "8310c7e728db95c92e8f0339d2772b0e08d31acb21356dadbdea3f88f3db8aeb",
+      "state_id": "7f61e333c17d7eb1877181e5ef5850e468f7e11137af631e0184854fa3c8d337",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 83700,
+      "receipt_sha256": "45f6f70c8ffaafc9cd60fda18d2d4854c1841ad0b4baeb50166df180903f5483"
+    },
+    {
+      "job_id": "2e8c3697f42aa95a3e834039f78b05519da4bdbec76c644aaad6e8a297c6e411",
+      "state_id": "7f61e333c17d7eb1877181e5ef5850e468f7e11137af631e0184854fa3c8d337",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 83100,
+      "receipt_sha256": "c280d23ee7635b3c42d6bc86232bc4c42758b06b101159d40a9343a9847d7a32"
+    },
+    {
+      "job_id": "dca2ae3fe590a6a541e97d7d42b80cfb96c2b523612c6cb14040a8735fde3493",
+      "state_id": "7f61e333c17d7eb1877181e5ef5850e468f7e11137af631e0184854fa3c8d337",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 82400,
+      "receipt_sha256": "b7b3a74ff644a0725a0fafe4ea3b896b981c2b61cac49732b45349a477acd1ed"
+    },
+    {
+      "job_id": "9e529a67483c9cf6376216048203ba6e47801f238c39a7fb8e13ceb1524abebc",
+      "state_id": "81cf67a304c6883cd503dc9e324f48fa19cc7d4db9d36f05eda04c60098b185f",
+      "policy": "original",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 110600,
+      "receipt_sha256": "e2ec6e41a11a5de35f176ddbaf65598fb147d611a1dc75fd69bc2fed4db69f30"
+    },
+    {
+      "job_id": "45ad0ad0fb8cdcfaee75e7572dd04097c7b8fb8c417e01ddf99f400f9f68f916",
+      "state_id": "81cf67a304c6883cd503dc9e324f48fa19cc7d4db9d36f05eda04c60098b185f",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 92200,
+      "receipt_sha256": "5df6c11232628d0f28233d64d926275db3343f6d56b94e660c679024786eed37"
+    },
+    {
+      "job_id": "341afbbc8b99b77e290cb9de03eabb1264623c222ad407dee4a0b05112984ef7",
+      "state_id": "81cf67a304c6883cd503dc9e324f48fa19cc7d4db9d36f05eda04c60098b185f",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 99000,
+      "receipt_sha256": "dee1877b1b8d1726bfdc2e706edec5f0132a127d5217d316939baf96977b36f5"
+    },
+    {
+      "job_id": "e65cce1e6290984eca533a730172e65721523d7b73dd52f1fea6e70d2e03be8a",
+      "state_id": "81cf67a304c6883cd503dc9e324f48fa19cc7d4db9d36f05eda04c60098b185f",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 109700,
+      "receipt_sha256": "05a38e13b9f5db9817b8e85a09cd06305fb50d7b4c90e0f3fd6ae1dfaaaeb2d4"
+    },
+    {
+      "job_id": "9e1dbc19cd2c4b6a8d1d467836383184091686bf4be51bc60299e95b249c1f14",
+      "state_id": "580c2bd271c4a4037b281f05f0915f79b1d6fe9bd41c95f4eaa4792076ee4842",
+      "policy": "original",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 90200,
+      "receipt_sha256": "6cb6ebbe2c7d5c4d9fd6012e8918dc6243d436d000f90bd1edbacafc0b0ce4e1"
+    },
+    {
+      "job_id": "d19aa42b694d95175b7b34254763ff86d628b3b8e8ecac531b3ab1e5769e0b41",
+      "state_id": "580c2bd271c4a4037b281f05f0915f79b1d6fe9bd41c95f4eaa4792076ee4842",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 89700,
+      "receipt_sha256": "a388639bbb74f3f26691b6097a4987368e2f7dc0d0571089503d600d60a16418"
+    },
+    {
+      "job_id": "8a8052eebcc168ce481b6384237648f27029fc236ab2ba3937c7db938a6509f4",
+      "state_id": "580c2bd271c4a4037b281f05f0915f79b1d6fe9bd41c95f4eaa4792076ee4842",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 171000,
+      "receipt_sha256": "446f4d4d9935283827712618bdaa2417344439599c28750a0b198b712c55f64a"
+    },
+    {
+      "job_id": "c679ad709685ca2d0dc86055f22df5c25823b4cf92b3e936a7643513e5b08c5d",
+      "state_id": "580c2bd271c4a4037b281f05f0915f79b1d6fe9bd41c95f4eaa4792076ee4842",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 191500,
+      "receipt_sha256": "558207259e58f65ddcdd3e97b4aabfba99dde202ed72d862e68cf78dbea0fdc8"
+    },
+    {
+      "job_id": "95648b6083fc27f22c24c3383ec461735e0b2754146fa3e6d9cf6ae6ee514bd7",
+      "state_id": "6c833124aa491f7998bb997df9af416cd13d10f3a7f8f62f5680d3160cfc6e6a",
+      "policy": "original",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 173400,
+      "receipt_sha256": "7b0eb89180b0173475715fbd7163ab38b6ceb3fc37620fda6622f60f87e2e228"
+    },
+    {
+      "job_id": "648205e6ca7cf508ecfcdabe1f6d5972a181b7d3daecf4257eeaa75a49fc35e7",
+      "state_id": "6c833124aa491f7998bb997df9af416cd13d10f3a7f8f62f5680d3160cfc6e6a",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 110600,
+      "receipt_sha256": "be9c944dd738848cd5d03c9b8273d80343d0db4323e4d0d2a4f1d33e015f26ff"
+    },
+    {
+      "job_id": "9a5b85ea15c35792cbd73afb00badbcc1ec0f3610b8caf7e4ac5889023f566f5",
+      "state_id": "6c833124aa491f7998bb997df9af416cd13d10f3a7f8f62f5680d3160cfc6e6a",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 72600,
+      "receipt_sha256": "e538c44409f2f5fb2090c42180dba82713834752f723887101deed733d3355e4"
+    },
+    {
+      "job_id": "bb38bf5e30cf5f32cc00db693fc6fb65c998cecc49d6f35ca90ec1b355573b6c",
+      "state_id": "6c833124aa491f7998bb997df9af416cd13d10f3a7f8f62f5680d3160cfc6e6a",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 71800,
+      "receipt_sha256": "a459a78facfb4e0a49874e4570f2be432cfb36dfcd32f26aa8659478ba97d513"
+    },
+    {
+      "job_id": "0f901e8bde28fe370ddaeeef6456f6ccc0b812359d9f00714845394cf8f99118",
+      "state_id": "7e23b2e552aaec99d2fd3515f8365c537c01ab0c1aee3ce5a9cdef5029d8b2db",
+      "policy": "original",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 90100,
+      "receipt_sha256": "82ede43a22df02cbef944686cfea294ed245c6ebac5a2f66fc9264c4407a9481"
+    },
+    {
+      "job_id": "ab4eea7a3ea3d775f8e6362c826d0561db7cc385ff8f3bd59160807d051528e4",
+      "state_id": "7e23b2e552aaec99d2fd3515f8365c537c01ab0c1aee3ce5a9cdef5029d8b2db",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 90400,
+      "receipt_sha256": "2719a809e0a217efab31d46fcea81d98e00a82c963344652f1118f7284dc93a2"
+    },
+    {
+      "job_id": "ec4af1c0bf3bee3fcd2d07c62f96651ef1e267c777b36e54d3f7cd080a90189e",
+      "state_id": "7e23b2e552aaec99d2fd3515f8365c537c01ab0c1aee3ce5a9cdef5029d8b2db",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 79600,
+      "receipt_sha256": "2d76c523d6d5bcc87f5bdc2769d93972a23bf4e7704fe1ab00f475ec3451d53e"
+    },
+    {
+      "job_id": "80f8a5491f2031e9441cdee77e55ddff21a0417d66f9b8cdde2c52b9edd4f43b",
+      "state_id": "7e23b2e552aaec99d2fd3515f8365c537c01ab0c1aee3ce5a9cdef5029d8b2db",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 85000,
+      "receipt_sha256": "a10bf69472ef0fee774b9e0da31468b1426fc670ab76e14f608d76cd1dc5531e"
+    },
+    {
+      "job_id": "f5139141a367b9ab8f934c5378fc234ebfaa84ee14325e318bd16a2ea6b3e091",
+      "state_id": "3831b9d5ba77ed36cf20648afac702dd040348bfd37235a7a489e6ff30c28c67",
+      "policy": "original",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 154400,
+      "receipt_sha256": "21cb0c71753455ce68c38343bc40c9b33a83b8f97acd58c1f3710b10f336000c"
+    },
+    {
+      "job_id": "5e486ad0668241889ce82c3e45469327885bc5484872502a9569db8faeb207fa",
+      "state_id": "3831b9d5ba77ed36cf20648afac702dd040348bfd37235a7a489e6ff30c28c67",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 94600,
+      "receipt_sha256": "0a8de438293d13e07f6b34c2d02c63afa0ceb2479100b8c8f08b977442f5c519"
+    },
+    {
+      "job_id": "3a57aac556dc3629d67196ce90d6c6904410ee7b62c3766c20dfd0d69c5a11cc",
+      "state_id": "3831b9d5ba77ed36cf20648afac702dd040348bfd37235a7a489e6ff30c28c67",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 62000,
+      "receipt_sha256": "8d903f1d5bd6f5b6d63ffca8fdf2643fe66c2b6815312224ec54d0144f364354"
+    },
+    {
+      "job_id": "b57742281f48fc48cde03ff6aa03d024a164e7f6aecb88ffe3a81434f0c8ca9a",
+      "state_id": "3831b9d5ba77ed36cf20648afac702dd040348bfd37235a7a489e6ff30c28c67",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 63700,
+      "receipt_sha256": "e23dba9eeccca799033b5a75946ec53bd1035fb3b028ea1da59843994c34d8c9"
+    },
+    {
+      "job_id": "bd10391e1af10aa94dbfd972657c11ffb30d383904cffc352b8fb374bcc61b33",
+      "state_id": "77f2ba6ef7e6b6da69ab798399a5a8fa8804633e3df4264a315e2d2746d2e450",
+      "policy": "original",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 57900,
+      "receipt_sha256": "abe08b19d0525335e04fb86cfc9f7e8f0c7af12177b1609185e9243a5bb24776"
+    },
+    {
+      "job_id": "91339c78054c5a49acc178d09761534b09882a5a6a6738a0eeeeef6f5b17790e",
+      "state_id": "77f2ba6ef7e6b6da69ab798399a5a8fa8804633e3df4264a315e2d2746d2e450",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 51600,
+      "receipt_sha256": "4f7a25c765d724cfba14b0ddcfff138e10482b55b3717cee9f97646635dd0c3d"
+    },
+    {
+      "job_id": "184c6d3f4fd7380e4edd22e469e345dcd17b406d1650d8dc318526a17dc63576",
+      "state_id": "77f2ba6ef7e6b6da69ab798399a5a8fa8804633e3df4264a315e2d2746d2e450",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 81100,
+      "receipt_sha256": "d9842e4587cf64776b7667375a6f9eb903748807965bed5244d6857da7a3db26"
+    },
+    {
+      "job_id": "4a3551d3b436c9d265654b2aa8a14dff775733f74bb91c531e1bb6f24061e332",
+      "state_id": "77f2ba6ef7e6b6da69ab798399a5a8fa8804633e3df4264a315e2d2746d2e450",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 49900,
+      "receipt_sha256": "aea0baf13acb0e2d1e37649575041a23c54203c83af9bd022ac9c9645b79a775"
+    },
+    {
+      "job_id": "29a968e91508ed2fdf1c90d22874de97bcb885541fcfa0511deaebf7a97b8695",
+      "state_id": "c89c78202b034a721e1b7ecbda734c6ffc496cbd8b45e900c048c0168fff8580",
+      "policy": "original",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 102800,
+      "receipt_sha256": "cf3adca75d9ca99d1928793e385bd415bfdfac13e24cba6730e01f1e107083f0"
+    },
+    {
+      "job_id": "235907664aabe70eb36fb2bf6d71948bb73795f83fb242093301ff1c162911d3",
+      "state_id": "c89c78202b034a721e1b7ecbda734c6ffc496cbd8b45e900c048c0168fff8580",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 81400,
+      "receipt_sha256": "2a8e1853b3727f01d42ef3e1a2e5223be820303298a3d9c7e30daa0f20d17506"
+    },
+    {
+      "job_id": "d9928da95197d12811cbd5d7822f344fc6e7dc5b6ef2de5b516fa116daac3bd2",
+      "state_id": "c89c78202b034a721e1b7ecbda734c6ffc496cbd8b45e900c048c0168fff8580",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 79600,
+      "receipt_sha256": "e22a45f377db3c069da63f4e038c1818b27f6ccc85e8c6b615170fffaf4555b2"
+    },
+    {
+      "job_id": "364c9888d5737db423b99fc91f61a19dca98d477c852aa5c21815346de2e40c1",
+      "state_id": "c89c78202b034a721e1b7ecbda734c6ffc496cbd8b45e900c048c0168fff8580",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 81300,
+      "receipt_sha256": "f914b19f15011db188f3792d78053561623641720fcc0890e901644d474911fe"
+    },
+    {
+      "job_id": "529b4d76d64bfb9b46b05508fac8ba8a6de0eba7924cc5506827c92601298248",
+      "state_id": "2f28bf3990b992dbfe646a744cefea075e0e256b5ab4c607c5fdce353868e341",
+      "policy": "original",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 94800,
+      "receipt_sha256": "b0fff9d7a0fa20cf80afb00a7f2ae0fb39c96d3cd63a5be8a3bb73de35f8ee6d"
+    },
+    {
+      "job_id": "aaa3bb8d4c21fed5566c07847349630291e746023f3cc79e9b07f350a6fb4871",
+      "state_id": "2f28bf3990b992dbfe646a744cefea075e0e256b5ab4c607c5fdce353868e341",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 99600,
+      "receipt_sha256": "75a52d18fd3f5a0f2c57ea202936bfec43ac6f7b602718b8b4d73987d4522673"
+    },
+    {
+      "job_id": "b2064115adf8fff2ae03b15db87df4d60a68d733ec7cb06565527c1c7c23e55e",
+      "state_id": "2f28bf3990b992dbfe646a744cefea075e0e256b5ab4c607c5fdce353868e341",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 136100,
+      "receipt_sha256": "cf43844f541c7bea7a686f1a97f361e1ae4fd9073445e26ddd2f9577986787c2"
+    },
+    {
+      "job_id": "59bdb777fef859a71977413d07805de9dd757b1b836cbae94aa2bbb16d050307",
+      "state_id": "2f28bf3990b992dbfe646a744cefea075e0e256b5ab4c607c5fdce353868e341",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 127500,
+      "receipt_sha256": "cbbb79fac9e37f575db3ab57ca706602a14cd240216a273031cb225f00f83a83"
+    },
+    {
+      "job_id": "05e5a42f7f80bb19bd289832331cdbf2afeff546ddef53fc7534eda1511f9cb1",
+      "state_id": "60b5c585a60c047ad292115164f914393a8b892bbfd4c2a703e676bd206e7903",
+      "policy": "original",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 94200,
+      "receipt_sha256": "d44a6bad1333c00a3e3346cec1643863e1904b70d8cfd1808bd8cae28d3b78ec"
+    },
+    {
+      "job_id": "d10242565337e1441ce413ed16f917cad434599ece9f36279640bd1fcedbb6c4",
+      "state_id": "60b5c585a60c047ad292115164f914393a8b892bbfd4c2a703e676bd206e7903",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 121500,
+      "receipt_sha256": "298da4b133fd50d454aa933fcd43aa6b7b58669038ee1cc93f23cf6114315036"
+    },
+    {
+      "job_id": "25ea0be18fdfe662ef48e6dc5661a1c75af803739731b4d121a94e507aa2182b",
+      "state_id": "60b5c585a60c047ad292115164f914393a8b892bbfd4c2a703e676bd206e7903",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 101000,
+      "receipt_sha256": "09ec8a81447caeef8aea597c188321bdd4c00f96ef1291c6700f1cb97c6a809a"
+    },
+    {
+      "job_id": "63f7264121a39ec4c45dd6f9baa65639f7048dcb214af4b1faf5b2e744ec2692",
+      "state_id": "60b5c585a60c047ad292115164f914393a8b892bbfd4c2a703e676bd206e7903",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 94100,
+      "receipt_sha256": "c0a44a800105ae924a9f02530aa4cc5e9e9788b63075f9ae9428193207f180ae"
+    },
+    {
+      "job_id": "318d1eafe9298aef704d4ed8eeb94a01d09a24f711f7d7525d4d0459d6e39e00",
+      "state_id": "300689f0db75707056e2dce51c779888b4599b4bdbe729d147efe2aa8578df2e",
+      "policy": "original",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 141300,
+      "receipt_sha256": "aa85f13bbe003097aacda80ddcd54960f600eb13b4a6c08add888fae5b771c9a"
+    },
+    {
+      "job_id": "c98068aedab1cf148988795d5efb0ee6132af7558d585e1a582a6434842dca14",
+      "state_id": "300689f0db75707056e2dce51c779888b4599b4bdbe729d147efe2aa8578df2e",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 172600,
+      "receipt_sha256": "1f27293404462b7b0314da53d9f39f178ecb288dc58e9c8203cc074a16d2b523"
+    },
+    {
+      "job_id": "60040a2b6b3b1b2bc29ee0acd41aa18995f8b78c43e45c84aa971eca0f50d53f",
+      "state_id": "300689f0db75707056e2dce51c779888b4599b4bdbe729d147efe2aa8578df2e",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 159600,
+      "receipt_sha256": "4ccc556cccca091a9cf16a735a40cd5d9a9107562c5af6133c54eb7056cbac46"
+    },
+    {
+      "job_id": "d3d50814df68803900f5f2fe322b45df4a48b152aece31d2c5a205b54fd14955",
+      "state_id": "300689f0db75707056e2dce51c779888b4599b4bdbe729d147efe2aa8578df2e",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 150400,
+      "receipt_sha256": "b923bf5f0405075d7a1146f068733436cceb0be325bc17de3317a99a2a060e6c"
+    },
+    {
+      "job_id": "e051020a52b2ab39fb9cabf75ef3aafb78d7dd09c72a272a3ab642649eaa21df",
+      "state_id": "feb59b833c0df68f17cb13a6940bed0eb0112f36276ad8d092c96164fdf32a06",
+      "policy": "original",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 93200,
+      "receipt_sha256": "ebbbed8eaa5f943366d5c3987955c46b992262b028cc6a433f6b78bd37aa8f5f"
+    },
+    {
+      "job_id": "be5beaad5e5f683f1943f4adc3baf7f8b8defdc5b8b7403dd302519e44d0fb8d",
+      "state_id": "feb59b833c0df68f17cb13a6940bed0eb0112f36276ad8d092c96164fdf32a06",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 90200,
+      "receipt_sha256": "bb0da046d220e44008f153d7f9ae53eb187ee93bc3718c82e3a9dff964bcdd17"
+    },
+    {
+      "job_id": "a752f6f35ffe141856a7f44bfaf2096b672a38f8f873e5c295d5bbbdbc2e4936",
+      "state_id": "feb59b833c0df68f17cb13a6940bed0eb0112f36276ad8d092c96164fdf32a06",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 60200,
+      "receipt_sha256": "f5b4cc488639ad89aa8eb163efb5a6bff6c6f9d97a767161ac5da58b1fab872c"
+    },
+    {
+      "job_id": "3cfde79c58929d166518fcb5064d7342231977517f24d0adbbdf8e26734317f9",
+      "state_id": "feb59b833c0df68f17cb13a6940bed0eb0112f36276ad8d092c96164fdf32a06",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 62700,
+      "receipt_sha256": "8aa4b1f0de28196e7ac90ac7de9fbc2d4214d9cddef9143045f3db8c41fe8b9c"
+    },
+    {
+      "job_id": "308a133c1f3e78e94102c5952823d5e671483c01910e7e571b41208a2fb8ec03",
+      "state_id": "d992215af9db5463b9757315b07bd260317ff3fd25a18fbdd4698dc4169b2934",
+      "policy": "original",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 46800,
+      "receipt_sha256": "cafd7a44619102fb3a62beb527175e284388ffd89c16bda289ceb634083b1172"
+    },
+    {
+      "job_id": "790f620af0fba950b38f127ca84f75669ba44c335f1d13bdec57a650c0888ead",
+      "state_id": "d992215af9db5463b9757315b07bd260317ff3fd25a18fbdd4698dc4169b2934",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 49300,
+      "receipt_sha256": "1e134491d61b4d56bfa1c71097317987b63d609c2a328d6e062fd5c00ca31012"
+    },
+    {
+      "job_id": "d689883f87799b15a18db2b75edf2510c0c12585b64b860cf393fc81d7980689",
+      "state_id": "d992215af9db5463b9757315b07bd260317ff3fd25a18fbdd4698dc4169b2934",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 57900,
+      "receipt_sha256": "ea3d1791e2026bd12190675d2459926722fbafddd9edb60d93ed067880325018"
+    },
+    {
+      "job_id": "472c7086336532c16a93b815c6a3bcdf4fb23384932ea0fe23b865b47d124ae0",
+      "state_id": "d992215af9db5463b9757315b07bd260317ff3fd25a18fbdd4698dc4169b2934",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 47800,
+      "receipt_sha256": "263c77012bbbc583423dfdf39acff9109c3dacd75a4381bb14200c8f8153778c"
+    },
+    {
+      "job_id": "4704ef4cd37892435765484be6a1c20ed1c5083ac92ebf8ab3ba685597f4df7b",
+      "state_id": "215a345feecd36f75dfa4f5d33c84cb0c97afc9f29f4a9f3de60b485b49f263d",
+      "policy": "original",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 64900,
+      "receipt_sha256": "e67817cdc7781e3bff68e56351a1971071ee6b58e5e417e3a8429ba46ce69efe"
+    },
+    {
+      "job_id": "e33329f93b86c181efef1a6e30bd9458ebd989353cd9996998f30688368721e9",
+      "state_id": "215a345feecd36f75dfa4f5d33c84cb0c97afc9f29f4a9f3de60b485b49f263d",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 58400,
+      "receipt_sha256": "73685ae70d6843dd77d751bb2cd10214b49f762f097fb6f6173cd2b1cc80aa8a"
+    },
+    {
+      "job_id": "a858c456ea83ce6dfbf4ed22c52431a38d87dc5262215ee1318b4453c57f46e2",
+      "state_id": "215a345feecd36f75dfa4f5d33c84cb0c97afc9f29f4a9f3de60b485b49f263d",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 59700,
+      "receipt_sha256": "cf4052ac0f866d798c17dfeaad7f5e7fa4ac2c1f74efeb0eda7381aeb13d19a5"
+    },
+    {
+      "job_id": "06aa020193aebad9ffb51bf749c316696fce9100d7b251bb9261440b62277bee",
+      "state_id": "215a345feecd36f75dfa4f5d33c84cb0c97afc9f29f4a9f3de60b485b49f263d",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 68700,
+      "receipt_sha256": "4fba71885f0056b075b06b17713ad364d3a4ddbd6a4dbfc0ce39f164810c6448"
+    },
+    {
+      "job_id": "6ba37d3823cf287dbaba745877c09b07feb32322bddb9c3e93f6bad54f88766d",
+      "state_id": "d886bb2ef035fbe4b0494ff78155ac34bd1acb393c04f58d64147a169e4f7cc1",
+      "policy": "original",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 91500,
+      "receipt_sha256": "96693b6e37274cfd61e9fb6b794679e870d5d5ac01323a18520e593f1501c134"
+    },
+    {
+      "job_id": "7b866848c861d7e4f4f03cbfdd9d3482075ab6c63210d23ddfd33f6786946484",
+      "state_id": "d886bb2ef035fbe4b0494ff78155ac34bd1acb393c04f58d64147a169e4f7cc1",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 125100,
+      "receipt_sha256": "e9e7c3fd666e94b259935ea284ad672b83fbdd338aec53aa9d06cdcaadc1124f"
+    },
+    {
+      "job_id": "951923cec801f008cbfda26b565d855776c69b3f2db44b3d2aeba73984974142",
+      "state_id": "d886bb2ef035fbe4b0494ff78155ac34bd1acb393c04f58d64147a169e4f7cc1",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 90000,
+      "receipt_sha256": "3134851e7dcfde082529cf1599a18a67d23c1f5f8664ea5872a24323e499eb42"
+    },
+    {
+      "job_id": "17ab13d945117b7bbb1bc688ab74f5d5ad7f0846d38d6cf597867ab262e1397c",
+      "state_id": "d886bb2ef035fbe4b0494ff78155ac34bd1acb393c04f58d64147a169e4f7cc1",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 85700,
+      "receipt_sha256": "e9bd666f9e0830a9d7920756885b4da35a670362f8ac1ae419d8474fa5bf5794"
+    },
+    {
+      "job_id": "ef305d7a1c2c0691220d5619bab058cab545684976af0472422492c6b0bdac97",
+      "state_id": "4f68b3403cff58ee7cc92776c16e497ceaf442df3ba78b8cde362ea5df1614c3",
+      "policy": "original",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 69000,
+      "receipt_sha256": "60477a29f2d39ed0e08d79b7536d44ab6a91a0ca2b3f80b638bda2a5ca145e75"
+    },
+    {
+      "job_id": "054e701135738588f1a739034093a1574eb12b6c7bdbfc28129ad92c0f015dc4",
+      "state_id": "4f68b3403cff58ee7cc92776c16e497ceaf442df3ba78b8cde362ea5df1614c3",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 98800,
+      "receipt_sha256": "1f46cead5fbef0dd35b5e78d67a54c90190b457343ebb139778d81aced4eaa71"
+    },
+    {
+      "job_id": "c7dd38d4f21b780d1251d39026582c455cbc1571177df6e58cc0068f78540fc0",
+      "state_id": "4f68b3403cff58ee7cc92776c16e497ceaf442df3ba78b8cde362ea5df1614c3",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 69900,
+      "receipt_sha256": "b8dd6094f72f25777c0f59a9b17220391c3cd0fa9e8b720c196c009fff22b435"
+    },
+    {
+      "job_id": "4af9192f89a1ee2ce82091b135ca45089a8768f27f4f2d6980ba45035be0191f",
+      "state_id": "4f68b3403cff58ee7cc92776c16e497ceaf442df3ba78b8cde362ea5df1614c3",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 76700,
+      "receipt_sha256": "d276e8084650dab8972c3d6307dce3ce24293c8567126095b7ee65afc01f9969"
+    },
+    {
+      "job_id": "f80ec842e5c1242e3ca5f1513de471c82d3b5dabec30ba1ebd700ee5ac491c9a",
+      "state_id": "ffb8cc566f69628918c70e9eb37bec78b07b2a8f70ba53721850c6fbd34b92ac",
+      "policy": "original",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 77300,
+      "receipt_sha256": "d9befbb9b00225660a9278cf091010b31ac5155fbc26d4c4e34514fe17219d21"
+    },
+    {
+      "job_id": "f6e1c790cb1a0bc61f4f183bb5811bd248c5dce30c619a9d83002b40232d0822",
+      "state_id": "ffb8cc566f69628918c70e9eb37bec78b07b2a8f70ba53721850c6fbd34b92ac",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 81700,
+      "receipt_sha256": "519b8c4bfd53e0ffa8ded049f38f8f5e5f8f3b82b047cd693e689830112e951a"
+    },
+    {
+      "job_id": "1bdf6032e1635e0e9c27e7c1baa9d1727a01ae4d08b18bd0a9e615c69eb0e2c6",
+      "state_id": "ffb8cc566f69628918c70e9eb37bec78b07b2a8f70ba53721850c6fbd34b92ac",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 89800,
+      "receipt_sha256": "7832ccee537afdc982a39b1e5d3a3d5811879e2efbaab57105cf89e945bf7855"
+    },
+    {
+      "job_id": "dce27ff88a29b8475b7b5185ad4956e1993fe168570ac7d74648b6f5b4a38298",
+      "state_id": "ffb8cc566f69628918c70e9eb37bec78b07b2a8f70ba53721850c6fbd34b92ac",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 84500,
+      "receipt_sha256": "5d4cda9aa6809c9a1638efc4c6d67e67742d5c50cb53f959e640fdebd9b4d617"
+    },
+    {
+      "job_id": "7a89c163062a9cb7f2cf13ebaa9fb539f92c7355d767bff2fdf56401440653d1",
+      "state_id": "b60b8b6b44690a0bdafeef4c2832dbc23b7a9e03f30691b52347e372e6ebc65a",
+      "policy": "original",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 65700,
+      "receipt_sha256": "d9c68cd43a2e8a043f7686025d59eb99360eba3e0c88d85b58bc83bc022d9e3f"
+    },
+    {
+      "job_id": "fa8e6edc2d5a6b240223f885c092f41ad9fe173d545482d6dc089683fb1fcc18",
+      "state_id": "b60b8b6b44690a0bdafeef4c2832dbc23b7a9e03f30691b52347e372e6ebc65a",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 94800,
+      "receipt_sha256": "ea0a2eea1d17283e2cd367779c525dc56eb54ab2ce090deecf3ead2982034742"
+    },
+    {
+      "job_id": "d989eb1d9ad77b04797295589d323759692434464f309717c1460738505019d6",
+      "state_id": "b60b8b6b44690a0bdafeef4c2832dbc23b7a9e03f30691b52347e372e6ebc65a",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 95900,
+      "receipt_sha256": "73863093b4232eb61e4d0f0c89b64fc28a0a3af8363f153093987815440bad27"
+    },
+    {
+      "job_id": "e70e8a46334c2958d880c23fa46b87b9d712abfffff5562d805a1a41399af961",
+      "state_id": "b60b8b6b44690a0bdafeef4c2832dbc23b7a9e03f30691b52347e372e6ebc65a",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 69500,
+      "receipt_sha256": "61dac6091a340c9689fd5a7c2cf69e645d718a33c9a615dd27effcd6c5e34600"
+    },
+    {
+      "job_id": "91b4bedf0589a91088dd357b89c4c21cbb49defd8ca1438ce1cd61a6289e4593",
+      "state_id": "5a00d017da734cb3e255eb0ef3fde64f62a6ea392380245e3eda4406d52b0794",
+      "policy": "original",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 59900,
+      "receipt_sha256": "ec1b6e150a8b557b6f0f334632ea186e2bb457c4060c1c8d56054c015311dcc3"
+    },
+    {
+      "job_id": "54726dc180e9a881db9df326ef72185387413db1fde408f3a8270f1224073544",
+      "state_id": "5a00d017da734cb3e255eb0ef3fde64f62a6ea392380245e3eda4406d52b0794",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 80700,
+      "receipt_sha256": "dc37adcc662a35b49bc42df728f1704613c21a7654259a09a740a6c2951c5f88"
+    },
+    {
+      "job_id": "59391fe02ae1e7f05bbb9290aaa3e7e31c7091b71bc7a6ba47684690be1e5b9a",
+      "state_id": "5a00d017da734cb3e255eb0ef3fde64f62a6ea392380245e3eda4406d52b0794",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 71100,
+      "receipt_sha256": "38b69d5a969a9cac895522c5cfde38c84cabe83f9cf00414ddc080cc9c18cbaa"
+    },
+    {
+      "job_id": "5bc42c4b8d7f3462edec95b9b45e52478517229981db7d82433291035f59c023",
+      "state_id": "5a00d017da734cb3e255eb0ef3fde64f62a6ea392380245e3eda4406d52b0794",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 60500,
+      "receipt_sha256": "c1eaeaf6b649f04ee8386b4438d50c70decaa4f4554ea816faefdf1398d54697"
+    },
+    {
+      "job_id": "e7e5ef89804ec17562cb4f36842ff2f06edeb897e68f7252589b215569550d26",
+      "state_id": "dfe5ace054b489cb1527c3eb8aaa6271587cc149d5d5302e0058804ef1df289c",
+      "policy": "original",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 79300,
+      "receipt_sha256": "f6aa35dabea4189a0b20ef18ca91d626ce2d03de9b40e0af606692ead292acee"
+    },
+    {
+      "job_id": "8674c2cb7ed9bf4cff605f42769d0ab9014665690a161ec3a4149355983546c0",
+      "state_id": "dfe5ace054b489cb1527c3eb8aaa6271587cc149d5d5302e0058804ef1df289c",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 77400,
+      "receipt_sha256": "d6c574774b7d40e5ecd14b3fca8f4fccab0d10220148fabd3231a4af81c03ccd"
+    },
+    {
+      "job_id": "aca00c33f66c77e9eb168b8c22e5d58a4d1c80dbe0c187895f9779a460532dbe",
+      "state_id": "dfe5ace054b489cb1527c3eb8aaa6271587cc149d5d5302e0058804ef1df289c",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 72500,
+      "receipt_sha256": "f17f3527a869862079d45216c16e010fa1aade4c3c5088088ffcfbe4a4ebd608"
+    },
+    {
+      "job_id": "f5dfcbda00cfbad0b85a5166a9c1094aac3a75aedbc09229ef24db578fd4a153",
+      "state_id": "dfe5ace054b489cb1527c3eb8aaa6271587cc149d5d5302e0058804ef1df289c",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 74900,
+      "receipt_sha256": "c593ed657d663e14211741929ee3e7ea5c9231fde9014f0c3854912c77c7c927"
+    },
+    {
+      "job_id": "de4f77ae939c4197595cc09bf6d5e926439774340672e5db08a4a65230534811",
+      "state_id": "022d94bd603bc38f225377d28ad44c6c35d48082ecdc4ba1c3fef856a3102c5d",
+      "policy": "original",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 90000,
+      "receipt_sha256": "bf063413faaa258edbef4f77fc3f9bcf94df520d9106c6865e54b8ff7592c5d1"
+    },
+    {
+      "job_id": "a4a63a5da0a7fa95953676e7dbdb3bbc6c7fcfce89d72d7a60203b992c7f493b",
+      "state_id": "022d94bd603bc38f225377d28ad44c6c35d48082ecdc4ba1c3fef856a3102c5d",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 88300,
+      "receipt_sha256": "c824ba29643f82e5b334d719359b855f8edfbd2b0d4ed49a6f74beffc8aed0fd"
+    },
+    {
+      "job_id": "7996e76c9822eac6bf52f015a560e245ef3239c3e167899dde19fe176f268669",
+      "state_id": "022d94bd603bc38f225377d28ad44c6c35d48082ecdc4ba1c3fef856a3102c5d",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 217100,
+      "receipt_sha256": "6c2fedea06f39b029caaf50dce57d150f95f66dcaa7d8a969721f7ad205d3722"
+    },
+    {
+      "job_id": "6858502c4aa61a1c9f773dfa9dcb9e88fc05a2af1a1c1435d546bbb783cd7552",
+      "state_id": "022d94bd603bc38f225377d28ad44c6c35d48082ecdc4ba1c3fef856a3102c5d",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 131000,
+      "receipt_sha256": "e2e4f0ff608609f5f191f78c3735b1e690b6355ab2665595fab5117f81b87fdc"
+    },
+    {
+      "job_id": "f8068060029040a19e0fbaf271b96e3f971c2d57b437e05b64e90dc53f42db21",
+      "state_id": "fed607149d94a7eb74d8676146ca202769497fbf06ac35dc0b39ee5a9d71f154",
+      "policy": "original",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 118200,
+      "receipt_sha256": "9b38c51b6ab4c03a33ac0ae8e6ad599f218f10315181f32e11c169eaab0b4cf6"
+    },
+    {
+      "job_id": "57204d326fb1cf16371aeacba6be81a6cf470aa1fb752efec685dee44a3d89e2",
+      "state_id": "fed607149d94a7eb74d8676146ca202769497fbf06ac35dc0b39ee5a9d71f154",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 99500,
+      "receipt_sha256": "6b51868f87b7f3f3d3dfb7f25e4b8f28cffce4b12b492c914509ca4ef324c141"
+    },
+    {
+      "job_id": "b56b9c54ed9d340e0f16b5c85aa3cbe7fd2af4747951c80e9f68c808fc3ec4df",
+      "state_id": "fed607149d94a7eb74d8676146ca202769497fbf06ac35dc0b39ee5a9d71f154",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 156700,
+      "receipt_sha256": "b0c077e946aae4bfa0ec0af07d3b044eac1c289c063c41b759eccfed175c4283"
+    },
+    {
+      "job_id": "883cb85ed13e48bc505380b1f3046afb5c95e74ca43a0faa8b7b71e59ee48175",
+      "state_id": "fed607149d94a7eb74d8676146ca202769497fbf06ac35dc0b39ee5a9d71f154",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 102500,
+      "receipt_sha256": "0608fb273d7acbaef6b061013e55e6ec430db766ff2785f1ef8f56c4e4a51d65"
+    },
+    {
+      "job_id": "9f803768b6c776ee9daf6bb68d688df4e128ad09ff08a9456f3758af6ed0b624",
+      "state_id": "e779b736df8d37443371287be9b9f95dfff2399c08fe8a3b81ec5cdb2433459c",
+      "policy": "original",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 143900,
+      "receipt_sha256": "8cdae01f4cb18d1ac7cbbced83b52cf4d07e1474f0ea8a05327298e350ceaa59"
+    },
+    {
+      "job_id": "28ef79cd9b64d744ff294dd1c0890e6b63b0503300fb8f70ef962c6ed3fbc2b3",
+      "state_id": "e779b736df8d37443371287be9b9f95dfff2399c08fe8a3b81ec5cdb2433459c",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 85600,
+      "receipt_sha256": "de0a0bfd9cb04952fd8b295c95e9a1463ef7315d5c79bc6bb34aad9c5b9e5ec2"
+    },
+    {
+      "job_id": "72e98d89468b7e4e8add8da9c2b57b0065620541ec3da25b44e83f020c7e9618",
+      "state_id": "e779b736df8d37443371287be9b9f95dfff2399c08fe8a3b81ec5cdb2433459c",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 79400,
+      "receipt_sha256": "2b931195caa0e18a3756ed5cd625ff039d18e371aa6744ac007581e4f14efc96"
+    },
+    {
+      "job_id": "cc2dfc0cb6e568be908a5ec8e252ddedb2ac8386c9299734c2264f5af0521123",
+      "state_id": "e779b736df8d37443371287be9b9f95dfff2399c08fe8a3b81ec5cdb2433459c",
+      "policy": "original",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 90600,
+      "receipt_sha256": "bde703adb163cc765daba0debd025aece668a94717850119df11ef36503dc678"
+    },
+    {
+      "job_id": "b5bacdca1431d53623a819d8230fc1891c4814d8236b3bb17827da492e4ee0ac",
+      "state_id": "ba401a77901644638f035a0987ba6647a1f5858e7f086ff830620146d932836f",
+      "policy": "bc",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 23996800,
+      "receipt_sha256": "1403d7e7cbeb9c1e5e94f4513cd63882ad11da0307641b2f0937dd992fba6751"
+    },
+    {
+      "job_id": "69c64ed606e842f45e7a63346ccaa6e0a3fcc418e1d272b658466035e6be80c8",
+      "state_id": "ba401a77901644638f035a0987ba6647a1f5858e7f086ff830620146d932836f",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 21519600,
+      "receipt_sha256": "52c70f300da435eca4695695cd8428db3d811815503062db62ec5556f9cfc4e3"
+    },
+    {
+      "job_id": "d057a407a598b01e23ec08c61ee9e172c7b686719bb39e5b71891721a2663e5c",
+      "state_id": "ba401a77901644638f035a0987ba6647a1f5858e7f086ff830620146d932836f",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 21767700,
+      "receipt_sha256": "2b23e2f5b1e5811153fac061f524af8a427904e1682548a9ca32aee8124a22a1"
+    },
+    {
+      "job_id": "448a68ef4812f06dcfa8f33933640225f2bc1a33cc0fa8bd11aa773117795f38",
+      "state_id": "ba401a77901644638f035a0987ba6647a1f5858e7f086ff830620146d932836f",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 21492900,
+      "receipt_sha256": "9eb5d5bdfd585cedbeaefce34df1ac09924290e3532b50f1fdd14cd4997d0bae"
+    },
+    {
+      "job_id": "183547562b5a84a9ed5735cb05185d6e0c120aadfe66b23b0f38474005a97fc9",
+      "state_id": "7f61e333c17d7eb1877181e5ef5850e468f7e11137af631e0184854fa3c8d337",
+      "policy": "bc",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 23051500,
+      "receipt_sha256": "caaa7c4d47369e00ce34cbb31fc881ced6ed79303eb3c8fad95f34b1ac877a5d"
+    },
+    {
+      "job_id": "92a928cd4a1ba2d26726831160355fe53df4a2c20d4c80b0fd6b46adc89d8fd3",
+      "state_id": "7f61e333c17d7eb1877181e5ef5850e468f7e11137af631e0184854fa3c8d337",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 23329400,
+      "receipt_sha256": "1213bfa5e96f07b9a5c73cc3ca2e31fcbf55210d3169dc498b8592cc1d59b612"
+    },
+    {
+      "job_id": "f985e57b5e44841f11822e28726460f10d732bd45b44347398438a9706d22932",
+      "state_id": "7f61e333c17d7eb1877181e5ef5850e468f7e11137af631e0184854fa3c8d337",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 25891300,
+      "receipt_sha256": "7c0862ddd237937d230d7707083c4c1c64b2a0127009853d5ca180ce0845f902"
+    },
+    {
+      "job_id": "7a9871fa5eab8c8197ff2de819cead19ac638781e1df3d9d9d0829882aab3e7f",
+      "state_id": "7f61e333c17d7eb1877181e5ef5850e468f7e11137af631e0184854fa3c8d337",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 23609500,
+      "receipt_sha256": "07f1db08e40b2045bc81d061eac58a1f6c30426c800856bbd3863a74e0994950"
+    },
+    {
+      "job_id": "dd0600b5981867f3f7917c059058978c180c5b87c8d64983907648492dbaa308",
+      "state_id": "81cf67a304c6883cd503dc9e324f48fa19cc7d4db9d36f05eda04c60098b185f",
+      "policy": "bc",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 20176500,
+      "receipt_sha256": "c263804acfdd10566a1db842a3e9130a810a8ee381e19f106190a85f56c905b2"
+    },
+    {
+      "job_id": "735426813542d2648a2b929068f2d102e1f3cf68b437d594b3ab7cf6ebc95935",
+      "state_id": "81cf67a304c6883cd503dc9e324f48fa19cc7d4db9d36f05eda04c60098b185f",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 19245600,
+      "receipt_sha256": "a9c3033e7811e3328f5a242b415f52249fd166a6f40e4829fbaa704f6c6777b7"
+    },
+    {
+      "job_id": "26923327daca7b48c91f641422dedb0f2360bc76d364344876827b6c93c1dd65",
+      "state_id": "81cf67a304c6883cd503dc9e324f48fa19cc7d4db9d36f05eda04c60098b185f",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 19991400,
+      "receipt_sha256": "3688c3f3b3c080c969eb6f760371bfc8ed1aec93efee009c5ef1e384535ab479"
+    },
+    {
+      "job_id": "42307435a1fdc3deb919aefc27854f39a18e1139d9863e808dd13ac804390814",
+      "state_id": "81cf67a304c6883cd503dc9e324f48fa19cc7d4db9d36f05eda04c60098b185f",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 18602500,
+      "receipt_sha256": "b80ab85c713afc4692b415598cfda2403185824494cc8abb3a6a42ec6e5dbcda"
+    },
+    {
+      "job_id": "a2790ebf0770c42df3eb2cd88e4df18e26a43506b1e655f93b8d20ffa9132dd7",
+      "state_id": "580c2bd271c4a4037b281f05f0915f79b1d6fe9bd41c95f4eaa4792076ee4842",
+      "policy": "bc",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 22501200,
+      "receipt_sha256": "474ccdebea5f2b36f4b98325fcb472c86305ee30e4403c4bcd73da4250430205"
+    },
+    {
+      "job_id": "0ef2e5a5eee0a9ea8bb26c42c7e4e9d9cc7a23aaa48fd691ea9a728a97cd928e",
+      "state_id": "580c2bd271c4a4037b281f05f0915f79b1d6fe9bd41c95f4eaa4792076ee4842",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 21235400,
+      "receipt_sha256": "3e8920e51d3cb2924870e38b13b76d279c1278748bd60444f731eba236b52bfd"
+    },
+    {
+      "job_id": "848d4823c8859194bf73aaa3aec5594e28df39d61822b7ed5e572d21f790f4b2",
+      "state_id": "580c2bd271c4a4037b281f05f0915f79b1d6fe9bd41c95f4eaa4792076ee4842",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 21810000,
+      "receipt_sha256": "0bfe09f5e0020784c30de8fdad8ea36b7ca1a9c840a3af30ca440b2adc397514"
+    },
+    {
+      "job_id": "1a75930f5d639b22d34e021b132abc03a8d99f218510b39dbefd9f0d32c5fd9b",
+      "state_id": "580c2bd271c4a4037b281f05f0915f79b1d6fe9bd41c95f4eaa4792076ee4842",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 23679100,
+      "receipt_sha256": "087989628284b486573162a0a0baca1bdfd45ae99b0b62793519ac3dd96df91b"
+    },
+    {
+      "job_id": "3ec713a57d1bf9705d1cbb1825dff3a8d743d7f6cd64ad2869d02f4d0802076f",
+      "state_id": "6c833124aa491f7998bb997df9af416cd13d10f3a7f8f62f5680d3160cfc6e6a",
+      "policy": "bc",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 20992800,
+      "receipt_sha256": "2c966cd1e45f576a604754991ddd0c9f015de2a634502b2627fa5a6fe9f62357"
+    },
+    {
+      "job_id": "0af9cd0ba1acabc8bbb80a6ec61222d729a8ba769bc54f6b720a0f7c70aacd8c",
+      "state_id": "6c833124aa491f7998bb997df9af416cd13d10f3a7f8f62f5680d3160cfc6e6a",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 20061500,
+      "receipt_sha256": "3bfc6c4fb9bf7b4ec18a52cc6daeb541b318ec04700795b16799cad1d5294ded"
+    },
+    {
+      "job_id": "ba30ac5ebfadc3c2989ae91ab8166d34d0dca5220799935c056c760756aa4bf8",
+      "state_id": "6c833124aa491f7998bb997df9af416cd13d10f3a7f8f62f5680d3160cfc6e6a",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 20328200,
+      "receipt_sha256": "4721a1b83cb66cb1c65bcf909010c7a9e2ba0d16214c7153f27e8adf6f2d3381"
+    },
+    {
+      "job_id": "aa8073db1a00ed4857c55a17382737a9c5723d367c4cb952c87b86a239a63735",
+      "state_id": "6c833124aa491f7998bb997df9af416cd13d10f3a7f8f62f5680d3160cfc6e6a",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 21887300,
+      "receipt_sha256": "1395742f93bd4c065a54e744062201009494a37fcd823df7cc9fa59e5330973c"
+    },
+    {
+      "job_id": "76349a51ef9935a4c0cfe09bc23808de697f88bb19ecfebeb9e6a7d7f98bc4c5",
+      "state_id": "7e23b2e552aaec99d2fd3515f8365c537c01ab0c1aee3ce5a9cdef5029d8b2db",
+      "policy": "bc",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 23241900,
+      "receipt_sha256": "256a3b183f4df409e5a285cd2fec2cba8af13adb7f419b2a39e95b195580736b"
+    },
+    {
+      "job_id": "aabe5cb17d874fa1fcf05f0333ab23a0478ee48182a69df03ff629a6f40189a2",
+      "state_id": "7e23b2e552aaec99d2fd3515f8365c537c01ab0c1aee3ce5a9cdef5029d8b2db",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 23759000,
+      "receipt_sha256": "29441a7f604cb7fe3bd97561348168c5fe47ef5a93b222ebed09c61c7f8ce6ca"
+    },
+    {
+      "job_id": "e8c07a2e4a31456c7619ef042aaa808055430c91b732b50379be20396b903bdf",
+      "state_id": "7e23b2e552aaec99d2fd3515f8365c537c01ab0c1aee3ce5a9cdef5029d8b2db",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 74559000,
+      "receipt_sha256": "0b105609f18f85962a101aa6016d7dbd9e285d1ddce5ad2dc8b67d751297714f"
+    },
+    {
+      "job_id": "f97f4b901347e6aff8b07ec6eb6b58dc7be4afb1132d69621736475cb5bd6070",
+      "state_id": "7e23b2e552aaec99d2fd3515f8365c537c01ab0c1aee3ce5a9cdef5029d8b2db",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 26482200,
+      "receipt_sha256": "bcc2340e63215aa3710b364c4d544584c1f858c7b2e532f4379124f74a4dacdc"
+    },
+    {
+      "job_id": "9c67f54e2be1cd31bdb10fdb1c6b016c5e7f0feb9af990895a13d2e3786938f4",
+      "state_id": "3831b9d5ba77ed36cf20648afac702dd040348bfd37235a7a489e6ff30c28c67",
+      "policy": "bc",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 15133200,
+      "receipt_sha256": "fcb64c74218274d9b0a410a10d2204c317700dda275993c2d328584fdae5482b"
+    },
+    {
+      "job_id": "75eeb6fcdfd8d83e288285d12e053af7e505079e3757f7b08e94280fb432c922",
+      "state_id": "3831b9d5ba77ed36cf20648afac702dd040348bfd37235a7a489e6ff30c28c67",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 15098200,
+      "receipt_sha256": "8218b8a1ef9d60ffdb6ee8b4ab029352dc66dd7c1b058cdef16567b664980798"
+    },
+    {
+      "job_id": "c008de4a9444d9e58dc23df2bce05833fae6c062106f619fc7189c1b84769b05",
+      "state_id": "3831b9d5ba77ed36cf20648afac702dd040348bfd37235a7a489e6ff30c28c67",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 15752400,
+      "receipt_sha256": "0dd951e0dd4ff96f9746d6c767d4ea49f6f5c11de5b51ab7d79eaa2a318b1cd4"
+    },
+    {
+      "job_id": "3940d292cad33ab44da91912f7bae1f6d1f71fb3dda14f0375e3c138f184af70",
+      "state_id": "3831b9d5ba77ed36cf20648afac702dd040348bfd37235a7a489e6ff30c28c67",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 16400100,
+      "receipt_sha256": "b3b3a31869d922611fba85e199b626c313c61a16dd8f073e70d7b74d6852f7d8"
+    },
+    {
+      "job_id": "5557ff1082146ff5b8e23a3a5f28c1484cb8e1f5ecfc7cd18bab4af603f5a7ef",
+      "state_id": "77f2ba6ef7e6b6da69ab798399a5a8fa8804633e3df4264a315e2d2746d2e450",
+      "policy": "bc",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 19024600,
+      "receipt_sha256": "ef5a89fa17c10d79234d3878aaef9b4142facb4a9804dbefd93d3fa94851456f"
+    },
+    {
+      "job_id": "d6c5cbd1c27e6c1ed29660a8eb6b4f75320bb8c4701ec0b27ec89cc431a96314",
+      "state_id": "77f2ba6ef7e6b6da69ab798399a5a8fa8804633e3df4264a315e2d2746d2e450",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 19572400,
+      "receipt_sha256": "0dbc89e79043f8d5a0d5534d4599cbb90c7b015025ad40edacb31d88a441e6f5"
+    },
+    {
+      "job_id": "e83d4845416db32e492b1f34ccbb6673e3f3995805d2f2df56aad0cd2d0c7a70",
+      "state_id": "77f2ba6ef7e6b6da69ab798399a5a8fa8804633e3df4264a315e2d2746d2e450",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 17970400,
+      "receipt_sha256": "d76447eb0605b568ffce4aee67e2249a178ad8d60af2fe2e73c626336bd9b591"
+    },
+    {
+      "job_id": "f451c1bcd28ca66b1fbf3a0e7eee6505a0df2ddc106046fc3a1c98386c2a26f3",
+      "state_id": "77f2ba6ef7e6b6da69ab798399a5a8fa8804633e3df4264a315e2d2746d2e450",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 70469600,
+      "receipt_sha256": "b6b2181646310b195cc9611f3c9f06ccb2cdde1f3cfff9d592946b9b8adb4625"
+    },
+    {
+      "job_id": "726ed28754f0af0f93a6abed954bfc76c73fe5c2f56881e78aa426bc9050f5c7",
+      "state_id": "c89c78202b034a721e1b7ecbda734c6ffc496cbd8b45e900c048c0168fff8580",
+      "policy": "bc",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 19018900,
+      "receipt_sha256": "7000003219b9a4d8b3f8eafdd978c4667abf610d7a2823224318594226b2ac2d"
+    },
+    {
+      "job_id": "b1fad34d156b874e02a1cfab8033c7773c3b6993c1e1b676886a74f8484acd43",
+      "state_id": "c89c78202b034a721e1b7ecbda734c6ffc496cbd8b45e900c048c0168fff8580",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 18733500,
+      "receipt_sha256": "3be8054b6319d95f121be28771f48b5b94323d00ddfd3161f72d6fe6762dfb37"
+    },
+    {
+      "job_id": "fa1b24a1be271a35a40ea6737461611fcba6a6759f117660b632afbdcbd21439",
+      "state_id": "c89c78202b034a721e1b7ecbda734c6ffc496cbd8b45e900c048c0168fff8580",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 19792300,
+      "receipt_sha256": "f95d3b0a735fe40f2bc489de2dd84052d9d36d5e257a20fd69075aa99417d38d"
+    },
+    {
+      "job_id": "5342d95c88c22b23d1c3da5ca5f39bf7e5f8de624db28f2835e0c5edbef20936",
+      "state_id": "c89c78202b034a721e1b7ecbda734c6ffc496cbd8b45e900c048c0168fff8580",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 20783500,
+      "receipt_sha256": "85342cdf8a44c7829d95c4bcbf15338bf6133aa3d33c0477e576845b13270434"
+    },
+    {
+      "job_id": "9169be7c00143139fa8324939b2ac2f581f62111a172bd477a238cebc78617a7",
+      "state_id": "2f28bf3990b992dbfe646a744cefea075e0e256b5ab4c607c5fdce353868e341",
+      "policy": "bc",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 26084600,
+      "receipt_sha256": "f5c192d00aa000081ce34c9632442c07f5e3776e4f1b78d236bc064f3e6c5f9a"
+    },
+    {
+      "job_id": "7ee7f1709ddb14f5e21a9a6836eb0cefcbba6f925dec76b6c5ca146327a33a32",
+      "state_id": "2f28bf3990b992dbfe646a744cefea075e0e256b5ab4c607c5fdce353868e341",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 22896900,
+      "receipt_sha256": "31f370731d14930e0aeb6a45bb2e35feaacc3ce6e4be042eab355ea3f9ff3a4c"
+    },
+    {
+      "job_id": "b57a664ce0c72e4b7f05178444d089de91d15aac28f21afb8262d96eb59aeb76",
+      "state_id": "2f28bf3990b992dbfe646a744cefea075e0e256b5ab4c607c5fdce353868e341",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 23356900,
+      "receipt_sha256": "f4d79f3f63675c1ecd57a7fba15352ecafa61649c4522fcf39c45079c8f38c9d"
+    },
+    {
+      "job_id": "595110e66210457f05dade5222037669578645f838fca9dd22cae34fa416f52f",
+      "state_id": "2f28bf3990b992dbfe646a744cefea075e0e256b5ab4c607c5fdce353868e341",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 24890500,
+      "receipt_sha256": "a803ddf0f365d4356aec2bea4f7adaf5bacda22c3e3299d52d4a37d6a49abab7"
+    },
+    {
+      "job_id": "78f76a61e98c6d158d9cb136df12fee8628154f1c7ca2be8593579454f130504",
+      "state_id": "60b5c585a60c047ad292115164f914393a8b892bbfd4c2a703e676bd206e7903",
+      "policy": "bc",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 21044500,
+      "receipt_sha256": "c643edd56a94f21d7df591975410ebe341fd003c50ca8b26c4d9b666191e96b2"
+    },
+    {
+      "job_id": "1e7beb5909ae9333779d9aa9b679b2fcd788d7eb11800265ce956fd5a2f5e2d6",
+      "state_id": "60b5c585a60c047ad292115164f914393a8b892bbfd4c2a703e676bd206e7903",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 19210400,
+      "receipt_sha256": "3f0a0856f5ddc442d75321d54aed904aa2330fad22f6c4d6aad6f5e0f52a73c2"
+    },
+    {
+      "job_id": "a8f32fac545deb870164a24f6c68ede97880b0d37a2a4408b4ca80f95b1f0382",
+      "state_id": "60b5c585a60c047ad292115164f914393a8b892bbfd4c2a703e676bd206e7903",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 72003800,
+      "receipt_sha256": "e7fa3079ba2a9fba6f21eaec7b63ad6b8b1aea835d98c6f3b63602cbced6c532"
+    },
+    {
+      "job_id": "4152f51e2991ba27c409882644e9a642fde61c573caae0d0d3c5e9b876f9dfa5",
+      "state_id": "60b5c585a60c047ad292115164f914393a8b892bbfd4c2a703e676bd206e7903",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 18978400,
+      "receipt_sha256": "5a8e036a75a4bf4ebd8f83b5c5333183bb87e2206692e19ee7876679ffa32347"
+    },
+    {
+      "job_id": "7233d01e847e49cb041a475afd622c0956815c4c0e4a1e7b58c09baeed7441e8",
+      "state_id": "300689f0db75707056e2dce51c779888b4599b4bdbe729d147efe2aa8578df2e",
+      "policy": "bc",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 23652100,
+      "receipt_sha256": "df12834d5eb03ec0dae4fe97254ebca03d4218d4ebfec17b1bd1cff0a7bc0ea2"
+    },
+    {
+      "job_id": "150b5706af8fef4f171b436be22ad46219a2a633cf127ee953b98c9625350ece",
+      "state_id": "300689f0db75707056e2dce51c779888b4599b4bdbe729d147efe2aa8578df2e",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 23363000,
+      "receipt_sha256": "2438f8c5e1c9e22f175a7b7344e1326e7902580a5da92c6fcfeb30ffe666ec96"
+    },
+    {
+      "job_id": "6f2fc51b33fd7f31a098ee772bc8c179c698bc5960a3f801d1cc75feac75c09e",
+      "state_id": "300689f0db75707056e2dce51c779888b4599b4bdbe729d147efe2aa8578df2e",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 24045000,
+      "receipt_sha256": "fed85baafc74950cb471d169dc7bcd11d50d48bd81bb2f2547fc0679645a043e"
+    },
+    {
+      "job_id": "b5f0a8fac1e666406256c4c1425020ad139c9859eba87d2e43cb4856589e6ed9",
+      "state_id": "300689f0db75707056e2dce51c779888b4599b4bdbe729d147efe2aa8578df2e",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 22418400,
+      "receipt_sha256": "3b7e95ba4f9ceac8ee2443fb06967821f133546e020b2fe907e68234fc7a0512"
+    },
+    {
+      "job_id": "124c6836c87300c1e83e271fdf58d954d7c5a21fac2390ec27ecf473d20361b5",
+      "state_id": "feb59b833c0df68f17cb13a6940bed0eb0112f36276ad8d092c96164fdf32a06",
+      "policy": "bc",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 17996500,
+      "receipt_sha256": "2498d9074448190b8f5549a3ca1b4328b48b1dbfe509a5218f90c4ffb88afea2"
+    },
+    {
+      "job_id": "cd0703de5aedc90135198a5c5d95e82f25160308b62ad9b7ed71b4a80aaaccaf",
+      "state_id": "feb59b833c0df68f17cb13a6940bed0eb0112f36276ad8d092c96164fdf32a06",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 18341800,
+      "receipt_sha256": "e71c41f3f3bcbf42412e9983f202cb4fd7c55e6a7e8b09bbfefe0598c9211a5f"
+    },
+    {
+      "job_id": "330139010b6478320bde251248e79041ffaf026adc887c5d9c684a29d58fb4fd",
+      "state_id": "feb59b833c0df68f17cb13a6940bed0eb0112f36276ad8d092c96164fdf32a06",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 18393400,
+      "receipt_sha256": "879d825a240fe9dcde654ec0e7db04b6f27ef4aa21142c4bc74db1710209a01a"
+    },
+    {
+      "job_id": "454357d7023b7ceed3b4344e63e0b697f972b08b7fb95bd900bd626b0fb18d94",
+      "state_id": "feb59b833c0df68f17cb13a6940bed0eb0112f36276ad8d092c96164fdf32a06",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 18566200,
+      "receipt_sha256": "4879ad0442acdabc5025f65277600ae1e6d77e3a893fe6db09313aad63cef5f4"
+    },
+    {
+      "job_id": "0bd0430aee25b0496023dcf07eabef84ad370bc545496317883bd30f52043662",
+      "state_id": "d992215af9db5463b9757315b07bd260317ff3fd25a18fbdd4698dc4169b2934",
+      "policy": "bc",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 21732500,
+      "receipt_sha256": "b2d33fa4783968b7f0567055f6eea046374b20d71ed3220f5b6174afa9dd78be"
+    },
+    {
+      "job_id": "eccf454ee70687b6cc8a4c8068d5ed476bdaab76004fec036ea740d662b21a27",
+      "state_id": "d992215af9db5463b9757315b07bd260317ff3fd25a18fbdd4698dc4169b2934",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 21501100,
+      "receipt_sha256": "9d61cde7c98d1aeabb5aab14a9e42cba1c3d874a82ebb44c1689a24c00fa1eeb"
+    },
+    {
+      "job_id": "76c49653814bbed3208ad882b65e748ba247ae3580460299a1386bb8a1abb181",
+      "state_id": "d992215af9db5463b9757315b07bd260317ff3fd25a18fbdd4698dc4169b2934",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 24156500,
+      "receipt_sha256": "ebb4b763c1bf0d6bd054f4282c7384f8f076af867c0e5a879b95aaae9eca5532"
+    },
+    {
+      "job_id": "2974532145fb038509bf41ed103aabf3b07953b6e4e73f4cc0d7b3518300bd5b",
+      "state_id": "d992215af9db5463b9757315b07bd260317ff3fd25a18fbdd4698dc4169b2934",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 22735500,
+      "receipt_sha256": "3276467fc0ccabbc578912ab7d8ac2dbf06938f76f2377508d3db12841f57675"
+    },
+    {
+      "job_id": "d3932d8d0ac30cec853f241da282fca48dd4839766a9aaeb5a2c6e13a4b9df3f",
+      "state_id": "215a345feecd36f75dfa4f5d33c84cb0c97afc9f29f4a9f3de60b485b49f263d",
+      "policy": "bc",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 67827200,
+      "receipt_sha256": "59a5d5892ff11841a80bc038fd338f4f7f172c3af80cc982600ab1f620cc7239"
+    },
+    {
+      "job_id": "939ef81d34f3d2fcb787482b39201f339eec6917889db21f1a382ea4b8f0fb53",
+      "state_id": "215a345feecd36f75dfa4f5d33c84cb0c97afc9f29f4a9f3de60b485b49f263d",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 17206000,
+      "receipt_sha256": "e6a15bf28006c265e24cb7353c72229638b0c4c8824846506ad59f7277ce00e5"
+    },
+    {
+      "job_id": "05ae13031d6480a811a27daabb6084a0ce3dd96d8994a1f8f7e20df29b8353c8",
+      "state_id": "215a345feecd36f75dfa4f5d33c84cb0c97afc9f29f4a9f3de60b485b49f263d",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 17986400,
+      "receipt_sha256": "8775e73d65c37534d7923361566570c2fd9232e6f4d8138d72aaf59774abeb1b"
+    },
+    {
+      "job_id": "2c48ee31a7785ec6adce3c16ca81e3999b99d8ff84eaa24f8b45e29ee7a90390",
+      "state_id": "215a345feecd36f75dfa4f5d33c84cb0c97afc9f29f4a9f3de60b485b49f263d",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 17961800,
+      "receipt_sha256": "b0f6e019360ef87a472f8c84e0e35d3a829404654b527f55c4151f0ad92c553c"
+    },
+    {
+      "job_id": "f9f1e82d54794122c1b409f17b296b3762593d21e63c845b1d96b4aae5f5899e",
+      "state_id": "d886bb2ef035fbe4b0494ff78155ac34bd1acb393c04f58d64147a169e4f7cc1",
+      "policy": "bc",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 19182800,
+      "receipt_sha256": "f85b2b7b01ce6ed77e944b38d430c89bc7cbf51531c8903a3e20ff7a325d6eed"
+    },
+    {
+      "job_id": "d6aad616f7800bb596220edb1295970567911a7d6ac47c1ee975103cd806d4a7",
+      "state_id": "d886bb2ef035fbe4b0494ff78155ac34bd1acb393c04f58d64147a169e4f7cc1",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 19700500,
+      "receipt_sha256": "b06270c27e48a93a83726d14cad11ae2b627c9d07f4416ce45e788c0c92c9f5c"
+    },
+    {
+      "job_id": "d8d2cd343dd8fa7012ef10e89d889f08c9738dab3b1abdf82e9a5cfa7c5aea26",
+      "state_id": "d886bb2ef035fbe4b0494ff78155ac34bd1acb393c04f58d64147a169e4f7cc1",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "within_budget",
+      "decision_ns": 18247800,
+      "receipt_sha256": "3aa8b1a8bbee1684cde497a732e28343abfa444cff4da4e78fbdb62f7d54e454"
+    },
+    {
+      "job_id": "e50a5055e3c5d49e2da1b887abf0b13a828134fc0fef2adc31a5ea78cf8c6e4d",
+      "state_id": "d886bb2ef035fbe4b0494ff78155ac34bd1acb393c04f58d64147a169e4f7cc1",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "within_budget",
+      "decision_ns": 19574200,
+      "receipt_sha256": "d331f8679dbfdf35da48992cb27bc899471c887a07def9944203e5e06c600dcf"
+    },
+    {
+      "job_id": "6c4843dc9f881e19c698d284ddfffbcedb78d61de1bb4043942c7edf5e57970f",
+      "state_id": "4f68b3403cff58ee7cc92776c16e497ceaf442df3ba78b8cde362ea5df1614c3",
+      "policy": "bc",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "within_budget",
+      "decision_ns": 18421900,
+      "receipt_sha256": "2238d30fea5b69316cd0c04e95e2dc73fc93e38f4e1f43476f242dc0970f1bb2"
+    },
+    {
+      "job_id": "f7dda7dfb74c801ad193757161a69ae64f79008ad668906699be884c5b293619",
+      "state_id": "4f68b3403cff58ee7cc92776c16e497ceaf442df3ba78b8cde362ea5df1614c3",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 22189900,
+      "receipt_sha256": "4c17864c25b745f9ba82e7d40811d91c6e5027a1429031299970510ca0494a0f"
+    },
+    {
+      "job_id": "52dbe32c2fc0866e1b1eaf14847cfa78f6d170146f0004b750205f22856620e8",
+      "state_id": "4f68b3403cff58ee7cc92776c16e497ceaf442df3ba78b8cde362ea5df1614c3",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "extension",
+      "decision_ns": 21331400,
+      "receipt_sha256": "bd876209ee9dd4d0dde393b64835197a665678c372108be480bf63539e3e23ca"
+    },
+    {
+      "job_id": "e7a59723628ad9e62e7f4d2e0938656d8bb5d3e135105597ec614ebe3ff818cd",
+      "state_id": "4f68b3403cff58ee7cc92776c16e497ceaf442df3ba78b8cde362ea5df1614c3",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "extension",
+      "decision_ns": 22369900,
+      "receipt_sha256": "ffe2657258fc286510f1ba5163c6a3a9bb15a86834598a0138219e542c5d8962"
+    },
+    {
+      "job_id": "86009b9d2b503bcce112c7da9445af2977a29c98935c3f269e28b1e891480181",
+      "state_id": "ffb8cc566f69628918c70e9eb37bec78b07b2a8f70ba53721850c6fbd34b92ac",
+      "policy": "bc",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 25444600,
+      "receipt_sha256": "f067574994c39512dc0fd4c00342de72b15286ba46c45e3e49abced9279b2b44"
+    },
+    {
+      "job_id": "3741cb8a0913f2ee9d072308ed2aaf27b93b519e604e57e3cc6129cb515fcd49",
+      "state_id": "ffb8cc566f69628918c70e9eb37bec78b07b2a8f70ba53721850c6fbd34b92ac",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 25122600,
+      "receipt_sha256": "0e4455c5b2b11c6e2b1397d7855ec76b2988b6815b446569bca0e068b897b8e8"
+    },
+    {
+      "job_id": "4e90d9891763fd3ece82163ce5a8a794336ca5b19d637ead1e9ec8424c6c34b7",
+      "state_id": "ffb8cc566f69628918c70e9eb37bec78b07b2a8f70ba53721850c6fbd34b92ac",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "extension",
+      "decision_ns": 76572900,
+      "receipt_sha256": "29d3f4a9a9925da12b164bfc54a3c3694b9f28f147c32d68cb116e2f57724a40"
+    },
+    {
+      "job_id": "cdf362d0bdb4beee182e2b0f4e5751b250af98e8233c43054ebee853e08c1a37",
+      "state_id": "ffb8cc566f69628918c70e9eb37bec78b07b2a8f70ba53721850c6fbd34b92ac",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "extension",
+      "decision_ns": 27372300,
+      "receipt_sha256": "10c0da8f316c4ac8b317c30916f60b233d739cc007a1ed5c7653d88a6050b476"
+    },
+    {
+      "job_id": "51b95831185be3d7cd98e9d3d2952fc21c0ef6053c0d924d092d3531cfa13850",
+      "state_id": "b60b8b6b44690a0bdafeef4c2832dbc23b7a9e03f30691b52347e372e6ebc65a",
+      "policy": "bc",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 22804100,
+      "receipt_sha256": "7155ea41451402f1a8921f2dfbcb52dfd1917fb28c1de419fad7c50cfe4ce79d"
+    },
+    {
+      "job_id": "6e788a696c33f4dd48a473a574c0e65869e7c351eeee2328cbc91191985903f3",
+      "state_id": "b60b8b6b44690a0bdafeef4c2832dbc23b7a9e03f30691b52347e372e6ebc65a",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 21485500,
+      "receipt_sha256": "6d6ad7bf53c9700b3ba245d6e079ac329103427531f60e0ecf2aeee12aa5606c"
+    },
+    {
+      "job_id": "ea692a3931d4f1e3cad5bf68fa0b89eba19ac5f4f86a9b3b7265036675d773c1",
+      "state_id": "b60b8b6b44690a0bdafeef4c2832dbc23b7a9e03f30691b52347e372e6ebc65a",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "extension",
+      "decision_ns": 21518700,
+      "receipt_sha256": "69c2c1800f4102d00458ff2890a9a150ab5c692f6c89c72fe6b8d00bb203ff47"
+    },
+    {
+      "job_id": "f5e3237f80f7e117ce004c179f4fdcab2bc8caf1316bad6d50c37551a4cf0f5d",
+      "state_id": "b60b8b6b44690a0bdafeef4c2832dbc23b7a9e03f30691b52347e372e6ebc65a",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "extension",
+      "decision_ns": 22951300,
+      "receipt_sha256": "c1f88791cbe4029fa660802dfefe59e3b9c7cf40fc024588f8bb29b520830cf0"
+    },
+    {
+      "job_id": "c55b40a032400988d6c6e60df1d26d9c14489db38c7a648308fcec02a2b6c039",
+      "state_id": "5a00d017da734cb3e255eb0ef3fde64f62a6ea392380245e3eda4406d52b0794",
+      "policy": "bc",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 25347800,
+      "receipt_sha256": "428530403010bc863dd2f65f2c1dc9e349df151ae1cb82b73e9cb79c258ba126"
+    },
+    {
+      "job_id": "651d0cd133bd77c4817ffa2a217fab12467bb226cb2ae0a099295600753ba925",
+      "state_id": "5a00d017da734cb3e255eb0ef3fde64f62a6ea392380245e3eda4406d52b0794",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 26759600,
+      "receipt_sha256": "8b033faacb88e9c746f55c7e8c2261812a1ebecf3798487d95ac7d598ce0cdff"
+    },
+    {
+      "job_id": "a6ab10fcadb1ab84a1543ceb1696110c0449aad507e3c262aee0519903335232",
+      "state_id": "5a00d017da734cb3e255eb0ef3fde64f62a6ea392380245e3eda4406d52b0794",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "extension",
+      "decision_ns": 25810300,
+      "receipt_sha256": "fdeb6fa71b997e535c1159870ebfbdc3622b399ec3f417337e12f2f9116722ef"
+    },
+    {
+      "job_id": "127728d7b25c6f80f5cf643d32f931637dbcac87c3c846a49fae9b85f4d27acb",
+      "state_id": "5a00d017da734cb3e255eb0ef3fde64f62a6ea392380245e3eda4406d52b0794",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "extension",
+      "decision_ns": 77211700,
+      "receipt_sha256": "70fffac9fd5846de93d5704f6730207129ecd4e8f410d40083a936f1d008abf6"
+    },
+    {
+      "job_id": "98312cc4ca8cc76f45caab133c4dc4dc6239e2ef42d9948b90fae6ca1af17bfb",
+      "state_id": "dfe5ace054b489cb1527c3eb8aaa6271587cc149d5d5302e0058804ef1df289c",
+      "policy": "bc",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 17550500,
+      "receipt_sha256": "7bfcf650c920a7f3240b9ace04559979832a6fa724e8da22841f46c9215df266"
+    },
+    {
+      "job_id": "3116a0a7ca79475bd592d06df6bb803ed9b8d5992da1698e742bea1bb202c5ac",
+      "state_id": "dfe5ace054b489cb1527c3eb8aaa6271587cc149d5d5302e0058804ef1df289c",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 17462400,
+      "receipt_sha256": "71a6d5ba66b3fd9c83668a75e8e55bd4295670a9b9ff0772989f16c217423081"
+    },
+    {
+      "job_id": "9c4101d97c00e96c48b7947c94534c7ff034ceb95a46fabf3eb211d6d78d9f65",
+      "state_id": "dfe5ace054b489cb1527c3eb8aaa6271587cc149d5d5302e0058804ef1df289c",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "extension",
+      "decision_ns": 16400300,
+      "receipt_sha256": "4a4c18dfe8444571b9216a5c78dd163a76c2372988ff1fb607fae0ac8bc97038"
+    },
+    {
+      "job_id": "375f0d5e604c13a2a577d7085a3f57b3961d0c344a8e03cf51e8cf1c24179cbe",
+      "state_id": "dfe5ace054b489cb1527c3eb8aaa6271587cc149d5d5302e0058804ef1df289c",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "extension",
+      "decision_ns": 16718700,
+      "receipt_sha256": "667c616d379a0eb88ada3fea9976d834fbad4f18644358ff3e56dbfbf50edf42"
+    },
+    {
+      "job_id": "0d62de078ef9b4a737300026048f9b5b75073bdbd447b56d6f19102ae56d7fe5",
+      "state_id": "022d94bd603bc38f225377d28ad44c6c35d48082ecdc4ba1c3fef856a3102c5d",
+      "policy": "bc",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 22381400,
+      "receipt_sha256": "45a779007f5f81f867f00f88c92b5a4e36b17193e21cb049ae1189532dd015d8"
+    },
+    {
+      "job_id": "16cceec83c87571630d4732f26672b702236325230e3399ba6f7d7c409cc4207",
+      "state_id": "022d94bd603bc38f225377d28ad44c6c35d48082ecdc4ba1c3fef856a3102c5d",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 55757100,
+      "receipt_sha256": "343bb292b434626cdb5f36c022a71a10c176bccd30537ab64b3fa8b0e795d08d"
+    },
+    {
+      "job_id": "ece8621632c65fff4226749f350549d15a14c0a6e16046bc0908ed017f4c1128",
+      "state_id": "022d94bd603bc38f225377d28ad44c6c35d48082ecdc4ba1c3fef856a3102c5d",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "extension",
+      "decision_ns": 24884200,
+      "receipt_sha256": "125d4ac80e34edfb8ba3acbfc457bf11d6ae0baeed8fc3a684b1a56a8dd8c725"
+    },
+    {
+      "job_id": "eb2ea5a05ea9e37c62374b23d354b7d4188f2017425d78053c5243c1a182e61e",
+      "state_id": "022d94bd603bc38f225377d28ad44c6c35d48082ecdc4ba1c3fef856a3102c5d",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "extension",
+      "decision_ns": 23883000,
+      "receipt_sha256": "233b47b1b450c2ca9d5d51b9c46293401a24f707d1d9e8986cc1e971dc6afbb0"
+    },
+    {
+      "job_id": "142dd1d33afa1335ee33ad0789cafa7c6bde5be902dbcd76d6e520c419720075",
+      "state_id": "fed607149d94a7eb74d8676146ca202769497fbf06ac35dc0b39ee5a9d71f154",
+      "policy": "bc",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 21504600,
+      "receipt_sha256": "073eb84ab2fa27f30ac43f97ce7577a4d3da5baea3680407f02f5acd153b386b"
+    },
+    {
+      "job_id": "a3c4add60be3ae74a5f7ed2260f19178bad62c56b7b8955655de4aa30ba269c0",
+      "state_id": "fed607149d94a7eb74d8676146ca202769497fbf06ac35dc0b39ee5a9d71f154",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 20185900,
+      "receipt_sha256": "5ddcfc03834711a1ad3e7c6ef5b2bd73b7d8d2c39d8b8edc06dcd107970727db"
+    },
+    {
+      "job_id": "4013e3ae611e7e23a0384916fe08ea3943a6c3273626ba3af49ba037b5abee4a",
+      "state_id": "fed607149d94a7eb74d8676146ca202769497fbf06ac35dc0b39ee5a9d71f154",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "extension",
+      "decision_ns": 19799800,
+      "receipt_sha256": "4fe0be5a381763c5238476e8517cf9358af6a5eb08189b71a2e7fffa21cbdf19"
+    },
+    {
+      "job_id": "2b1d05a223167103df1ad97a4c21d75e271c9e6ddee4bb11b9b6c11b0d49187f",
+      "state_id": "fed607149d94a7eb74d8676146ca202769497fbf06ac35dc0b39ee5a9d71f154",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "extension",
+      "decision_ns": 22625800,
+      "receipt_sha256": "cabc35b3cf0194244d2142ee6d37636e64107a600fae0ebdc1882bbd76b7f27d"
+    },
+    {
+      "job_id": "244fe31758b1dc2b3e2fa93d2dd4758c2239c7c2142d6f744a8a3343d19048ad",
+      "state_id": "e779b736df8d37443371287be9b9f95dfff2399c08fe8a3b81ec5cdb2433459c",
+      "policy": "bc",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 27478600,
+      "receipt_sha256": "68a0b5a1e9cf8cb9c51759eefdbcc5157bade011494a567833a48fbbe587a8bd"
+    },
+    {
+      "job_id": "109d818d9abaab20181f225c9543b491c4e6e42b1b11f94895b3e1ae201ed3d7",
+      "state_id": "e779b736df8d37443371287be9b9f95dfff2399c08fe8a3b81ec5cdb2433459c",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 27119900,
+      "receipt_sha256": "e2a2a38555031b8a4bd970090ceb1aa3e068b3cca2c4b4dc6972c22e2a72dd35"
+    },
+    {
+      "job_id": "7bb36a5f5ab92dfc0451cbb33e62cc32fc4ff995cd712d15c30948ea4f2328df",
+      "state_id": "e779b736df8d37443371287be9b9f95dfff2399c08fe8a3b81ec5cdb2433459c",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "extension",
+      "decision_ns": 24977900,
+      "receipt_sha256": "d2c6128322075dfdec73e85b1e3aa7961ab6f79b8b0e05ba64fe12e7b92fffe1"
+    },
+    {
+      "job_id": "f0704fa33d4ca591a6d918a06d9ea21e1742ac42daca567ca9eded07c965847d",
+      "state_id": "e779b736df8d37443371287be9b9f95dfff2399c08fe8a3b81ec5cdb2433459c",
+      "policy": "bc",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "extension",
+      "decision_ns": 28708900,
+      "receipt_sha256": "b2392604442086248e0134b4f9eb72efb302001d063c3afe9ea0d558c565fab1"
+    },
+    {
+      "job_id": "e9b52a09e63a83ba6a8dbb455a4bd4abe78791fb7feef66e614652d64a5d26a9",
+      "state_id": "ba401a77901644638f035a0987ba6647a1f5858e7f086ff830620146d932836f",
+      "policy": "bc_rl",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 21859000,
+      "receipt_sha256": "bfa4345fa5bcca76bfd429d78b6a9ef72571ff813f8d95c568984f17e56b8908"
+    },
+    {
+      "job_id": "4d5546b61f93836aee5953a140f25d92fa35538f81d1752a385dc60aac37780b",
+      "state_id": "ba401a77901644638f035a0987ba6647a1f5858e7f086ff830620146d932836f",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 22811700,
+      "receipt_sha256": "f14b42a69cc5e0cdfabe6ec873973e66ab8952c97a4655c69690b78217e2bea4"
+    },
+    {
+      "job_id": "98d39809b1aef9564de946ec992c1e17a678e771848fef890144aaa64a258f7e",
+      "state_id": "ba401a77901644638f035a0987ba6647a1f5858e7f086ff830620146d932836f",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "extension",
+      "decision_ns": 20959800,
+      "receipt_sha256": "8ac269ae26565302b17d0cf505f503498992fabfd08d14da26a8cda360d77876"
+    },
+    {
+      "job_id": "2ee26a9e19febb2e74290c9e51290cc996b420c4e978282e2ea71884bbd17980",
+      "state_id": "ba401a77901644638f035a0987ba6647a1f5858e7f086ff830620146d932836f",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "extension",
+      "decision_ns": 21668300,
+      "receipt_sha256": "08b1a269e5e10d1af78b681c9b08502f7f8f60fde3e0caa1d7eb2f95fb05c46f"
+    },
+    {
+      "job_id": "e25c1d415609cebd1b5f779bee1699e5e718a25eaa479b9df1fd26a93505a760",
+      "state_id": "7f61e333c17d7eb1877181e5ef5850e468f7e11137af631e0184854fa3c8d337",
+      "policy": "bc_rl",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 22717400,
+      "receipt_sha256": "df86765f8d9666bc51c6a0289b4dfd2085ebc6b3ca6ca59f4b41178fb28c4e9d"
+    },
+    {
+      "job_id": "c4f9cc4fb6452a1aadc53513d140d99fe38b90e4b34b17042aa37f30b5ea271a",
+      "state_id": "7f61e333c17d7eb1877181e5ef5850e468f7e11137af631e0184854fa3c8d337",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 23069800,
+      "receipt_sha256": "02df00935599b79a6fcda8fd689e55e897c565e62659a73b6c3bb44d3d507efb"
+    },
+    {
+      "job_id": "c55401248de8a2b2e40e554d6e9c46557253e91c8000eb4c1b0283c171f6ec56",
+      "state_id": "7f61e333c17d7eb1877181e5ef5850e468f7e11137af631e0184854fa3c8d337",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "extension",
+      "decision_ns": 23268100,
+      "receipt_sha256": "6c9a7b88920aa05c86c8e09ca748e6e0f09640d855d1bc13888829b8eaac30a1"
+    },
+    {
+      "job_id": "4c553e8aca6a60e75cada77a7b119e52b5e7a857c898273efb3310cb6999d992",
+      "state_id": "7f61e333c17d7eb1877181e5ef5850e468f7e11137af631e0184854fa3c8d337",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "extension",
+      "decision_ns": 30763600,
+      "receipt_sha256": "3ba9db231c66f0a989ed5342dcb9c089ba9b82d5f288831eec07be20960c9691"
+    },
+    {
+      "job_id": "3edefcfe3474ea5dfb9350a8ad21db454a952df664637b580bcf1b46545b11df",
+      "state_id": "81cf67a304c6883cd503dc9e324f48fa19cc7d4db9d36f05eda04c60098b185f",
+      "policy": "bc_rl",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 22854400,
+      "receipt_sha256": "2825cb7f0d8275019b5aa018981957a474b171aaebc20ca32915dde4e912fad4"
+    },
+    {
+      "job_id": "3b12d86cb8d1f379af2d223a7d64ab8d1aee34002ad5226bc6333c7d87928b37",
+      "state_id": "81cf67a304c6883cd503dc9e324f48fa19cc7d4db9d36f05eda04c60098b185f",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 22783800,
+      "receipt_sha256": "ac4346568c2a2f11d1ab5d0d003b5028c6f7e208bffd3bbaf4566eae6722bbd3"
+    },
+    {
+      "job_id": "055789e665ee1c8c6dee547e99d207081fb00be31cceb0967f6573c41d59bb58",
+      "state_id": "81cf67a304c6883cd503dc9e324f48fa19cc7d4db9d36f05eda04c60098b185f",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "extension",
+      "decision_ns": 20260100,
+      "receipt_sha256": "7e26d57b438ed714cf59fce6c05e802002e9c4377737dcf0c6d1daab79e6b0dc"
+    },
+    {
+      "job_id": "585af4990b8416f76f11a34fbfc460a88574d6d3376fc6da19e44eb27326620c",
+      "state_id": "81cf67a304c6883cd503dc9e324f48fa19cc7d4db9d36f05eda04c60098b185f",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "extension",
+      "decision_ns": 19625800,
+      "receipt_sha256": "aa5090850172d5713dd8b522189cdc82cf08fecfbd87c7a1543800ded24d868d"
+    },
+    {
+      "job_id": "b644c25438ffa6b9187a869f5461e9963de236ef103842874848709d4b4680b3",
+      "state_id": "580c2bd271c4a4037b281f05f0915f79b1d6fe9bd41c95f4eaa4792076ee4842",
+      "policy": "bc_rl",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 23035700,
+      "receipt_sha256": "c2083e224f22c78abce292dab277d878a98764911131f6f0a0ecc294f9d64ed7"
+    },
+    {
+      "job_id": "ed67e85cffc0071a6e667268e5d9b246136521d8ec2d79f0cb73ff16828d7baf",
+      "state_id": "580c2bd271c4a4037b281f05f0915f79b1d6fe9bd41c95f4eaa4792076ee4842",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 22270600,
+      "receipt_sha256": "8dde9a9c3f09b63540a4aad7dceafbb5c48370b18819bb4604952e8dd025128c"
+    },
+    {
+      "job_id": "af1eb4007836153884cdcb71f3ccb67ef68ecd0f0c56cd49778b9087fb636a62",
+      "state_id": "580c2bd271c4a4037b281f05f0915f79b1d6fe9bd41c95f4eaa4792076ee4842",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "extension",
+      "decision_ns": 23705700,
+      "receipt_sha256": "8a73226b027f9f20a58a23467cf295cc81a0ab600f382c2e6a2a5f3916bf26d2"
+    },
+    {
+      "job_id": "551022c4b5ba2ffcc9306a281ec6cf7cf32d183628131dcd821ea15e5d19f3eb",
+      "state_id": "580c2bd271c4a4037b281f05f0915f79b1d6fe9bd41c95f4eaa4792076ee4842",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "extension",
+      "decision_ns": 21947900,
+      "receipt_sha256": "86f4bb2e91338a25e735eb9d2e312d7391bca1e27b3e1b010bfb57a5784f37cc"
+    },
+    {
+      "job_id": "2ab8462dbd34e880a64b6e632b8af1640f1f5cfc41d3b0dc9b5b9578dd178675",
+      "state_id": "6c833124aa491f7998bb997df9af416cd13d10f3a7f8f62f5680d3160cfc6e6a",
+      "policy": "bc_rl",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 20687500,
+      "receipt_sha256": "36139fe40d09c70bfaefbd38d0f7cad8d6917e68d114e3b8c760b6f94bd24c4c"
+    },
+    {
+      "job_id": "87ad6ddcd92de06d01040e1833a4dcd600a98fd50cbc1e78a2e3ef21aa4bacae",
+      "state_id": "6c833124aa491f7998bb997df9af416cd13d10f3a7f8f62f5680d3160cfc6e6a",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 19316100,
+      "receipt_sha256": "5bd55e95d323ac87d2b9e166ce5b263db56adbd7a2af9a1e50bbf9ba1be5d5db"
+    },
+    {
+      "job_id": "02a729be48f8c51148adc725be11aaa060781b2fd7c7d18c421e8584c5ebd06e",
+      "state_id": "6c833124aa491f7998bb997df9af416cd13d10f3a7f8f62f5680d3160cfc6e6a",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "extension",
+      "decision_ns": 21713800,
+      "receipt_sha256": "7aa548b4a462630538831d6ec3de062dbd2ecbbc10e88f4a2d66610d851c8c4a"
+    },
+    {
+      "job_id": "114e6ff329dbef2fbd19b7d50a16ed2f2e8030a9c7bdf8d8b40230844eebd3e0",
+      "state_id": "6c833124aa491f7998bb997df9af416cd13d10f3a7f8f62f5680d3160cfc6e6a",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "extension",
+      "decision_ns": 21695100,
+      "receipt_sha256": "faed21dc46d7416ea32ba4b3e3546d37631d4a6d54adaea92185b091e076b698"
+    },
+    {
+      "job_id": "3ca933b9b141b55f776b673668300b6d787430996baf0eac1c08cf7ca4bb0a8f",
+      "state_id": "7e23b2e552aaec99d2fd3515f8365c537c01ab0c1aee3ce5a9cdef5029d8b2db",
+      "policy": "bc_rl",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 25127800,
+      "receipt_sha256": "bc1782d534f085a6b9100c9c537cc7dab16250c15d690db2118f8c7d9bef992b"
+    },
+    {
+      "job_id": "cec3f92cf7a694fb86549a05b6b59df7b7346f82421c89cd1ab25101f214e3be",
+      "state_id": "7e23b2e552aaec99d2fd3515f8365c537c01ab0c1aee3ce5a9cdef5029d8b2db",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 26156600,
+      "receipt_sha256": "509aee67bf019e27c558563b9beb82a37514d2c6861a3dc327e9b02c8b5a030d"
+    },
+    {
+      "job_id": "52e955d91473e9ff3df14726f472e71686f48c6cbf87d94d85343b214e411921",
+      "state_id": "7e23b2e552aaec99d2fd3515f8365c537c01ab0c1aee3ce5a9cdef5029d8b2db",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "extension",
+      "decision_ns": 24416800,
+      "receipt_sha256": "22bcb21b0cde40a784f12ede31485e8e113b3957b4ea005398e37852c9be9a43"
+    },
+    {
+      "job_id": "9143168c1855189e3af8f0987dc9309f3070dab7a74daaed63fb924942855eec",
+      "state_id": "7e23b2e552aaec99d2fd3515f8365c537c01ab0c1aee3ce5a9cdef5029d8b2db",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "extension",
+      "decision_ns": 25763300,
+      "receipt_sha256": "121c586195b9db5685bd9c3b3d02e2121629b18f46f0c5ea50d81272f5f0cc95"
+    },
+    {
+      "job_id": "b36760cfa2ae2907080731c1338213228488b163fb73e66e4b6242699dc38619",
+      "state_id": "3831b9d5ba77ed36cf20648afac702dd040348bfd37235a7a489e6ff30c28c67",
+      "policy": "bc_rl",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 17403900,
+      "receipt_sha256": "a22ff6b9b582ef1e2641597eff8d897b8200bfc74849ac595bfa9f14c616da72"
+    },
+    {
+      "job_id": "3d15923bab56c9a8fbe90c88830c8bd43200e9d4ef6a0ddf5187b2204918a9f4",
+      "state_id": "3831b9d5ba77ed36cf20648afac702dd040348bfd37235a7a489e6ff30c28c67",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 18282000,
+      "receipt_sha256": "9c36f96869554568d9a41737fb7ac7d2c73726974963e1b2ad4ba74c97338837"
+    },
+    {
+      "job_id": "abc50d76336f23bf7aaacb691753ddf05a6871e111cd03b39e1a288cff88538c",
+      "state_id": "3831b9d5ba77ed36cf20648afac702dd040348bfd37235a7a489e6ff30c28c67",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "extension",
+      "decision_ns": 18637100,
+      "receipt_sha256": "943bc62f05008de317ecd8766bc0b0683fa5d0b963f82c2f26ec58991b4bbe39"
+    },
+    {
+      "job_id": "c8e20a7c00bd625a81725d09f37957bbd9519e2567b7b7f3179d698afa72ff55",
+      "state_id": "3831b9d5ba77ed36cf20648afac702dd040348bfd37235a7a489e6ff30c28c67",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "extension",
+      "decision_ns": 17709200,
+      "receipt_sha256": "29df8b1af758ad49a2042cc6e0eb9e47fd5b95b39f9e7866e538881d4997f6ce"
+    },
+    {
+      "job_id": "aea9a0a9054b8a8d48d04e434b936e7c99adaaff353edcb9f89b4d95bc2bf5b4",
+      "state_id": "77f2ba6ef7e6b6da69ab798399a5a8fa8804633e3df4264a315e2d2746d2e450",
+      "policy": "bc_rl",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 20407900,
+      "receipt_sha256": "aa127e27628c5945cbe9002ea10d44dff5177982acf47f94bc1ba5ce7dff5d77"
+    },
+    {
+      "job_id": "dd17301c39d3b09e385645209467a3a7234971b5b56a764d31fba9bb85b6f13a",
+      "state_id": "77f2ba6ef7e6b6da69ab798399a5a8fa8804633e3df4264a315e2d2746d2e450",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 20332900,
+      "receipt_sha256": "9a9a465de021503839b293c4de63e416cd759ee2aba28af6fa8dc3dd8c3704ca"
+    },
+    {
+      "job_id": "98594ab583fd47d58d42066a8350edc0fbc52314346b302e4d49511b5f8acbc1",
+      "state_id": "77f2ba6ef7e6b6da69ab798399a5a8fa8804633e3df4264a315e2d2746d2e450",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "extension",
+      "decision_ns": 20483300,
+      "receipt_sha256": "a26dbde9792078170176b75df9a1f3c41409e619b91c53d8e45c8c2573c68455"
+    },
+    {
+      "job_id": "130591408f74679ec10dfebb5c664594f708409755254b2aa11364ffd064acbe",
+      "state_id": "77f2ba6ef7e6b6da69ab798399a5a8fa8804633e3df4264a315e2d2746d2e450",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "extension",
+      "decision_ns": 19558600,
+      "receipt_sha256": "c1f4276f34cf19beb6aa41832e66e82ce8a4faffcf3fd59a3fe573620b0beb78"
+    },
+    {
+      "job_id": "d41d61ba777037458a7f02e1f5445bb46d0a9843b94833f2a6100d9f1c55d7d9",
+      "state_id": "c89c78202b034a721e1b7ecbda734c6ffc496cbd8b45e900c048c0168fff8580",
+      "policy": "bc_rl",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 20824600,
+      "receipt_sha256": "4f071eadd1d69eaf3387caad045666c804abe6fc8fccea2253525af4182d6539"
+    },
+    {
+      "job_id": "d4f348637d3d9494b9ead483a46dbbb485368398d183957d2d66d68c4bd04c55",
+      "state_id": "c89c78202b034a721e1b7ecbda734c6ffc496cbd8b45e900c048c0168fff8580",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 20195700,
+      "receipt_sha256": "1838394b5a359d3ed3e350ad247255540b394aa43edd1c889ed4e47fe66f662a"
+    },
+    {
+      "job_id": "e320f16e1cdfd720abb29679bc0413dd5ecda4a675f876916340531072466faf",
+      "state_id": "c89c78202b034a721e1b7ecbda734c6ffc496cbd8b45e900c048c0168fff8580",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "extension",
+      "decision_ns": 21166000,
+      "receipt_sha256": "78d3201714d8b96e756b73bc2587d54c0e6b573badaf8031e23cf2e08d8da327"
+    },
+    {
+      "job_id": "b7eb5f1b2df349aa0154049b43d8bb1a5fc8df8fa73e3881345a5d311a24829c",
+      "state_id": "c89c78202b034a721e1b7ecbda734c6ffc496cbd8b45e900c048c0168fff8580",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "extension",
+      "decision_ns": 21120300,
+      "receipt_sha256": "dfe8d629b023ef6d10f7f2955b025d6dd6ef34b5a23b8ab7d25560bf18c80fea"
+    },
+    {
+      "job_id": "417cea1c99a1d74041ffcb8a2e38e0548570d89f809f30eb494b3b6a9f7d76b8",
+      "state_id": "2f28bf3990b992dbfe646a744cefea075e0e256b5ab4c607c5fdce353868e341",
+      "policy": "bc_rl",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 24193000,
+      "receipt_sha256": "fe565eb1e8d84ca852fce6a90edc9624516e7c36c1bc9cd78a050b66c0e76672"
+    },
+    {
+      "job_id": "dce6e8d4b347a6ab9e14f10c86cb2eb1424ed8168823526e5eccf1742ca5f229",
+      "state_id": "2f28bf3990b992dbfe646a744cefea075e0e256b5ab4c607c5fdce353868e341",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 25501300,
+      "receipt_sha256": "66a2770591062f3cb9af1236b3c85ce0c57ef907becdc8c9a53ea174c2887cfa"
+    },
+    {
+      "job_id": "83e7e2c0f149e318af5376071146840e0e68737802a71bd12d5ed0ab14980902",
+      "state_id": "2f28bf3990b992dbfe646a744cefea075e0e256b5ab4c607c5fdce353868e341",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "extension",
+      "decision_ns": 26827300,
+      "receipt_sha256": "c5f374866230adb075883e312a321a0b80f8410261acc4f12f4be6fafe1245f9"
+    },
+    {
+      "job_id": "d28978e7fbbec4da7076f9150fffc0b391b01e432e55c27ac7f2a79395e1530a",
+      "state_id": "2f28bf3990b992dbfe646a744cefea075e0e256b5ab4c607c5fdce353868e341",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "extension",
+      "decision_ns": 25860300,
+      "receipt_sha256": "8aa926103768eb57da6e676c6bc2e6bf715c8ff5a8db044e6d4b05b7a712e7e3"
+    },
+    {
+      "job_id": "2fd06e8746a3e6065086a04de9c3fc781b3b8251764ebd1ea91c21a89b1cc2df",
+      "state_id": "60b5c585a60c047ad292115164f914393a8b892bbfd4c2a703e676bd206e7903",
+      "policy": "bc_rl",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 20795000,
+      "receipt_sha256": "7bda92c07421026a7c57200108a231ebe55e1ab3ed3ff69b25973c5e9bcaa7ed"
+    },
+    {
+      "job_id": "bb4d619bf3fc664e686c69f55139042383c8059da94d9294bec89b589dd36fa8",
+      "state_id": "60b5c585a60c047ad292115164f914393a8b892bbfd4c2a703e676bd206e7903",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 21070300,
+      "receipt_sha256": "1cdaef3409192f697876885bb40dda2e71213525085cd34da7c9013013832b6b"
+    },
+    {
+      "job_id": "f1c56ea2fe2541cb40d868ce1694f4e93606cb5df92ea731fb7d0e6c543eeeda",
+      "state_id": "60b5c585a60c047ad292115164f914393a8b892bbfd4c2a703e676bd206e7903",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "extension",
+      "decision_ns": 21675400,
+      "receipt_sha256": "c8cda7b44710a1a64389c72d6f5b3e422d1a0b423a3a83a9b28c645c052f08d2"
+    },
+    {
+      "job_id": "d06f5efc1593f8cbc503d3da346e7972807aa7ac36cff23e63eb8c65fde71bf3",
+      "state_id": "60b5c585a60c047ad292115164f914393a8b892bbfd4c2a703e676bd206e7903",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "extension",
+      "decision_ns": 23229800,
+      "receipt_sha256": "dfc2ef36150f50391e263c27a6fa239c51185420a06c02995f364ac8a5b2a592"
+    },
+    {
+      "job_id": "f06dbb60cee8ad56a69b6f359be98b1114b91eeeb3b456adf459a89498d3f735",
+      "state_id": "300689f0db75707056e2dce51c779888b4599b4bdbe729d147efe2aa8578df2e",
+      "policy": "bc_rl",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 26885800,
+      "receipt_sha256": "1754848d8b9025243360ee465644fe9c3a3c44c409c3bb1e6cc1afff8c599592"
+    },
+    {
+      "job_id": "15063f6471f7c793f4445a3cf5a95e9c977c4a184d81cd70bf728bade161cd93",
+      "state_id": "300689f0db75707056e2dce51c779888b4599b4bdbe729d147efe2aa8578df2e",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 24576700,
+      "receipt_sha256": "803d484a191aa08073ac24aa4e7e36c8fd997b7ae9d5f6a5d0abc6319983eb74"
+    },
+    {
+      "job_id": "1db85e357db363749af55b865b28470fc901521611fcb7c301168393109e6f75",
+      "state_id": "300689f0db75707056e2dce51c779888b4599b4bdbe729d147efe2aa8578df2e",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "extension",
+      "decision_ns": 26482500,
+      "receipt_sha256": "14d0035b28997d6e8b0a1373951c9126b313a8fea4db94e641aa224388030123"
+    },
+    {
+      "job_id": "9851c53de606be4fee3f6536cb86cb229cd99350c2ada097d56d14b077e4ee63",
+      "state_id": "300689f0db75707056e2dce51c779888b4599b4bdbe729d147efe2aa8578df2e",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "extension",
+      "decision_ns": 26112500,
+      "receipt_sha256": "1a48754d172be944d9b28e92b9b61e529cab92bb2d0fa1ee471417f52b4bfb4f"
+    },
+    {
+      "job_id": "36862fc747cb1ee0c66ab25a417338f8870d47ce8d8bb7edb209779bbc882a4f",
+      "state_id": "feb59b833c0df68f17cb13a6940bed0eb0112f36276ad8d092c96164fdf32a06",
+      "policy": "bc_rl",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 24240700,
+      "receipt_sha256": "7854e3b7625ce17d6efe1a817d3761fc50c04cba743f9f8e95a9a589f1d61682"
+    },
+    {
+      "job_id": "bb971188f33c82d3ec8c1f028c4a4a33ac61d12f9c50ca865c065888abc6b110",
+      "state_id": "feb59b833c0df68f17cb13a6940bed0eb0112f36276ad8d092c96164fdf32a06",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 19451500,
+      "receipt_sha256": "dbe8360de5460246a82fcc9cd06545b4d536ef08c3b377c0896f180d8125d20a"
+    },
+    {
+      "job_id": "060df15010664c1578f71f53223846f1d89d9c0d63ab894b958fefec147bd2fd",
+      "state_id": "feb59b833c0df68f17cb13a6940bed0eb0112f36276ad8d092c96164fdf32a06",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "extension",
+      "decision_ns": 19120200,
+      "receipt_sha256": "f4650e00115f7bb276bbf9988c48279e014a38c25eaf837bab4b9b6cb98c71cd"
+    },
+    {
+      "job_id": "33934a662dbafa39bdec39220ebec826bf317d33ec52656bdcd977a2003e07a5",
+      "state_id": "feb59b833c0df68f17cb13a6940bed0eb0112f36276ad8d092c96164fdf32a06",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "extension",
+      "decision_ns": 21397900,
+      "receipt_sha256": "591a22436a72823597049070b1bf6391bc1aa21a28b35746b3679e0ac01dd869"
+    },
+    {
+      "job_id": "a6f22084b2df410e656631d1e46ab5b9223405e8fd9f0148e789cd1ddf88909c",
+      "state_id": "d992215af9db5463b9757315b07bd260317ff3fd25a18fbdd4698dc4169b2934",
+      "policy": "bc_rl",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 76368900,
+      "receipt_sha256": "49f43455604c335adb90c9428acc258387ae70b5f233876acf8268a421b77d1f"
+    },
+    {
+      "job_id": "d3f43b3e7d6b99386d2ba1d5ecee3e5975ae25b6ae8a18f4cb670c266612131c",
+      "state_id": "d992215af9db5463b9757315b07bd260317ff3fd25a18fbdd4698dc4169b2934",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 23131900,
+      "receipt_sha256": "62cdad07d1f1d1fc00467ec3a9b1d221555ae735c5da3362c3ae2789e2da6a43"
+    },
+    {
+      "job_id": "d955faa972f5c49c1c0b2dc75432d69bdca443fbcbb85b4c0a680d725b0911f8",
+      "state_id": "d992215af9db5463b9757315b07bd260317ff3fd25a18fbdd4698dc4169b2934",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "extension",
+      "decision_ns": 23764800,
+      "receipt_sha256": "bbac03071a04f045ab6790fffe81740ab9943d011bc227ab5182bafdbcd6df36"
+    },
+    {
+      "job_id": "3dbc8637abfd5cc2e0233d59e3531fb092aaeaa873baff36c495cb8b7dce608c",
+      "state_id": "d992215af9db5463b9757315b07bd260317ff3fd25a18fbdd4698dc4169b2934",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "extension",
+      "decision_ns": 23911200,
+      "receipt_sha256": "c83ea09a61775e76695bf1b80308d62cf5c1cb5d21686ce396e2b1be0ec58cb9"
+    },
+    {
+      "job_id": "6ca9cfbb6e9e55d85bcbf021f41a12828f23db390efd54845cbfc3136fb18088",
+      "state_id": "215a345feecd36f75dfa4f5d33c84cb0c97afc9f29f4a9f3de60b485b49f263d",
+      "policy": "bc_rl",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 19087900,
+      "receipt_sha256": "8ac945b1bd7f52650269ace200a249fa984100fe741ed86e7084242546a4d27d"
+    },
+    {
+      "job_id": "8ac994cd87864e7286093bf02c709fe0f91614cb923799e5b98bae40d2f37cc6",
+      "state_id": "215a345feecd36f75dfa4f5d33c84cb0c97afc9f29f4a9f3de60b485b49f263d",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 18205300,
+      "receipt_sha256": "7f98e28c123bcb2894755a02acb0411ac7a98ec4e580546daa879615f199761b"
+    },
+    {
+      "job_id": "709657b687345010c483b3e0e6014d886b73ba68094efe0b2ef9efc1e1243035",
+      "state_id": "215a345feecd36f75dfa4f5d33c84cb0c97afc9f29f4a9f3de60b485b49f263d",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "extension",
+      "decision_ns": 17813200,
+      "receipt_sha256": "a8e03677e0045accd539c0918b6fc9c384685bbc5e5503fb2fd14065f56bb691"
+    },
+    {
+      "job_id": "a70854c3f8cae71e2b607b046984467083dbbe950b02a15ae624d2794a37505d",
+      "state_id": "215a345feecd36f75dfa4f5d33c84cb0c97afc9f29f4a9f3de60b485b49f263d",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "extension",
+      "decision_ns": 17242400,
+      "receipt_sha256": "7b3d96b6a5d79c76f04f2f3f9d037dcf229d613d6f20ea5ec6df7005b7ea8fd9"
+    },
+    {
+      "job_id": "390a4323899d783d03e1c06f9787e5f83db208762826dc919a11e8dbe362a584",
+      "state_id": "d886bb2ef035fbe4b0494ff78155ac34bd1acb393c04f58d64147a169e4f7cc1",
+      "policy": "bc_rl",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 19776500,
+      "receipt_sha256": "e1fd28b0995e3708d622796bd3a0bf6998995e84bb1bdc85849e5f1a067e7d7f"
+    },
+    {
+      "job_id": "06a55e334171e0eae61b700cb05d9c54777492340ff2bfb7871083434c2dfe5e",
+      "state_id": "d886bb2ef035fbe4b0494ff78155ac34bd1acb393c04f58d64147a169e4f7cc1",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 18778200,
+      "receipt_sha256": "96a96228f8428559f68f8d4cdce1ab995ebcea5ddec6c6af663c234f5cbba8cc"
+    },
+    {
+      "job_id": "fe37fe019848019527d201e9017079e2f056e958ab684dd04198c5b8a14be6d5",
+      "state_id": "d886bb2ef035fbe4b0494ff78155ac34bd1acb393c04f58d64147a169e4f7cc1",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "extension",
+      "decision_ns": 18803900,
+      "receipt_sha256": "dda2694c32d2ed8f8e9d50bb23105e05c2aecce3fdb4d7115b3c73783d16d82d"
+    },
+    {
+      "job_id": "712a213abc7363f99a5007add563897e9aee842f1f25a2ba707f0f189fc5334d",
+      "state_id": "d886bb2ef035fbe4b0494ff78155ac34bd1acb393c04f58d64147a169e4f7cc1",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "extension",
+      "decision_ns": 18779600,
+      "receipt_sha256": "98cb0a70fee01107beab08b11e8bdd94464a4b0777a041fbd7b59ae534180618"
+    },
+    {
+      "job_id": "3c3c5673487f0c0057ce8ecf080604c3d35e2e2228bd728f89bf6731e9b464b2",
+      "state_id": "4f68b3403cff58ee7cc92776c16e497ceaf442df3ba78b8cde362ea5df1614c3",
+      "policy": "bc_rl",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 19083900,
+      "receipt_sha256": "3b4ef744992da4bb0efc515b5d9e0752419245f27db55a9120256dcd502ed8ce"
+    },
+    {
+      "job_id": "f4ef3c77d57aa942fb771041dfe15bed5c6d1311035f2f473be07a84944e050b",
+      "state_id": "4f68b3403cff58ee7cc92776c16e497ceaf442df3ba78b8cde362ea5df1614c3",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 19021700,
+      "receipt_sha256": "df955ba78100d98f3e698f9d99e485432da2c7a2b00f1ad58932cb7a7e7ddcfc"
+    },
+    {
+      "job_id": "efcadc3349d35a8b51051ea8224e052e15dcf19c2ecc5721b391b4e72877ee3e",
+      "state_id": "4f68b3403cff58ee7cc92776c16e497ceaf442df3ba78b8cde362ea5df1614c3",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "extension",
+      "decision_ns": 18599000,
+      "receipt_sha256": "55f5e3cf07a45d713b730a8ba6b5ab6612ec36f5ce1f9b19f3a0a03f5a5af6d2"
+    },
+    {
+      "job_id": "89939501bb5289bbef647130ab8d482109e05bc15af0c7171ac5701d062f6c78",
+      "state_id": "4f68b3403cff58ee7cc92776c16e497ceaf442df3ba78b8cde362ea5df1614c3",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "extension",
+      "decision_ns": 19302900,
+      "receipt_sha256": "3fcf37fbd36ef25c4c696ad92491676fa2e148cf49c3b3ced667987a6eea8d12"
+    },
+    {
+      "job_id": "4299d9fefc56974b6c6330605eec930064db8bdd303891cb58e4b518e8e48075",
+      "state_id": "ffb8cc566f69628918c70e9eb37bec78b07b2a8f70ba53721850c6fbd34b92ac",
+      "policy": "bc_rl",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 24980500,
+      "receipt_sha256": "1d986245fc62c4d21b811ac1dfc5706967ba5cb7ce5d830fdfbdd890e4f17b52"
+    },
+    {
+      "job_id": "c6b14477a082ae97f8b62b8a092b607c5fe2511169b18b0131bb873ff70c4685",
+      "state_id": "ffb8cc566f69628918c70e9eb37bec78b07b2a8f70ba53721850c6fbd34b92ac",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 25877900,
+      "receipt_sha256": "3de87d4958458de4b996477bfb30ea28b18bbbc26fdeb2847163afc722667561"
+    },
+    {
+      "job_id": "f32fb39c8101f16c18782d9f08ec3d4185756cb731cdd0b42ee7f724b5bf10bf",
+      "state_id": "ffb8cc566f69628918c70e9eb37bec78b07b2a8f70ba53721850c6fbd34b92ac",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "extension",
+      "decision_ns": 26370000,
+      "receipt_sha256": "14e2dc8750598e54b494a23be68aedb4dad9744a41375a00791ff553ba712a30"
+    },
+    {
+      "job_id": "0cccc104c83723716c6e861b48b009cf94a15481e33989628e78cac6c12b6816",
+      "state_id": "ffb8cc566f69628918c70e9eb37bec78b07b2a8f70ba53721850c6fbd34b92ac",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "extension",
+      "decision_ns": 25110300,
+      "receipt_sha256": "fa2141859c2a011933c1339e974dda45fb3d4119d536d7fb25bc9c0ca3d18109"
+    },
+    {
+      "job_id": "51d09baf8ab51e3c9770b3c6624d250398d3606b5f295cac2b0dc41c77ea8990",
+      "state_id": "b60b8b6b44690a0bdafeef4c2832dbc23b7a9e03f30691b52347e372e6ebc65a",
+      "policy": "bc_rl",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 23552700,
+      "receipt_sha256": "017d5c52ecf0e63431768a5fb2c34878897de4f372e37f43351323bce548f3a1"
+    },
+    {
+      "job_id": "e68a211ea71768e1b821d5bf1d4b7f961b29bb93bb4819b88b09e8c473e785c2",
+      "state_id": "b60b8b6b44690a0bdafeef4c2832dbc23b7a9e03f30691b52347e372e6ebc65a",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 21776300,
+      "receipt_sha256": "31ec02b4375c3e47aa96fa657a97fb9e4b50d7df8c815e16b8b8cf23e69b3b29"
+    },
+    {
+      "job_id": "119e903d0d7f56e0f8faf3d8c4837d7e2823302c4eab23ef7fa04cc9c4895201",
+      "state_id": "b60b8b6b44690a0bdafeef4c2832dbc23b7a9e03f30691b52347e372e6ebc65a",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "extension",
+      "decision_ns": 21431200,
+      "receipt_sha256": "e4ceadbeebc6256adf4b1962a35621f7cc9d7581800ecf732f33363258277e05"
+    },
+    {
+      "job_id": "19993be0a0c38875e89de44f3bccd9a30715b7eeaee49c48cdaf572aded0802f",
+      "state_id": "b60b8b6b44690a0bdafeef4c2832dbc23b7a9e03f30691b52347e372e6ebc65a",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "extension",
+      "decision_ns": 21452200,
+      "receipt_sha256": "64a3a3d96314e1b7e59dedf7f279417bd91ae083b8f9af484b9da007c69a73de"
+    },
+    {
+      "job_id": "4dabde74c28bac6c141a40cea5130945d1c6dc8931ece9b89ead9e215934c755",
+      "state_id": "5a00d017da734cb3e255eb0ef3fde64f62a6ea392380245e3eda4406d52b0794",
+      "policy": "bc_rl",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 26257200,
+      "receipt_sha256": "fcfbf62050f239d51a905a892a5def6734c6fac1e031e0c25f896eb22dacfee0"
+    },
+    {
+      "job_id": "4061f4d8aa9868f8e7fffd84948a481aff2a655bd3bed278b3798b723822fb1a",
+      "state_id": "5a00d017da734cb3e255eb0ef3fde64f62a6ea392380245e3eda4406d52b0794",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 26540500,
+      "receipt_sha256": "796e583c4ddcd83cd9258599ff76c161b66892ba3c81b68e7af6eade22d4d81c"
+    },
+    {
+      "job_id": "02936948a94830f30c1a8558bd3542eaeafad48f55dc8aac0719097a39bce446",
+      "state_id": "5a00d017da734cb3e255eb0ef3fde64f62a6ea392380245e3eda4406d52b0794",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "extension",
+      "decision_ns": 27466500,
+      "receipt_sha256": "36cddb4d649b07d91a93c0c0e6b72d79ad70e05b1be9ec79721a20bf010ba2f2"
+    },
+    {
+      "job_id": "99d516a2df3b994264a927e6c662db5cd7537f44f894bc87b8f50689487ea1f5",
+      "state_id": "5a00d017da734cb3e255eb0ef3fde64f62a6ea392380245e3eda4406d52b0794",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "extension",
+      "decision_ns": 26476000,
+      "receipt_sha256": "4815cfb699a2fe37a16901a6f474031e5dee796c37faa0d0c81c7086fa7fa7a1"
+    },
+    {
+      "job_id": "8bd16193ea73e550d15cfc86f8f6b98a500940efda507c9ee4f42950ea2140a9",
+      "state_id": "dfe5ace054b489cb1527c3eb8aaa6271587cc149d5d5302e0058804ef1df289c",
+      "policy": "bc_rl",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 16327800,
+      "receipt_sha256": "ee0ba8893b406a3fb80d999aee31a141524a6e5ecdfcc1ae74cb7f32aec5e0b3"
+    },
+    {
+      "job_id": "d49c030d22b35fcacbae00d2c58cdc4097d0e7c86468ff11b8b5dae7eb58551b",
+      "state_id": "dfe5ace054b489cb1527c3eb8aaa6271587cc149d5d5302e0058804ef1df289c",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 16044700,
+      "receipt_sha256": "3a850a6d306dadf5c91a38c26e0e982e9dd32a9461e8b8b63d6d3a8334b83701"
+    },
+    {
+      "job_id": "d6d46408ee2b24722171e6ed3e4efd66971292f1758f53cd614fc9fe3c463811",
+      "state_id": "dfe5ace054b489cb1527c3eb8aaa6271587cc149d5d5302e0058804ef1df289c",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "extension",
+      "decision_ns": 16319100,
+      "receipt_sha256": "8694b4becc6b83c0060a1d072ab01e905d03b1c795347dd37883af3c3c68e033"
+    },
+    {
+      "job_id": "33a27396dc1b4ce93cd33de2c165cf39e09fa452f30962f64178894b23c38170",
+      "state_id": "dfe5ace054b489cb1527c3eb8aaa6271587cc149d5d5302e0058804ef1df289c",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "extension",
+      "decision_ns": 15691700,
+      "receipt_sha256": "48534e792662448b8a7d8a3c5ba3d6164bb8013bc14e0e90c3d5caf3d63b40fe"
+    },
+    {
+      "job_id": "fa4e2c72ae1b8489629aeeabb194e3fe07bada699411b1c8b8082db91f7b352c",
+      "state_id": "022d94bd603bc38f225377d28ad44c6c35d48082ecdc4ba1c3fef856a3102c5d",
+      "policy": "bc_rl",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 21939600,
+      "receipt_sha256": "bd14d41916db04dee998bac33737dcad0b091462a8ff31ac2cda199452919d25"
+    },
+    {
+      "job_id": "b4da2b7005a3b1a35ed18892cb02abe6adcd56fee9bd83b109ffcbed4bb4d380",
+      "state_id": "022d94bd603bc38f225377d28ad44c6c35d48082ecdc4ba1c3fef856a3102c5d",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 22943200,
+      "receipt_sha256": "380a944a4672e153456dfc1324f4b0d21148392ca23021200bf25fd0afb9ec61"
+    },
+    {
+      "job_id": "4aa7ae2f96bd6ab5b15b4328e1652509627a5af095907631f88cd9729947607d",
+      "state_id": "022d94bd603bc38f225377d28ad44c6c35d48082ecdc4ba1c3fef856a3102c5d",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "extension",
+      "decision_ns": 23880700,
+      "receipt_sha256": "371e24943405615b825c1b77cadb1b39333cde214556a2ed52639af97cbc4e9a"
+    },
+    {
+      "job_id": "821c6443b9e9c59d48b158f9722ff6c536dd0924a04b1da15506c14240f69f3a",
+      "state_id": "022d94bd603bc38f225377d28ad44c6c35d48082ecdc4ba1c3fef856a3102c5d",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "extension",
+      "decision_ns": 25284600,
+      "receipt_sha256": "f98ae66e3a29a3a618ba502202f74e77d0034b0af61acf4c7ed53ae2894aaa7d"
+    },
+    {
+      "job_id": "0a73d873440c5d27b791f161305637bd68d23a0c68ff8a539fe6cc47e594ce80",
+      "state_id": "fed607149d94a7eb74d8676146ca202769497fbf06ac35dc0b39ee5a9d71f154",
+      "policy": "bc_rl",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 21362700,
+      "receipt_sha256": "4ed6a84cb896126aef7f193420c5bbab13fdcd879f54e4632590389c1c8bcfab"
+    },
+    {
+      "job_id": "79326da87bbd3d08c4b5b6607ab4f05b31fee3b39a0d530b4f0f47b7bde71531",
+      "state_id": "fed607149d94a7eb74d8676146ca202769497fbf06ac35dc0b39ee5a9d71f154",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 21334100,
+      "receipt_sha256": "1eaf5d3b730cec75e3cbaf5603e3235559a287e7b0284b018d7ddadfe16dfff8"
+    },
+    {
+      "job_id": "4c2ea5c5bffc77bd45d921c72b378341983799a5ca450ab02f910ff957e087cc",
+      "state_id": "fed607149d94a7eb74d8676146ca202769497fbf06ac35dc0b39ee5a9d71f154",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "extension",
+      "decision_ns": 21124100,
+      "receipt_sha256": "4c9fe88bc581896e3f89647efef39589d5f430cbbf6224de30b78b31195b3afe"
+    },
+    {
+      "job_id": "908271bdcb60a9f4fccd7ecbd64964c484fa7d81a3ecba36cb03f412e9dc77a1",
+      "state_id": "fed607149d94a7eb74d8676146ca202769497fbf06ac35dc0b39ee5a9d71f154",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "extension",
+      "decision_ns": 21215000,
+      "receipt_sha256": "828f6e2ca99b620b12a97dc041a33298909a4c927ac0a6193ad2dcb4023401a2"
+    },
+    {
+      "job_id": "d8a1d346e196fbdfbc5ee4499e5c17fc2e3325e30fcbba398715f3526dde63b0",
+      "state_id": "e779b736df8d37443371287be9b9f95dfff2399c08fe8a3b81ec5cdb2433459c",
+      "policy": "bc_rl",
+      "kind": "preparation",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 26070100,
+      "receipt_sha256": "7c9e93023183a617a480448b6533928b83fd745898b3154f4d6f5b63f014624d"
+    },
+    {
+      "job_id": "de53a6109ac715db4c6c9b1c9ceaaf63f0a03583a6742895af73bc29a33234cf",
+      "state_id": "e779b736df8d37443371287be9b9f95dfff2399c08fe8a3b81ec5cdb2433459c",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 0,
+      "session": "extension",
+      "decision_ns": 29339800,
+      "receipt_sha256": "393d4c95c32b52dffd256df4ec6324408520e1d378b586c7949a02e5a3a2e4b3"
+    },
+    {
+      "job_id": "21aea2599a193ee6fa8f3e53da0fb8806aad98a3515b9d2a6ad8e4a7cbb8a1a9",
+      "state_id": "e779b736df8d37443371287be9b9f95dfff2399c08fe8a3b81ec5cdb2433459c",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 1,
+      "session": "extension",
+      "decision_ns": 29334300,
+      "receipt_sha256": "03c56d3b4ae7674cfd5eb536ee76d81f8cbdb8bf61bfffe891a506c53f0b7678"
+    },
+    {
+      "job_id": "89dd5702332765192114820de4b49e22ba6d404890ec3b9baf9feec7f4b24989",
+      "state_id": "e779b736df8d37443371287be9b9f95dfff2399c08fe8a3b81ec5cdb2433459c",
+      "policy": "bc_rl",
+      "kind": "measurement",
+      "repeat": 2,
+      "session": "extension",
+      "decision_ns": 26914600,
+      "receipt_sha256": "d8ce3e8bc2ae60802475c2d17612a81b953b92ab5f5d9176be684fe9833a9a71"
+    }
+  ],
+  "stage_times_seconds": {
+    "teacher_collection": "3129.061326499912",
+    "bc": "16761.907",
+    "rl": "16233.176",
+    "final_within_budget": "3603.8120000000345",
+    "final_extension": "13.64100000000326"
+  }
+}

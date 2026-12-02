@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-02",
+  "scope": "diagnostic_checks_only",
+  "assets_sha256": "cd5e165b1a92404853a30e627ff6efd8f5ff5da255c06b3f31307c2ffdd46c3b",
+  "inputs_verified": 51,
+  "runtime": {
+    "python": "3.12.11",
+    "engine": "c0845f33d381402dfcb18ce324c20a94f18af075",
+    "relocated_checkout": true,
+    "reused_local_locked_environment_and_built_engine": true,
+    "original_run_directories_copied": false
+  },
+  "models": {
+    "bc": "38ed249cb80b8252f984bf024b7566ffec7c18b9809f055dd27a115ace41dfd6",
+    "bc_rl": "38233fa899e12e3cd0717ee617ea3e528588273414f973e683b1041d8cafcf54"
+  },
+  "prepared_plan": {
+    "combat": 108,
+    "latency_calls": 288,
+    "reports": 1,
+    "ordered_jobs_match_original": true
+  },
+  "smoke": {
+    "replayed_states": 24,
+    "policy_actions_matching_original": 72,
+    "battles": [
+      {
+        "condition_id": "final_combat/original/T22-T19/r1",
+        "outcome": "loss",
+        "original_outcome": "loss",
+        "t19_side": "p2",
+        "accepted_actions": 56,
+        "rejected_actions": 0
+      },
+      {
+        "condition_id": "final_combat/bc/T22-T19/r1",
+        "outcome": "win",
+        "original_outcome": "win",
+        "t19_side": "p2",
+        "accepted_actions": 58,
+        "rejected_actions": 0
+      },
+      {
+        "condition_id": "final_combat/bc_rl/T19-T22/r1",
+        "outcome": "loss",
+        "original_outcome": "loss",
+        "t19_side": "p1",
+        "accepted_actions": 33,
+        "rejected_actions": 0
+      }
+    ],
+    "report_sha256": "deca527fb4e56f0fa2fc9516fd9fbea72e413cf9799ce130a8bfba0f2bf7aadc"
+  },
+  "controller_smoke": {
+    "completed_jobs": 1,
+    "condition_id": "final_combat/original/T22-T02/r1",
+    "outcome": "win",
+    "original_outcome": "win",
+    "failures": 0,
+    "state_sha256": "b019351921e670d99e1371181c9a7064964084c0aa57128712bb5dff654de1e1"
+  },
+  "changed_manifest_rejected": true
+}

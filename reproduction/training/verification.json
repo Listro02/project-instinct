@@ -1,0 +1,185 @@
+{
+  "date_kst": "2026-12-02",
+  "environment": {
+    "python": "3.12.11",
+    "relocated_workspace": true,
+    "original_work_shared": [
+      "work/pokemon-showdown"
+    ],
+    "showdown_revision": "c0845f33d381402dfcb18ce324c20a94f18af075",
+    "python_environment": "existing locked virtual environment"
+  },
+  "input_checks": {
+    "full_bundle_files": 28,
+    "teams_only_bundle_files": 18,
+    "teams_restored": 16,
+    "tampered_team_rejected": true
+  },
+  "frozen_bc": {
+    "train_rows": 7922,
+    "development_rows": 1604,
+    "train_logical_sha256": "285b7648989f2968ee0f1d0f7f8916e79774db1c05419476886f9bfe05fd2f4b",
+    "development_logical_sha256": "f49bddbbda0d97c9d064973279fb329c33e60db05d0e3e34601909beaa404b4d",
+    "steps": 2,
+    "batch_decisions": 32,
+    "active_seconds": 22.781,
+    "peak_process_rss_bytes": 2149576704
+  },
+  "rebuilt_bc": {
+    "planned_stage_counts": [
+      28,
+      6,
+      112,
+      24
+    ],
+    "collection_output_redirect_rejected": true,
+    "verified_training_condition": "bc_train/c0/T01-T26/r1",
+    "verified_development_condition": "bc_development/c0/T09-T29/r1",
+    "train_rows": 120,
+    "development_rows": 86,
+    "train_logical_sha256": "528700f08c9af80cb096e42d54b7fa0b249f62b0c97f57f5de7afe49dcd13685",
+    "development_logical_sha256": "dc93b28b4426cf50f3d87eadf7a0dca5dfc541b628198c607c9469592532e967",
+    "train_resume_boundary": "paused_max_conditions",
+    "paper_condition_seed_pairs_verified": 170,
+    "full_schedule_staged": 170,
+    "train_collection_driver_peak_rss_bytes": 118571008,
+    "pilot_bc_peak_process_rss_bytes": 2222219264,
+    "pilot_bc_active_seconds": 44.265,
+    "original_comparison": {
+      "train": {
+        "conditions_match": 1,
+        "decision_keys_match": 120,
+        "action_indices_match": 120,
+        "different_row_fields": {
+          "input": 120
+        },
+        "different_serialized_input_fields": {
+          "scope": 120
+        },
+        "different_label_commands": 0,
+        "row_order_equal_after_ignoring_scope": false
+      },
+      "development": {
+        "conditions_match": 1,
+        "decision_keys_match": 86,
+        "action_indices_match": 86,
+        "different_row_fields": {
+          "input": 86
+        },
+        "different_serialized_input_fields": {
+          "scope": 86
+        },
+        "different_label_commands": 0,
+        "row_order_equal_after_ignoring_scope": false
+      }
+    }
+  },
+  "rl_handoff": {
+    "bc_metrics": {
+      "epoch": 1,
+      "step": 4,
+      "ce": 1.2701592999835347,
+      "accuracy": 0.5465116279069767,
+      "n": 86,
+      "train_ce": 1.9077553113301595
+    },
+    "status": "partial_event",
+    "completed": 1,
+    "event": 0,
+    "condition_id": "development_combat/c0/T09-T29/r1",
+    "seeds": {
+      "engine": [
+        43975,
+        14225,
+        29875,
+        34531
+      ],
+      "p1_policy": null,
+      "p2_policy": 4959645649679920924
+    },
+    "outcome": "loss",
+    "weights_unchanged": true,
+    "checkpoint_reloaded": true,
+    "controller_peak_rss_bytes": 547627008
+  },
+  "commands": {
+    "restore-tamper-rejected": {
+      "wall_seconds": 0.266,
+      "exit_code": 1
+    },
+    "restore-bundle": {
+      "wall_seconds": 0.609,
+      "exit_code": 0
+    },
+    "restore-teams-only": {
+      "wall_seconds": 0.219,
+      "exit_code": 0
+    },
+    "frozen-first-step": {
+      "wall_seconds": 21.094,
+      "exit_code": 0
+    },
+    "frozen-resumed-step": {
+      "wall_seconds": 20.953,
+      "exit_code": 0
+    },
+    "frozen-checks": {
+      "wall_seconds": 9.125,
+      "exit_code": 0
+    },
+    "collection-plan": {
+      "wall_seconds": 1.516,
+      "exit_code": 0
+    },
+    "collection-path-rejected": {
+      "wall_seconds": 0.969,
+      "exit_code": 1
+    },
+    "collection-first-train": {
+      "wall_seconds": 14.734,
+      "exit_code": 0
+    },
+    "collection-first-dev": {
+      "wall_seconds": 9.75,
+      "exit_code": 0
+    },
+    "export-train": {
+      "wall_seconds": 15.875,
+      "exit_code": 0
+    },
+    "export-development": {
+      "wall_seconds": 12.313,
+      "exit_code": 0
+    },
+    "rebuilt-bc-epoch": {
+      "wall_seconds": 51.594,
+      "exit_code": 0
+    },
+    "rl-handoff-one-battle": {
+      "wall_seconds": 31.516,
+      "exit_code": 0
+    }
+  },
+  "scope": {
+    "full_recollection": false,
+    "full_bc": false,
+    "ppo_updates": 0,
+    "historical_lineage_replay": false
+  },
+  "source_checks": {
+    "setup": {
+      "path": "reproduction/training/training_setup.py",
+      "sha256": "6fed77c190d657ad4ffb22471d47aa87696fee07d3221699a31648d144c3c284"
+    },
+    "collection_driver": {
+      "path": "scripts/collect_bc_formal_safe.py",
+      "sha256": "d4549b00eee60a15c35a52831bf530b0cd0a781d0c00570c549e0ff56ff403b3"
+    }
+  },
+  "existing_collection_tests": {
+    "module": "tests/test_bc_formal_safe_stop.py",
+    "passed": 7,
+    "failed": 0
+  },
+  "local_logs": "work/training-checks/relocated-20261202"
+}

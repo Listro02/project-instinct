@@ -1,0 +1,188 @@
+{
+  "date": "2026-11-22",
+  "scope": "synthetic tensor/API feasibility only",
+  "torch_version": "2.14.1+xpu",
+  "seed": 0,
+  "python_version": "3.12.11",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "command": "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python scripts/check_variable_length_model.py",
+  "probe_configuration_not_adopted": {
+    "d_model": 16,
+    "heads": 2,
+    "layers": 1,
+    "feedforward": 32,
+    "dropout": 0,
+    "norm_first": true,
+    "raw_field_widths": {
+      "entity": 5,
+      "action": 4,
+      "effect": 8
+    },
+    "positional_encoding": "not tested",
+    "nested_tensor": false
+  },
+  "results": [
+    {
+      "device": "cpu",
+      "device_name": "Intel64 Family 6 Model 189 Stepping 1, GenuineIntel",
+      "status": "core_checks_passed",
+      "record_lengths": [
+        7,
+        11,
+        9
+      ],
+      "candidate_counts": [
+        2,
+        3,
+        4
+      ],
+      "batch_input_shape": [
+        3,
+        11,
+        16
+      ],
+      "batch_logits_shape": [
+        3,
+        4
+      ],
+      "separate_vs_batched_max_abs_error": 1.1920928955078125e-07,
+      "padding_perturbation_max_abs_error": 0.0,
+      "other_decision_perturbation_max_abs_error_eval": 0.0,
+      "other_decision_perturbation_max_abs_error_train": 0.0,
+      "changed_decision_own_logits_max_abs_delta": 1.069542646408081,
+      "output_A_gradient_wrt_other_decision_inputs_max_abs": 0.0,
+      "valid_logits_for_device_comparison": [
+        [
+          0.11386638879776001,
+          -0.06139284372329712
+        ],
+        [
+          -0.3562034070491791,
+          -0.41122519969940186,
+          -0.4239576458930969
+        ],
+        [
+          -0.15490829944610596,
+          -0.6160088777542114,
+          -0.11195912957191467,
+          -0.433626264333725
+        ]
+      ],
+      "device_boolean_index_matches_host": true,
+      "expected_padding_values": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "device_boolean_index_values": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "later_input_shape": [
+        1,
+        17,
+        16
+      ],
+      "later_logits_shape": [
+        1,
+        5
+      ],
+      "checks": [
+        "type_specific_projection",
+        "variable_length_forward",
+        "separate_vs_padded_batch",
+        "padding_ignored",
+        "candidate_padding_zero_probability",
+        "probabilities_sum_to_one",
+        "same_weights_new_length",
+        "finite_loss_and_gradients",
+        "cross_decision_isolation_eval_and_train",
+        "cross_decision_input_gradient_zero"
+      ]
+    },
+    {
+      "device": "xpu",
+      "device_name": "Intel(R) Arc(TM) 140V GPU (16GB)",
+      "status": "core_checks_passed_with_backend_issue",
+      "record_lengths": [
+        7,
+        11,
+        9
+      ],
+      "candidate_counts": [
+        2,
+        3,
+        4
+      ],
+      "batch_input_shape": [
+        3,
+        11,
+        16
+      ],
+      "batch_logits_shape": [
+        3,
+        4
+      ],
+      "separate_vs_batched_max_abs_error": 0.0,
+      "padding_perturbation_max_abs_error": 0.0,
+      "other_decision_perturbation_max_abs_error_eval": 0.0,
+      "other_decision_perturbation_max_abs_error_train": 7.078051567077637e-08,
+      "changed_decision_own_logits_max_abs_delta": 1.0695427656173706,
+      "output_A_gradient_wrt_other_decision_inputs_max_abs": 0.0,
+      "valid_logits_for_device_comparison": [
+        [
+          0.11386647075414658,
+          -0.06139275059103966
+        ],
+        [
+          -0.3562033474445343,
+          -0.41122516989707947,
+          -0.4239576458930969
+        ],
+        [
+          -0.1549084335565567,
+          -0.6160088777542114,
+          -0.11195921152830124,
+          -0.433626264333725
+        ]
+      ],
+      "device_boolean_index_matches_host": false,
+      "expected_padding_values": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "device_boolean_index_values": [
+        0.45629698038101196,
+        0.0,
+        0.0
+      ],
+      "later_input_shape": [
+        1,
+        17,
+        16
+      ],
+      "later_logits_shape": [
+        1,
+        5
+      ],
+      "checks": [
+        "type_specific_projection",
+        "variable_length_forward",
+        "separate_vs_padded_batch",
+        "padding_ignored",
+        "candidate_padding_zero_probability",
+        "probabilities_sum_to_one",
+        "same_weights_new_length",
+        "finite_loss_and_gradients",
+        "cross_decision_isolation_eval_and_train",
+        "cross_decision_input_gradient_zero"
+      ]
+    }
+  ],
+  "cpu_vs_other_device_logits_close": true,
+  "backend_observation": "A false device_boolean_index_matches_host indicates a local backend boolean advanced-index discrepancy; core mask checks use host references. It is not a claim that all device operators are validated.",
+  "limitations": "Not real battle records, full field/ref encoding, training convergence, RL, performance/latency, maximum length, or NPU/export validation.",
+  "script_sha256": "51a92d5f5dbfa3a96f923eeb6e41c8df6e3be3685f2c9a6463dee9015a5d4581"
+}

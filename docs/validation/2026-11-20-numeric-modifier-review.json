@@ -1,0 +1,222 @@
+{
+  "schema_version": "numeric-modifier-static-review-0.1",
+  "date": "2026-11-20",
+  "status": "proposal_not_adopted_schema",
+  "runtime_implemented": false,
+  "provenance": {
+    "revision": "c0845f33d381402dfcb18ce324c20a94f18af075",
+    "expected_revision": "c0845f33d381402dfcb18ce324c20a94f18af075",
+    "format": "gen4ou",
+    "script_sha256": "e20a1c8d9a9f4b559badc1808e1d0d994f4dd2a956e6c05639391ea15397122e",
+    "review_contract_sha256": "fe72380ddc40d6b570e898c76c1548014ca05ee6470a2fe8bc075be9c489d316",
+    "source_files": [
+      {
+        "path": "work/pokemon-showdown/data/mods/gen4/abilities.ts",
+        "sha256": "37fdc098f17319b5292e942d98df29b7890e3243b96d7c7332050602180031a8"
+      },
+      {
+        "path": "work/pokemon-showdown/data/mods/gen4/moves.ts",
+        "sha256": "cf559c9dba99baecdb884340ae8ec5f3018d6b6798d931ce3975d4f719d6a738"
+      },
+      {
+        "path": "work/pokemon-showdown/sim/battle-actions.ts",
+        "sha256": "9d477a6296f8916cbbbfc36ae18bb0729dfda0646e4ee1c00ccb4199661c56d4"
+      },
+      {
+        "path": "work/pokemon-showdown/sim/pokemon.ts",
+        "sha256": "42ebab9dcfc823b032d40dabb8aafc9e76276030f89bd9a0e98b5e7fb54cb607"
+      }
+    ]
+  },
+  "scope": "Source-anchor and existing logical-field audit only; no complete mechanics equivalence, compiled engine, runtime observation, or neural validation.",
+  "reused_fields": [
+    "effect_kind",
+    "operation",
+    "source_ref",
+    "target_ref",
+    "target_scope",
+    "trigger",
+    "timing",
+    "condition_ref",
+    "argument_refs"
+  ],
+  "proposed_common_field": {
+    "name": "numeric_value",
+    "state_per_field": true,
+    "name_and_dictionary_not_adopted": true
+  },
+  "cases": [
+    {
+      "id": "secondary_probability",
+      "proposed_kind": "SECONDARY_PROBABILITY_MODIFIER",
+      "operation": "MULTIPLY",
+      "raw_value": 2,
+      "input_value": 2,
+      "unit": "dimensionless",
+      "target": "each linked secondary EFFECT.nominal_probability",
+      "evidence": [
+        {
+          "path": "work/pokemon-showdown/data/mods/gen4/abilities.ts",
+          "line": 409,
+          "snippet": "if (move.secondaries && move.id !== 'chatter')"
+        },
+        {
+          "path": "work/pokemon-showdown/data/mods/gen4/abilities.ts",
+          "line": 412,
+          "snippet": "if (secondary.chance) secondary.chance *= 2;"
+        }
+      ]
+    },
+    {
+      "id": "reflect_damage",
+      "proposed_kind": "DAMAGE_MODIFIER",
+      "operation": "MULTIPLY",
+      "raw_value": 0.5,
+      "input_value": 0.5,
+      "unit": "dimensionless",
+      "target": "incoming physical damage to linked protected side; not base power",
+      "evidence": [
+        {
+          "path": "work/pokemon-showdown/data/mods/gen4/moves.ts",
+          "line": 1134,
+          "snippet": "this.debug('Reflect weaken');"
+        },
+        {
+          "path": "work/pokemon-showdown/data/mods/gen4/moves.ts",
+          "line": 755,
+          "snippet": "return this.chainModify(0.5);"
+        }
+      ]
+    },
+    {
+      "id": "explosion_defense",
+      "proposed_kind": "DEFENSE_FOR_DAMAGE_MODIFIER",
+      "operation": "MULTIPLY",
+      "raw_value": 0.5,
+      "input_value": 0.5,
+      "unit": "dimensionless",
+      "target": "defense used for linked candidate damage calculation; not persistent defense stage",
+      "evidence": [
+        {
+          "path": "work/pokemon-showdown/sim/battle-actions.ts",
+          "line": 1765,
+          "snippet": "if (this.battle.gen <= 4 && ['explosion', 'selfdestruct'].includes(move.id) && defenseStat === 'def')"
+        },
+        {
+          "path": "work/pokemon-showdown/sim/battle-actions.ts",
+          "line": 1766,
+          "snippet": "defense = this.battle.clampIntRange(Math.floor(defense / 2), 1);"
+        }
+      ]
+    },
+    {
+      "id": "pressure_extra_pp",
+      "proposed_kind": "PP_COST",
+      "operation": "ADD",
+      "raw_value": 1,
+      "input_value": 0.025,
+      "unit": "PP",
+      "target": "PP-consuming owned MOVE instance, including caller when selected by engine dispatch",
+      "evidence": [
+        {
+          "path": "work/pokemon-showdown/data/mods/gen4/abilities.ts",
+          "line": 377,
+          "snippet": "onDeductPP(target, source)"
+        },
+        {
+          "path": "work/pokemon-showdown/sim/battle-actions.ts",
+          "line": 546,
+          "snippet": "pokemon.deductPP(callerMoveForPressure || moveOrMoveName, extraPP);"
+        },
+        {
+          "path": "work/pokemon-showdown/sim/pokemon.ts",
+          "line": 872,
+          "snippet": "if (move.flags['mustpressure'])"
+        }
+      ]
+    }
+  ],
+  "base_pp_cost_evidence": [
+    {
+      "path": "work/pokemon-showdown/sim/pokemon.ts",
+      "line": 916,
+      "snippet": "if (!amount) amount = 1;"
+    },
+    {
+      "path": "work/pokemon-showdown/sim/battle-actions.ts",
+      "line": 339,
+      "snippet": "if (!pokemon.deductPP(baseMove, null, target)"
+    }
+  ],
+  "additional_finding": "Ordinary base PP cost 1 is not current/max PP. If provided as a rule, PP_COST SET 1/40 can reuse numeric_value; ADD 1/40 is the conditional Pressure increment. SET is cost initialization, not setting remaining PP.",
+  "checks": [
+    {
+      "name": "engine_revision_matches_config",
+      "pass": true
+    },
+    {
+      "name": "engine_tracked_files_clean",
+      "pass": true
+    },
+    {
+      "name": "common_structure_fields_present_in_review_snapshot",
+      "pass": true
+    },
+    {
+      "name": "generic_numeric_value_not_yet_declared_in_review_snapshot",
+      "pass": true
+    },
+    {
+      "name": "source:if (move.secondaries && move.id !== 'chatter')",
+      "pass": true
+    },
+    {
+      "name": "source:if (secondary.chance) secondary.chance *= 2;",
+      "pass": true
+    },
+    {
+      "name": "source:this.debug('Reflect weaken');",
+      "pass": true
+    },
+    {
+      "name": "source:return this.chainModify(0.5);",
+      "pass": true
+    },
+    {
+      "name": "source:if (this.battle.gen <= 4 && ['explosion', 'selfdestruct'].includes(move.id) && defenseStat === 'def')",
+      "pass": true
+    },
+    {
+      "name": "source:defense = this.battle.clampIntRange(Math.floor(defense / 2), 1);",
+      "pass": true
+    },
+    {
+      "name": "source:onDeductPP(target, source)",
+      "pass": true
+    },
+    {
+      "name": "source:pokemon.deductPP(callerMoveForPressure || moveOrMoveName, extraPP);",
+      "pass": true
+    },
+    {
+      "name": "source:if (move.flags['mustpressure'])",
+      "pass": true
+    },
+    {
+      "name": "review_examples_follow_adopted_transforms",
+      "pass": true
+    },
+    {
+      "name": "source:if (!amount) amount = 1;",
+      "pass": true
+    },
+    {
+      "name": "source:if (!pokemon.deductPP(baseMove, null, target)",
+      "pass": true
+    }
+  ],
+  "result": {
+    "passed": 16,
+    "total": 16
+  }
+}

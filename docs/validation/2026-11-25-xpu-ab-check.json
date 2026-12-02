@@ -1,0 +1,2435 @@
+{
+  "_publication": {
+    "scope": "public_reading_copy",
+    "original_file_sha256": "1891df0f7988e24416ca0343e013f9dd847b23abd98c82ece89650ce95584c7b",
+    "path_token": "<PROJECT_ROOT>",
+    "note": "작성 환경의 프로젝트 절대경로를 자리표지로 바꿨다. 본문에 인용한 해시는 당시 기록을 가리킨다."
+  },
+  "checked_at": "2026-11-25T20:15:22.527495+09:00",
+  "status": "A_reproduces_failure_B_passes_minimal_primitives",
+  "scope": {
+    "model_forward_or_training": false,
+    "optimizer_steps": 0,
+    "new_battles": 0,
+    "driver_changed": false,
+    "main_environment_changed": false,
+    "main_code_changed": false,
+    "manuscript_accessed": false,
+    "new_isolated_environments": [
+      "A",
+      "B"
+    ]
+  },
+  "preserved": {
+    "files": {
+      "pyproject.toml": "d74715e45c6ad6a58e586888f95e39c4fb29a473da5a23a7b751761bf7d7f027",
+      "uv.lock": "2b85cdd1ecd4539fe810e194a2491b6417cba15ca953a92fb16e2491a308fb5b",
+      "instinct/candidate_model.py": "303ce0728f29ac96212cdb91d0a494ef12347de62360d28f7d24ee1485a317d3",
+      "instinct/learning.py": "4ee2df1f3a7a4488a8228400d1ab4b9622ef5a7d66335cdf5a0fd1b29f0fd7f0",
+      "instinct/learning_run.py": "6550d82b0bf1125fea4cd8bf185e72d823ecb1db1c244f87678ba7f7dd607697",
+      ".venv/pyvenv.cfg": "cfc9a3c8e0badbc3062b17059020b6d3d55316fad2be472634d50fc9a98e7aca"
+    },
+    "package_metadata_count": 46,
+    "all_package_metadata_exact": true,
+    "driver": [
+      {
+        "DriverDesc": "Intel(R) Arc(TM) 140V GPU (16GB)",
+        "DriverVersion": "32.0.101.8626",
+        "DriverDate": "3-11-2026",
+        "ProviderName": "Intel Corporation"
+      }
+    ],
+    "baseline_path": "work\\accelerator-envs\\ab-20261125\\baseline.json",
+    "baseline_sha256": "a21dd5bfffffab60ebeae3d04fe7cc7ee25e880ba6dd7cf5f14934cd1038ea5a"
+  },
+  "comparison_conditions": {
+    "python": "3.12.11",
+    "torch_dtype": "float32",
+    "cpu_threads": 2,
+    "driver": "32.0.101.8626",
+    "forward_tolerance": {
+      "atol": 2e-05,
+      "rtol": 0.0002
+    },
+    "gradient_tolerance": {
+      "atol": 3e-05,
+      "rtol": 0.0003
+    },
+    "fixture_generator_seed": 537,
+    "fixture_sha256": "c26ac26684480db8837bc2032f6dc1f94dae0c661dec8d92352a0acca9b70c06",
+    "fixtures": {
+      "9": {
+        "shape": [
+          2,
+          4,
+          9,
+          9
+        ],
+        "seed": 537,
+        "dtype": "float32",
+        "byteorder": "little",
+        "mask": "batch0 keys[length//2:] = -inf",
+        "scores": {
+          "file": "9-scores.bin",
+          "bytes": 2592,
+          "sha256": "a205dfe475ff3983a3fcbc08afb7d20d77b91bdcaf5051b40508bbe5b29b94c2"
+        },
+        "gradient": {
+          "file": "9-gradient.bin",
+          "bytes": 2592,
+          "sha256": "7778cf05f88eb17d7da1cca7f7a86f5006e55b13f4afd55accd664260a6fe90a"
+        }
+      },
+      "323": {
+        "shape": [
+          2,
+          4,
+          323,
+          323
+        ],
+        "seed": 537,
+        "dtype": "float32",
+        "byteorder": "little",
+        "mask": "batch0 keys[length//2:] = -inf",
+        "scores": {
+          "file": "323-scores.bin",
+          "bytes": 3338528,
+          "sha256": "d1e41cffbc0948b486885876101c14e803f49ab3cf79561c376c684bb8bf67e4"
+        },
+        "gradient": {
+          "file": "323-gradient.bin",
+          "bytes": 3338528,
+          "sha256": "90bb53ee4bb2e04fb840df84e89c493871b882586fedbb4168a90f8bb215f306"
+        }
+      }
+    },
+    "device_process_policy": "One fresh process per primitive; explicit XPU, CPU formula oracle, default backend, no AMP/compile or adapter override",
+    "isolation": "Independent packages copied with hashes into separate environments; main venv removed from child PATH, no user site/PYTHONPATH; separate SYCL cache directory"
+  },
+  "diagnostics": {
+    "script": "scripts/check_isolated_xpu.py",
+    "sha256": "77247dc145c12073ce0c550e121cb5e7dcd8ff35bbb1ccc4b485f3b647e0cd94"
+  },
+  "main_A_critical_binary_comparison": {
+    "Lib/site-packages/torch/lib/torch_xpu.dll": {
+      "main_sha256": "e56116edcc991387b1031df9621c9bf675b3b3a37e65903e0a9a22697d12a91e",
+      "A_sha256": "e56116edcc991387b1031df9621c9bf675b3b3a37e65903e0a9a22697d12a91e",
+      "equal": true
+    },
+    "Lib/site-packages/torch/lib/torch_cpu.dll": {
+      "main_sha256": "c1303f2e3633fe7e408ce101b59a838cd619c7f8e7a3856045383ba8df4a5eea",
+      "A_sha256": "c1303f2e3633fe7e408ce101b59a838cd619c7f8e7a3856045383ba8df4a5eea",
+      "equal": true
+    },
+    "Library/bin/sycl9.dll": {
+      "main_sha256": "3a498099c4fdaacb460df5a6a60c529c12d68e3b530c4885be053ee21b0d7edb",
+      "A_sha256": "3a498099c4fdaacb460df5a6a60c529c12d68e3b530c4885be053ee21b0d7edb",
+      "equal": true
+    },
+    "Library/bin/ur_loader.dll": {
+      "main_sha256": "bdaf50925ba7521a1e684825d3d2d8680a2f1e24ca307e6da0865f1c63cd2b0a",
+      "A_sha256": "bdaf50925ba7521a1e684825d3d2d8680a2f1e24ca307e6da0865f1c63cd2b0a",
+      "equal": true
+    }
+  },
+  "runs": {
+    "A": {
+      "cases": [
+        {
+          "label": "A",
+          "case": "embedding-native-4",
+          "status": "runtime_error",
+          "steps": [
+            {
+              "stage": "import",
+              "seconds": 0.0004361000028438866,
+              "memory": {
+                "rss": 26034176,
+                "peak_rss": 26034176
+              }
+            },
+            {
+              "stage": "xpu_initialize",
+              "seconds": 12.884123699972406,
+              "memory": {
+                "rss": 310865920,
+                "peak_rss": 310865920
+              }
+            },
+            {
+              "stage": "xpu_forward",
+              "seconds": 20.95939889998408,
+              "memory": {
+                "rss": 890142720,
+                "peak_rss": 890142720
+              }
+            },
+            {
+              "stage": "xpu_backward",
+              "seconds": 21.21474730002228,
+              "memory": {
+                "rss": 1282834432,
+                "peak_rss": 1287737344
+              }
+            }
+          ],
+          "script_sha256": "77247dc145c12073ce0c550e121cb5e7dcd8ff35bbb1ccc4b485f3b647e0cd94",
+          "optimizer_steps": 0,
+          "python": "3.12.11 (main, Aug  8 2025, 17:05:04) [MSC v.1944 64 bit (AMD64)]",
+          "executable": "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Scripts\\python.exe",
+          "prefix": "<PROJECT_ROOT>\\work\\accelerator-envs\\a",
+          "torch": "2.14.1+xpu",
+          "torch_commit": "5c4886908584029761b579af026dcfb627c84070",
+          "torch_location": "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Lib\\site-packages\\torch\\__init__.py",
+          "driver": [
+            {
+              "name": "Intel(R) Arc(TM) 140V GPU (16GB)",
+              "version": "32.0.101.8626"
+            }
+          ],
+          "packages": {
+            "dpcpp-cpp-rt": "2026.1.0",
+            "filelock": "4.2.4",
+            "fsspec": "2026.9.0",
+            "intel-cmplr-lib-rt": "2026.1.0",
+            "intel-cmplr-lib-ur": "2026.1.0",
+            "intel-cmplr-lic-rt": "2026.1.0",
+            "intel-opencl-rt": "2026.1.0",
+            "intel-openmp": "2026.1.0",
+            "intel-pti": "1.0.1",
+            "intel-sycl-rt": "2026.1.0",
+            "Jinja2": "3.1.6",
+            "MarkupSafe": "3.0.4",
+            "mkl": "2026.1.0",
+            "mpmath": "1.3.0",
+            "networkx": "3.7",
+            "onemkl-license": "2026.1.0",
+            "onemkl-sycl-blas": "2026.1.0",
+            "onemkl-sycl-dft": "2026.1.0",
+            "onemkl-sycl-lapack": "2026.1.0",
+            "onemkl-sycl-rng": "2026.1.0",
+            "onemkl-sycl-sparse": "2026.1.0",
+            "pyelftools": "0.33",
+            "setuptools": "84.2.1",
+            "sympy": "1.14.0",
+            "tbb": "2023.1.0",
+            "tcmlib": "1.5.0",
+            "torch": "2.14.1+xpu",
+            "triton-xpu": "3.8.0",
+            "typing_extensions": "4.16.0",
+            "umf": "1.1.0"
+          },
+          "environment": {
+            "VIRTUAL_ENV": "<PROJECT_ROOT>\\work\\accelerator-envs\\a",
+            "PYTHONPATH": "",
+            "PYTHONNOUSERSITE": "1",
+            "SYCL_CACHE_DIR": "<PROJECT_ROOT>\\work\\accelerator-envs\\ab-20261125\\A\\sycl-cache",
+            "ONEAPI_ROOT": null,
+            "ONEAPI_DEVICE_SELECTOR": null,
+            "SYCL_DEVICE_FILTER": null
+          },
+          "device": "Intel(R) Arc(TM) 140V GPU (16GB)",
+          "device_properties": "_XpuDeviceProperties(name='Intel(R) Arc(TM) 140V GPU (16GB)', platform_name='Intel(R) oneAPI Unified Runtime over Level-Zero V2', type='gpu', device_id=0x64A0, uuid=8680a064-0400-0000-0002-000000000000, driver_version='1.14.37111', total_memory=16838MB, local_mem_size=128KB, last_level_cache_size=8192KB, max_compute_units=64, memory_clock_rate=0MHz, memory_bus_width=64-bit, gpu_eu_count=64, gpu_subslice_count=8, max_work_group_size=1024, max_num_sub_groups=64, sub_group_sizes=[16 32], has_fp16=1, has_fp64=1, has_atomic64=1, is_integrated_gpu=1)",
+          "loaded_modules": [
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\sycl9.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\ur_loader.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\ur_adapter_opencl.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\ur_adapter_level_zero.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\ur_adapter_level_zero_v2.dll",
+            "C:\\WINDOWS\\SYSTEM32\\ze_loader.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Lib\\site-packages\\torch\\lib\\torch_xpu.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\mkl_sycl_lapack.6.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\mkl_sycl_dft.6.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\mkl_sycl_blas.6.dll",
+            "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_47da1e1f7c9fcebf\\ze_intel_gpu64.dll",
+            "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_47da1e1f7c9fcebf\\igc64.dll"
+          ],
+          "cpu_formula": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 0.0,
+            "atol": 3e-05,
+            "rtol": 0.0003
+          },
+          "input": {
+            "weight_shape": [
+              3,
+              4
+            ],
+            "indices": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "gradient": "arange/(9*width)"
+          },
+          "forward": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 0.0,
+            "atol": 2e-05,
+            "rtol": 0.0002
+          },
+          "failed_stage": "xpu_backward",
+          "error_type": "IndexError",
+          "error": "select(): index -1 out of range for tensor of size [0] at dimension 0",
+          "traceback": "Traceback (most recent call last):\n  File \"<PROJECT_ROOT>\\scripts\\check_isolated_xpu.py\", line 115, in worker\n    mark('xpu_backward');b.backward(grad.to('xpu'));torch.xpu.synchronize()\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Lib\\site-packages\\torch\\_tensor.py\", line 623, in backward\n    torch.autograd.backward(\n  File \"<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Lib\\site-packages\\torch\\autograd\\__init__.py\", line 395, in backward\n    _engine_run_backward(\n  File \"<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Lib\\site-packages\\torch\\autograd\\graph.py\", line 1072, in _engine_run_backward\n    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndexError: select(): index -1 out of range for tensor of size [0] at dimension 0\n",
+          "launcher": {
+            "command": [
+              "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Scripts\\python.exe",
+              "<PROJECT_ROOT>\\scripts\\check_isolated_xpu.py",
+              "--worker",
+              "embedding-native-4",
+              "--label",
+              "A"
+            ],
+            "returncode": 1,
+            "timeout": false,
+            "wall_seconds": 22.130473500001244
+          },
+          "path": "work\\accelerator-envs\\ab-20261125\\A\\embedding-native-4\\result.json",
+          "sha256": "5408ab9277872ab5926df532cab28e65e72f20813e304facd42010b838bafaf9",
+          "console_sha256": "19eb92c218b26e0f5812d255e307c52d4e9b6dbe99893b982f623cb3768816b8"
+        },
+        {
+          "label": "A",
+          "case": "embedding-select-4",
+          "status": "passed",
+          "steps": [
+            {
+              "stage": "import",
+              "seconds": 0.0004243000294081867,
+              "memory": {
+                "rss": 25964544,
+                "peak_rss": 25964544
+              }
+            },
+            {
+              "stage": "xpu_initialize",
+              "seconds": 2.539038699993398,
+              "memory": {
+                "rss": 294256640,
+                "peak_rss": 294256640
+              }
+            },
+            {
+              "stage": "xpu_forward",
+              "seconds": 3.9222914000274613,
+              "memory": {
+                "rss": 871501824,
+                "peak_rss": 871501824
+              }
+            },
+            {
+              "stage": "xpu_backward",
+              "seconds": 4.121700200019404,
+              "memory": {
+                "rss": 1268289536,
+                "peak_rss": 1273188352
+              }
+            },
+            {
+              "stage": "complete",
+              "seconds": 4.1472292999969795,
+              "memory": {
+                "rss": 1290579968,
+                "peak_rss": 1290579968
+              }
+            }
+          ],
+          "script_sha256": "77247dc145c12073ce0c550e121cb5e7dcd8ff35bbb1ccc4b485f3b647e0cd94",
+          "optimizer_steps": 0,
+          "python": "3.12.11 (main, Aug  8 2025, 17:05:04) [MSC v.1944 64 bit (AMD64)]",
+          "executable": "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Scripts\\python.exe",
+          "prefix": "<PROJECT_ROOT>\\work\\accelerator-envs\\a",
+          "torch": "2.14.1+xpu",
+          "torch_commit": "5c4886908584029761b579af026dcfb627c84070",
+          "torch_location": "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Lib\\site-packages\\torch\\__init__.py",
+          "driver": [
+            {
+              "name": "Intel(R) Arc(TM) 140V GPU (16GB)",
+              "version": "32.0.101.8626"
+            }
+          ],
+          "packages": {
+            "dpcpp-cpp-rt": "2026.1.0",
+            "filelock": "4.2.4",
+            "fsspec": "2026.9.0",
+            "intel-cmplr-lib-rt": "2026.1.0",
+            "intel-cmplr-lib-ur": "2026.1.0",
+            "intel-cmplr-lic-rt": "2026.1.0",
+            "intel-opencl-rt": "2026.1.0",
+            "intel-openmp": "2026.1.0",
+            "intel-pti": "1.0.1",
+            "intel-sycl-rt": "2026.1.0",
+            "Jinja2": "3.1.6",
+            "MarkupSafe": "3.0.4",
+            "mkl": "2026.1.0",
+            "mpmath": "1.3.0",
+            "networkx": "3.7",
+            "onemkl-license": "2026.1.0",
+            "onemkl-sycl-blas": "2026.1.0",
+            "onemkl-sycl-dft": "2026.1.0",
+            "onemkl-sycl-lapack": "2026.1.0",
+            "onemkl-sycl-rng": "2026.1.0",
+            "onemkl-sycl-sparse": "2026.1.0",
+            "pyelftools": "0.33",
+            "setuptools": "84.2.1",
+            "sympy": "1.14.0",
+            "tbb": "2023.1.0",
+            "tcmlib": "1.5.0",
+            "torch": "2.14.1+xpu",
+            "triton-xpu": "3.8.0",
+            "typing_extensions": "4.16.0",
+            "umf": "1.1.0"
+          },
+          "environment": {
+            "VIRTUAL_ENV": "<PROJECT_ROOT>\\work\\accelerator-envs\\a",
+            "PYTHONPATH": "",
+            "PYTHONNOUSERSITE": "1",
+            "SYCL_CACHE_DIR": "<PROJECT_ROOT>\\work\\accelerator-envs\\ab-20261125\\A\\sycl-cache",
+            "ONEAPI_ROOT": null,
+            "ONEAPI_DEVICE_SELECTOR": null,
+            "SYCL_DEVICE_FILTER": null
+          },
+          "device": "Intel(R) Arc(TM) 140V GPU (16GB)",
+          "device_properties": "_XpuDeviceProperties(name='Intel(R) Arc(TM) 140V GPU (16GB)', platform_name='Intel(R) oneAPI Unified Runtime over Level-Zero V2', type='gpu', device_id=0x64A0, uuid=8680a064-0400-0000-0002-000000000000, driver_version='1.14.37111', total_memory=16838MB, local_mem_size=128KB, last_level_cache_size=8192KB, max_compute_units=64, memory_clock_rate=0MHz, memory_bus_width=64-bit, gpu_eu_count=64, gpu_subslice_count=8, max_work_group_size=1024, max_num_sub_groups=64, sub_group_sizes=[16 32], has_fp16=1, has_fp64=1, has_atomic64=1, is_integrated_gpu=1)",
+          "loaded_modules": [
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\sycl9.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\ur_loader.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\ur_adapter_opencl.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\ur_adapter_level_zero.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\ur_adapter_level_zero_v2.dll",
+            "C:\\WINDOWS\\SYSTEM32\\ze_loader.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Lib\\site-packages\\torch\\lib\\torch_xpu.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\mkl_sycl_dft.6.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\mkl_sycl_lapack.6.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\mkl_sycl_blas.6.dll",
+            "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_47da1e1f7c9fcebf\\ze_intel_gpu64.dll",
+            "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_47da1e1f7c9fcebf\\igc64.dll"
+          ],
+          "cpu_formula": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 0.0,
+            "atol": 3e-05,
+            "rtol": 0.0003
+          },
+          "input": {
+            "weight_shape": [
+              3,
+              4
+            ],
+            "indices": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "gradient": "arange/(9*width)"
+          },
+          "forward": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 0.0,
+            "atol": 2e-05,
+            "rtol": 0.0002
+          },
+          "backward": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 0.0,
+            "atol": 3e-05,
+            "rtol": 0.0003
+          },
+          "xpu_formula": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 0.0,
+            "atol": 3e-05,
+            "rtol": 0.0003
+          },
+          "xpu_memory": {
+            "allocated": 1536,
+            "reserved": 2097152,
+            "peak_allocated": 2560
+          },
+          "launcher": {
+            "command": [
+              "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Scripts\\python.exe",
+              "<PROJECT_ROOT>\\scripts\\check_isolated_xpu.py",
+              "--worker",
+              "embedding-select-4",
+              "--label",
+              "A"
+            ],
+            "returncode": 0,
+            "timeout": false,
+            "wall_seconds": 5.013657300034538
+          },
+          "path": "work\\accelerator-envs\\ab-20261125\\A\\embedding-select-4\\result.json",
+          "sha256": "558c90541ee6edb8a676a08246b03ba1934c0b15c9c2ba5d3fecd84b1a0dc42e",
+          "console_sha256": "2adf451e3e2fd50d63e1eab95a22bab907cad826ee3d15edaf85df4ae6987a3b"
+        },
+        {
+          "label": "A",
+          "case": "embedding-native-32",
+          "status": "runtime_error",
+          "steps": [
+            {
+              "stage": "import",
+              "seconds": 0.0005582000012509525,
+              "memory": {
+                "rss": 25735168,
+                "peak_rss": 25735168
+              }
+            },
+            {
+              "stage": "xpu_initialize",
+              "seconds": 2.9798181999940425,
+              "memory": {
+                "rss": 292671488,
+                "peak_rss": 292671488
+              }
+            },
+            {
+              "stage": "xpu_forward",
+              "seconds": 4.544854399980977,
+              "memory": {
+                "rss": 872710144,
+                "peak_rss": 872710144
+              }
+            },
+            {
+              "stage": "xpu_backward",
+              "seconds": 4.746996300003957,
+              "memory": {
+                "rss": 1269014528,
+                "peak_rss": 1273888768
+              }
+            }
+          ],
+          "script_sha256": "77247dc145c12073ce0c550e121cb5e7dcd8ff35bbb1ccc4b485f3b647e0cd94",
+          "optimizer_steps": 0,
+          "python": "3.12.11 (main, Aug  8 2025, 17:05:04) [MSC v.1944 64 bit (AMD64)]",
+          "executable": "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Scripts\\python.exe",
+          "prefix": "<PROJECT_ROOT>\\work\\accelerator-envs\\a",
+          "torch": "2.14.1+xpu",
+          "torch_commit": "5c4886908584029761b579af026dcfb627c84070",
+          "torch_location": "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Lib\\site-packages\\torch\\__init__.py",
+          "driver": [
+            {
+              "name": "Intel(R) Arc(TM) 140V GPU (16GB)",
+              "version": "32.0.101.8626"
+            }
+          ],
+          "packages": {
+            "dpcpp-cpp-rt": "2026.1.0",
+            "filelock": "4.2.4",
+            "fsspec": "2026.9.0",
+            "intel-cmplr-lib-rt": "2026.1.0",
+            "intel-cmplr-lib-ur": "2026.1.0",
+            "intel-cmplr-lic-rt": "2026.1.0",
+            "intel-opencl-rt": "2026.1.0",
+            "intel-openmp": "2026.1.0",
+            "intel-pti": "1.0.1",
+            "intel-sycl-rt": "2026.1.0",
+            "Jinja2": "3.1.6",
+            "MarkupSafe": "3.0.4",
+            "mkl": "2026.1.0",
+            "mpmath": "1.3.0",
+            "networkx": "3.7",
+            "onemkl-license": "2026.1.0",
+            "onemkl-sycl-blas": "2026.1.0",
+            "onemkl-sycl-dft": "2026.1.0",
+            "onemkl-sycl-lapack": "2026.1.0",
+            "onemkl-sycl-rng": "2026.1.0",
+            "onemkl-sycl-sparse": "2026.1.0",
+            "pyelftools": "0.33",
+            "setuptools": "84.2.1",
+            "sympy": "1.14.0",
+            "tbb": "2023.1.0",
+            "tcmlib": "1.5.0",
+            "torch": "2.14.1+xpu",
+            "triton-xpu": "3.8.0",
+            "typing_extensions": "4.16.0",
+            "umf": "1.1.0"
+          },
+          "environment": {
+            "VIRTUAL_ENV": "<PROJECT_ROOT>\\work\\accelerator-envs\\a",
+            "PYTHONPATH": "",
+            "PYTHONNOUSERSITE": "1",
+            "SYCL_CACHE_DIR": "<PROJECT_ROOT>\\work\\accelerator-envs\\ab-20261125\\A\\sycl-cache",
+            "ONEAPI_ROOT": null,
+            "ONEAPI_DEVICE_SELECTOR": null,
+            "SYCL_DEVICE_FILTER": null
+          },
+          "device": "Intel(R) Arc(TM) 140V GPU (16GB)",
+          "device_properties": "_XpuDeviceProperties(name='Intel(R) Arc(TM) 140V GPU (16GB)', platform_name='Intel(R) oneAPI Unified Runtime over Level-Zero V2', type='gpu', device_id=0x64A0, uuid=8680a064-0400-0000-0002-000000000000, driver_version='1.14.37111', total_memory=16838MB, local_mem_size=128KB, last_level_cache_size=8192KB, max_compute_units=64, memory_clock_rate=0MHz, memory_bus_width=64-bit, gpu_eu_count=64, gpu_subslice_count=8, max_work_group_size=1024, max_num_sub_groups=64, sub_group_sizes=[16 32], has_fp16=1, has_fp64=1, has_atomic64=1, is_integrated_gpu=1)",
+          "loaded_modules": [
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\sycl9.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\ur_loader.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\ur_adapter_opencl.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\ur_adapter_level_zero.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\ur_adapter_level_zero_v2.dll",
+            "C:\\WINDOWS\\SYSTEM32\\ze_loader.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Lib\\site-packages\\torch\\lib\\torch_xpu.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\mkl_sycl_dft.6.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\mkl_sycl_lapack.6.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\mkl_sycl_blas.6.dll",
+            "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_47da1e1f7c9fcebf\\ze_intel_gpu64.dll",
+            "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_47da1e1f7c9fcebf\\igc64.dll"
+          ],
+          "cpu_formula": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 0.0,
+            "atol": 3e-05,
+            "rtol": 0.0003
+          },
+          "input": {
+            "weight_shape": [
+              11,
+              32
+            ],
+            "indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "gradient": "arange/(9*width)"
+          },
+          "forward": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 0.0,
+            "atol": 2e-05,
+            "rtol": 0.0002
+          },
+          "failed_stage": "xpu_backward",
+          "error_type": "IndexError",
+          "error": "select(): index -1 out of range for tensor of size [0] at dimension 0",
+          "traceback": "Traceback (most recent call last):\n  File \"<PROJECT_ROOT>\\scripts\\check_isolated_xpu.py\", line 115, in worker\n    mark('xpu_backward');b.backward(grad.to('xpu'));torch.xpu.synchronize()\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Lib\\site-packages\\torch\\_tensor.py\", line 623, in backward\n    torch.autograd.backward(\n  File \"<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Lib\\site-packages\\torch\\autograd\\__init__.py\", line 395, in backward\n    _engine_run_backward(\n  File \"<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Lib\\site-packages\\torch\\autograd\\graph.py\", line 1072, in _engine_run_backward\n    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndexError: select(): index -1 out of range for tensor of size [0] at dimension 0\n",
+          "launcher": {
+            "command": [
+              "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Scripts\\python.exe",
+              "<PROJECT_ROOT>\\scripts\\check_isolated_xpu.py",
+              "--worker",
+              "embedding-native-32",
+              "--label",
+              "A"
+            ],
+            "returncode": 1,
+            "timeout": false,
+            "wall_seconds": 5.7276182000059634
+          },
+          "path": "work\\accelerator-envs\\ab-20261125\\A\\embedding-native-32\\result.json",
+          "sha256": "693a10342127f7f49518a067d1df3eddcc94738b540bc50d14f15e2ef9a7f61f",
+          "console_sha256": "19eb92c218b26e0f5812d255e307c52d4e9b6dbe99893b982f623cb3768816b8"
+        },
+        {
+          "label": "A",
+          "case": "embedding-select-32",
+          "status": "passed",
+          "steps": [
+            {
+              "stage": "import",
+              "seconds": 0.0007551999879069626,
+              "memory": {
+                "rss": 25964544,
+                "peak_rss": 25964544
+              }
+            },
+            {
+              "stage": "xpu_initialize",
+              "seconds": 2.8053229000070132,
+              "memory": {
+                "rss": 292069376,
+                "peak_rss": 293511168
+              }
+            },
+            {
+              "stage": "xpu_forward",
+              "seconds": 4.294879699999001,
+              "memory": {
+                "rss": 871841792,
+                "peak_rss": 871841792
+              }
+            },
+            {
+              "stage": "xpu_backward",
+              "seconds": 4.509602600010112,
+              "memory": {
+                "rss": 1268244480,
+                "peak_rss": 1273126912
+              }
+            },
+            {
+              "stage": "complete",
+              "seconds": 4.523765399993863,
+              "memory": {
+                "rss": 1290665984,
+                "peak_rss": 1290665984
+              }
+            }
+          ],
+          "script_sha256": "77247dc145c12073ce0c550e121cb5e7dcd8ff35bbb1ccc4b485f3b647e0cd94",
+          "optimizer_steps": 0,
+          "python": "3.12.11 (main, Aug  8 2025, 17:05:04) [MSC v.1944 64 bit (AMD64)]",
+          "executable": "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Scripts\\python.exe",
+          "prefix": "<PROJECT_ROOT>\\work\\accelerator-envs\\a",
+          "torch": "2.14.1+xpu",
+          "torch_commit": "5c4886908584029761b579af026dcfb627c84070",
+          "torch_location": "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Lib\\site-packages\\torch\\__init__.py",
+          "driver": [
+            {
+              "name": "Intel(R) Arc(TM) 140V GPU (16GB)",
+              "version": "32.0.101.8626"
+            }
+          ],
+          "packages": {
+            "dpcpp-cpp-rt": "2026.1.0",
+            "filelock": "4.2.4",
+            "fsspec": "2026.9.0",
+            "intel-cmplr-lib-rt": "2026.1.0",
+            "intel-cmplr-lib-ur": "2026.1.0",
+            "intel-cmplr-lic-rt": "2026.1.0",
+            "intel-opencl-rt": "2026.1.0",
+            "intel-openmp": "2026.1.0",
+            "intel-pti": "1.0.1",
+            "intel-sycl-rt": "2026.1.0",
+            "Jinja2": "3.1.6",
+            "MarkupSafe": "3.0.4",
+            "mkl": "2026.1.0",
+            "mpmath": "1.3.0",
+            "networkx": "3.7",
+            "onemkl-license": "2026.1.0",
+            "onemkl-sycl-blas": "2026.1.0",
+            "onemkl-sycl-dft": "2026.1.0",
+            "onemkl-sycl-lapack": "2026.1.0",
+            "onemkl-sycl-rng": "2026.1.0",
+            "onemkl-sycl-sparse": "2026.1.0",
+            "pyelftools": "0.33",
+            "setuptools": "84.2.1",
+            "sympy": "1.14.0",
+            "tbb": "2023.1.0",
+            "tcmlib": "1.5.0",
+            "torch": "2.14.1+xpu",
+            "triton-xpu": "3.8.0",
+            "typing_extensions": "4.16.0",
+            "umf": "1.1.0"
+          },
+          "environment": {
+            "VIRTUAL_ENV": "<PROJECT_ROOT>\\work\\accelerator-envs\\a",
+            "PYTHONPATH": "",
+            "PYTHONNOUSERSITE": "1",
+            "SYCL_CACHE_DIR": "<PROJECT_ROOT>\\work\\accelerator-envs\\ab-20261125\\A\\sycl-cache",
+            "ONEAPI_ROOT": null,
+            "ONEAPI_DEVICE_SELECTOR": null,
+            "SYCL_DEVICE_FILTER": null
+          },
+          "device": "Intel(R) Arc(TM) 140V GPU (16GB)",
+          "device_properties": "_XpuDeviceProperties(name='Intel(R) Arc(TM) 140V GPU (16GB)', platform_name='Intel(R) oneAPI Unified Runtime over Level-Zero V2', type='gpu', device_id=0x64A0, uuid=8680a064-0400-0000-0002-000000000000, driver_version='1.14.37111', total_memory=16838MB, local_mem_size=128KB, last_level_cache_size=8192KB, max_compute_units=64, memory_clock_rate=0MHz, memory_bus_width=64-bit, gpu_eu_count=64, gpu_subslice_count=8, max_work_group_size=1024, max_num_sub_groups=64, sub_group_sizes=[16 32], has_fp16=1, has_fp64=1, has_atomic64=1, is_integrated_gpu=1)",
+          "loaded_modules": [
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\sycl9.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\ur_loader.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\ur_adapter_opencl.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\ur_adapter_level_zero.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\ur_adapter_level_zero_v2.dll",
+            "C:\\WINDOWS\\SYSTEM32\\ze_loader.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Lib\\site-packages\\torch\\lib\\torch_xpu.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\mkl_sycl_dft.6.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\mkl_sycl_lapack.6.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\mkl_sycl_blas.6.dll",
+            "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_47da1e1f7c9fcebf\\ze_intel_gpu64.dll",
+            "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_47da1e1f7c9fcebf\\igc64.dll"
+          ],
+          "cpu_formula": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 0.0,
+            "atol": 3e-05,
+            "rtol": 0.0003
+          },
+          "input": {
+            "weight_shape": [
+              11,
+              32
+            ],
+            "indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "gradient": "arange/(9*width)"
+          },
+          "forward": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 0.0,
+            "atol": 2e-05,
+            "rtol": 0.0002
+          },
+          "backward": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 0.0,
+            "atol": 3e-05,
+            "rtol": 0.0003
+          },
+          "xpu_formula": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 0.0,
+            "atol": 3e-05,
+            "rtol": 0.0003
+          },
+          "xpu_memory": {
+            "allocated": 4608,
+            "reserved": 2097152,
+            "peak_allocated": 6656
+          },
+          "launcher": {
+            "command": [
+              "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Scripts\\python.exe",
+              "<PROJECT_ROOT>\\scripts\\check_isolated_xpu.py",
+              "--worker",
+              "embedding-select-32",
+              "--label",
+              "A"
+            ],
+            "returncode": 0,
+            "timeout": false,
+            "wall_seconds": 5.393147599999793
+          },
+          "path": "work\\accelerator-envs\\ab-20261125\\A\\embedding-select-32\\result.json",
+          "sha256": "1257799021da93d9917acf2a0b8cb5adee45872dcb65dd0905b92bb89b6fc908",
+          "console_sha256": "2adf451e3e2fd50d63e1eab95a22bab907cad826ee3d15edaf85df4ae6987a3b"
+        },
+        {
+          "label": "A",
+          "case": "softmax-9",
+          "status": "passed",
+          "steps": [
+            {
+              "stage": "import",
+              "seconds": 0.0006361000123433769,
+              "memory": {
+                "rss": 25837568,
+                "peak_rss": 25837568
+              }
+            },
+            {
+              "stage": "xpu_initialize",
+              "seconds": 2.8642474999651313,
+              "memory": {
+                "rss": 292790272,
+                "peak_rss": 292892672
+              }
+            },
+            {
+              "stage": "xpu_forward",
+              "seconds": 4.487266200012527,
+              "memory": {
+                "rss": 872972288,
+                "peak_rss": 872972288
+              }
+            },
+            {
+              "stage": "xpu_backward",
+              "seconds": 4.527192800014745,
+              "memory": {
+                "rss": 917516288,
+                "peak_rss": 917516288
+              }
+            },
+            {
+              "stage": "complete",
+              "seconds": 4.533832399989478,
+              "memory": {
+                "rss": 917680128,
+                "peak_rss": 917680128
+              }
+            }
+          ],
+          "script_sha256": "77247dc145c12073ce0c550e121cb5e7dcd8ff35bbb1ccc4b485f3b647e0cd94",
+          "optimizer_steps": 0,
+          "python": "3.12.11 (main, Aug  8 2025, 17:05:04) [MSC v.1944 64 bit (AMD64)]",
+          "executable": "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Scripts\\python.exe",
+          "prefix": "<PROJECT_ROOT>\\work\\accelerator-envs\\a",
+          "torch": "2.14.1+xpu",
+          "torch_commit": "5c4886908584029761b579af026dcfb627c84070",
+          "torch_location": "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Lib\\site-packages\\torch\\__init__.py",
+          "driver": [
+            {
+              "name": "Intel(R) Arc(TM) 140V GPU (16GB)",
+              "version": "32.0.101.8626"
+            }
+          ],
+          "packages": {
+            "dpcpp-cpp-rt": "2026.1.0",
+            "filelock": "4.2.4",
+            "fsspec": "2026.9.0",
+            "intel-cmplr-lib-rt": "2026.1.0",
+            "intel-cmplr-lib-ur": "2026.1.0",
+            "intel-cmplr-lic-rt": "2026.1.0",
+            "intel-opencl-rt": "2026.1.0",
+            "intel-openmp": "2026.1.0",
+            "intel-pti": "1.0.1",
+            "intel-sycl-rt": "2026.1.0",
+            "Jinja2": "3.1.6",
+            "MarkupSafe": "3.0.4",
+            "mkl": "2026.1.0",
+            "mpmath": "1.3.0",
+            "networkx": "3.7",
+            "onemkl-license": "2026.1.0",
+            "onemkl-sycl-blas": "2026.1.0",
+            "onemkl-sycl-dft": "2026.1.0",
+            "onemkl-sycl-lapack": "2026.1.0",
+            "onemkl-sycl-rng": "2026.1.0",
+            "onemkl-sycl-sparse": "2026.1.0",
+            "pyelftools": "0.33",
+            "setuptools": "84.2.1",
+            "sympy": "1.14.0",
+            "tbb": "2023.1.0",
+            "tcmlib": "1.5.0",
+            "torch": "2.14.1+xpu",
+            "triton-xpu": "3.8.0",
+            "typing_extensions": "4.16.0",
+            "umf": "1.1.0"
+          },
+          "environment": {
+            "VIRTUAL_ENV": "<PROJECT_ROOT>\\work\\accelerator-envs\\a",
+            "PYTHONPATH": "",
+            "PYTHONNOUSERSITE": "1",
+            "SYCL_CACHE_DIR": "<PROJECT_ROOT>\\work\\accelerator-envs\\ab-20261125\\A\\sycl-cache",
+            "ONEAPI_ROOT": null,
+            "ONEAPI_DEVICE_SELECTOR": null,
+            "SYCL_DEVICE_FILTER": null
+          },
+          "device": "Intel(R) Arc(TM) 140V GPU (16GB)",
+          "device_properties": "_XpuDeviceProperties(name='Intel(R) Arc(TM) 140V GPU (16GB)', platform_name='Intel(R) oneAPI Unified Runtime over Level-Zero V2', type='gpu', device_id=0x64A0, uuid=8680a064-0400-0000-0002-000000000000, driver_version='1.14.37111', total_memory=16838MB, local_mem_size=128KB, last_level_cache_size=8192KB, max_compute_units=64, memory_clock_rate=0MHz, memory_bus_width=64-bit, gpu_eu_count=64, gpu_subslice_count=8, max_work_group_size=1024, max_num_sub_groups=64, sub_group_sizes=[16 32], has_fp16=1, has_fp64=1, has_atomic64=1, is_integrated_gpu=1)",
+          "loaded_modules": [
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\sycl9.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\ur_loader.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\ur_adapter_opencl.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\ur_adapter_level_zero.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\ur_adapter_level_zero_v2.dll",
+            "C:\\WINDOWS\\SYSTEM32\\ze_loader.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Lib\\site-packages\\torch\\lib\\torch_xpu.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\mkl_sycl_dft.6.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\mkl_sycl_lapack.6.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\mkl_sycl_blas.6.dll",
+            "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_47da1e1f7c9fcebf\\ze_intel_gpu64.dll",
+            "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_47da1e1f7c9fcebf\\igc64.dll"
+          ],
+          "input": {
+            "shape": [
+              2,
+              4,
+              9,
+              9
+            ],
+            "seed": 537,
+            "dtype": "float32",
+            "byteorder": "little",
+            "mask": "batch0 keys[length//2:] = -inf",
+            "scores": {
+              "file": "9-scores.bin",
+              "bytes": 2592,
+              "sha256": "a205dfe475ff3983a3fcbc08afb7d20d77b91bdcaf5051b40508bbe5b29b94c2"
+            },
+            "gradient": {
+              "file": "9-gradient.bin",
+              "bytes": 2592,
+              "sha256": "7778cf05f88eb17d7da1cca7f7a86f5006e55b13f4afd55accd664260a6fe90a"
+            }
+          },
+          "cpu_formula": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 0.0,
+            "atol": 3e-05,
+            "rtol": 0.0003
+          },
+          "forward": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 5.960464477539063e-08,
+            "atol": 2e-05,
+            "rtol": 0.0002
+          },
+          "backward": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 1.043081283569336e-07,
+            "atol": 3e-05,
+            "rtol": 0.0003
+          },
+          "xpu_formula": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 1.043081283569336e-07,
+            "atol": 3e-05,
+            "rtol": 0.0003
+          },
+          "xpu_memory": {
+            "allocated": 9216,
+            "reserved": 2097152,
+            "peak_allocated": 12288
+          },
+          "launcher": {
+            "command": [
+              "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Scripts\\python.exe",
+              "<PROJECT_ROOT>\\scripts\\check_isolated_xpu.py",
+              "--worker",
+              "softmax-9",
+              "--label",
+              "A"
+            ],
+            "returncode": 0,
+            "timeout": false,
+            "wall_seconds": 5.444200299971271
+          },
+          "path": "work\\accelerator-envs\\ab-20261125\\A\\softmax-9\\result.json",
+          "sha256": "9f88a3513a594f3cc9d4752dbca057b7284f5d1f6b34101584cb049933de3ade",
+          "console_sha256": "2adf451e3e2fd50d63e1eab95a22bab907cad826ee3d15edaf85df4ae6987a3b"
+        },
+        {
+          "label": "A",
+          "case": "softmax-323",
+          "status": "numerical_mismatch",
+          "steps": [
+            {
+              "stage": "import",
+              "seconds": 0.0005722999921999872,
+              "memory": {
+                "rss": 25636864,
+                "peak_rss": 25636864
+              }
+            },
+            {
+              "stage": "xpu_initialize",
+              "seconds": 2.7514208999928087,
+              "memory": {
+                "rss": 294555648,
+                "peak_rss": 294555648
+              }
+            },
+            {
+              "stage": "xpu_forward",
+              "seconds": 4.399993800034281,
+              "memory": {
+                "rss": 912519168,
+                "peak_rss": 912519168
+              }
+            },
+            {
+              "stage": "xpu_backward",
+              "seconds": 4.438848200021312,
+              "memory": {
+                "rss": 967254016,
+                "peak_rss": 967254016
+              }
+            },
+            {
+              "stage": "complete",
+              "seconds": 4.4743133000447415,
+              "memory": {
+                "rss": 972365824,
+                "peak_rss": 972365824
+              }
+            }
+          ],
+          "script_sha256": "77247dc145c12073ce0c550e121cb5e7dcd8ff35bbb1ccc4b485f3b647e0cd94",
+          "optimizer_steps": 0,
+          "python": "3.12.11 (main, Aug  8 2025, 17:05:04) [MSC v.1944 64 bit (AMD64)]",
+          "executable": "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Scripts\\python.exe",
+          "prefix": "<PROJECT_ROOT>\\work\\accelerator-envs\\a",
+          "torch": "2.14.1+xpu",
+          "torch_commit": "5c4886908584029761b579af026dcfb627c84070",
+          "torch_location": "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Lib\\site-packages\\torch\\__init__.py",
+          "driver": [
+            {
+              "name": "Intel(R) Arc(TM) 140V GPU (16GB)",
+              "version": "32.0.101.8626"
+            }
+          ],
+          "packages": {
+            "dpcpp-cpp-rt": "2026.1.0",
+            "filelock": "4.2.4",
+            "fsspec": "2026.9.0",
+            "intel-cmplr-lib-rt": "2026.1.0",
+            "intel-cmplr-lib-ur": "2026.1.0",
+            "intel-cmplr-lic-rt": "2026.1.0",
+            "intel-opencl-rt": "2026.1.0",
+            "intel-openmp": "2026.1.0",
+            "intel-pti": "1.0.1",
+            "intel-sycl-rt": "2026.1.0",
+            "Jinja2": "3.1.6",
+            "MarkupSafe": "3.0.4",
+            "mkl": "2026.1.0",
+            "mpmath": "1.3.0",
+            "networkx": "3.7",
+            "onemkl-license": "2026.1.0",
+            "onemkl-sycl-blas": "2026.1.0",
+            "onemkl-sycl-dft": "2026.1.0",
+            "onemkl-sycl-lapack": "2026.1.0",
+            "onemkl-sycl-rng": "2026.1.0",
+            "onemkl-sycl-sparse": "2026.1.0",
+            "pyelftools": "0.33",
+            "setuptools": "84.2.1",
+            "sympy": "1.14.0",
+            "tbb": "2023.1.0",
+            "tcmlib": "1.5.0",
+            "torch": "2.14.1+xpu",
+            "triton-xpu": "3.8.0",
+            "typing_extensions": "4.16.0",
+            "umf": "1.1.0"
+          },
+          "environment": {
+            "VIRTUAL_ENV": "<PROJECT_ROOT>\\work\\accelerator-envs\\a",
+            "PYTHONPATH": "",
+            "PYTHONNOUSERSITE": "1",
+            "SYCL_CACHE_DIR": "<PROJECT_ROOT>\\work\\accelerator-envs\\ab-20261125\\A\\sycl-cache",
+            "ONEAPI_ROOT": null,
+            "ONEAPI_DEVICE_SELECTOR": null,
+            "SYCL_DEVICE_FILTER": null
+          },
+          "device": "Intel(R) Arc(TM) 140V GPU (16GB)",
+          "device_properties": "_XpuDeviceProperties(name='Intel(R) Arc(TM) 140V GPU (16GB)', platform_name='Intel(R) oneAPI Unified Runtime over Level-Zero V2', type='gpu', device_id=0x64A0, uuid=8680a064-0400-0000-0002-000000000000, driver_version='1.14.37111', total_memory=16838MB, local_mem_size=128KB, last_level_cache_size=8192KB, max_compute_units=64, memory_clock_rate=0MHz, memory_bus_width=64-bit, gpu_eu_count=64, gpu_subslice_count=8, max_work_group_size=1024, max_num_sub_groups=64, sub_group_sizes=[16 32], has_fp16=1, has_fp64=1, has_atomic64=1, is_integrated_gpu=1)",
+          "loaded_modules": [
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\sycl9.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\ur_loader.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\ur_adapter_opencl.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\ur_adapter_level_zero.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\ur_adapter_level_zero_v2.dll",
+            "C:\\WINDOWS\\SYSTEM32\\ze_loader.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Lib\\site-packages\\torch\\lib\\torch_xpu.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\mkl_sycl_dft.6.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\mkl_sycl_blas.6.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Library\\bin\\mkl_sycl_lapack.6.dll",
+            "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_47da1e1f7c9fcebf\\ze_intel_gpu64.dll",
+            "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_47da1e1f7c9fcebf\\igc64.dll"
+          ],
+          "input": {
+            "shape": [
+              2,
+              4,
+              323,
+              323
+            ],
+            "seed": 537,
+            "dtype": "float32",
+            "byteorder": "little",
+            "mask": "batch0 keys[length//2:] = -inf",
+            "scores": {
+              "file": "323-scores.bin",
+              "bytes": 3338528,
+              "sha256": "d1e41cffbc0948b486885876101c14e803f49ab3cf79561c376c684bb8bf67e4"
+            },
+            "gradient": {
+              "file": "323-gradient.bin",
+              "bytes": 3338528,
+              "sha256": "90bb53ee4bb2e04fb840df84e89c493871b882586fedbb4168a90f8bb215f306"
+            }
+          },
+          "cpu_formula": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 2.9802322387695312e-08,
+            "atol": 3e-05,
+            "rtol": 0.0003
+          },
+          "forward": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 2.9802322387695312e-08,
+            "atol": 2e-05,
+            "rtol": 0.0002
+          },
+          "backward": {
+            "passed": false,
+            "finite": true,
+            "max_absolute_error": 0.3032296895980835,
+            "atol": 3e-05,
+            "rtol": 0.0003
+          },
+          "xpu_formula": {
+            "passed": false,
+            "finite": true,
+            "max_absolute_error": 0.3032296895980835,
+            "atol": 3e-05,
+            "rtol": 0.0003
+          },
+          "xpu_memory": {
+            "allocated": 10016256,
+            "reserved": 20971520,
+            "peak_allocated": 13355008
+          },
+          "launcher": {
+            "command": [
+              "<PROJECT_ROOT>\\work\\accelerator-envs\\a\\Scripts\\python.exe",
+              "<PROJECT_ROOT>\\scripts\\check_isolated_xpu.py",
+              "--worker",
+              "softmax-323",
+              "--label",
+              "A"
+            ],
+            "returncode": 1,
+            "timeout": false,
+            "wall_seconds": 5.361770300019998
+          },
+          "path": "work\\accelerator-envs\\ab-20261125\\A\\softmax-323\\result.json",
+          "sha256": "8c19794f4534363cb93f7dcb302dcb815e81934b79294b9c5d0c309dd9951d0c",
+          "console_sha256": "2adf451e3e2fd50d63e1eab95a22bab907cad826ee3d15edaf85df4ae6987a3b"
+        }
+      ],
+      "packages": {
+        "dpcpp-cpp-rt": "2026.1.0",
+        "filelock": "4.2.4",
+        "fsspec": "2026.9.0",
+        "intel-cmplr-lib-rt": "2026.1.0",
+        "intel-cmplr-lib-ur": "2026.1.0",
+        "intel-cmplr-lic-rt": "2026.1.0",
+        "intel-opencl-rt": "2026.1.0",
+        "intel-openmp": "2026.1.0",
+        "intel-pti": "1.0.1",
+        "intel-sycl-rt": "2026.1.0",
+        "Jinja2": "3.1.6",
+        "MarkupSafe": "3.0.4",
+        "mkl": "2026.1.0",
+        "mpmath": "1.3.0",
+        "networkx": "3.7",
+        "onemkl-license": "2026.1.0",
+        "onemkl-sycl-blas": "2026.1.0",
+        "onemkl-sycl-dft": "2026.1.0",
+        "onemkl-sycl-lapack": "2026.1.0",
+        "onemkl-sycl-rng": "2026.1.0",
+        "onemkl-sycl-sparse": "2026.1.0",
+        "pyelftools": "0.33",
+        "setuptools": "84.2.1",
+        "sympy": "1.14.0",
+        "tbb": "2023.1.0",
+        "tcmlib": "1.5.0",
+        "torch": "2.14.1+xpu",
+        "triton-xpu": "3.8.0",
+        "typing_extensions": "4.16.0",
+        "umf": "1.1.0"
+      },
+      "environment_bytes": 4015349002,
+      "cache_bytes": 3985770044,
+      "requirements": "config\\diagnostics\\xpu-ab-20261125\\A-requirements.txt",
+      "requirements_sha256": "a4a8451b79c8bc005bc0aa9d4999628e673615dd9c162ebec3f52217654adde1",
+      "total_probe_process_seconds": 49.07086720003281
+    },
+    "B": {
+      "cases": [
+        {
+          "label": "B",
+          "case": "embedding-native-4",
+          "status": "passed",
+          "steps": [
+            {
+              "stage": "import",
+              "seconds": 0.00041179999243468046,
+              "memory": {
+                "rss": 26087424,
+                "peak_rss": 26087424
+              }
+            },
+            {
+              "stage": "xpu_initialize",
+              "seconds": 9.879564800008666,
+              "memory": {
+                "rss": 472129536,
+                "peak_rss": 472129536
+              }
+            },
+            {
+              "stage": "xpu_forward",
+              "seconds": 15.78334810002707,
+              "memory": {
+                "rss": 878313472,
+                "peak_rss": 878313472
+              }
+            },
+            {
+              "stage": "xpu_backward",
+              "seconds": 16.00338459998602,
+              "memory": {
+                "rss": 1369735168,
+                "peak_rss": 1383206912
+              }
+            },
+            {
+              "stage": "complete",
+              "seconds": 16.063759899989236,
+              "memory": {
+                "rss": 1474682880,
+                "peak_rss": 1474682880
+              }
+            }
+          ],
+          "script_sha256": "77247dc145c12073ce0c550e121cb5e7dcd8ff35bbb1ccc4b485f3b647e0cd94",
+          "optimizer_steps": 0,
+          "python": "3.12.11 (main, Aug  8 2025, 17:05:04) [MSC v.1944 64 bit (AMD64)]",
+          "executable": "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Scripts\\python.exe",
+          "prefix": "<PROJECT_ROOT>\\work\\accelerator-envs\\b",
+          "torch": "2.11.0+xpu",
+          "torch_commit": "70d99e998b4955e0049d13a98d77ae1b14db1f45",
+          "torch_location": "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Lib\\site-packages\\torch\\__init__.py",
+          "driver": [
+            {
+              "name": "Intel(R) Arc(TM) 140V GPU (16GB)",
+              "version": "32.0.101.8626"
+            }
+          ],
+          "packages": {
+            "dpcpp-cpp-rt": "2025.3.2",
+            "filelock": "4.2.4",
+            "fsspec": "2026.9.0",
+            "intel-cmplr-lib-rt": "2025.3.2",
+            "intel-cmplr-lib-ur": "2025.3.2",
+            "intel-cmplr-lic-rt": "2025.3.2",
+            "intel-opencl-rt": "2025.3.2",
+            "intel-openmp": "2025.3.2",
+            "intel-pti": "0.16.0",
+            "intel-sycl-rt": "2025.3.2",
+            "Jinja2": "3.1.6",
+            "MarkupSafe": "3.0.3",
+            "mkl": "2025.3.1",
+            "mpmath": "1.3.0",
+            "networkx": "3.7",
+            "onemkl-license": "2025.3.1",
+            "onemkl-sycl-blas": "2025.3.1",
+            "onemkl-sycl-dft": "2025.3.1",
+            "onemkl-sycl-lapack": "2025.3.1",
+            "onemkl-sycl-rng": "2025.3.1",
+            "onemkl-sycl-sparse": "2025.3.1",
+            "pyelftools": "0.32",
+            "setuptools": "78.1.0",
+            "sympy": "1.14.0",
+            "tbb": "2022.3.1",
+            "tcmlib": "1.4.1",
+            "torch": "2.11.0+xpu",
+            "triton-xpu": "3.7.0",
+            "typing_extensions": "4.16.0",
+            "umf": "1.0.3"
+          },
+          "environment": {
+            "VIRTUAL_ENV": "<PROJECT_ROOT>\\work\\accelerator-envs\\b",
+            "PYTHONPATH": "",
+            "PYTHONNOUSERSITE": "1",
+            "SYCL_CACHE_DIR": "<PROJECT_ROOT>\\work\\accelerator-envs\\ab-20261125\\B\\sycl-cache",
+            "ONEAPI_ROOT": null,
+            "ONEAPI_DEVICE_SELECTOR": null,
+            "SYCL_DEVICE_FILTER": null
+          },
+          "device": "Intel(R) Arc(TM) 140V GPU (16GB)",
+          "device_properties": "_XpuDeviceProperties(name='Intel(R) Arc(TM) 140V GPU (16GB)', platform_name='Intel(R) oneAPI Unified Runtime over Level-Zero V2', type='gpu', device_id=0x64A0, uuid=8680a064-0400-0000-0002-000000000000, driver_version='1.14.37111', total_memory=16838MB, local_mem_size=128KB, max_compute_units=64, gpu_eu_count=64, gpu_subslice_count=8, max_work_group_size=1024, max_num_sub_groups=64, sub_group_sizes=[16 32], has_fp16=1, has_fp64=1, has_atomic64=1)",
+          "loaded_modules": [
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\sycl8.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\ur_loader.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\ur_adapter_opencl.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\ur_adapter_level_zero.dll",
+            "C:\\WINDOWS\\SYSTEM32\\ze_loader.dll",
+            "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_47da1e1f7c9fcebf\\ze_intel_gpu64.dll",
+            "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_47da1e1f7c9fcebf\\igc64.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\ur_adapter_level_zero_v2.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Lib\\site-packages\\torch\\lib\\torch_xpu.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\mkl_sycl_dft.5.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\mkl_sycl_lapack.5.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\mkl_sycl_blas.5.dll"
+          ],
+          "cpu_formula": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 0.0,
+            "atol": 3e-05,
+            "rtol": 0.0003
+          },
+          "input": {
+            "weight_shape": [
+              3,
+              4
+            ],
+            "indices": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "gradient": "arange/(9*width)"
+          },
+          "forward": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 0.0,
+            "atol": 2e-05,
+            "rtol": 0.0002
+          },
+          "backward": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 0.0,
+            "atol": 3e-05,
+            "rtol": 0.0003
+          },
+          "xpu_formula": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 0.0,
+            "atol": 3e-05,
+            "rtol": 0.0003
+          },
+          "xpu_memory": {
+            "allocated": 1536,
+            "reserved": 2097152,
+            "peak_allocated": 6656
+          },
+          "launcher": {
+            "command": [
+              "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Scripts\\python.exe",
+              "<PROJECT_ROOT>\\scripts\\check_isolated_xpu.py",
+              "--worker",
+              "embedding-native-4",
+              "--label",
+              "B"
+            ],
+            "returncode": 0,
+            "timeout": false,
+            "wall_seconds": 16.654951499949675
+          },
+          "path": "work\\accelerator-envs\\ab-20261125\\B\\embedding-native-4\\result.json",
+          "sha256": "9032a4bb7a671da15d54ba1894dd785aafb25576410222848ada66a060e69226",
+          "console_sha256": "1a187d53e0f82f43f0d0b6f5a8a6a73606b51f37b0cb7b8cec22d9e2a116f43b"
+        },
+        {
+          "label": "B",
+          "case": "embedding-select-4",
+          "status": "passed",
+          "steps": [
+            {
+              "stage": "import",
+              "seconds": 0.00031400000443682075,
+              "memory": {
+                "rss": 25804800,
+                "peak_rss": 25804800
+              }
+            },
+            {
+              "stage": "xpu_initialize",
+              "seconds": 1.7218387000029907,
+              "memory": {
+                "rss": 454041600,
+                "peak_rss": 454041600
+              }
+            },
+            {
+              "stage": "xpu_forward",
+              "seconds": 2.445763600000646,
+              "memory": {
+                "rss": 858787840,
+                "peak_rss": 858787840
+              }
+            },
+            {
+              "stage": "xpu_backward",
+              "seconds": 2.6663526999764144,
+              "memory": {
+                "rss": 1353773056,
+                "peak_rss": 1367244800
+              }
+            },
+            {
+              "stage": "complete",
+              "seconds": 2.6772169999894686,
+              "memory": {
+                "rss": 1374101504,
+                "peak_rss": 1374101504
+              }
+            }
+          ],
+          "script_sha256": "77247dc145c12073ce0c550e121cb5e7dcd8ff35bbb1ccc4b485f3b647e0cd94",
+          "optimizer_steps": 0,
+          "python": "3.12.11 (main, Aug  8 2025, 17:05:04) [MSC v.1944 64 bit (AMD64)]",
+          "executable": "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Scripts\\python.exe",
+          "prefix": "<PROJECT_ROOT>\\work\\accelerator-envs\\b",
+          "torch": "2.11.0+xpu",
+          "torch_commit": "70d99e998b4955e0049d13a98d77ae1b14db1f45",
+          "torch_location": "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Lib\\site-packages\\torch\\__init__.py",
+          "driver": [
+            {
+              "name": "Intel(R) Arc(TM) 140V GPU (16GB)",
+              "version": "32.0.101.8626"
+            }
+          ],
+          "packages": {
+            "dpcpp-cpp-rt": "2025.3.2",
+            "filelock": "4.2.4",
+            "fsspec": "2026.9.0",
+            "intel-cmplr-lib-rt": "2025.3.2",
+            "intel-cmplr-lib-ur": "2025.3.2",
+            "intel-cmplr-lic-rt": "2025.3.2",
+            "intel-opencl-rt": "2025.3.2",
+            "intel-openmp": "2025.3.2",
+            "intel-pti": "0.16.0",
+            "intel-sycl-rt": "2025.3.2",
+            "Jinja2": "3.1.6",
+            "MarkupSafe": "3.0.3",
+            "mkl": "2025.3.1",
+            "mpmath": "1.3.0",
+            "networkx": "3.7",
+            "onemkl-license": "2025.3.1",
+            "onemkl-sycl-blas": "2025.3.1",
+            "onemkl-sycl-dft": "2025.3.1",
+            "onemkl-sycl-lapack": "2025.3.1",
+            "onemkl-sycl-rng": "2025.3.1",
+            "onemkl-sycl-sparse": "2025.3.1",
+            "pyelftools": "0.32",
+            "setuptools": "78.1.0",
+            "sympy": "1.14.0",
+            "tbb": "2022.3.1",
+            "tcmlib": "1.4.1",
+            "torch": "2.11.0+xpu",
+            "triton-xpu": "3.7.0",
+            "typing_extensions": "4.16.0",
+            "umf": "1.0.3"
+          },
+          "environment": {
+            "VIRTUAL_ENV": "<PROJECT_ROOT>\\work\\accelerator-envs\\b",
+            "PYTHONPATH": "",
+            "PYTHONNOUSERSITE": "1",
+            "SYCL_CACHE_DIR": "<PROJECT_ROOT>\\work\\accelerator-envs\\ab-20261125\\B\\sycl-cache",
+            "ONEAPI_ROOT": null,
+            "ONEAPI_DEVICE_SELECTOR": null,
+            "SYCL_DEVICE_FILTER": null
+          },
+          "device": "Intel(R) Arc(TM) 140V GPU (16GB)",
+          "device_properties": "_XpuDeviceProperties(name='Intel(R) Arc(TM) 140V GPU (16GB)', platform_name='Intel(R) oneAPI Unified Runtime over Level-Zero V2', type='gpu', device_id=0x64A0, uuid=8680a064-0400-0000-0002-000000000000, driver_version='1.14.37111', total_memory=16838MB, local_mem_size=128KB, max_compute_units=64, gpu_eu_count=64, gpu_subslice_count=8, max_work_group_size=1024, max_num_sub_groups=64, sub_group_sizes=[16 32], has_fp16=1, has_fp64=1, has_atomic64=1)",
+          "loaded_modules": [
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\sycl8.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\ur_loader.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\ur_adapter_opencl.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\ur_adapter_level_zero.dll",
+            "C:\\WINDOWS\\SYSTEM32\\ze_loader.dll",
+            "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_47da1e1f7c9fcebf\\ze_intel_gpu64.dll",
+            "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_47da1e1f7c9fcebf\\igc64.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\ur_adapter_level_zero_v2.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Lib\\site-packages\\torch\\lib\\torch_xpu.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\mkl_sycl_dft.5.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\mkl_sycl_blas.5.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\mkl_sycl_lapack.5.dll"
+          ],
+          "cpu_formula": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 0.0,
+            "atol": 3e-05,
+            "rtol": 0.0003
+          },
+          "input": {
+            "weight_shape": [
+              3,
+              4
+            ],
+            "indices": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "gradient": "arange/(9*width)"
+          },
+          "forward": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 0.0,
+            "atol": 2e-05,
+            "rtol": 0.0002
+          },
+          "backward": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 0.0,
+            "atol": 3e-05,
+            "rtol": 0.0003
+          },
+          "xpu_formula": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 0.0,
+            "atol": 3e-05,
+            "rtol": 0.0003
+          },
+          "xpu_memory": {
+            "allocated": 1536,
+            "reserved": 2097152,
+            "peak_allocated": 2560
+          },
+          "launcher": {
+            "command": [
+              "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Scripts\\python.exe",
+              "<PROJECT_ROOT>\\scripts\\check_isolated_xpu.py",
+              "--worker",
+              "embedding-select-4",
+              "--label",
+              "B"
+            ],
+            "returncode": 0,
+            "timeout": false,
+            "wall_seconds": 3.2204163999995217
+          },
+          "path": "work\\accelerator-envs\\ab-20261125\\B\\embedding-select-4\\result.json",
+          "sha256": "ba00a1e4638c484ea8d5d5931343ed5314e93bfe7f19fe98e34e6198fa9c6086",
+          "console_sha256": "1a187d53e0f82f43f0d0b6f5a8a6a73606b51f37b0cb7b8cec22d9e2a116f43b"
+        },
+        {
+          "label": "B",
+          "case": "embedding-native-32",
+          "status": "passed",
+          "steps": [
+            {
+              "stage": "import",
+              "seconds": 0.00032950000604614615,
+              "memory": {
+                "rss": 25894912,
+                "peak_rss": 25894912
+              }
+            },
+            {
+              "stage": "xpu_initialize",
+              "seconds": 1.7444466999731958,
+              "memory": {
+                "rss": 454238208,
+                "peak_rss": 454238208
+              }
+            },
+            {
+              "stage": "xpu_forward",
+              "seconds": 2.455423899984453,
+              "memory": {
+                "rss": 858619904,
+                "peak_rss": 858619904
+              }
+            },
+            {
+              "stage": "xpu_backward",
+              "seconds": 2.6728785000159405,
+              "memory": {
+                "rss": 1353396224,
+                "peak_rss": 1366863872
+              }
+            },
+            {
+              "stage": "complete",
+              "seconds": 2.731552399985958,
+              "memory": {
+                "rss": 1458655232,
+                "peak_rss": 1458655232
+              }
+            }
+          ],
+          "script_sha256": "77247dc145c12073ce0c550e121cb5e7dcd8ff35bbb1ccc4b485f3b647e0cd94",
+          "optimizer_steps": 0,
+          "python": "3.12.11 (main, Aug  8 2025, 17:05:04) [MSC v.1944 64 bit (AMD64)]",
+          "executable": "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Scripts\\python.exe",
+          "prefix": "<PROJECT_ROOT>\\work\\accelerator-envs\\b",
+          "torch": "2.11.0+xpu",
+          "torch_commit": "70d99e998b4955e0049d13a98d77ae1b14db1f45",
+          "torch_location": "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Lib\\site-packages\\torch\\__init__.py",
+          "driver": [
+            {
+              "name": "Intel(R) Arc(TM) 140V GPU (16GB)",
+              "version": "32.0.101.8626"
+            }
+          ],
+          "packages": {
+            "dpcpp-cpp-rt": "2025.3.2",
+            "filelock": "4.2.4",
+            "fsspec": "2026.9.0",
+            "intel-cmplr-lib-rt": "2025.3.2",
+            "intel-cmplr-lib-ur": "2025.3.2",
+            "intel-cmplr-lic-rt": "2025.3.2",
+            "intel-opencl-rt": "2025.3.2",
+            "intel-openmp": "2025.3.2",
+            "intel-pti": "0.16.0",
+            "intel-sycl-rt": "2025.3.2",
+            "Jinja2": "3.1.6",
+            "MarkupSafe": "3.0.3",
+            "mkl": "2025.3.1",
+            "mpmath": "1.3.0",
+            "networkx": "3.7",
+            "onemkl-license": "2025.3.1",
+            "onemkl-sycl-blas": "2025.3.1",
+            "onemkl-sycl-dft": "2025.3.1",
+            "onemkl-sycl-lapack": "2025.3.1",
+            "onemkl-sycl-rng": "2025.3.1",
+            "onemkl-sycl-sparse": "2025.3.1",
+            "pyelftools": "0.32",
+            "setuptools": "78.1.0",
+            "sympy": "1.14.0",
+            "tbb": "2022.3.1",
+            "tcmlib": "1.4.1",
+            "torch": "2.11.0+xpu",
+            "triton-xpu": "3.7.0",
+            "typing_extensions": "4.16.0",
+            "umf": "1.0.3"
+          },
+          "environment": {
+            "VIRTUAL_ENV": "<PROJECT_ROOT>\\work\\accelerator-envs\\b",
+            "PYTHONPATH": "",
+            "PYTHONNOUSERSITE": "1",
+            "SYCL_CACHE_DIR": "<PROJECT_ROOT>\\work\\accelerator-envs\\ab-20261125\\B\\sycl-cache",
+            "ONEAPI_ROOT": null,
+            "ONEAPI_DEVICE_SELECTOR": null,
+            "SYCL_DEVICE_FILTER": null
+          },
+          "device": "Intel(R) Arc(TM) 140V GPU (16GB)",
+          "device_properties": "_XpuDeviceProperties(name='Intel(R) Arc(TM) 140V GPU (16GB)', platform_name='Intel(R) oneAPI Unified Runtime over Level-Zero V2', type='gpu', device_id=0x64A0, uuid=8680a064-0400-0000-0002-000000000000, driver_version='1.14.37111', total_memory=16838MB, local_mem_size=128KB, max_compute_units=64, gpu_eu_count=64, gpu_subslice_count=8, max_work_group_size=1024, max_num_sub_groups=64, sub_group_sizes=[16 32], has_fp16=1, has_fp64=1, has_atomic64=1)",
+          "loaded_modules": [
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\sycl8.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\ur_loader.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\ur_adapter_opencl.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\ur_adapter_level_zero.dll",
+            "C:\\WINDOWS\\SYSTEM32\\ze_loader.dll",
+            "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_47da1e1f7c9fcebf\\ze_intel_gpu64.dll",
+            "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_47da1e1f7c9fcebf\\igc64.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\ur_adapter_level_zero_v2.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Lib\\site-packages\\torch\\lib\\torch_xpu.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\mkl_sycl_lapack.5.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\mkl_sycl_dft.5.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\mkl_sycl_blas.5.dll"
+          ],
+          "cpu_formula": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 0.0,
+            "atol": 3e-05,
+            "rtol": 0.0003
+          },
+          "input": {
+            "weight_shape": [
+              11,
+              32
+            ],
+            "indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "gradient": "arange/(9*width)"
+          },
+          "forward": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 0.0,
+            "atol": 2e-05,
+            "rtol": 0.0002
+          },
+          "backward": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 0.0,
+            "atol": 3e-05,
+            "rtol": 0.0003
+          },
+          "xpu_formula": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 0.0,
+            "atol": 3e-05,
+            "rtol": 0.0003
+          },
+          "xpu_memory": {
+            "allocated": 4608,
+            "reserved": 2097152,
+            "peak_allocated": 11264
+          },
+          "launcher": {
+            "command": [
+              "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Scripts\\python.exe",
+              "<PROJECT_ROOT>\\scripts\\check_isolated_xpu.py",
+              "--worker",
+              "embedding-native-32",
+              "--label",
+              "B"
+            ],
+            "returncode": 0,
+            "timeout": false,
+            "wall_seconds": 3.335790499986615
+          },
+          "path": "work\\accelerator-envs\\ab-20261125\\B\\embedding-native-32\\result.json",
+          "sha256": "728b6846c917b247fff251317461a6882203a47a48784026d4a6dd9abb8e83c1",
+          "console_sha256": "1a187d53e0f82f43f0d0b6f5a8a6a73606b51f37b0cb7b8cec22d9e2a116f43b"
+        },
+        {
+          "label": "B",
+          "case": "embedding-select-32",
+          "status": "passed",
+          "steps": [
+            {
+              "stage": "import",
+              "seconds": 0.0003349999897181988,
+              "memory": {
+                "rss": 25960448,
+                "peak_rss": 25960448
+              }
+            },
+            {
+              "stage": "xpu_initialize",
+              "seconds": 1.7119558999547735,
+              "memory": {
+                "rss": 454533120,
+                "peak_rss": 454533120
+              }
+            },
+            {
+              "stage": "xpu_forward",
+              "seconds": 2.4045040999772027,
+              "memory": {
+                "rss": 859234304,
+                "peak_rss": 859234304
+              }
+            },
+            {
+              "stage": "xpu_backward",
+              "seconds": 2.624156199977733,
+              "memory": {
+                "rss": 1353854976,
+                "peak_rss": 1367355392
+              }
+            },
+            {
+              "stage": "complete",
+              "seconds": 2.634878899960313,
+              "memory": {
+                "rss": 1374564352,
+                "peak_rss": 1374564352
+              }
+            }
+          ],
+          "script_sha256": "77247dc145c12073ce0c550e121cb5e7dcd8ff35bbb1ccc4b485f3b647e0cd94",
+          "optimizer_steps": 0,
+          "python": "3.12.11 (main, Aug  8 2025, 17:05:04) [MSC v.1944 64 bit (AMD64)]",
+          "executable": "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Scripts\\python.exe",
+          "prefix": "<PROJECT_ROOT>\\work\\accelerator-envs\\b",
+          "torch": "2.11.0+xpu",
+          "torch_commit": "70d99e998b4955e0049d13a98d77ae1b14db1f45",
+          "torch_location": "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Lib\\site-packages\\torch\\__init__.py",
+          "driver": [
+            {
+              "name": "Intel(R) Arc(TM) 140V GPU (16GB)",
+              "version": "32.0.101.8626"
+            }
+          ],
+          "packages": {
+            "dpcpp-cpp-rt": "2025.3.2",
+            "filelock": "4.2.4",
+            "fsspec": "2026.9.0",
+            "intel-cmplr-lib-rt": "2025.3.2",
+            "intel-cmplr-lib-ur": "2025.3.2",
+            "intel-cmplr-lic-rt": "2025.3.2",
+            "intel-opencl-rt": "2025.3.2",
+            "intel-openmp": "2025.3.2",
+            "intel-pti": "0.16.0",
+            "intel-sycl-rt": "2025.3.2",
+            "Jinja2": "3.1.6",
+            "MarkupSafe": "3.0.3",
+            "mkl": "2025.3.1",
+            "mpmath": "1.3.0",
+            "networkx": "3.7",
+            "onemkl-license": "2025.3.1",
+            "onemkl-sycl-blas": "2025.3.1",
+            "onemkl-sycl-dft": "2025.3.1",
+            "onemkl-sycl-lapack": "2025.3.1",
+            "onemkl-sycl-rng": "2025.3.1",
+            "onemkl-sycl-sparse": "2025.3.1",
+            "pyelftools": "0.32",
+            "setuptools": "78.1.0",
+            "sympy": "1.14.0",
+            "tbb": "2022.3.1",
+            "tcmlib": "1.4.1",
+            "torch": "2.11.0+xpu",
+            "triton-xpu": "3.7.0",
+            "typing_extensions": "4.16.0",
+            "umf": "1.0.3"
+          },
+          "environment": {
+            "VIRTUAL_ENV": "<PROJECT_ROOT>\\work\\accelerator-envs\\b",
+            "PYTHONPATH": "",
+            "PYTHONNOUSERSITE": "1",
+            "SYCL_CACHE_DIR": "<PROJECT_ROOT>\\work\\accelerator-envs\\ab-20261125\\B\\sycl-cache",
+            "ONEAPI_ROOT": null,
+            "ONEAPI_DEVICE_SELECTOR": null,
+            "SYCL_DEVICE_FILTER": null
+          },
+          "device": "Intel(R) Arc(TM) 140V GPU (16GB)",
+          "device_properties": "_XpuDeviceProperties(name='Intel(R) Arc(TM) 140V GPU (16GB)', platform_name='Intel(R) oneAPI Unified Runtime over Level-Zero V2', type='gpu', device_id=0x64A0, uuid=8680a064-0400-0000-0002-000000000000, driver_version='1.14.37111', total_memory=16838MB, local_mem_size=128KB, max_compute_units=64, gpu_eu_count=64, gpu_subslice_count=8, max_work_group_size=1024, max_num_sub_groups=64, sub_group_sizes=[16 32], has_fp16=1, has_fp64=1, has_atomic64=1)",
+          "loaded_modules": [
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\sycl8.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\ur_loader.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\ur_adapter_opencl.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\ur_adapter_level_zero.dll",
+            "C:\\WINDOWS\\SYSTEM32\\ze_loader.dll",
+            "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_47da1e1f7c9fcebf\\ze_intel_gpu64.dll",
+            "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_47da1e1f7c9fcebf\\igc64.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\ur_adapter_level_zero_v2.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Lib\\site-packages\\torch\\lib\\torch_xpu.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\mkl_sycl_blas.5.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\mkl_sycl_dft.5.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\mkl_sycl_lapack.5.dll"
+          ],
+          "cpu_formula": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 0.0,
+            "atol": 3e-05,
+            "rtol": 0.0003
+          },
+          "input": {
+            "weight_shape": [
+              11,
+              32
+            ],
+            "indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "gradient": "arange/(9*width)"
+          },
+          "forward": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 0.0,
+            "atol": 2e-05,
+            "rtol": 0.0002
+          },
+          "backward": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 0.0,
+            "atol": 3e-05,
+            "rtol": 0.0003
+          },
+          "xpu_formula": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 0.0,
+            "atol": 3e-05,
+            "rtol": 0.0003
+          },
+          "xpu_memory": {
+            "allocated": 4608,
+            "reserved": 2097152,
+            "peak_allocated": 6656
+          },
+          "launcher": {
+            "command": [
+              "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Scripts\\python.exe",
+              "<PROJECT_ROOT>\\scripts\\check_isolated_xpu.py",
+              "--worker",
+              "embedding-select-32",
+              "--label",
+              "B"
+            ],
+            "returncode": 0,
+            "timeout": false,
+            "wall_seconds": 3.153077499999199
+          },
+          "path": "work\\accelerator-envs\\ab-20261125\\B\\embedding-select-32\\result.json",
+          "sha256": "3e30f9fcbe4de8de50e572391020ed91bdb5df0b576548f150b816db15e83182",
+          "console_sha256": "1a187d53e0f82f43f0d0b6f5a8a6a73606b51f37b0cb7b8cec22d9e2a116f43b"
+        },
+        {
+          "label": "B",
+          "case": "softmax-9",
+          "status": "passed",
+          "steps": [
+            {
+              "stage": "import",
+              "seconds": 0.000338899961207062,
+              "memory": {
+                "rss": 25886720,
+                "peak_rss": 25886720
+              }
+            },
+            {
+              "stage": "xpu_initialize",
+              "seconds": 2.1695946999825537,
+              "memory": {
+                "rss": 452427776,
+                "peak_rss": 452427776
+              }
+            },
+            {
+              "stage": "xpu_forward",
+              "seconds": 3.047632700006943,
+              "memory": {
+                "rss": 857104384,
+                "peak_rss": 857104384
+              }
+            },
+            {
+              "stage": "xpu_backward",
+              "seconds": 3.0677088999655098,
+              "memory": {
+                "rss": 900689920,
+                "peak_rss": 900689920
+              }
+            },
+            {
+              "stage": "complete",
+              "seconds": 3.0709405000088736,
+              "memory": {
+                "rss": 900898816,
+                "peak_rss": 900898816
+              }
+            }
+          ],
+          "script_sha256": "77247dc145c12073ce0c550e121cb5e7dcd8ff35bbb1ccc4b485f3b647e0cd94",
+          "optimizer_steps": 0,
+          "python": "3.12.11 (main, Aug  8 2025, 17:05:04) [MSC v.1944 64 bit (AMD64)]",
+          "executable": "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Scripts\\python.exe",
+          "prefix": "<PROJECT_ROOT>\\work\\accelerator-envs\\b",
+          "torch": "2.11.0+xpu",
+          "torch_commit": "70d99e998b4955e0049d13a98d77ae1b14db1f45",
+          "torch_location": "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Lib\\site-packages\\torch\\__init__.py",
+          "driver": [
+            {
+              "name": "Intel(R) Arc(TM) 140V GPU (16GB)",
+              "version": "32.0.101.8626"
+            }
+          ],
+          "packages": {
+            "dpcpp-cpp-rt": "2025.3.2",
+            "filelock": "4.2.4",
+            "fsspec": "2026.9.0",
+            "intel-cmplr-lib-rt": "2025.3.2",
+            "intel-cmplr-lib-ur": "2025.3.2",
+            "intel-cmplr-lic-rt": "2025.3.2",
+            "intel-opencl-rt": "2025.3.2",
+            "intel-openmp": "2025.3.2",
+            "intel-pti": "0.16.0",
+            "intel-sycl-rt": "2025.3.2",
+            "Jinja2": "3.1.6",
+            "MarkupSafe": "3.0.3",
+            "mkl": "2025.3.1",
+            "mpmath": "1.3.0",
+            "networkx": "3.7",
+            "onemkl-license": "2025.3.1",
+            "onemkl-sycl-blas": "2025.3.1",
+            "onemkl-sycl-dft": "2025.3.1",
+            "onemkl-sycl-lapack": "2025.3.1",
+            "onemkl-sycl-rng": "2025.3.1",
+            "onemkl-sycl-sparse": "2025.3.1",
+            "pyelftools": "0.32",
+            "setuptools": "78.1.0",
+            "sympy": "1.14.0",
+            "tbb": "2022.3.1",
+            "tcmlib": "1.4.1",
+            "torch": "2.11.0+xpu",
+            "triton-xpu": "3.7.0",
+            "typing_extensions": "4.16.0",
+            "umf": "1.0.3"
+          },
+          "environment": {
+            "VIRTUAL_ENV": "<PROJECT_ROOT>\\work\\accelerator-envs\\b",
+            "PYTHONPATH": "",
+            "PYTHONNOUSERSITE": "1",
+            "SYCL_CACHE_DIR": "<PROJECT_ROOT>\\work\\accelerator-envs\\ab-20261125\\B\\sycl-cache",
+            "ONEAPI_ROOT": null,
+            "ONEAPI_DEVICE_SELECTOR": null,
+            "SYCL_DEVICE_FILTER": null
+          },
+          "device": "Intel(R) Arc(TM) 140V GPU (16GB)",
+          "device_properties": "_XpuDeviceProperties(name='Intel(R) Arc(TM) 140V GPU (16GB)', platform_name='Intel(R) oneAPI Unified Runtime over Level-Zero V2', type='gpu', device_id=0x64A0, uuid=8680a064-0400-0000-0002-000000000000, driver_version='1.14.37111', total_memory=16838MB, local_mem_size=128KB, max_compute_units=64, gpu_eu_count=64, gpu_subslice_count=8, max_work_group_size=1024, max_num_sub_groups=64, sub_group_sizes=[16 32], has_fp16=1, has_fp64=1, has_atomic64=1)",
+          "loaded_modules": [
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\sycl8.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\ur_loader.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\ur_adapter_opencl.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\ur_adapter_level_zero.dll",
+            "C:\\WINDOWS\\SYSTEM32\\ze_loader.dll",
+            "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_47da1e1f7c9fcebf\\ze_intel_gpu64.dll",
+            "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_47da1e1f7c9fcebf\\igc64.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\ur_adapter_level_zero_v2.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Lib\\site-packages\\torch\\lib\\torch_xpu.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\mkl_sycl_dft.5.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\mkl_sycl_blas.5.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\mkl_sycl_lapack.5.dll"
+          ],
+          "input": {
+            "shape": [
+              2,
+              4,
+              9,
+              9
+            ],
+            "seed": 537,
+            "dtype": "float32",
+            "byteorder": "little",
+            "mask": "batch0 keys[length//2:] = -inf",
+            "scores": {
+              "file": "9-scores.bin",
+              "bytes": 2592,
+              "sha256": "a205dfe475ff3983a3fcbc08afb7d20d77b91bdcaf5051b40508bbe5b29b94c2"
+            },
+            "gradient": {
+              "file": "9-gradient.bin",
+              "bytes": 2592,
+              "sha256": "7778cf05f88eb17d7da1cca7f7a86f5006e55b13f4afd55accd664260a6fe90a"
+            }
+          },
+          "cpu_formula": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 0.0,
+            "atol": 3e-05,
+            "rtol": 0.0003
+          },
+          "forward": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 5.960464477539063e-08,
+            "atol": 2e-05,
+            "rtol": 0.0002
+          },
+          "backward": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 1.043081283569336e-07,
+            "atol": 3e-05,
+            "rtol": 0.0003
+          },
+          "xpu_formula": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 1.043081283569336e-07,
+            "atol": 3e-05,
+            "rtol": 0.0003
+          },
+          "xpu_memory": {
+            "allocated": 9216,
+            "reserved": 2097152,
+            "peak_allocated": 12288
+          },
+          "launcher": {
+            "command": [
+              "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Scripts\\python.exe",
+              "<PROJECT_ROOT>\\scripts\\check_isolated_xpu.py",
+              "--worker",
+              "softmax-9",
+              "--label",
+              "B"
+            ],
+            "returncode": 0,
+            "timeout": false,
+            "wall_seconds": 3.670704799995292
+          },
+          "path": "work\\accelerator-envs\\ab-20261125\\B\\softmax-9\\result.json",
+          "sha256": "30f8bcc547a8e88a1fab614ce2544d34c071b2aa1b04cd874c2899a31fca4eed",
+          "console_sha256": "1a187d53e0f82f43f0d0b6f5a8a6a73606b51f37b0cb7b8cec22d9e2a116f43b"
+        },
+        {
+          "label": "B",
+          "case": "softmax-323",
+          "status": "passed",
+          "steps": [
+            {
+              "stage": "import",
+              "seconds": 0.0004065000102855265,
+              "memory": {
+                "rss": 25858048,
+                "peak_rss": 25858048
+              }
+            },
+            {
+              "stage": "xpu_initialize",
+              "seconds": 1.9096908000065014,
+              "memory": {
+                "rss": 452009984,
+                "peak_rss": 453353472
+              }
+            },
+            {
+              "stage": "xpu_forward",
+              "seconds": 2.675562300020829,
+              "memory": {
+                "rss": 904208384,
+                "peak_rss": 904208384
+              }
+            },
+            {
+              "stage": "xpu_backward",
+              "seconds": 2.703476099995896,
+              "memory": {
+                "rss": 956174336,
+                "peak_rss": 956174336
+              }
+            },
+            {
+              "stage": "complete",
+              "seconds": 2.7253277000272647,
+              "memory": {
+                "rss": 956477440,
+                "peak_rss": 956477440
+              }
+            }
+          ],
+          "script_sha256": "77247dc145c12073ce0c550e121cb5e7dcd8ff35bbb1ccc4b485f3b647e0cd94",
+          "optimizer_steps": 0,
+          "python": "3.12.11 (main, Aug  8 2025, 17:05:04) [MSC v.1944 64 bit (AMD64)]",
+          "executable": "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Scripts\\python.exe",
+          "prefix": "<PROJECT_ROOT>\\work\\accelerator-envs\\b",
+          "torch": "2.11.0+xpu",
+          "torch_commit": "70d99e998b4955e0049d13a98d77ae1b14db1f45",
+          "torch_location": "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Lib\\site-packages\\torch\\__init__.py",
+          "driver": [
+            {
+              "name": "Intel(R) Arc(TM) 140V GPU (16GB)",
+              "version": "32.0.101.8626"
+            }
+          ],
+          "packages": {
+            "dpcpp-cpp-rt": "2025.3.2",
+            "filelock": "4.2.4",
+            "fsspec": "2026.9.0",
+            "intel-cmplr-lib-rt": "2025.3.2",
+            "intel-cmplr-lib-ur": "2025.3.2",
+            "intel-cmplr-lic-rt": "2025.3.2",
+            "intel-opencl-rt": "2025.3.2",
+            "intel-openmp": "2025.3.2",
+            "intel-pti": "0.16.0",
+            "intel-sycl-rt": "2025.3.2",
+            "Jinja2": "3.1.6",
+            "MarkupSafe": "3.0.3",
+            "mkl": "2025.3.1",
+            "mpmath": "1.3.0",
+            "networkx": "3.7",
+            "onemkl-license": "2025.3.1",
+            "onemkl-sycl-blas": "2025.3.1",
+            "onemkl-sycl-dft": "2025.3.1",
+            "onemkl-sycl-lapack": "2025.3.1",
+            "onemkl-sycl-rng": "2025.3.1",
+            "onemkl-sycl-sparse": "2025.3.1",
+            "pyelftools": "0.32",
+            "setuptools": "78.1.0",
+            "sympy": "1.14.0",
+            "tbb": "2022.3.1",
+            "tcmlib": "1.4.1",
+            "torch": "2.11.0+xpu",
+            "triton-xpu": "3.7.0",
+            "typing_extensions": "4.16.0",
+            "umf": "1.0.3"
+          },
+          "environment": {
+            "VIRTUAL_ENV": "<PROJECT_ROOT>\\work\\accelerator-envs\\b",
+            "PYTHONPATH": "",
+            "PYTHONNOUSERSITE": "1",
+            "SYCL_CACHE_DIR": "<PROJECT_ROOT>\\work\\accelerator-envs\\ab-20261125\\B\\sycl-cache",
+            "ONEAPI_ROOT": null,
+            "ONEAPI_DEVICE_SELECTOR": null,
+            "SYCL_DEVICE_FILTER": null
+          },
+          "device": "Intel(R) Arc(TM) 140V GPU (16GB)",
+          "device_properties": "_XpuDeviceProperties(name='Intel(R) Arc(TM) 140V GPU (16GB)', platform_name='Intel(R) oneAPI Unified Runtime over Level-Zero V2', type='gpu', device_id=0x64A0, uuid=8680a064-0400-0000-0002-000000000000, driver_version='1.14.37111', total_memory=16838MB, local_mem_size=128KB, max_compute_units=64, gpu_eu_count=64, gpu_subslice_count=8, max_work_group_size=1024, max_num_sub_groups=64, sub_group_sizes=[16 32], has_fp16=1, has_fp64=1, has_atomic64=1)",
+          "loaded_modules": [
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\sycl8.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\ur_loader.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\ur_adapter_opencl.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\ur_adapter_level_zero.dll",
+            "C:\\WINDOWS\\SYSTEM32\\ze_loader.dll",
+            "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_47da1e1f7c9fcebf\\ze_intel_gpu64.dll",
+            "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_47da1e1f7c9fcebf\\igc64.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\ur_adapter_level_zero_v2.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Lib\\site-packages\\torch\\lib\\torch_xpu.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\mkl_sycl_dft.5.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\mkl_sycl_lapack.5.dll",
+            "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Library\\bin\\mkl_sycl_blas.5.dll"
+          ],
+          "input": {
+            "shape": [
+              2,
+              4,
+              323,
+              323
+            ],
+            "seed": 537,
+            "dtype": "float32",
+            "byteorder": "little",
+            "mask": "batch0 keys[length//2:] = -inf",
+            "scores": {
+              "file": "323-scores.bin",
+              "bytes": 3338528,
+              "sha256": "d1e41cffbc0948b486885876101c14e803f49ab3cf79561c376c684bb8bf67e4"
+            },
+            "gradient": {
+              "file": "323-gradient.bin",
+              "bytes": 3338528,
+              "sha256": "90bb53ee4bb2e04fb840df84e89c493871b882586fedbb4168a90f8bb215f306"
+            }
+          },
+          "cpu_formula": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 2.9802322387695312e-08,
+            "atol": 3e-05,
+            "rtol": 0.0003
+          },
+          "forward": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 2.9802322387695312e-08,
+            "atol": 2e-05,
+            "rtol": 0.0002
+          },
+          "backward": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 5.960464477539063e-08,
+            "atol": 3e-05,
+            "rtol": 0.0003
+          },
+          "xpu_formula": {
+            "passed": true,
+            "finite": true,
+            "max_absolute_error": 5.960464477539063e-08,
+            "atol": 3e-05,
+            "rtol": 0.0003
+          },
+          "xpu_memory": {
+            "allocated": 10016256,
+            "reserved": 20971520,
+            "peak_allocated": 13355008
+          },
+          "launcher": {
+            "command": [
+              "<PROJECT_ROOT>\\work\\accelerator-envs\\b\\Scripts\\python.exe",
+              "<PROJECT_ROOT>\\scripts\\check_isolated_xpu.py",
+              "--worker",
+              "softmax-323",
+              "--label",
+              "B"
+            ],
+            "returncode": 0,
+            "timeout": false,
+            "wall_seconds": 3.3055893999990076
+          },
+          "path": "work\\accelerator-envs\\ab-20261125\\B\\softmax-323\\result.json",
+          "sha256": "29d45e929189e3708fbc3b0632969a3d35ea39316d0dfe40c14c918f02bcbf51",
+          "console_sha256": "1a187d53e0f82f43f0d0b6f5a8a6a73606b51f37b0cb7b8cec22d9e2a116f43b"
+        }
+      ],
+      "packages": {
+        "dpcpp-cpp-rt": "2025.3.2",
+        "filelock": "4.2.4",
+        "fsspec": "2026.9.0",
+        "intel-cmplr-lib-rt": "2025.3.2",
+        "intel-cmplr-lib-ur": "2025.3.2",
+        "intel-cmplr-lic-rt": "2025.3.2",
+        "intel-opencl-rt": "2025.3.2",
+        "intel-openmp": "2025.3.2",
+        "intel-pti": "0.16.0",
+        "intel-sycl-rt": "2025.3.2",
+        "Jinja2": "3.1.6",
+        "MarkupSafe": "3.0.3",
+        "mkl": "2025.3.1",
+        "mpmath": "1.3.0",
+        "networkx": "3.7",
+        "onemkl-license": "2025.3.1",
+        "onemkl-sycl-blas": "2025.3.1",
+        "onemkl-sycl-dft": "2025.3.1",
+        "onemkl-sycl-lapack": "2025.3.1",
+        "onemkl-sycl-rng": "2025.3.1",
+        "onemkl-sycl-sparse": "2025.3.1",
+        "pyelftools": "0.32",
+        "setuptools": "78.1.0",
+        "sympy": "1.14.0",
+        "tbb": "2022.3.1",
+        "tcmlib": "1.4.1",
+        "torch": "2.11.0+xpu",
+        "triton-xpu": "3.7.0",
+        "typing_extensions": "4.16.0",
+        "umf": "1.0.3"
+      },
+      "environment_bytes": 4591700954,
+      "cache_bytes": 4563419654,
+      "requirements": "config\\diagnostics\\xpu-ab-20261125\\B-requirements.txt",
+      "requirements_sha256": "bb03fc25884c219bb8d06ec8939249a04f206320fd6bb2dabf885310ad5e2652",
+      "total_probe_process_seconds": 33.34053009992931
+    }
+  },
+  "setup": {
+    "A": "Exact30-package Torch dependency closure from unchanged project uv.lock; direct official Torch/triton URLs and hashes",
+    "B": "uv first-index XPU priority, generated hash lock with required2025.3.x runtimes;30 packages; pip check passed",
+    "A_check": "30 installed packages compatible",
+    "B_check": "30 installed packages compatible",
+    "issues": [
+      "Initial default uv cache access denied; corrected to per-environment work cache.",
+      "Sandbox network connection blocked; authorized network installation into isolated environments succeeded.",
+      "Initial B index priority selected PyPI first; corrected explicit --index XPU/--default-index PyPI. Same requested2.11.0 version was then resolved.",
+      "A download cache transient rename warning retried successfully; final hash-locked installation passed.",
+      "Summary initially compared display package names literally; corrected Python package-name normalization (case, underscores, hyphens), versions exact."
+    ]
+  },
+  "interpretation": {
+    "confirmed": "Changing the Torch/runtime software bundle while holding GPU, driver, Python and fixture inputs fixed changed these primitive results.",
+    "supported": "Main installation corruption/path contamination is less likely because clean A reproduces both problems; compare the separately recorded critical binaries.",
+    "unresolved": "Torch native kernels vs SYCL/UR/compiler libraries vs their interaction with this driver cannot be separated by this bundle-level comparison.",
+    "driver": "Current driver can execute the tested B operations correctly; driver-only adequacy for all workloads and newer bundle compatibility are not established."
+  },
+  "next_step": "Recommend G2 correctness on actual one/two decisions then batch32 within isolated B; only after those gates attempt small BC updates/resume. Do not replace main environment or enable the global XPU BC gate yet.",
+  "limitations": [
+    "Six shapes/paths per environment, one run each; no general GPU correctness guarantee.",
+    "No whole model, dropout-on BC, AdamW, checkpoint/resume, PPO, NPU or speed comparison was performed.",
+    "Main optional NumPy/poke-env/OpenVINO were intentionally absent from minimal A/B; core Torch dependencies were complete.",
+    "Host driver and OS are shared; a driver-only cause has not been tested."
+  ]
+}

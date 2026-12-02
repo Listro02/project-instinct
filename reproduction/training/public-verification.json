@@ -1,0 +1,24 @@
+{
+  "files_verified": 28,
+  "changed_files": 3,
+  "splits": {
+    "train": {
+      "rows_compared": 7922,
+      "original_logical_sha256": "285b7648989f2968ee0f1d0f7f8916e79774db1c05419476886f9bfe05fd2f4b",
+      "public_logical_sha256": "fa5399b4a94d57ee6b9e9b95d5731ae8b626956f9be1271d1991749e5c1735da",
+      "ordered_rows_sha256": "9cf6fa293bb4697c8bc98dc920e62e29deb619b804fdc228ca4c5ba9e92cc301",
+      "index_and_shards_byte_identical": true
+    },
+    "development": {
+      "rows_compared": 1604,
+      "original_logical_sha256": "f49bddbbda0d97c9d064973279fb329c33e60db05d0e3e34601909beaa404b4d",
+      "public_logical_sha256": "29faa33b3707bc158a48964d151a32890dfaf862ffa8eadc8e7a40ed597e70d9",
+      "ordered_rows_sha256": "27136207a062bc9866be2d72d6e87713ab410189cbe6892a3cadd52d3b5b582b",
+      "index_and_shards_byte_identical": true
+    }
+  },
+  "public_inventory_sha256": "364f2171dfc672d25db0935760cd91345e3f9623db9abf154071f8dbf14768b8",
+  "release_zip_sha256": "90cd861ebefbe72eba4f45d5ee1f6465d7869970852b5c7c145ef5bc78d79066",
+  "release_zip_bytes": 155934296,
+  "path_scan_passed": true
+}

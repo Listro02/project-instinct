@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-25",
+  "passed": 174,
+  "seconds": 114.716,
+  "log": "work\\research\\f4-execution-tests-20261125.log",
+  "log_sha256": "8927967c1a3eb5ac6d2f36b5964919710cffeefe34b4b24db6530018f1f69f97",
+  "command": "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python -m unittest discover -s tests -v",
+  "result_sha256": "ea87cff704aeef9e4f74a8416228bba9c6dd93823f25020f9079247f6b5e3f2e",
+  "source_sha256": {
+    "instinct/final_execution.py": "38ea1816dc722d2600822b2fae1a7bc8a3a06816311b5128ff477bb9fda2d3f7",
+    "scripts/check_final_execution.py": "c42954db269d35be2afec1c87cb773c96dab5b5aa177de4662ead22de5ed817b",
+    "tests/test_final_execution.py": "3402095ce13cf61ed7498d8d1fa8a1542319b6716c88a49b46a98a7c1ba4817d"
+  },
+  "scope": "Fake transport and existing diagnostic snapshots; no live final games. Existing regression fixture updates are not main training."
+}

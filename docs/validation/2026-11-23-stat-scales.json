@@ -1,0 +1,79 @@
+{
+  "purpose": "정규화 후보 근거를 위한 공개 규칙의 수치 검토. 학습·성능 측정 아님.",
+  "command": "node scripts/review-stat-scales.cjs",
+  "showdown_revision": "c0845f33d381402dfcb18ce324c20a94f18af075",
+  "format_for_dex": "gen4ou",
+  "scope": "1~4세대의 표준 종/폼. OU 금지 종도 포함하며 OU 허용 집합의 최대치라고 주장하지 않음.",
+  "species_and_forms": 530,
+  "conditions": "레벨100, 해당 IV31, 해당 EV252, 비HP는 상승 성격. 각 열의 독립 최대치이며 모든 능력치를 동시에 최대로 육성한다는 뜻이 아님.",
+  "excludes": "능력치 단계, 도구·특성·날씨 등의 전투 중 보정. 엔진 statModify에 없는 껍질몬 HP1 예외를 명시 적용.",
+  "source": "https://github.com/smogon/pokemon-showdown/blob/c0845f33d381402dfcb18ce324c20a94f18af075/sim/battle.ts",
+  "rows": [
+    {
+      "stat": "hp",
+      "max_base": 255,
+      "base_examples": [
+        "Blissey"
+      ],
+      "max_raw": 714,
+      "raw_examples": [
+        "Blissey"
+      ]
+    },
+    {
+      "stat": "atk",
+      "max_base": 180,
+      "base_examples": [
+        "Deoxys-Attack"
+      ],
+      "max_raw": 504,
+      "raw_examples": [
+        "Deoxys-Attack"
+      ]
+    },
+    {
+      "stat": "def",
+      "max_base": 230,
+      "base_examples": [
+        "Shuckle"
+      ],
+      "max_raw": 614,
+      "raw_examples": [
+        "Shuckle"
+      ]
+    },
+    {
+      "stat": "spa",
+      "max_base": 180,
+      "base_examples": [
+        "Deoxys-Attack"
+      ],
+      "max_raw": 504,
+      "raw_examples": [
+        "Deoxys-Attack"
+      ]
+    },
+    {
+      "stat": "spd",
+      "max_base": 230,
+      "base_examples": [
+        "Shuckle"
+      ],
+      "max_raw": 614,
+      "raw_examples": [
+        "Shuckle"
+      ]
+    },
+    {
+      "stat": "spe",
+      "max_base": 180,
+      "base_examples": [
+        "Deoxys-Speed"
+      ],
+      "max_raw": 504,
+      "raw_examples": [
+        "Deoxys-Speed"
+      ]
+    }
+  ]
+}

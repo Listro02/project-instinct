@@ -1,0 +1,472 @@
+{
+  "date": "2026-11-18",
+  "purpose": "source justification and candidate suitability review; not win-rate ranking",
+  "source_forum": "https://www.smogon.com/forums/threads/dpp-ou-sample-teams-v2.3767939/",
+  "showdown_revision": "c0845f33d381402dfcb18ce324c20a94f18af075",
+  "python_seed": 42,
+  "engine_seeds": [
+    [
+      1,
+      2,
+      3,
+      4
+    ],
+    [
+      5,
+      6,
+      7,
+      8
+    ],
+    [
+      9,
+      10,
+      11,
+      12
+    ]
+  ],
+  "reference_team": "fixtures/teams/smoke-b.txt",
+  "reference_ai": "max_base_power",
+  "reference_sha256": "4d891e166b53a6b75ebc2d3c5d4f304cb4a1b4e8a0da453cba7e27bf4c9dd434",
+  "teacher_sha256": "22b3ced4996a7583eff1dcfb455b38234011ea431224a6699398fb5bfe245a40",
+  "policy_change": "Project teacher setup target comparison fixed from string self to Target.SELF; upstream package unchanged",
+  "unit_checks_passed": 29,
+  "recommendation": "C as first pilot application; recommendation only, not final research team adoption",
+  "candidates": {
+    "a": {
+      "source": "https://pokepast.es/47f6e794a017744d",
+      "source_snapshot": "work\\team-review\\2026-11-18\\a-original.txt",
+      "normalization": "Visible PokePaste pre text transcribed with whitespace normalization only; sets and original member order preserved",
+      "team_sha256": "1f72af0ac1b51e49af820983bd34fc90c44e9d9461acfb0de8dd2ba426040367",
+      "validator": "passed",
+      "runs": [
+        {
+          "candidate": "a",
+          "teacher_position": "p1",
+          "config": "work\\team-review\\2026-11-18\\a-teacher-p1.json",
+          "output": "work\\battles\\20261118-142543-8660882a",
+          "status": "completed",
+          "error": null,
+          "turns": [
+            24,
+            16,
+            17
+          ],
+          "decisions": 60,
+          "moves": {
+            "hiddenpowerice": 27,
+            "thunderbolt": 6,
+            "swordsdance": 9,
+            "earthquake": 6,
+            "ironhead": 5,
+            "firepunch": 3
+          },
+          "voluntary_switches": 1,
+          "forced_switches": 3,
+          "audit": {
+            "status": "passed",
+            "errors": [],
+            "observations": 132,
+            "selections": 132,
+            "engine_seed_checks": 3,
+            "observation_checks": 132,
+            "completed_by_player": {
+              "p1": 3,
+              "p2": 3
+            },
+            "forced_switches": 18,
+            "replays": 6
+          }
+        },
+        {
+          "candidate": "a",
+          "teacher_position": "p2",
+          "config": "work\\team-review\\2026-11-18\\a-teacher-p2.json",
+          "output": "work\\battles\\20261118-142548-6cfdd6e3",
+          "status": "completed",
+          "error": null,
+          "turns": [
+            24,
+            24,
+            21
+          ],
+          "decisions": 74,
+          "moves": {
+            "hiddenpowerice": 25,
+            "thunderbolt": 5,
+            "swordsdance": 9,
+            "earthquake": 7,
+            "ironhead": 12,
+            "firepunch": 6,
+            "surf": 3
+          },
+          "voluntary_switches": 2,
+          "forced_switches": 5,
+          "audit": {
+            "status": "passed",
+            "errors": [],
+            "observations": 158,
+            "selections": 158,
+            "engine_seed_checks": 3,
+            "observation_checks": 158,
+            "completed_by_player": {
+              "p1": 3,
+              "p2": 3
+            },
+            "forced_switches": 20,
+            "replays": 6
+          }
+        }
+      ],
+      "completed_battles": 6,
+      "turn_min": 16,
+      "turn_max": 24,
+      "teacher_decisions": 134,
+      "teacher_moves": {
+        "hiddenpowerice": 52,
+        "thunderbolt": 11,
+        "swordsdance": 18,
+        "earthquake": 13,
+        "ironhead": 17,
+        "firepunch": 9,
+        "surf": 3
+      },
+      "distinct_moves": 7,
+      "voluntary_switches": 3,
+      "forced_switches": 8
+    },
+    "b": {
+      "source": "https://pokepast.es/894af897a657f7fa",
+      "source_snapshot": "work\\team-review\\2026-11-18\\b-original.txt",
+      "normalization": "Visible PokePaste pre text transcribed with whitespace normalization only; sets and original member order preserved",
+      "team_sha256": "8fbb9e957d1bdab31afc92bbc9102041f9e829c7aaf822281845910329c395c4",
+      "validator": "passed",
+      "runs": [
+        {
+          "candidate": "b",
+          "teacher_position": "p1",
+          "config": "work\\team-review\\2026-11-18\\b-teacher-p1.json",
+          "output": "work\\battles\\20261118-142553-58ca6551",
+          "status": "completed",
+          "error": null,
+          "turns": [
+            19,
+            14,
+            15
+          ],
+          "decisions": 54,
+          "moves": {
+            "stealthrock": 3,
+            "earthquake": 16,
+            "dragonpulse": 21,
+            "firefang": 8
+          },
+          "voluntary_switches": 0,
+          "forced_switches": 6,
+          "audit": {
+            "status": "passed",
+            "errors": [],
+            "observations": 117,
+            "selections": 117,
+            "engine_seed_checks": 3,
+            "observation_checks": 117,
+            "completed_by_player": {
+              "p1": 3,
+              "p2": 3
+            },
+            "forced_switches": 21,
+            "replays": 6
+          }
+        },
+        {
+          "candidate": "b",
+          "teacher_position": "p2",
+          "config": "work\\team-review\\2026-11-18\\b-teacher-p2.json",
+          "output": "work\\battles\\20261118-142558-61d0a689",
+          "status": "completed",
+          "error": null,
+          "turns": [
+            18,
+            16,
+            18
+          ],
+          "decisions": 60,
+          "moves": {
+            "stealthrock": 3,
+            "earthquake": 14,
+            "dragonpulse": 16,
+            "firefang": 14,
+            "thunderbolt": 5
+          },
+          "voluntary_switches": 0,
+          "forced_switches": 8,
+          "audit": {
+            "status": "passed",
+            "errors": [],
+            "observations": 127,
+            "selections": 127,
+            "engine_seed_checks": 3,
+            "observation_checks": 127,
+            "completed_by_player": {
+              "p1": 3,
+              "p2": 3
+            },
+            "forced_switches": 23,
+            "replays": 6
+          }
+        }
+      ],
+      "completed_battles": 6,
+      "turn_min": 14,
+      "turn_max": 19,
+      "teacher_decisions": 114,
+      "teacher_moves": {
+        "stealthrock": 6,
+        "earthquake": 30,
+        "dragonpulse": 37,
+        "firefang": 22,
+        "thunderbolt": 5
+      },
+      "distinct_moves": 5,
+      "voluntary_switches": 0,
+      "forced_switches": 14
+    },
+    "c": {
+      "source": "https://pokepast.es/21c8fb9054102af8",
+      "source_snapshot": "work\\team-review\\2026-11-18\\c-original.txt",
+      "normalization": "Visible PokePaste pre text transcribed with whitespace normalization only; sets and original member order preserved",
+      "team_sha256": "cc577dea484c9d1374c2a652023b137ed59344baa1507eb41ee569b553dc3860",
+      "validator": "passed",
+      "runs": [
+        {
+          "candidate": "c",
+          "teacher_position": "p1",
+          "config": "work\\team-review\\2026-11-18\\c-teacher-p1.json",
+          "output": "work\\battles\\20261118-142603-35d7724c",
+          "status": "completed",
+          "error": null,
+          "turns": [
+            11,
+            12,
+            15
+          ],
+          "decisions": 50,
+          "moves": {
+            "stealthrock": 3,
+            "explosion": 6,
+            "outrage": 6,
+            "earthquake": 1,
+            "crunch": 2,
+            "dragondance": 8,
+            "firepunch": 5,
+            "icefang": 1,
+            "swordsdance": 1,
+            "drillpeck": 2,
+            "waterfall": 2,
+            "aquatail": 1
+          },
+          "voluntary_switches": 0,
+          "forced_switches": 12,
+          "audit": {
+            "status": "passed",
+            "errors": [],
+            "observations": 103,
+            "selections": 103,
+            "engine_seed_checks": 3,
+            "observation_checks": 103,
+            "completed_by_player": {
+              "p1": 3,
+              "p2": 3
+            },
+            "forced_switches": 27,
+            "replays": 6
+          }
+        },
+        {
+          "candidate": "c",
+          "teacher_position": "p2",
+          "config": "work\\team-review\\2026-11-18\\c-teacher-p2.json",
+          "output": "work\\battles\\20261118-142607-857dc759",
+          "status": "completed",
+          "error": null,
+          "turns": [
+            12,
+            12,
+            17
+          ],
+          "decisions": 53,
+          "moves": {
+            "stealthrock": 3,
+            "explosion": 5,
+            "outrage": 8,
+            "dragondance": 10,
+            "icefang": 3,
+            "swordsdance": 3,
+            "drillpeck": 3,
+            "waterfall": 2,
+            "firepunch": 1,
+            "aquatail": 2,
+            "earthquake": 1
+          },
+          "voluntary_switches": 0,
+          "forced_switches": 12,
+          "audit": {
+            "status": "passed",
+            "errors": [],
+            "observations": 109,
+            "selections": 109,
+            "engine_seed_checks": 3,
+            "observation_checks": 109,
+            "completed_by_player": {
+              "p1": 3,
+              "p2": 3
+            },
+            "forced_switches": 27,
+            "replays": 6
+          }
+        }
+      ],
+      "completed_battles": 6,
+      "turn_min": 11,
+      "turn_max": 17,
+      "teacher_decisions": 103,
+      "teacher_moves": {
+        "stealthrock": 6,
+        "explosion": 11,
+        "outrage": 14,
+        "earthquake": 2,
+        "crunch": 2,
+        "dragondance": 18,
+        "firepunch": 6,
+        "icefang": 4,
+        "swordsdance": 4,
+        "drillpeck": 5,
+        "waterfall": 4,
+        "aquatail": 3
+      },
+      "distinct_moves": 12,
+      "voluntary_switches": 0,
+      "forced_switches": 24
+    },
+    "d": {
+      "source": "https://pokepast.es/c907e0088d9e9678",
+      "source_snapshot": "work\\team-review\\2026-11-18\\d-original.txt",
+      "normalization": "Visible PokePaste pre text transcribed with whitespace normalization only; sets and original member order preserved",
+      "team_sha256": "269da048c6e54ab33cb1fb82941618c7978d07652889ab6e1605d944d3815fc2",
+      "validator": "passed",
+      "runs": [
+        {
+          "candidate": "d",
+          "teacher_position": "p1",
+          "config": "work\\team-review\\2026-11-18\\d-teacher-p1.json",
+          "output": "work\\battles\\20261118-142612-2bec8ae4",
+          "status": "completed",
+          "error": null,
+          "turns": [
+            31,
+            31,
+            30
+          ],
+          "decisions": 102,
+          "moves": {
+            "spikes": 3,
+            "stealthrock": 3,
+            "icywind": 53,
+            "dracometeor": 10,
+            "closecombat": 1,
+            "overheat": 4,
+            "superpower": 3,
+            "explosion": 1,
+            "thunderbolt": 11,
+            "fireblast": 1
+          },
+          "voluntary_switches": 2,
+          "forced_switches": 10,
+          "audit": {
+            "status": "passed",
+            "errors": [],
+            "observations": 207,
+            "selections": 207,
+            "engine_seed_checks": 3,
+            "observation_checks": 207,
+            "completed_by_player": {
+              "p1": 3,
+              "p2": 3
+            },
+            "forced_switches": 23,
+            "replays": 6
+          }
+        },
+        {
+          "candidate": "d",
+          "teacher_position": "p2",
+          "config": "work\\team-review\\2026-11-18\\d-teacher-p2.json",
+          "output": "work\\battles\\20261118-142616-d4a37364",
+          "status": "completed",
+          "error": null,
+          "turns": [
+            32,
+            29,
+            29
+          ],
+          "decisions": 99,
+          "moves": {
+            "spikes": 3,
+            "stealthrock": 3,
+            "icywind": 53,
+            "dracometeor": 7,
+            "overheat": 9,
+            "thunderbolt": 4,
+            "earthpower": 1,
+            "fireblast": 2,
+            "explosion": 1,
+            "superpower": 2
+          },
+          "voluntary_switches": 5,
+          "forced_switches": 9,
+          "audit": {
+            "status": "passed",
+            "errors": [],
+            "observations": 204,
+            "selections": 204,
+            "engine_seed_checks": 3,
+            "observation_checks": 204,
+            "completed_by_player": {
+              "p1": 3,
+              "p2": 3
+            },
+            "forced_switches": 24,
+            "replays": 6
+          }
+        }
+      ],
+      "completed_battles": 6,
+      "turn_min": 29,
+      "turn_max": 32,
+      "teacher_decisions": 201,
+      "teacher_moves": {
+        "spikes": 6,
+        "stealthrock": 6,
+        "icywind": 106,
+        "dracometeor": 17,
+        "closecombat": 1,
+        "overheat": 13,
+        "superpower": 5,
+        "explosion": 2,
+        "thunderbolt": 15,
+        "fireblast": 3,
+        "earthpower": 1
+      },
+      "distinct_moves": 11,
+      "voluntary_switches": 7,
+      "forced_switches": 19
+    }
+  },
+  "limitations": [
+    "Six battles per candidate against one fixed reference team; no policy-strength or population inference",
+    "Selection uses action coverage and unmodeled strategic dependencies, not win rate",
+    "Actual move frequency is matchup-dependent; zero selections here do not mean globally impossible",
+    "Human tournament usage is not evidence of rule-policy or learned-policy suitability",
+    "Original team text and run logs are kept under ignored work; redistribution terms require separate review before public bundling",
+    "No trained model, model latency benchmark, final team pool or evaluation split established"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "date_utc": "2026-11-25T11:56:39.181516+00:00",
+  "status": "passed_cpu_budget_v3_adoption",
+  "adopted": {
+    "bc_seconds": 108000,
+    "rl_seconds": 21600,
+    "bc_collection_seconds": 7200,
+    "new_lineage_planning_gib": 25,
+    "combined_artifact_gate_gib": 35,
+    "roots": [
+      "work/learning-runs",
+      "work/research-runs"
+    ],
+    "device": "cpu",
+    "accelerators": "deferred"
+  },
+  "commands": [
+    "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python -m unittest discover -s tests -v",
+    "uv run --all-extras --locked --cache-dir work/uv-cache --no-sync python -m instinct.research --output work\\research\\cpu-budget-v3-manifest-20261125.json"
+  ],
+  "unit_tests": {
+    "final_passed": 139,
+    "final_seconds": 42.032,
+    "log": "work\\research\\cpu-budget-v3-tests-20261125.log",
+    "sha256": "76502c09c026e7eb1bddc642cc102168e225e5e570d5d454c24e08ae688845c1",
+    "initial_run": "138/139 passed; historical input-v2 test was incorrectly using later default profile; explicit v2 target restored, twenty input regressions passed, then full 139 passed"
+  },
+  "checks": {
+    "same_schedule_as_v2": true,
+    "bc_rl_resume_consumed_time_at_boundary": true,
+    "shared_peer_and_pending_bytes": true,
+    "atomic_rejection_preserves_previous_file": true,
+    "xpu_rejected_before_initialization": true,
+    "old_checkpoint_identity_rejected_under_new_budget": true,
+    "old_version_configs_pins_still_valid": true
+  },
+  "manifest": {
+    "path": "work\\research\\cpu-budget-v3-manifest-20261125.json",
+    "file_sha256": "004532b551757a5c5ea6d9b87c0d39d5cbf1ddb42328ceb3802854bd76287ad0",
+    "manifest_sha256": "effaf337e9d5a942c3f849360d85d8e1927fab1482a02d511e71b297a1dda689",
+    "counts": {
+      "teams": 16,
+      "train_teams": 8,
+      "development_teams": 4,
+      "final_teams": 4,
+      "bc_train_battles": 140,
+      "bc_development_battles": 30,
+      "rl_roles_per_cycle": 56,
+      "rl_batches": 35,
+      "rl_training_battles_max": 280,
+      "development_battles_per_round": 24,
+      "development_rounds_max": 6,
+      "development_battles_max": 144
+    },
+    "final_jobs_generated": false
+  },
+  "scope": {
+    "new_battles": 0,
+    "main_training_started": false,
+    "test_models_adopted": false,
+    "manuscript_opened_or_modified": false,
+    "main_environment_or_driver_changed": false,
+    "old_checkpoints_rewritten": false,
+    "new_lineage_25_gib_is_planning_not_second_hard_gate": true,
+    "storage_check_is_safe_operation_boundary_not_os_quota": true,
+    "concurrent_writer_quota_lock_added": false
+  },
+  "source_sha256": {
+    "config/research/method-v3.json": "9f10dabe075e56cc83720dd06c64c2bb30c772c7af4f566c8e9acbd284f50567",
+    "config/research/run-v3.json": "a784651d81483b1325e3b6ffdd854458afa94469f0f42e623f6442ab356be90b",
+    "instinct/research.py": "13cee7ecb2ca63ee9464c305e81b4bcbe5965197fd5768d2c89eecc0cc5cc5a4",
+    "instinct/research_run.py": "a7cabafa55cc9380e26d09a6e08f7bce9126cecec5f57cb6736223435d283530",
+    "instinct/learning.py": "8b61c3a058d37f0590aa22a16f66efed54061324553b6c9c12ff0956e5ad52a7",
+    "instinct/learning_run.py": "796e02eca8e9f26dcdd87b90b31d85ad5176fbd0b68b65382d7cdab0d4062723",
+    "instinct/learning_resources.py": "f5f431c43d91e54bdb4c046e4572a4442d1720cb1c805b4b70ec894e0e318484",
+    "instinct/checkpoint_storage.py": "e7ee51d9c12724791cde127de9f777539b15cf0faad19b794b3ceb8451d59dc7",
+    "instinct/bc_storage.py": "d0cbc535a4913b2a0d5ca74d4c5e05b0516e6d3443dfd7240940d0cb57f42d43",
+    "tests/test_cpu_budget.py": "43957e2eff0831d6e5c43bf4ee770ec9f5f29fd46082cafcd7b0cb8c54e79dbd",
+    "tests/test_learning.py": "b5d5f2e59cec269b50092e6d404919554db60616433cde5b2d73f334949157f1",
+    "tests/test_input_v2.py": "04fece97477ec6afbf90e59acf141f3d918bae1137fc774883d40e5fb75fbef8"
+  }
+}

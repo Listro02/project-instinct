@@ -1,0 +1,1367 @@
+{
+  "version": "record-vectorization-proposal-1",
+  "date": "2026-11-23",
+  "status": "REVIEW_PROPOSAL_NOT_ADOPTED; approved entity transforms are distinguished from new widths/layout details",
+  "source_files": {
+    "docs/input-contract-v0.5.json": "6ff7b3f863ec498b43fdb2b9bcdd77625af4604f9e9409659b2e1a29acd3cd80",
+    "docs/input-effects-schema-v0.5.json": "a770b2ac47e9cfbe6db5fb1f2bee88992fd08a000ea2dbcbc202b723f067fb2a"
+  },
+  "dimensions": {
+    "category": 32,
+    "value_state": 4,
+    "reason_bits": 2,
+    "reference": 32,
+    "record": 128
+  },
+  "categorical_tables": "One learned table per (record_kind, logical field); fixed vocab IDs retain their declared meaning.",
+  "state_tables": "One learned 3x4 table per (record_kind, logical field); shared by instances of that field, not across fields.",
+  "reference_tables": "One learned N_namespace x32 table per typed namespace; all roles targeting the same local object use the same vector. N_namespace is a runtime-capacity setting, not a change in vector width.",
+  "reference_namespaces": [
+    "CONTEXT",
+    "ENTITY",
+    "CURRENT_EFFECT",
+    "ACTION",
+    "MOVE",
+    "EFFECT",
+    "CONDITION",
+    "RELATION",
+    "SIDE",
+    "BATTLE_SLOT",
+    "SET"
+  ],
+  "runtime_dictionaries": {
+    "request_kind": [
+      "ACTION_SELECTION",
+      "REPLACEMENT_SELECTION"
+    ],
+    "side": [
+      "SELF",
+      "OPPONENT"
+    ],
+    "action_kind": [
+      "MOVE",
+      "SWITCH"
+    ],
+    "observed_status": [
+      "NONE",
+      "BRN",
+      "PAR",
+      "PSN",
+      "TOX",
+      "SLP",
+      "FRZ",
+      "FNT"
+    ]
+  },
+  "dictionary_rule": "Reuse the declared v0.5 dictionary for MOVE/ECR fields; runtime.* IDs follow the explicit array order in this proposal. Out-of-dictionary values are errors, not observation UNKNOWN.",
+  "value_states": [
+    "KNOWN",
+    "UNKNOWN",
+    "NOT_APPLICABLE"
+  ],
+  "unknown_reasons": [
+    "missing_required_observation",
+    "unresolved_execution_branch"
+  ],
+  "field_encoding": "concat(valid_value_representation, field_state_embedding, reason_bit_1, reason_bit_2)",
+  "invalid_value_rule": "UNKNOWN/NOT_APPLICABLE use an exact zero value channel without looking up a placeholder category/reference. Never multiply NaN by zero. Known numeric values must be finite.",
+  "state_reason_rule": "KNOWN and NOT_APPLICABLE have reason bits00; UNKNOWN has at least one declared reason. Padding is separate.",
+  "numeric_rule": "Apply the declared divisor once to raw units; preserve signed values and values above1. v0.5 conditional unit/divisor rules remain in force.",
+  "tensor_dtypes": {
+    "category_state_reference_ids": "int64",
+    "normalized_numbers_and_model_input": "float32",
+    "reason_and_padding_masks": "bool; reason bits cast to float32 when concatenated"
+  },
+  "record_encoding": "u_i=concat(self_ref,owner_ref,body_fields_in_declared_order); h_i=W_kind u_i+E_kind[kind_i]",
+  "record_kind_embedding_shape": [
+    8,
+    128
+  ],
+  "projection_bias": false,
+  "layout_order": [
+    [
+      "CONTEXT"
+    ],
+    [
+      "ENTITY",
+      "CURRENT_EFFECT"
+    ],
+    [
+      "ACTION",
+      "MOVE"
+    ],
+    [
+      "EFFECT",
+      "CONDITION"
+    ],
+    [
+      "RELATION"
+    ]
+  ],
+  "sort_keys": {
+    "CONTEXT": [
+      "registered_context_kind"
+    ],
+    "ENTITY": [
+      "own_original_team_slot_or_opponent_first_public_order"
+    ],
+    "CURRENT_EFFECT": [
+      "holder_key",
+      "registered_effect_kind",
+      "instance"
+    ],
+    "ACTION": [
+      "move_slot_then_switch_team_slot; special_requests_in_III-C"
+    ],
+    "MOVE": [
+      "holder_key",
+      "own_slot_or_opponent_public_move_order"
+    ],
+    "EFFECT": [
+      "owner_key",
+      "specification_order"
+    ],
+    "CONDITION": [
+      "owner_key",
+      "specification_order"
+    ],
+    "RELATION": [
+      "owner_key",
+      "source_key",
+      "relation_kind",
+      "target_key"
+    ]
+  },
+  "records": {
+    "CONTEXT": {
+      "fields": [
+        {
+          "name": "self_ref",
+          "type": "reference",
+          "start": 0,
+          "end_exclusive": 38,
+          "width": 38
+        },
+        {
+          "name": "owner_ref",
+          "type": "reference",
+          "start": 38,
+          "end_exclusive": 76,
+          "width": 38
+        },
+        {
+          "name": "request_kind",
+          "type": "category",
+          "dictionary": "runtime.request_kind",
+          "start": 76,
+          "end_exclusive": 114,
+          "width": 38
+        },
+        {
+          "name": "own_active_ref",
+          "type": "reference",
+          "start": 114,
+          "end_exclusive": 152,
+          "width": 38
+        },
+        {
+          "name": "opponent_active_ref",
+          "type": "reference",
+          "start": 152,
+          "end_exclusive": 190,
+          "width": 38
+        },
+        {
+          "name": "public_trapped",
+          "type": "boolean",
+          "divisor": 1,
+          "start": 190,
+          "end_exclusive": 197,
+          "width": 7
+        },
+        {
+          "name": "public_maybe_trapped",
+          "type": "boolean",
+          "divisor": 1,
+          "start": 197,
+          "end_exclusive": 204,
+          "width": 7
+        }
+      ],
+      "logical_body_fields": 5,
+      "content_width": 204,
+      "output_width": 128,
+      "projection_weights": 26112,
+      "projection_bias": false
+    },
+    "ENTITY": {
+      "fields": [
+        {
+          "name": "self_ref",
+          "type": "reference",
+          "start": 0,
+          "end_exclusive": 38,
+          "width": 38
+        },
+        {
+          "name": "owner_ref",
+          "type": "reference",
+          "start": 38,
+          "end_exclusive": 76,
+          "width": 38
+        },
+        {
+          "name": "side",
+          "type": "category",
+          "dictionary": "runtime.side",
+          "start": 76,
+          "end_exclusive": 114,
+          "width": 38
+        },
+        {
+          "name": "active",
+          "type": "boolean",
+          "divisor": 1,
+          "start": 114,
+          "end_exclusive": 121,
+          "width": 7
+        },
+        {
+          "name": "fainted",
+          "type": "boolean",
+          "divisor": 1,
+          "start": 121,
+          "end_exclusive": 128,
+          "width": 7
+        },
+        {
+          "name": "type_1",
+          "type": "category",
+          "dictionary": "move_type",
+          "start": 128,
+          "end_exclusive": 166,
+          "width": 38
+        },
+        {
+          "name": "type_2",
+          "type": "category",
+          "dictionary": "move_type",
+          "start": 166,
+          "end_exclusive": 204,
+          "width": 38
+        },
+        {
+          "name": "level",
+          "type": "number",
+          "divisor": 100,
+          "start": 204,
+          "end_exclusive": 211,
+          "width": 7
+        },
+        {
+          "name": "base_hp",
+          "type": "number",
+          "divisor": 255,
+          "start": 211,
+          "end_exclusive": 218,
+          "width": 7
+        },
+        {
+          "name": "base_atk",
+          "type": "number",
+          "divisor": 255,
+          "start": 218,
+          "end_exclusive": 225,
+          "width": 7
+        },
+        {
+          "name": "base_def",
+          "type": "number",
+          "divisor": 255,
+          "start": 225,
+          "end_exclusive": 232,
+          "width": 7
+        },
+        {
+          "name": "base_spa",
+          "type": "number",
+          "divisor": 255,
+          "start": 232,
+          "end_exclusive": 239,
+          "width": 7
+        },
+        {
+          "name": "base_spd",
+          "type": "number",
+          "divisor": 255,
+          "start": 239,
+          "end_exclusive": 246,
+          "width": 7
+        },
+        {
+          "name": "base_spe",
+          "type": "number",
+          "divisor": 255,
+          "start": 246,
+          "end_exclusive": 253,
+          "width": 7
+        },
+        {
+          "name": "own_stat_atk",
+          "type": "number",
+          "divisor": 614,
+          "start": 253,
+          "end_exclusive": 260,
+          "width": 7
+        },
+        {
+          "name": "own_stat_def",
+          "type": "number",
+          "divisor": 614,
+          "start": 260,
+          "end_exclusive": 267,
+          "width": 7
+        },
+        {
+          "name": "own_stat_spa",
+          "type": "number",
+          "divisor": 614,
+          "start": 267,
+          "end_exclusive": 274,
+          "width": 7
+        },
+        {
+          "name": "own_stat_spd",
+          "type": "number",
+          "divisor": 614,
+          "start": 274,
+          "end_exclusive": 281,
+          "width": 7
+        },
+        {
+          "name": "own_stat_spe",
+          "type": "number",
+          "divisor": 614,
+          "start": 281,
+          "end_exclusive": 288,
+          "width": 7
+        },
+        {
+          "name": "stage_atk",
+          "type": "number",
+          "divisor": 6,
+          "start": 288,
+          "end_exclusive": 295,
+          "width": 7
+        },
+        {
+          "name": "stage_def",
+          "type": "number",
+          "divisor": 6,
+          "start": 295,
+          "end_exclusive": 302,
+          "width": 7
+        },
+        {
+          "name": "stage_spa",
+          "type": "number",
+          "divisor": 6,
+          "start": 302,
+          "end_exclusive": 309,
+          "width": 7
+        },
+        {
+          "name": "stage_spd",
+          "type": "number",
+          "divisor": 6,
+          "start": 309,
+          "end_exclusive": 316,
+          "width": 7
+        },
+        {
+          "name": "stage_spe",
+          "type": "number",
+          "divisor": 6,
+          "start": 316,
+          "end_exclusive": 323,
+          "width": 7
+        },
+        {
+          "name": "stage_accuracy",
+          "type": "number",
+          "divisor": 6,
+          "start": 323,
+          "end_exclusive": 330,
+          "width": 7
+        },
+        {
+          "name": "stage_evasion",
+          "type": "number",
+          "divisor": 6,
+          "start": 330,
+          "end_exclusive": 337,
+          "width": 7
+        },
+        {
+          "name": "current_hp",
+          "type": "number",
+          "divisor": 100,
+          "start": 337,
+          "end_exclusive": 344,
+          "width": 7
+        },
+        {
+          "name": "max_hp",
+          "type": "number",
+          "divisor": 100,
+          "start": 344,
+          "end_exclusive": 351,
+          "width": 7
+        },
+        {
+          "name": "current_hp_fraction",
+          "type": "number",
+          "divisor": 1,
+          "start": 351,
+          "end_exclusive": 358,
+          "width": 7
+        },
+        {
+          "name": "current_status",
+          "type": "category",
+          "dictionary": "runtime.observed_status",
+          "start": 358,
+          "end_exclusive": 396,
+          "width": 38
+        },
+        {
+          "name": "last_public_hp_fraction",
+          "type": "number",
+          "divisor": 1,
+          "start": 396,
+          "end_exclusive": 403,
+          "width": 7
+        },
+        {
+          "name": "last_public_status",
+          "type": "category",
+          "dictionary": "runtime.observed_status",
+          "start": 403,
+          "end_exclusive": 441,
+          "width": 38
+        }
+      ],
+      "logical_body_fields": 30,
+      "content_width": 441,
+      "output_width": 128,
+      "projection_weights": 56448,
+      "projection_bias": false
+    },
+    "CURRENT_EFFECT": {
+      "fields": [
+        {
+          "name": "self_ref",
+          "type": "reference",
+          "start": 0,
+          "end_exclusive": 38,
+          "width": 38
+        },
+        {
+          "name": "owner_ref",
+          "type": "reference",
+          "start": 38,
+          "end_exclusive": 76,
+          "width": 38
+        },
+        {
+          "name": "effect_kind",
+          "type": "category",
+          "dictionary": "effect_kind",
+          "start": 76,
+          "end_exclusive": 114,
+          "width": 38
+        },
+        {
+          "name": "holder_ref",
+          "type": "reference",
+          "start": 114,
+          "end_exclusive": 152,
+          "width": 38
+        },
+        {
+          "name": "present",
+          "type": "boolean",
+          "divisor": 1,
+          "start": 152,
+          "end_exclusive": 159,
+          "width": 7
+        },
+        {
+          "name": "parameters_ref",
+          "type": "reference",
+          "start": 159,
+          "end_exclusive": 197,
+          "width": 38
+        },
+        {
+          "name": "expiry_turn_offset",
+          "type": "number",
+          "divisor": 5,
+          "start": 197,
+          "end_exclusive": 204,
+          "width": 7
+        },
+        {
+          "name": "expiry_lower",
+          "type": "number",
+          "divisor": 5,
+          "start": 204,
+          "end_exclusive": 211,
+          "width": 7
+        },
+        {
+          "name": "expiry_upper",
+          "type": "number",
+          "divisor": 5,
+          "start": 211,
+          "end_exclusive": 218,
+          "width": 7
+        },
+        {
+          "name": "expiry_phase",
+          "type": "category",
+          "dictionary": "expiry_phase",
+          "start": 218,
+          "end_exclusive": 256,
+          "width": 38
+        }
+      ],
+      "logical_body_fields": 8,
+      "content_width": 256,
+      "output_width": 128,
+      "projection_weights": 32768,
+      "projection_bias": false
+    },
+    "ACTION": {
+      "fields": [
+        {
+          "name": "self_ref",
+          "type": "reference",
+          "start": 0,
+          "end_exclusive": 38,
+          "width": 38
+        },
+        {
+          "name": "owner_ref",
+          "type": "reference",
+          "start": 38,
+          "end_exclusive": 76,
+          "width": 38
+        },
+        {
+          "name": "action_kind",
+          "type": "category",
+          "dictionary": "runtime.action_kind",
+          "start": 76,
+          "end_exclusive": 114,
+          "width": 38
+        },
+        {
+          "name": "move_ref",
+          "type": "reference",
+          "start": 114,
+          "end_exclusive": 152,
+          "width": 38
+        },
+        {
+          "name": "switch_target_ref",
+          "type": "reference",
+          "start": 152,
+          "end_exclusive": 190,
+          "width": 38
+        }
+      ],
+      "logical_body_fields": 3,
+      "content_width": 190,
+      "output_width": 128,
+      "projection_weights": 24320,
+      "projection_bias": false
+    },
+    "MOVE": {
+      "fields": [
+        {
+          "name": "self_ref",
+          "type": "reference",
+          "start": 0,
+          "end_exclusive": 38,
+          "width": 38
+        },
+        {
+          "name": "owner_ref",
+          "type": "reference",
+          "start": 38,
+          "end_exclusive": 76,
+          "width": 38
+        },
+        {
+          "name": "move_type",
+          "type": "category",
+          "dictionary": "move_type",
+          "start": 76,
+          "end_exclusive": 114,
+          "width": 38
+        },
+        {
+          "name": "category",
+          "type": "category",
+          "dictionary": "category",
+          "start": 114,
+          "end_exclusive": 152,
+          "width": 38
+        },
+        {
+          "name": "damage_mode",
+          "type": "category",
+          "dictionary": "damage_mode",
+          "start": 152,
+          "end_exclusive": 190,
+          "width": 38
+        },
+        {
+          "name": "power_rule",
+          "type": "category",
+          "dictionary": "power_rule",
+          "start": 190,
+          "end_exclusive": 228,
+          "width": 38
+        },
+        {
+          "name": "fixed_damage_rule",
+          "type": "category",
+          "dictionary": "fixed_damage_rule",
+          "start": 228,
+          "end_exclusive": 266,
+          "width": 38
+        },
+        {
+          "name": "accuracy_mode",
+          "type": "category",
+          "dictionary": "accuracy_mode",
+          "start": 266,
+          "end_exclusive": 304,
+          "width": 38
+        },
+        {
+          "name": "move_target",
+          "type": "category",
+          "dictionary": "move_target",
+          "start": 304,
+          "end_exclusive": 342,
+          "width": 38
+        },
+        {
+          "name": "critical_mode",
+          "type": "category",
+          "dictionary": "critical_mode",
+          "start": 342,
+          "end_exclusive": 380,
+          "width": 38
+        },
+        {
+          "name": "fixed_power",
+          "type": "number",
+          "divisor": 250,
+          "start": 380,
+          "end_exclusive": 387,
+          "width": 7
+        },
+        {
+          "name": "conditional_base_power",
+          "type": "number",
+          "divisor": 250,
+          "start": 387,
+          "end_exclusive": 394,
+          "width": 7
+        },
+        {
+          "name": "current_nominal_power",
+          "type": "number",
+          "divisor": 250,
+          "start": 394,
+          "end_exclusive": 401,
+          "width": 7
+        },
+        {
+          "name": "current_nominal_power_lower",
+          "type": "number",
+          "divisor": 250,
+          "start": 401,
+          "end_exclusive": 408,
+          "width": 7
+        },
+        {
+          "name": "current_nominal_power_upper",
+          "type": "number",
+          "divisor": 40,
+          "start": 408,
+          "end_exclusive": 415,
+          "width": 7
+        },
+        {
+          "name": "nominal_fixed_damage_hp",
+          "type": "number",
+          "divisor": 100,
+          "start": 415,
+          "end_exclusive": 422,
+          "width": 7
+        },
+        {
+          "name": "nominal_accuracy",
+          "type": "number",
+          "divisor": 100,
+          "start": 422,
+          "end_exclusive": 429,
+          "width": 7
+        },
+        {
+          "name": "priority",
+          "type": "number",
+          "divisor": 7,
+          "start": 429,
+          "end_exclusive": 436,
+          "width": 7
+        },
+        {
+          "name": "own_current_pp",
+          "type": "number",
+          "divisor": 40,
+          "start": 436,
+          "end_exclusive": 443,
+          "width": 7
+        },
+        {
+          "name": "own_max_pp",
+          "type": "number",
+          "divisor": 40,
+          "start": 443,
+          "end_exclusive": 450,
+          "width": 7
+        },
+        {
+          "name": "protect_blockable",
+          "type": "boolean",
+          "divisor": 1,
+          "start": 450,
+          "end_exclusive": 457,
+          "width": 7
+        },
+        {
+          "name": "bypasses_substitute",
+          "type": "boolean",
+          "divisor": 1,
+          "start": 457,
+          "end_exclusive": 464,
+          "width": 7
+        },
+        {
+          "name": "makes_contact",
+          "type": "boolean",
+          "divisor": 1,
+          "start": 464,
+          "end_exclusive": 471,
+          "width": 7
+        }
+      ],
+      "logical_body_fields": 21,
+      "content_width": 471,
+      "output_width": 128,
+      "projection_weights": 60288,
+      "projection_bias": false
+    },
+    "EFFECT": {
+      "fields": [
+        {
+          "name": "self_ref",
+          "type": "reference",
+          "start": 0,
+          "end_exclusive": 38,
+          "width": 38
+        },
+        {
+          "name": "owner_ref",
+          "type": "reference",
+          "start": 38,
+          "end_exclusive": 76,
+          "width": 38
+        },
+        {
+          "name": "effect_kind",
+          "type": "category",
+          "dictionary": "effect_kind",
+          "description": "효과의 공통 작동 종류",
+          "start": 76,
+          "end_exclusive": 114,
+          "width": 38
+        },
+        {
+          "name": "operation",
+          "type": "category",
+          "dictionary": "operation",
+          "description": "유일한 연산 필드",
+          "start": 114,
+          "end_exclusive": 152,
+          "width": 38
+        },
+        {
+          "name": "source_ref",
+          "type": "reference",
+          "description": "출처 또는 규칙 보유자",
+          "start": 152,
+          "end_exclusive": 190,
+          "width": 38
+        },
+        {
+          "name": "target_ref",
+          "type": "reference",
+          "description": "현재 특정할 수 있는 대상; 사건 역할이면 비해당",
+          "start": 190,
+          "end_exclusive": 228,
+          "width": 38
+        },
+        {
+          "name": "target_scope",
+          "type": "category",
+          "dictionary": "target_scope",
+          "description": "대상 범위/사건 역할",
+          "start": 228,
+          "end_exclusive": 266,
+          "width": 38
+        },
+        {
+          "name": "trigger",
+          "type": "category",
+          "dictionary": "trigger",
+          "description": "발동 사건",
+          "start": 266,
+          "end_exclusive": 304,
+          "width": 38
+        },
+        {
+          "name": "timing",
+          "type": "category",
+          "dictionary": "timing",
+          "description": "처리 단계",
+          "start": 304,
+          "end_exclusive": 342,
+          "width": 38
+        },
+        {
+          "name": "lifecycle_phase",
+          "type": "category",
+          "dictionary": "lifecycle_phase",
+          "description": "부여/활성 생애 단계",
+          "start": 342,
+          "end_exclusive": 380,
+          "width": 38
+        },
+        {
+          "name": "nominal_probability",
+          "type": "number",
+          "divisor": 1,
+          "unit": "probability",
+          "description": "해당 발동 경로의 명목 확률",
+          "start": 380,
+          "end_exclusive": 387,
+          "width": 7
+        },
+        {
+          "name": "numeric_value",
+          "type": "number",
+          "divisor": "by_effect_kind",
+          "unit": "by_effect_kind",
+          "description": "선정 계수/PP 비용",
+          "start": 387,
+          "end_exclusive": 394,
+          "width": 7
+        },
+        {
+          "name": "condition_ref",
+          "type": "reference",
+          "description": "원자 조건 또는 조건 묶음",
+          "start": 394,
+          "end_exclusive": 432,
+          "width": 38
+        },
+        {
+          "name": "argument_refs",
+          "type": "reference",
+          "description": "가변 참조 집합 SET",
+          "start": 432,
+          "end_exclusive": 470,
+          "width": 38
+        },
+        {
+          "name": "selection_rule",
+          "type": "category",
+          "dictionary": "selection_rule",
+          "description": "호출/교체/구속 선택 규칙",
+          "start": 470,
+          "end_exclusive": 508,
+          "width": 38
+        },
+        {
+          "name": "stage_delta",
+          "type": "vector",
+          "columns": [
+            "atk",
+            "def",
+            "spa",
+            "spd",
+            "spe",
+            "accuracy",
+            "evasion"
+          ],
+          "divisor": 6,
+          "unit": "stages",
+          "description": "명목 단계 변화",
+          "start": 508,
+          "end_exclusive": 521,
+          "width": 13
+        },
+        {
+          "name": "stat_filter",
+          "type": "vector",
+          "columns": [
+            "atk",
+            "def",
+            "spa",
+            "spd",
+            "spe",
+            "accuracy",
+            "evasion"
+          ],
+          "divisor": 1,
+          "unit": "boolean",
+          "description": "제한/초기화할 단계 종류",
+          "start": 521,
+          "end_exclusive": 534,
+          "width": 13
+        },
+        {
+          "name": "hp_effect_kind",
+          "type": "category",
+          "dictionary": "hp_effect_kind",
+          "description": "회복/반동/비용/기절 구별",
+          "start": 534,
+          "end_exclusive": 572,
+          "width": 38
+        },
+        {
+          "name": "basis_ref",
+          "type": "category",
+          "dictionary": "basis_ref",
+          "description": "HP 계산 기준 역할; 직접 객체 번호가 아님",
+          "start": 572,
+          "end_exclusive": 610,
+          "width": 38
+        },
+        {
+          "name": "basis_measure",
+          "type": "category",
+          "dictionary": "basis_measure",
+          "description": "기준 수치 종류",
+          "start": 610,
+          "end_exclusive": 648,
+          "width": 38
+        },
+        {
+          "name": "ratio_rule",
+          "type": "category",
+          "dictionary": "ratio_rule",
+          "description": "고정 비율/공개 타입 상성 배율 결합",
+          "start": 648,
+          "end_exclusive": 686,
+          "width": 38
+        },
+        {
+          "name": "ratio",
+          "type": "number",
+          "divisor": 1,
+          "unit": "ratio",
+          "description": "HP 비율",
+          "start": 686,
+          "end_exclusive": 693,
+          "width": 7
+        },
+        {
+          "name": "nominal_hp_amount",
+          "type": "number",
+          "divisor": 100,
+          "unit": "HP",
+          "description": "규칙상 HP량",
+          "start": 693,
+          "end_exclusive": 700,
+          "width": 7
+        },
+        {
+          "name": "current_hp_limited_heal",
+          "type": "number",
+          "divisor": 100,
+          "unit": "HP",
+          "description": "현재 결손 HP 한도만 반영한 회복량",
+          "start": 700,
+          "end_exclusive": 707,
+          "width": 7
+        },
+        {
+          "name": "status_scope",
+          "type": "category",
+          "dictionary": "status_scope",
+          "description": "주요 상태/일시 상태",
+          "start": 707,
+          "end_exclusive": 745,
+          "width": 38
+        },
+        {
+          "name": "status_kind",
+          "type": "category",
+          "dictionary": "status_kind",
+          "description": "부여/제거할 상태 종류",
+          "start": 745,
+          "end_exclusive": 783,
+          "width": 38
+        },
+        {
+          "name": "cure_set",
+          "type": "vector",
+          "columns": [
+            "BRN",
+            "PAR",
+            "PSN",
+            "TOX",
+            "SLP",
+            "FRZ"
+          ],
+          "divisor": 1,
+          "unit": "boolean",
+          "description": "주요 상태 치료 집합",
+          "start": 783,
+          "end_exclusive": 795,
+          "width": 12
+        },
+        {
+          "name": "side_effect_kind",
+          "type": "category",
+          "dictionary": "side_effect_kind",
+          "description": "진영/슬롯 효과 종류",
+          "start": 795,
+          "end_exclusive": 833,
+          "width": 38
+        },
+        {
+          "name": "layer_delta",
+          "type": "number",
+          "divisor": 3,
+          "unit": "layers",
+          "description": "요청 겹수 증가",
+          "start": 833,
+          "end_exclusive": 840,
+          "width": 7
+        },
+        {
+          "name": "layer_count",
+          "type": "number",
+          "divisor": 3,
+          "unit": "layers",
+          "description": "규칙의 겹수 기준",
+          "start": 840,
+          "end_exclusive": 847,
+          "width": 7
+        },
+        {
+          "name": "layer_cap",
+          "type": "number",
+          "divisor": 3,
+          "unit": "layers",
+          "description": "최대 겹수",
+          "start": 847,
+          "end_exclusive": 854,
+          "width": 7
+        },
+        {
+          "name": "duration_rule",
+          "type": "category",
+          "dictionary": "duration_rule",
+          "description": "지속/예약 수치의 의미",
+          "start": 854,
+          "end_exclusive": 892,
+          "width": 38
+        },
+        {
+          "name": "duration_lower",
+          "type": "number",
+          "divisor": 5,
+          "unit": "duration_rule_dependent",
+          "description": "명목 지속/카운터 하한",
+          "start": 892,
+          "end_exclusive": 899,
+          "width": 7
+        },
+        {
+          "name": "duration_upper",
+          "type": "number",
+          "divisor": 5,
+          "unit": "duration_rule_dependent",
+          "description": "명목 지속/카운터 상한",
+          "start": 899,
+          "end_exclusive": 906,
+          "width": 7
+        },
+        {
+          "name": "expiry_turn_offset",
+          "type": "number",
+          "divisor": 5,
+          "unit": "turns",
+          "description": "현재 기준 예정 해소 차이",
+          "start": 906,
+          "end_exclusive": 913,
+          "width": 7
+        },
+        {
+          "name": "expiry_lower",
+          "type": "number",
+          "divisor": 5,
+          "unit": "turns",
+          "description": "예정 해소 차이 하한",
+          "start": 913,
+          "end_exclusive": 920,
+          "width": 7
+        },
+        {
+          "name": "expiry_upper",
+          "type": "number",
+          "divisor": 5,
+          "unit": "turns",
+          "description": "예정 해소 차이 상한",
+          "start": 920,
+          "end_exclusive": 927,
+          "width": 7
+        },
+        {
+          "name": "expiry_phase",
+          "type": "category",
+          "dictionary": "expiry_phase",
+          "description": "해소 단계",
+          "start": 927,
+          "end_exclusive": 965,
+          "width": 38
+        },
+        {
+          "name": "move_category_filter",
+          "type": "category",
+          "dictionary": "category",
+          "description": "기술 분류 조건",
+          "start": 965,
+          "end_exclusive": 1003,
+          "width": 38
+        },
+        {
+          "name": "type_filter",
+          "type": "category",
+          "dictionary": "move_type",
+          "description": "타입 조건/변경/면역",
+          "start": 1003,
+          "end_exclusive": 1041,
+          "width": 38
+        },
+        {
+          "name": "flag_filter",
+          "type": "category",
+          "dictionary": "selected_flag",
+          "description": "선정 기술 속성 조건",
+          "start": 1041,
+          "end_exclusive": 1079,
+          "width": 38
+        },
+        {
+          "name": "accuracy_mode",
+          "type": "category",
+          "dictionary": "accuracy_mode",
+          "description": "조건부로 변경되는 기술의 명중 판정 방식; 명목 명중률과 구별",
+          "start": 1079,
+          "end_exclusive": 1117,
+          "width": 38
+        },
+        {
+          "name": "hp_damage_route",
+          "type": "category",
+          "dictionary": "hp_damage_route",
+          "description": "HP의 DAMAGE/RECOIL/REPLACE 손실 경로. HEAL/HP_COST/FAINT 및 비HP 효과는 비해당",
+          "start": 1117,
+          "end_exclusive": 1155,
+          "width": 38
+        }
+      ],
+      "logical_body_fields": 41,
+      "content_width": 1155,
+      "output_width": 128,
+      "projection_weights": 147840,
+      "projection_bias": false
+    },
+    "CONDITION": {
+      "fields": [
+        {
+          "name": "self_ref",
+          "type": "reference",
+          "start": 0,
+          "end_exclusive": 38,
+          "width": 38
+        },
+        {
+          "name": "owner_ref",
+          "type": "reference",
+          "start": 38,
+          "end_exclusive": 76,
+          "width": 38
+        },
+        {
+          "name": "condition_kind",
+          "type": "category",
+          "dictionary": "condition_kind",
+          "description": "원자/AND/OR 구별",
+          "start": 76,
+          "end_exclusive": 114,
+          "width": 38
+        },
+        {
+          "name": "subject_role",
+          "type": "category",
+          "dictionary": "subject_role",
+          "description": "검사 주체 역할",
+          "start": 114,
+          "end_exclusive": 152,
+          "width": 38
+        },
+        {
+          "name": "subject_ref",
+          "type": "reference",
+          "description": "현재 특정할 수 있는 주체/규칙 정의",
+          "start": 152,
+          "end_exclusive": 190,
+          "width": 38
+        },
+        {
+          "name": "property",
+          "type": "category",
+          "dictionary": "predicate_property",
+          "description": "검사 속성",
+          "start": 190,
+          "end_exclusive": 228,
+          "width": 38
+        },
+        {
+          "name": "comparator",
+          "type": "category",
+          "dictionary": "comparator",
+          "description": "비교 연산",
+          "start": 228,
+          "end_exclusive": 266,
+          "width": 38
+        },
+        {
+          "name": "expected_category",
+          "type": "category",
+          "dictionary": "expected_category",
+          "description": "범주 요구 값",
+          "start": 266,
+          "end_exclusive": 304,
+          "width": 38
+        },
+        {
+          "name": "expected_numeric",
+          "type": "number",
+          "divisor": "by_property",
+          "unit": "by_property",
+          "description": "수치/boolean 요구 값",
+          "start": 304,
+          "end_exclusive": 311,
+          "width": 7
+        },
+        {
+          "name": "argument_refs",
+          "type": "reference",
+          "description": "AND/OR의 조건 집합 SET",
+          "start": 311,
+          "end_exclusive": 349,
+          "width": 38
+        }
+      ],
+      "logical_body_fields": 8,
+      "content_width": 349,
+      "output_width": 128,
+      "projection_weights": 44672,
+      "projection_bias": false
+    },
+    "RELATION": {
+      "fields": [
+        {
+          "name": "self_ref",
+          "type": "reference",
+          "start": 0,
+          "end_exclusive": 38,
+          "width": 38
+        },
+        {
+          "name": "owner_ref",
+          "type": "reference",
+          "start": 38,
+          "end_exclusive": 76,
+          "width": 38
+        },
+        {
+          "name": "relation_kind",
+          "type": "category",
+          "dictionary": "relation_kind",
+          "description": "방향과 연결 의미",
+          "start": 76,
+          "end_exclusive": 114,
+          "width": 38
+        },
+        {
+          "name": "source_ref",
+          "type": "reference",
+          "description": "출발 대상",
+          "start": 114,
+          "end_exclusive": 152,
+          "width": 38
+        },
+        {
+          "name": "target_ref",
+          "type": "reference",
+          "description": "도착 대상",
+          "start": 152,
+          "end_exclusive": 190,
+          "width": 38
+        }
+      ],
+      "logical_body_fields": 3,
+      "content_width": 190,
+      "output_width": 128,
+      "projection_weights": 24320,
+      "projection_bias": false
+    }
+  },
+  "all_projection_weights": 416768,
+  "total_model_parameters": "NOT_COMPUTED: encoder settings, vocabulary table sizes and reference capacities are not frozen by this proposal.",
+  "scope_notes": [
+    "ENTITY level and distinct current/last-public HP/status columns make the existing semantic choices concrete; these new layout details remain part of the review proposal.",
+    "Self current HP/stats require own-client evidence. Opponent exact HP/stats stay UNKNOWN; no private-team completion.",
+    "Last-public columns describe past revealed evidence, not guaranteed current values. They are not a battle-event sequence.",
+    "Public related item/ability rules continue through the selected EFFECT/CONDITION/RELATION path. No new full item/ability/name embedding channel is added.",
+    "CURRENT_EFFECT parameters_ref points to a selected EFFECT definition; existing holder/layer/time semantics are retained.",
+    "A second type absent by definition is NOT_APPLICABLE. Known healthy status is category NONE, not UNKNOWN. Faint status remains FNT when that is the public value.",
+    "MOVE flags have independent scalar state/reason blocks. Existing fixed ECR vectors retain one block-level state/reason as specified, not arbitrary per-column replication.",
+    "Position encoding, encoder depth/heads/FFN/dropout, sequence/reference capacities, action-selection rule and training settings remain separate model/runtime topics.",
+    "No live observation extractor, model, training or battle evaluation is implemented here."
+  ]
+}

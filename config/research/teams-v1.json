@@ -1,0 +1,480 @@
+{
+  "version": "research-teams-1",
+  "format": "gen4ou",
+  "splits": {
+    "train": [
+      "T01",
+      "T26",
+      "T10",
+      "T18",
+      "T03",
+      "T15",
+      "T11",
+      "T27"
+    ],
+    "development": [
+      "T09",
+      "T29",
+      "T16",
+      "T04"
+    ],
+    "final": [
+      "T22",
+      "T02",
+      "T19",
+      "T08"
+    ]
+  },
+  "teams": [
+    {
+      "id": "T01",
+      "name": "Rhyperior + Celebi ZapMie",
+      "source": "https://pokepast.es/47f6e794a017744d",
+      "team_file": "work/team-review/2026-11-18/a-original.txt",
+      "sha256": "1f72af0ac1b51e49af820983bd34fc90c44e9d9461acfb0de8dd2ba426040367",
+      "roster": [
+        "Zapdos",
+        "Celebi",
+        "Starmie",
+        "Tyranitar",
+        "Rhyperior",
+        "Jirachi"
+      ],
+      "split": "train",
+      "group": "A",
+      "catalog": "docs/validation/2026-11-18-team-catalog.json",
+      "lead_slot": 1,
+      "lead": "Zapdos",
+      "ordered_set_headers": [
+        "Zapdos @ Leftovers",
+        "Celebi @ Leftovers",
+        "Starmie @ Leftovers",
+        "Tyranitar @ Choice Band",
+        "Rhyperior @ Leftovers",
+        "Jirachi @ Leftovers"
+      ]
+    },
+    {
+      "id": "T26",
+      "name": "Make Balance Great Again — Excal revision",
+      "source": "https://www.smogon.com/forums/threads/my-first-ou-team-make-balance-great-again.3622939/post-7874780",
+      "team_file": "work/team-review/2026-11-18/additional/t26-excal-balance.txt",
+      "sha256": "87d4252c3f54ed0f3b485df637c5b2442d050e3f8b49aa73d4158d614149eb4c",
+      "roster": [
+        "Hippowdon",
+        "Tentacruel",
+        "Celebi",
+        "Aerodactyl",
+        "Scizor",
+        "Heatran"
+      ],
+      "split": "train",
+      "group": "A",
+      "catalog": "docs/validation/2026-11-18-additional-team-candidates.json",
+      "lead_slot": 1,
+      "lead": "Hippowdon",
+      "ordered_set_headers": [
+        "Hippowdon @ Leftovers",
+        "Tentacruel @ Black Sludge",
+        "Celebi @ Leftovers",
+        "Aerodactyl @ Leftovers",
+        "Scizor @ Leftovers",
+        "Heatran @ Choice Scarf"
+      ]
+    },
+    {
+      "id": "T10",
+      "name": "NidoMilo + Calm Mind Clef Mag Balance",
+      "source": "https://pokepast.es/ff31d647b6bf3a6a",
+      "team_file": "work/team-review/2026-11-18/expanded/10-nidomilo.txt",
+      "sha256": "a2e561b7f722ae397835873c68d86c7a6daf4c2dd7b87ce3e92c7137c97b765b",
+      "roster": [
+        "Bronzong",
+        "Nidoqueen",
+        "Magnezone",
+        "Milotic",
+        "Latias",
+        "Clefable"
+      ],
+      "split": "train",
+      "group": "B",
+      "catalog": "docs/validation/2026-11-18-team-catalog.json",
+      "lead_slot": 1,
+      "lead": "Bronzong",
+      "ordered_set_headers": [
+        "Bronzong @ Leftovers",
+        "Nidoqueen (F) @ Black Sludge",
+        "Magnezone @ Choice Scarf",
+        "Milotic @ Leftovers",
+        "Latias @ Leftovers",
+        "Clefable @ Leftovers"
+      ]
+    },
+    {
+      "id": "T18",
+      "name": "My Blue Heaven Magnezone Balance",
+      "source": "https://pokepast.es/677d87b2b0d89161",
+      "team_file": "work/team-review/2026-11-18/expanded/18-blue-heaven.txt",
+      "sha256": "a39b608dcb4312522ffed5c95c0d74a59414c5cb31309db2034fc3395d209d3b",
+      "roster": [
+        "Jirachi",
+        "Flygon",
+        "Milotic",
+        "Gliscor",
+        "Clefable",
+        "Magnezone"
+      ],
+      "split": "train",
+      "group": "B",
+      "catalog": "docs/validation/2026-11-18-team-catalog.json",
+      "lead_slot": 1,
+      "lead": "Jirachi",
+      "ordered_set_headers": [
+        "Jirachi @ Leftovers",
+        "Flygon (M) @ Choice Scarf",
+        "Milotic (F) @ Leftovers",
+        "Gliscor (M) @ Leftovers",
+        "Clefable (F) @ Leftovers",
+        "Magnezone @ Leftovers"
+      ]
+    },
+    {
+      "id": "T03",
+      "name": "Azelf + Triple DD + Swords Dance Empoleon",
+      "source": "https://pokepast.es/21c8fb9054102af8",
+      "team_file": "work/team-review/2026-11-18/c-original.txt",
+      "sha256": "cc577dea484c9d1374c2a652023b137ed59344baa1507eb41ee569b553dc3860",
+      "roster": [
+        "Azelf",
+        "Gyarados",
+        "Dragonite",
+        "Tyranitar",
+        "Metagross",
+        "Empoleon"
+      ],
+      "split": "train",
+      "group": "C",
+      "catalog": "docs/validation/2026-11-18-team-catalog.json",
+      "lead_slot": 1,
+      "lead": "Azelf",
+      "ordered_set_headers": [
+        "Azelf @ Focus Sash",
+        "Gyarados @ Wacan Berry",
+        "Dragonite @ Life Orb",
+        "Tyranitar @ Lum Berry",
+        "Metagross @ Lum Berry",
+        "Empoleon @ Sea Incense"
+      ]
+    },
+    {
+      "id": "T15",
+      "name": "Metagross + Swords Dance Scizor Offense",
+      "source": "https://pokepast.es/581711bc6989f34a",
+      "team_file": "work/team-review/2026-11-18/expanded/15-sd-scizor.txt",
+      "sha256": "e2a3f0afba284650b8c7d7b63e245dfdd6c39182c94904d78f90525aeda6afd0",
+      "roster": [
+        "Metagross",
+        "Scizor",
+        "Tyranitar",
+        "Infernape",
+        "Rotom-Wash",
+        "Latias"
+      ],
+      "split": "train",
+      "group": "C",
+      "catalog": "docs/validation/2026-11-18-team-catalog.json",
+      "lead_slot": 1,
+      "lead": "Metagross",
+      "ordered_set_headers": [
+        "Metagross @ Focus Sash",
+        "Scizor @ Leftovers",
+        "Tyranitar @ Custap Berry",
+        "Infernape @ Expert Belt",
+        "Rotom-Wash @ Choice Scarf",
+        "Latias @ Choice Specs"
+      ]
+    },
+    {
+      "id": "T11",
+      "name": "I Crawled",
+      "source": "https://pokepast.es/465e02ce29a9f2a2",
+      "team_file": "work/team-review/2026-11-18/expanded/11-i-crawled.txt",
+      "sha256": "dc9a09ca129a5cf77f8f996bd242c20dfee5b08538d9e81118e0f56c806b491a",
+      "roster": [
+        "Tyranitar",
+        "Skarmory",
+        "Nidoqueen",
+        "Clefable",
+        "Jirachi",
+        "Rotom-Heat"
+      ],
+      "split": "train",
+      "group": "D",
+      "catalog": "docs/validation/2026-11-18-team-catalog.json",
+      "lead_slot": 1,
+      "lead": "Tyranitar",
+      "ordered_set_headers": [
+        "Tyranitar @ Leftovers",
+        "Skarmory @ Leftovers",
+        "Nidoqueen (F) @ Black Sludge",
+        "Clefable @ Leftovers",
+        "Jirachi @ Leftovers",
+        "Rotom-Heat @ Choice Scarf"
+      ]
+    },
+    {
+      "id": "T27",
+      "name": "Withering Away — original",
+      "source": "https://pastebin.com/raw/JNESB8Rr",
+      "team_file": "work/team-review/2026-11-18/additional/t27-withering-away.txt",
+      "sha256": "febe7f238496a6c85cdc7522b304570da410e0850cc7671524951454f3d958d6",
+      "roster": [
+        "Forretress",
+        "Scizor",
+        "Gyarados",
+        "Shaymin",
+        "Heatran",
+        "Gengar"
+      ],
+      "split": "train",
+      "group": "D",
+      "catalog": "docs/validation/2026-11-18-additional-team-candidates.json",
+      "lead_slot": 1,
+      "lead": "Forretress",
+      "ordered_set_headers": [
+        "Forretress @ Occa Berry",
+        "Scizor @ Choice Scarf",
+        "Gyarados @ Leftovers",
+        "Shaymin @ Leftovers",
+        "Heatran @ Leftovers",
+        "Gengar @ Black Sludge"
+      ]
+    },
+    {
+      "id": "T09",
+      "name": "TrickScarf Uxie ZapMie",
+      "source": "https://pokepast.es/b811cb4727ce6a21",
+      "team_file": "work/team-review/2026-11-18/expanded/09-uxie-zapmie.txt",
+      "sha256": "4350f88b79baada308fe0cad95bd0818ba21e84e5bc52854b43364657c1670d9",
+      "roster": [
+        "Uxie",
+        "Tyranitar",
+        "Starmie",
+        "Swampert",
+        "Zapdos",
+        "Jirachi"
+      ],
+      "split": "development",
+      "group": "A",
+      "catalog": "docs/validation/2026-11-18-team-catalog.json",
+      "lead_slot": 1,
+      "lead": "Uxie",
+      "ordered_set_headers": [
+        "Uxie @ Choice Scarf",
+        "Tyranitar @ Choice Band",
+        "Starmie @ Leftovers",
+        "Swampert @ Leftovers",
+        "Zapdos @ Leftovers",
+        "Jirachi @ Leftovers"
+      ]
+    },
+    {
+      "id": "T29",
+      "name": "Hippowdon + Milotic + Gengar Mag Balance",
+      "source": "https://pokepast.es/aa03223377e0d7a1",
+      "team_file": "work/team-review/2026-11-18/additional/t29-hippowdon-milotic-gengar.txt",
+      "sha256": "8ec634af167a27dac6c15943ef41efc74f9f3a4ba7a9da92985e158f063d9003",
+      "roster": [
+        "Hippowdon",
+        "Jirachi",
+        "Magnezone",
+        "Milotic",
+        "Clefable",
+        "Gengar"
+      ],
+      "split": "development",
+      "group": "B",
+      "catalog": "docs/validation/2026-11-18-additional-team-candidates.json",
+      "lead_slot": 1,
+      "lead": "Hippowdon",
+      "ordered_set_headers": [
+        "Hippowdon @ Leftovers",
+        "Jirachi @ Leftovers",
+        "Magnezone @ Choice Scarf",
+        "Milotic @ Leftovers",
+        "Clefable @ Leftovers",
+        "Gengar @ Black Sludge"
+      ]
+    },
+    {
+      "id": "T16",
+      "name": "Zapdos Hyperoffense",
+      "source": "https://pokepast.es/b5cfc8cc9aedd2b5",
+      "team_file": "work/team-review/2026-11-18/expanded/16-zapdos-ho.txt",
+      "sha256": "f2e136e8235c94ee2eb441a664cbad927d0566eed2dd163e48f7d6bc35a9dc4b",
+      "roster": [
+        "Azelf",
+        "Gyarados",
+        "Zapdos",
+        "Metagross",
+        "Tyranitar",
+        "Jirachi"
+      ],
+      "split": "development",
+      "group": "C",
+      "catalog": "docs/validation/2026-11-18-team-catalog.json",
+      "lead_slot": 1,
+      "lead": "Azelf",
+      "ordered_set_headers": [
+        "Azelf @ Lum Berry",
+        "Gyarados (M) @ Lum Berry",
+        "Zapdos @ Life Orb",
+        "Metagross @ Iron Ball",
+        "Tyranitar (M) @ Shuca Berry",
+        "Jirachi @ Shuca Berry"
+      ]
+    },
+    {
+      "id": "T04",
+      "name": "Skarmory Lead + Infernape",
+      "source": "https://pokepast.es/c907e0088d9e9678",
+      "team_file": "work/team-review/2026-11-18/d-original.txt",
+      "sha256": "269da048c6e54ab33cb1fb82941618c7978d07652889ab6e1605d944d3815fc2",
+      "roster": [
+        "Skarmory",
+        "Heatran",
+        "Rotom-Heat",
+        "Scizor",
+        "Infernape",
+        "Latias"
+      ],
+      "split": "development",
+      "group": "D",
+      "catalog": "docs/validation/2026-11-18-team-catalog.json",
+      "lead_slot": 1,
+      "lead": "Skarmory",
+      "ordered_set_headers": [
+        "Skarmory @ Focus Sash",
+        "Heatran @ Shuca Berry",
+        "Rotom-Heat @ Choice Scarf",
+        "Scizor @ Choice Band",
+        "Infernape @ Life Orb",
+        "Latias (F) @ Choice Specs"
+      ]
+    },
+    {
+      "id": "T22",
+      "name": "Forretress + Zapdos Balance",
+      "source": "https://pokepast.es/78903338610b9fa1",
+      "team_file": "work/team-review/2026-11-18/additional/t22-forretress-zapdos.txt",
+      "sha256": "828e5a417e7486922a7004817ec7da3090296f8cdb064b322f3f96612f9694bf",
+      "roster": [
+        "Zapdos",
+        "Forretress",
+        "Latias",
+        "Jirachi",
+        "Swampert",
+        "Blissey"
+      ],
+      "split": "final",
+      "group": "A",
+      "catalog": "docs/validation/2026-11-18-additional-team-candidates.json",
+      "lead_slot": 1,
+      "lead": "Zapdos",
+      "ordered_set_headers": [
+        "Zapdos @ Leftovers",
+        "Forretress @ Leftovers",
+        "Latias @ Leftovers",
+        "Jirachi @ Leftovers",
+        "Swampert @ Leftovers",
+        "Blissey (F) @ Leftovers"
+      ]
+    },
+    {
+      "id": "T02",
+      "name": "Double Ground Mag Balance",
+      "source": "https://pokepast.es/894af897a657f7fa",
+      "team_file": "work/team-review/2026-11-18/b-original.txt",
+      "sha256": "8fbb9e957d1bdab31afc92bbc9102041f9e829c7aaf822281845910329c395c4",
+      "roster": [
+        "Hippowdon",
+        "Jirachi",
+        "Magneton",
+        "Gliscor",
+        "Clefable",
+        "Latias"
+      ],
+      "split": "final",
+      "group": "B",
+      "catalog": "docs/validation/2026-11-18-team-catalog.json",
+      "lead_slot": 1,
+      "lead": "Hippowdon",
+      "ordered_set_headers": [
+        "Hippowdon @ Leftovers",
+        "Jirachi @ Leftovers",
+        "Magneton @ Choice Scarf",
+        "Gliscor @ Leftovers",
+        "Clefable @ Leftovers",
+        "Latias (F) @ Leftovers"
+      ]
+    },
+    {
+      "id": "T19",
+      "name": "Dragonite Lead Boom Offense",
+      "source": "https://pokepast.es/3c1583eda59976b5",
+      "team_file": "work/team-review/2026-11-18/expanded/19-dragonite-boom.txt",
+      "sha256": "219bd24501f98b13a387a901b4808d83345c3a58f5b795e6bb802c77ce1a9f74",
+      "roster": [
+        "Dragonite",
+        "Gengar",
+        "Bronzong",
+        "Metagross",
+        "Magnezone",
+        "Tyranitar"
+      ],
+      "split": "final",
+      "group": "C",
+      "catalog": "docs/validation/2026-11-18-team-catalog.json",
+      "lead_slot": 1,
+      "lead": "Dragonite",
+      "ordered_set_headers": [
+        "Dragonite @ Yache Berry",
+        "Gengar @ Life Orb",
+        "Bronzong @ Custap Berry",
+        "Metagross @ Occa Berry",
+        "Magnezone @ Chople Berry",
+        "Tyranitar @ Lum Berry"
+      ]
+    },
+    {
+      "id": "T08",
+      "name": "Double Water",
+      "source": "https://pokepast.es/8a2a39746a1d6e46",
+      "team_file": "work/team-review/2026-11-18/expanded/08-double-water.txt",
+      "sha256": "0360489fa6e98b9b8a4cea2554b065c9f4077a71e15a1d04a707d3309eb8b3b3",
+      "roster": [
+        "Skarmory",
+        "Dragonite",
+        "Suicune",
+        "Rotom-Wash",
+        "Swampert",
+        "Heatran"
+      ],
+      "split": "final",
+      "group": "D",
+      "catalog": "docs/validation/2026-11-18-team-catalog.json",
+      "lead_slot": 1,
+      "lead": "Skarmory",
+      "ordered_set_headers": [
+        "Skarmory @ Focus Sash",
+        "Dragonite @ Choice Band",
+        "Suicune @ Leftovers",
+        "Rotom-Wash @ Choice Scarf",
+        "Swampert @ Choice Band",
+        "Heatran @ Choice Scarf"
+      ]
+    }
+  ],
+  "provenance": "Selected split from docs/decisions.md; historical catalog unassigned values are not active splits.",
+  "storage": "Existing ignored work/team-review files are referenced unchanged; restore exact SHA256 bytes before use elsewhere."
+}

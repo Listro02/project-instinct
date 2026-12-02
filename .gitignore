@@ -1,0 +1,77 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Python caches and build products
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+.ipynb_checkpoints/
+
+# JavaScript dependencies (if a battle simulator is used)
+node_modules/
+
+# Large local datasets, model weights and raw run artifacts
+/data/
+/checkpoints/
+/runs/
+/wandb/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+!/reproduction/evaluation/models/paper-v1/bc.pt
+!/reproduction/evaluation/models/paper-v1/bc_rl.pt
+/reproduction/evaluation/inputs/
+
+# Team-level source records with complete or detailed third-party sets
+/docs/team-candidates.md
+/docs/additional-team-candidates.md
+/docs/validation/2026-11-18-team-catalog.json
+/docs/validation/2026-11-18-additional-team-candidates.json
+/docs/validation/2026-11-18-team-lineage.json
+/docs/validation/2026-11-18-move-review.json
+/docs/validation/2026-11-18-move-occurrences.csv
+
+# Scratch files; keep curated results and report sources tracked
+/work/
+/tmp/
+/local/
+/.chart-data-*/
+*.log
+
+# Local paper sources and standalone figure exports
+/output/Project_Instinct_paper.docx
+/output/figure-pdf/
+
+# Original validation records with author-machine paths. Public copies are in docs/validation/public/.
+/docs/validation/2026-11-24-p1-manifest-check.json
+/docs/validation/2026-11-24-p2-client-check.json
+/docs/validation/2026-11-24-p3-xpu-attempt.json
+/docs/validation/2026-11-25-f2-inference-check.json
+/docs/validation/2026-11-25-f3-measurement-check.json
+/docs/validation/2026-11-25-f4-execution-check.json
+/docs/validation/2026-11-25-f4-live-check.json
+/docs/validation/2026-11-25-input-v2-check.json
+/docs/validation/2026-11-25-input-v2-model-check.json
+/docs/validation/2026-11-25-p3-check.json
+/docs/validation/2026-11-25-p4-check.json
+/docs/validation/2026-11-25-p5-check.json
+/docs/validation/2026-11-25-reuse-check.json
+/docs/validation/2026-11-27-final-results-audit.json
+/docs/validation/2026-11-27-final-team-recovery.json
+/docs/validation/2026-11-27-healbell-recovery.json
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,107 @@
+{
+  "historical_artifacts": {
+    "teacher_collection": {
+      "project_path": "work/learning-runs/bc-formal-20261125/dataset-selection.json",
+      "sha256": "98e6824785ef15f5537daa4af74388ce8b5d643bfcac79b826b3e838c8ccde9d"
+    },
+    "bc_start": {
+      "project_path": "work/learning-runs/bc-main-v7-20261126/lineage-manifest.json",
+      "sha256": "73787b3ce6d2eb1f7b4b1808b64069b08fe98f6fd79e913f940f823cd3b6ea65"
+    },
+    "rl_start": {
+      "project_path": "work/learning-runs/rl-main-v7-20261126/lineage-manifest.json",
+      "sha256": "1e26fd20d398ba083affccbff62ce8182c2569f215449cab03bdb330d623de8c"
+    },
+    "outrage_pp_repair": {
+      "project_path": "work/diagnostics/pp-repair-20261126/revision.json",
+      "sha256": "b42436b452758187b8fc27c97e4699022d66497a12fbb57c00cccd1eef6693c0"
+    },
+    "haze_pressure_repair": {
+      "project_path": "work/diagnostics/pressure-repair-20261126/revision.json",
+      "sha256": "9474dd114814390987fc969fe1b9392605e8a354722567441230f27bdf5e1550"
+    },
+    "t19_evaluation_delivery": {
+      "project_path": "docs/validation/2026-11-27-final-team-recovery.json",
+      "sha256": "3ce03b8975c93b7d52fc44506bb34505ee8a2a471190b6b9275bdb79ed7cd845"
+    },
+    "heal_bell_evaluation_adapter": {
+      "project_path": "docs/validation/2026-11-27-healbell-recovery.json",
+      "sha256": "3e2648c3f8ff3078caeafb5ea5b528bc5ecf607a42a8da63358e19c4f7b8ead8"
+    }
+  },
+  "manifest_sources": {
+    "teacher_collection": {
+      "instinct/public_state.py": "1319531d9d4af4a1513e0626d9902d705621d9a287f860d3d7719acca285973a",
+      "instinct/observation_input.py": "cd1141fc9e3e481bbf758cfd17e7ebf4b825040b729d71c9b6b2d9b144ae82a0",
+      "instinct/research_run.py": "0712f7921fefc6206189019256ff6605e23c85c9b40ed9a86140142b73eb7fbc",
+      "instinct/learning_run.py": "b1899722fe954060f4107d604bf9a86e6dd27940304de093131cca38eb0440ed"
+    },
+    "bc_start": {
+      "instinct/public_state.py": "1319531d9d4af4a1513e0626d9902d705621d9a287f860d3d7719acca285973a",
+      "instinct/observation_input.py": "cd1141fc9e3e481bbf758cfd17e7ebf4b825040b729d71c9b6b2d9b144ae82a0",
+      "instinct/research_run.py": "37e55d3264fbaa2c233df7ae60bfef7c5858d1a6ae8e9f8dcc40c87c51bfe648",
+      "instinct/learning_run.py": "fbe3ceb86f1afeb153f29c974b15364a8dfb304e5cbc10e27bd8cf62114144ac"
+    },
+    "rl_start": {
+      "instinct/public_state.py": "1319531d9d4af4a1513e0626d9902d705621d9a287f860d3d7719acca285973a",
+      "instinct/observation_input.py": "cd1141fc9e3e481bbf758cfd17e7ebf4b825040b729d71c9b6b2d9b144ae82a0",
+      "instinct/research_run.py": "37e55d3264fbaa2c233df7ae60bfef7c5858d1a6ae8e9f8dcc40c87c51bfe648",
+      "instinct/learning_run.py": "fbe3ceb86f1afeb153f29c974b15364a8dfb304e5cbc10e27bd8cf62114144ac"
+    }
+  },
+  "source_files": {
+    "instinct/public_state.py": [
+      {
+        "phase": "teacher_collection_and_initial_bc_rl",
+        "verified_path": "work/diagnostics/pp-repair-20261126/backup-before-repair/public_state_py__public_state.py",
+        "sha256": "1319531d9d4af4a1513e0626d9902d705621d9a287f860d3d7719acca285973a"
+      },
+      {
+        "phase": "after_outrage_pp_repair",
+        "verified_path": "work/diagnostics/pressure-repair-20261126/backup-before-repair/public_state_py__public_state.py",
+        "sha256": "b9845fec9a7a1963a76d034ce2e828847ed819c057c055efd0551414e4585954"
+      },
+      {
+        "phase": "after_haze_pressure_repair",
+        "verified_path": "instinct/public_state.py",
+        "sha256": "d01ba19d4a657fc5f3105b165d27df4009f9b1a12a07ec2e760f760a247a0382"
+      }
+    ],
+    "instinct/observation_input.py": [
+      {
+        "phase": "teacher_collection_through_training",
+        "verified_path": "work/diagnostics/healbell-repair-20261127/observation_input.parent.py",
+        "sha256": "cd1141fc9e3e481bbf758cfd17e7ebf4b825040b729d71c9b6b2d9b144ae82a0"
+      },
+      {
+        "phase": "after_heal_bell_final_evaluation_repair",
+        "verified_path": "instinct/observation_input.py",
+        "sha256": "a0f6fd5e242684e829e52d3a32fb6cf0d68f822ded1e636f0f33721c9ad9b9c6"
+      }
+    ],
+    "instinct/learning_run.py": [
+      {
+        "phase": "teacher_collection_manifest",
+        "verified_path": "work/research-runs/f4-live-v2-20261125/source-evidence/learning_run.py",
+        "sha256": "b1899722fe954060f4107d604bf9a86e6dd27940304de093131cca38eb0440ed"
+      },
+      {
+        "phase": "initial_bc_rl",
+        "verified_path": "instinct/learning_run.py",
+        "sha256": "fbe3ceb86f1afeb153f29c974b15364a8dfb304e5cbc10e27bd8cf62114144ac"
+      }
+    ],
+    "instinct/research_run.py": [
+      {
+        "phase": "teacher_collection_manifest",
+        "verified_path": null,
+        "sha256": "0712f7921fefc6206189019256ff6605e23c85c9b40ed9a86140142b73eb7fbc"
+      },
+      {
+        "phase": "initial_bc_rl",
+        "verified_path": "instinct/research_run.py",
+        "sha256": "37e55d3264fbaa2c233df7ae60bfef7c5858d1a6ae8e9f8dcc40c87c51bfe648"
+      }
+    ]
+  }
+}

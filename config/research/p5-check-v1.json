@@ -1,0 +1,16 @@
+{
+  "version": "p5-check-1",
+  "purpose": "small_live_learning_integration_only",
+  "profile": "config/research/run-v2.json",
+  "device": "cpu",
+  "cpu_threads": 2,
+  "bc_train": ["bc_train/c0/T01-T26/r1", "bc_train/c0/T03-T15/r1"],
+  "bc_development": ["bc_development/c0/T09-T29/r1", "bc_development/c0/T16-T04/r1"],
+  "bc_epochs_for_check": 2,
+  "rl_batch": {"cycle": 1, "batch": 1, "normal_completed_games": 8, "update_epochs": 2},
+  "baseline_development": "all_24_adopted_conditions",
+  "post_update_probe": "first_two_baseline_conditions_only_not_formal_round",
+  "resume_checks": ["BC_mid_minibatch", "RL_after_three_games", "PPO_after_one_minibatch"],
+  "full_research_training": false,
+  "final_teams_allowed": false
+}

@@ -1,0 +1,170 @@
+{
+  "status": "검토용 분류와 의미 주석. 최종 입력 명세가 아님.",
+  "basic_ids": ["aquatail", "dragonpulse", "drillpeck", "earthquake", "surf", "wingattack"],
+  "special": {
+    "explosion": {
+      "summary": "위력 250 공격과 사용자 기절. 4세대 피해 계산은 상대 방어를 절반으로 계산한다.",
+      "issue": "일반 반동 비율이나 위력 250만으로 효과를 표현할 수 없다. 사용자 기절과 세대별 방어 보정을 구분해야 한다.",
+      "requires": ["own_hp", "team_remaining", "damage_context"],
+      "knowledge": "규칙은 공개. 효과의 가치는 현재 HP·남은 팀·피해 추정에 의존한다.",
+      "tags": ["self_faint", "gen4_defense_halving"]
+    },
+    "grassknot": {
+      "summary": "대상 체중에 따라 위력 20/40/60/80/100/120. 체중 경계는 10/25/50/100/200 kg이다.",
+      "issue": "basePower=0은 피해 없음이 아니다. 상대 종의 공개 체중을 추가하면 이 환경의 체중별 위력을 계산할 수 있다.",
+      "requires": ["target_public_species_weight"],
+      "knowledge": "고정 엔진의 4세대 도구·특성·기술에서 ModifyWeight 처리 항목은 발견되지 않았다. 이 환경에서는 종의 공개 체중으로 충분하며 불필요한 미공개 체중 보정을 도입하지 않는다.",
+      "tags": ["weight_dependent_power"]
+    },
+    "gyroball": {
+      "summary": "위력=min(150, floor(25×대상 유효 속도/사용자 유효 속도)+1). 분모는 적어도 1이다.",
+      "issue": "basePower=0을 그대로 쓰면 공격 의미가 사라진다. 속도 종족값은 유효 속도가 아니다.",
+      "requires": ["own_effective_speed", "opponent_speed_uncertainty", "speed_boosts_status_items"],
+      "knowledge": "상대 정확한 속도와 미공개 보정은 알 수 없다. 공식·범주 제공과 현재 위력 추정은 다른 설계다.",
+      "tags": ["speed_ratio_power"]
+    },
+    "hiddenpowerfire": {"summary": "잠재파워 불꽃. 타입·위력은 개체값에 의존하며 이 목록의 실제 세트는 위력 70이다.", "issue": "엔진의 공통 ID hiddenpower로 합치면 타입을 잃는다. 자기 세트의 계산값과 API 기본값을 구분한다.", "requires": ["own_hidden_power_type_power"], "knowledge": "자기 세트에서 정당하게 계산 가능. 상대 미공개 개체값을 입력하지 않는다.", "tags": ["iv_dependent_type_power"]},
+    "hiddenpowergrass": {"summary": "잠재파워 풀. 타입·위력은 개체값에 의존하며 이 목록의 실제 세트는 위력 70이다.", "issue": "엔진의 공통 ID hiddenpower로 합치면 타입을 잃는다. 자기 세트의 계산값과 API 기본값을 구분한다.", "requires": ["own_hidden_power_type_power"], "knowledge": "자기 세트에서 정당하게 계산 가능. 상대 미공개 개체값을 입력하지 않는다.", "tags": ["iv_dependent_type_power"]},
+    "hiddenpowerground": {"summary": "잠재파워 땅. 타입·위력은 개체값에 의존하며 이 목록의 실제 세트는 위력 70이다.", "issue": "엔진의 공통 ID hiddenpower로 합치면 타입을 잃는다. 자기 세트의 계산값과 API 기본값을 구분한다.", "requires": ["own_hidden_power_type_power"], "knowledge": "자기 세트에서 정당하게 계산 가능. 상대 미공개 개체값을 입력하지 않는다.", "tags": ["iv_dependent_type_power"]},
+    "hiddenpowerice": {"summary": "잠재파워 얼음. 타입·위력은 개체값에 의존하며 이 목록의 실제 세트는 위력 70이다.", "issue": "엔진의 공통 ID hiddenpower로 합치면 타입을 잃는다. 자기 세트의 계산값과 API 기본값을 구분한다.", "requires": ["own_hidden_power_type_power"], "knowledge": "자기 세트에서 정당하게 계산 가능. 상대 미공개 개체값을 입력하지 않는다.", "tags": ["iv_dependent_type_power"]},
+    "knockoff": {
+      "summary": "4세대 위력 20. 제거 가능한 상대 도구를 제거하며 이 엔진은 이후 새 도구 획득도 막는 itemKnockedOff 상태를 설정한다.",
+      "issue": "현대 세대의 위력·도구 보유 시 증폭을 가져오면 안 된다. 제거 가능성·도구 가치까지 평가하려면 도구/특성 지식이 관련된다.",
+      "requires": ["opponent_item_known_unknown_none", "item_removal_constraints", "item_knocked_off_evidence"],
+      "knowledge": "상대 도구가 공개되지 않았다면 실제 보유 도구를 채워 넣지 않는다.",
+      "tags": ["item_removal", "item_acquisition_block"]
+    },
+    "leechseed": {
+      "summary": "대상에게 지속 효과 부여. 턴 종료 때 대상 기본 최대 HP의 1/8을 피해로 주고 실제 피해에 따라 사용자 쪽 해당 슬롯의 포켓몬을 회복한다. 풀 타입 대상에게 실패한다.",
+      "issue": "즉시 흡수 공격과 다르다. 지속 상태·교체·회복 대상 슬롯·특성/도구 보정이 관련된다.",
+      "requires": ["seed_effect_presence", "own_hp", "opponent_public_hp", "target_types", "residual_effect_context"],
+      "knowledge": "효과 유무와 타입은 공개 범위로 다룬다. 상대 정확한 최대 HP를 공개 비율과 혼동하지 않는다.",
+      "tags": ["residual_damage_heal", "persistent_volatile"]
+    },
+    "magnetrise": {
+      "summary": "5턴 지속하는 땅 타입 면역 효과. 중력·뿌리박기 등 효과와 상호작용하며 동일 효과 재사용의 성공 조건이 있다.",
+      "issue": "단순 능력치 상승이 아니다. 임시 면역 종류와 지속 효과가 필요하다. 공통 코드의 후속 세대 기술 참조를 4세대 사용 가능 기술로 해석하지 않는다.",
+      "requires": ["temporary_immunity_effects", "public_field_effects", "known_elapsed_duration"],
+      "knowledge": "공개된 발동·종료와 경과를 이용한다. 현재 관측에 잔여 기간이 자동 제공된다고 가정하지 않는다.",
+      "tags": ["temporary_immunity", "duration"]
+    },
+    "outrage": {
+      "summary": "위력 120 공격을 통상 2~3턴 지속하도록 행동을 구속하고 종료 시 혼란을 유발한다. 종료·중단은 상태 및 명중 결과 등과 상호작용한다.",
+      "issue": "한 턴 공격에 대한 확률적 부가효과가 아니다. 행동 구속은 합법 후보에도 반영되지만 이후 혼란과 지속 위험은 별도 의미다.",
+      "requires": ["legal_actions", "locked_move_effect", "confusion_effect", "public_move_history_summary"],
+      "knowledge": "진행 중 효과와 공개 이력만 사용하며 서버 내부 난수 지속 길이를 정답으로 제공하지 않는다.",
+      "tags": ["multi_turn_lock", "confusion_after_lock"]
+    },
+    "payback": {
+      "summary": "기본 위력 50. 실행 시 대상에게 대기 중인 기술 행동이 없으면 위력 100으로 증가한다. 4세대에는 교체로 나온 대상에도 증가할 수 있다.",
+      "issue": "단순 속도 비교만으로 조건을 확정할 수 없다. 위력 분기 규칙과 지금 어느 분기가 될지는 구분해야 한다.",
+      "requires": ["action_order_uncertainty", "speed_context"],
+      "knowledge": "동시 선택 단계에서 상대 행동·서버 대기열은 비공개다.",
+      "tags": ["action_order_dependent_power"]
+    },
+    "protect": {
+      "summary": "우선도 +3. 해당 턴의 방어 효과. 연속 사용 성공 확률은 4세대 stall 규칙에서 1, 1/2, 1/4, 이후 최저 1/8이다. 상대의 행동이 이미 끝난 경우 등 실패 조건도 있다.",
+      "issue": "명중률 100%나 하나의 고정 성공률로 대체할 수 없다. 연속 사용 상태와 턴 내 조건을 구분한다.",
+      "requires": ["own_stall_history", "public_turn_context"],
+      "knowledge": "자기 행동 이력은 알 수 있다. 현재 선택 시점에 아직 결정되지 않은 상대 행동 결과를 제공하지 않는다.",
+      "tags": ["protection", "history_dependent_success"]
+    },
+    "pursuit": {
+      "summary": "기본 위력 40. 교체하는 대상을 교체 전에 공격하는 별도 처리와 위력 2배·명중 판정 변경을 가진다.",
+      "issue": "항상 위력 80인 공격이나 높은 고정 우선도로 바꾸면 안 된다. 엔진의 교체 처리와 효과를 분리해 표현할 필요가 있다.",
+      "requires": ["opponent_switch_uncertainty", "public_matchup_context"],
+      "knowledge": "상대가 이번 턴 교체를 골랐는지는 선택 시점에 비공개다. 조건의 공개 지식을 입력하는 것과 실제 발동 여부 누출은 다르다.",
+      "tags": ["switch_interception", "switch_dependent_power"]
+    },
+    "rapidspin": {
+      "summary": "4세대 위력 20 공격과 자기 측 설치기·씨뿌리기·부분 구속 제거. 속도 상승은 없다. 공격이 막히거나 무효화되는 경우 제거 성공도 영향을 받는다.",
+      "issue": "공격과 자기 측 제거의 복합 효과다. 최신 세대의 위력 50·속도 상승을 가져오면 안 된다. API 기본 속성만으로 제거 대상이 열거되지 않는다.",
+      "requires": ["own_side_hazards", "own_seed_trap_effects", "target_types", "hit_success_uncertainty"],
+      "knowledge": "자기 측 공개 효과는 활용 가능. 상대 특성 등 미공개 방해 요인은 불확실하게 남는다.",
+      "tags": ["hazard_removal", "volatile_removal", "damage_plus_removal"]
+    },
+    "reflect": {
+      "summary": "자기 측 물리 피해를 싱글에서 통상 절반으로 줄인다. 기본 5턴, 빛의점토 조건에서는 8턴이며 급소 등 예외가 있다.",
+      "issue": "side_condition이라는 ID만으로 감소 비율·대상 피해 분류·도구 조건이 전달되지는 않는다.",
+      "requires": ["own_side_screen", "known_elapsed_duration", "own_item_if_duration_used"],
+      "knowledge": "자기 도구는 알려져 있다. 상대 효과의 정확한 지속 기간은 공개 근거와 구분한다.",
+      "tags": ["damage_screen", "item_dependent_duration"]
+    },
+    "rest": {
+      "summary": "성공하면 HP 전부를 회복하고 자기 상태를 잠으로 바꾼다. 엔진 수면 시간은 3으로 설정되어 통상 다음 두 행동 기회에 수면이 지속된다. HP가 가득 찼거나 이미 수면인 경우 등 실패 조건이 있다.",
+      "issue": "API heal=0이어도 회복이 없는 기술이 아니다. 전회복·상태 변경·수면 비용을 함께 표현해야 한다.",
+      "requires": ["own_hp", "own_status", "sleep_history", "sleep_related_effects"],
+      "knowledge": "자기 상태와 행동 이력은 관측 가능. 규칙의 수면 시간과 일반 수면의 숨은 잔여 시간을 구분한다.",
+      "tags": ["full_heal", "self_sleep", "status_replacement"]
+    },
+    "roost": {
+      "summary": "자기 최대 HP의 1/2 회복과 해당 턴 비행 타입 제거 효과가 결합된다.",
+      "issue": "회복량만 같다고 Recover와 동일한 효과가 아니다. 임시 타입 변화와 턴 내 행동 순서가 관련된다.",
+      "requires": ["own_hp", "own_current_types", "temporary_type_effects", "action_order_uncertainty"],
+      "knowledge": "자기 타입·공개 효과를 기준으로 하며 앞으로 상대가 사용할 기술을 정답으로 넣지 않는다.",
+      "tags": ["fractional_heal", "temporary_type_change"]
+    },
+    "seismictoss": {
+      "summary": "사용자 레벨과 같은 고정 피해. 일반 위력·공격/방어 비율 계산을 사용하지 않으며 타입 무효 등 판정은 남는다.",
+      "issue": "basePower=0을 피해 없음으로 처리하면 안 된다. damage=level과 일반 위력을 구분한다.",
+      "requires": ["own_level", "target_types", "damage_immunity_uncertainty"],
+      "knowledge": "자기 레벨은 알고 있다. 상대 정확한 HP를 알아야만 규칙을 표현할 수 있는 것은 아니다.",
+      "tags": ["level_fixed_damage"]
+    },
+    "sleeptalk": {
+      "summary": "사용자가 수면일 때 사용 가능한 기술 호출기. 자기 기술 중 호출 불가 조건에 해당하는 것을 제외하고 무작위 선택한다. 4세대 Choice 고정·Encore 등에 따른 실패 처리도 있다.",
+      "issue": "기술 하나가 하나의 고정 효과가 아니다. 수면 여부와 자기 기술 집합 및 호출 제외 규칙이 필요하다.",
+      "requires": ["own_status", "own_full_moveset", "move_call_exclusions", "choice_encore_public_context"],
+      "knowledge": "자기 세트는 알 수 있다. 실제 추첨 결과나 서버 난수 상태를 입력하지 않는다.",
+      "tags": ["random_move_call", "sleep_requirement"]
+    },
+    "substitute": {
+      "summary": "자기 최대 HP의 1/4을 소모하여 분신을 만들고 공격을 대신 받게 한다. HP가 비용 이하이거나 이미 분신이 있으면 실패한다.",
+      "issue": "피해 기반 반동과 다르며, 분신 체력과 방어·차단 규칙이 필요하다. 효과 ID만으로 남은 분신 HP가 제공되지는 않는다.",
+      "requires": ["own_hp", "substitute_presence", "substitute_hp_uncertainty"],
+      "knowledge": "자기 소모량과 공개 생성·파괴는 알 수 있으나 모든 대상의 현재 내부 분신 HP를 자동으로 알 수 있는 것은 아니다.",
+      "tags": ["hp_cost", "substitute"]
+    },
+    "taunt": {
+      "summary": "대상의 변화기 사용을 제한한다. 4세대 엔진은 초기 지속 카운터를 3~5 중 무작위로 정하며 적용·경과 시점을 구분해야 한다.",
+      "issue": "효과 부여와 행동 제약이다. API 효과 열거형은 존재하나 서버의 정확한 숨은 잔여 기간을 제공하는 것은 아니다.",
+      "requires": ["taunt_effect", "legal_actions", "known_elapsed_duration", "opponent_known_moves_if_value_estimated"],
+      "knowledge": "공개 발동·종료와 자기 합법 후보를 이용한다. 미공개 상대 기술 전체와 숨은 지속 카운터를 보충하지 않는다.",
+      "tags": ["status_move_restriction", "random_duration"]
+    },
+    "trick": {
+      "summary": "양측 도구를 교환한다. 도구의 이전 가능성·특성·양쪽 도구 부재 등에 따른 실패 조건이 있다.",
+      "issue": "교환이라는 범주만으로 Choice 도구를 주는 전략적 의미까지 전달되지는 않는다. 도구 효과를 입력에서 제외할 경우 정보 손실을 명시해야 한다.",
+      "requires": ["own_item", "opponent_item_known_unknown_none", "item_transfer_constraints", "item_effect_knowledge"],
+      "knowledge": "자기 도구와 공개된 상대 정보만 사용한다. 상대 원문 세트의 도구를 읽어 채우면 안 된다.",
+      "tags": ["item_swap"]
+    },
+    "wish": {
+      "summary": "다음 턴 종료 때 같은 슬롯에 있는 포켓몬을 회복한다. 4세대는 회복받는 포켓몬의 기본 최대 HP의 1/2이며 시전자 최대 HP 기준이 아니다.",
+      "issue": "즉시 자기 회복과 다르다. 지연·슬롯 대상·교체와 연계되며 API heal=0을 회복 없음으로 해석하면 안 된다.",
+      "requires": ["pending_wish_slot", "known_elapsed_duration", "own_team_hp", "available_switches"],
+      "knowledge": "자기 시전과 슬롯은 관측 가능하지만 현재 기록에 전용 pending Wish 필드가 있는지 별도로 확인해야 한다.",
+      "tags": ["delayed_heal", "slot_target"]
+    }
+  },
+  "common_notes": {
+    "brickbreak": "공격과 상대 측 Reflect/Light Screen 제거. 제거 여부의 가치를 판단하려면 상대 측 장벽 상태가 관련된다.",
+    "haze": "양측 출전 포켓몬의 능력치 변화 단계를 초기화한다. 이 고정 엔진은 Focus Energy 일시 효과도 제거한다.",
+    "healbell": "자기 편 팀의 주요 상태이상을 회복한다. 4세대 소리방음 특성 예외가 있다. 대상은 출전 포켓몬 하나에 한정되지 않는다.",
+    "refresh": "자기 독·맹독·마비·화상을 회복한다. 수면·얼음은 회복하지 않는다.",
+    "spikes": "상대 측 최대 3겹 설치. 접지한 교체 대상에 최대 HP의 1/8, 1/6, 1/4 피해. 타입·특성 등 접지/피해 예외가 관련된다.",
+    "stealthrock": "상대 측 1회 설치. 교체 시 기본 최대 HP의 1/8에 바위 상성을 반영한 피해. Spikes처럼 겹수별 증가하지 않는다.",
+    "toxicspikes": "상대 측 최대 2겹 설치. 접지한 대상에 1겹 독·2겹 맹독. 접지한 독 타입은 제거하며 강철·특성 등 예외가 있다.",
+    "roar": "우선도 -6, 명중 100인 상대 강제교체. 교체 가능한 상대가 없는 경우나 기술·특성 등의 방해 조건에서 실패할 수 있다.",
+    "whirlwind": "우선도 -6, 명중 100인 상대 강제교체. 교체 가능한 상대가 없는 경우나 기술·특성 등의 방해 조건에서 실패할 수 있다.",
+    "uturn": "공격 후 자기 교체 효과. 일반 교체와 달리 기술 행동에서 시작한다. 교체 후보가 없다면 교체 효과가 제한된다.",
+    "thunderwave": "4세대 명중 100의 마비 부여. 현재 세대와 달리 전기 타입이라는 이유만으로 마비 면역을 부여하지 않는다. 땅 타입 등의 무효 판정은 남는다.",
+    "toxic": "4세대 명중 85의 맹독 부여. 독 타입 사용자의 현대 세대 필중 규칙을 적용하지 않는다.",
+    "willowisp": "4세대 명중 75의 화상 부여. 상태이상 중복·타입/특성 면역 등 성공 조건은 별도다.",
+    "bravebird": "입힌 피해의 1/3 반동. 최대 HP의 일정 비율을 지불하는 기술과 구분하며 피해·특성 등에 따라 실제 반동이 달라질 수 있다.",
+    "stoneedge": "높은 급소 단계(엔진 critRatio=2). 확정 급소가 아니며 최종 급소 확률은 다른 효과와 함께 결정된다.",
+    "firefang": "화상 10%와 풀죽음 10%는 각각의 부가효과 항목이다. 하나의 효과나 단일 20% 확률로 합치지 않는다.",
+    "icefang": "얼음 10%와 풀죽음 10%는 각각의 부가효과 항목이다. 하나의 효과나 단일 20% 확률로 합치지 않는다.",
+    "extremespeed": "4세대 우선도 +1. 후속 세대의 +2를 적용하지 않는다."
+  }
+}

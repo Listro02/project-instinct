@@ -1,0 +1,3483 @@
+{
+  "version": "evaluation-seeds-1",
+  "root": 20261124,
+  "training_lineages": 1,
+  "learning_seeds": {
+    "actor_initialization": 8876169900366156013,
+    "bc_shuffle": 6558115344759176170,
+    "bc_dropout": 830759188146562495
+  },
+  "development_combat": [
+    {
+      "id": "development_combat/c0/T09-T29/r1",
+      "phase": "development_combat",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T09",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T29",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          43975,
+          14225,
+          29875,
+          34531
+        ],
+        "p1_policy": null,
+        "p2_policy": 4959645649679920924
+      }
+    },
+    {
+      "id": "development_combat/c0/T09-T16/r1",
+      "phase": "development_combat",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T09",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T16",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          17519,
+          7007,
+          18974,
+          42009
+        ],
+        "p1_policy": null,
+        "p2_policy": 6835315552157072083
+      }
+    },
+    {
+      "id": "development_combat/c0/T09-T04/r1",
+      "phase": "development_combat",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T09",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T04",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          61712,
+          46141,
+          39541,
+          24842
+        ],
+        "p1_policy": null,
+        "p2_policy": 5235808873447562360
+      }
+    },
+    {
+      "id": "development_combat/c0/T29-T09/r1",
+      "phase": "development_combat",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T29",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T09",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          38000,
+          4523,
+          5821,
+          12156
+        ],
+        "p1_policy": null,
+        "p2_policy": 4494226061558274043
+      }
+    },
+    {
+      "id": "development_combat/c0/T29-T16/r1",
+      "phase": "development_combat",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T29",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T16",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          35763,
+          17442,
+          20455,
+          39783
+        ],
+        "p1_policy": null,
+        "p2_policy": 3970356768323054827
+      }
+    },
+    {
+      "id": "development_combat/c0/T29-T04/r1",
+      "phase": "development_combat",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T29",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T04",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          16954,
+          54466,
+          19501,
+          3782
+        ],
+        "p1_policy": null,
+        "p2_policy": 8941046385229211476
+      }
+    },
+    {
+      "id": "development_combat/c0/T16-T09/r1",
+      "phase": "development_combat",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T16",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T09",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          37545,
+          39478,
+          9721,
+          54435
+        ],
+        "p1_policy": null,
+        "p2_policy": 5424819875190646213
+      }
+    },
+    {
+      "id": "development_combat/c0/T16-T29/r1",
+      "phase": "development_combat",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T16",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T29",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          49308,
+          40617,
+          8578,
+          46977
+        ],
+        "p1_policy": null,
+        "p2_policy": 5935814027331146292
+      }
+    },
+    {
+      "id": "development_combat/c0/T16-T04/r1",
+      "phase": "development_combat",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T16",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T04",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          53163,
+          13055,
+          56357,
+          19348
+        ],
+        "p1_policy": null,
+        "p2_policy": 804677361844066112
+      }
+    },
+    {
+      "id": "development_combat/c0/T04-T09/r1",
+      "phase": "development_combat",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T04",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T09",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          34849,
+          55502,
+          28705,
+          30663
+        ],
+        "p1_policy": null,
+        "p2_policy": 1369523427005406852
+      }
+    },
+    {
+      "id": "development_combat/c0/T04-T29/r1",
+      "phase": "development_combat",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T04",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T29",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          10750,
+          7024,
+          39431,
+          13838
+        ],
+        "p1_policy": null,
+        "p2_policy": 2193448316908424599
+      }
+    },
+    {
+      "id": "development_combat/c0/T04-T16/r1",
+      "phase": "development_combat",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T04",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T16",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          40486,
+          62402,
+          35928,
+          19936
+        ],
+        "p1_policy": null,
+        "p2_policy": 5135399665892866364
+      }
+    }
+  ],
+  "final_combat": [
+    {
+      "id": "final_combat/original/T22-T02/r1",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          61915,
+          49956,
+          64412,
+          46451
+        ],
+        "p2_policy": 5208929261229491290,
+        "p1_policy": 4765503463768610453
+      }
+    },
+    {
+      "id": "final_combat/bc/T22-T02/r1",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T22",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          61915,
+          49956,
+          64412,
+          46451
+        ],
+        "p2_policy": 5208929261229491290,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T22-T02/r1",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T22",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          61915,
+          49956,
+          64412,
+          46451
+        ],
+        "p2_policy": 5208929261229491290,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T22-T02/r2",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          2228,
+          53105,
+          17892,
+          29020
+        ],
+        "p2_policy": 4665744618288398010,
+        "p1_policy": 2606239029672983854
+      }
+    },
+    {
+      "id": "final_combat/bc/T22-T02/r2",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T22",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          2228,
+          53105,
+          17892,
+          29020
+        ],
+        "p2_policy": 4665744618288398010,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T22-T02/r2",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T22",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          2228,
+          53105,
+          17892,
+          29020
+        ],
+        "p2_policy": 4665744618288398010,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T22-T02/r3",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          32402,
+          43393,
+          42457,
+          10923
+        ],
+        "p2_policy": 1508330791098288657,
+        "p1_policy": 6003373294014076072
+      }
+    },
+    {
+      "id": "final_combat/bc/T22-T02/r3",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T22",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          32402,
+          43393,
+          42457,
+          10923
+        ],
+        "p2_policy": 1508330791098288657,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T22-T02/r3",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T22",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          32402,
+          43393,
+          42457,
+          10923
+        ],
+        "p2_policy": 1508330791098288657,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T22-T19/r1",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          23525,
+          37637,
+          56108,
+          30198
+        ],
+        "p2_policy": 4569745161322194331,
+        "p1_policy": 4075669664284099817
+      }
+    },
+    {
+      "id": "final_combat/bc/T22-T19/r1",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T22",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          23525,
+          37637,
+          56108,
+          30198
+        ],
+        "p2_policy": 4569745161322194331,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T22-T19/r1",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T22",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          23525,
+          37637,
+          56108,
+          30198
+        ],
+        "p2_policy": 4569745161322194331,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T22-T19/r2",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          45783,
+          59368,
+          24639,
+          9230
+        ],
+        "p2_policy": 8664925176576396142,
+        "p1_policy": 3566152309227580110
+      }
+    },
+    {
+      "id": "final_combat/bc/T22-T19/r2",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T22",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          45783,
+          59368,
+          24639,
+          9230
+        ],
+        "p2_policy": 8664925176576396142,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T22-T19/r2",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T22",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          45783,
+          59368,
+          24639,
+          9230
+        ],
+        "p2_policy": 8664925176576396142,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T22-T19/r3",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          41329,
+          49664,
+          4406,
+          8326
+        ],
+        "p2_policy": 3528702877197967275,
+        "p1_policy": 3350272593703471668
+      }
+    },
+    {
+      "id": "final_combat/bc/T22-T19/r3",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T22",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          41329,
+          49664,
+          4406,
+          8326
+        ],
+        "p2_policy": 3528702877197967275,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T22-T19/r3",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T22",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          41329,
+          49664,
+          4406,
+          8326
+        ],
+        "p2_policy": 3528702877197967275,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T22-T08/r1",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          48609,
+          935,
+          22843,
+          17116
+        ],
+        "p2_policy": 92941228649892221,
+        "p1_policy": 8517914012728768699
+      }
+    },
+    {
+      "id": "final_combat/bc/T22-T08/r1",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T22",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          48609,
+          935,
+          22843,
+          17116
+        ],
+        "p2_policy": 92941228649892221,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T22-T08/r1",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T22",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          48609,
+          935,
+          22843,
+          17116
+        ],
+        "p2_policy": 92941228649892221,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T22-T08/r2",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          34441,
+          46230,
+          12369,
+          19757
+        ],
+        "p2_policy": 8803836321507151949,
+        "p1_policy": 8801741511051660232
+      }
+    },
+    {
+      "id": "final_combat/bc/T22-T08/r2",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T22",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          34441,
+          46230,
+          12369,
+          19757
+        ],
+        "p2_policy": 8803836321507151949,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T22-T08/r2",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T22",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          34441,
+          46230,
+          12369,
+          19757
+        ],
+        "p2_policy": 8803836321507151949,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T22-T08/r3",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          22024,
+          18893,
+          20795,
+          2091
+        ],
+        "p2_policy": 8117745096532839480,
+        "p1_policy": 4401729998491990451
+      }
+    },
+    {
+      "id": "final_combat/bc/T22-T08/r3",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T22",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          22024,
+          18893,
+          20795,
+          2091
+        ],
+        "p2_policy": 8117745096532839480,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T22-T08/r3",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T22",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          22024,
+          18893,
+          20795,
+          2091
+        ],
+        "p2_policy": 8117745096532839480,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T02-T22/r1",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          58909,
+          38909,
+          14990,
+          30060
+        ],
+        "p2_policy": 4504625171898670342,
+        "p1_policy": 6903333693037199312
+      }
+    },
+    {
+      "id": "final_combat/bc/T02-T22/r1",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T02",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          58909,
+          38909,
+          14990,
+          30060
+        ],
+        "p2_policy": 4504625171898670342,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T02-T22/r1",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T02",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          58909,
+          38909,
+          14990,
+          30060
+        ],
+        "p2_policy": 4504625171898670342,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T02-T22/r2",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          63931,
+          42699,
+          33548,
+          4382
+        ],
+        "p2_policy": 7672353622743228285,
+        "p1_policy": 630045671847117842
+      }
+    },
+    {
+      "id": "final_combat/bc/T02-T22/r2",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T02",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          63931,
+          42699,
+          33548,
+          4382
+        ],
+        "p2_policy": 7672353622743228285,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T02-T22/r2",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T02",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          63931,
+          42699,
+          33548,
+          4382
+        ],
+        "p2_policy": 7672353622743228285,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T02-T22/r3",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          34246,
+          42473,
+          39098,
+          33328
+        ],
+        "p2_policy": 7318879871081234750,
+        "p1_policy": 2303389918110938159
+      }
+    },
+    {
+      "id": "final_combat/bc/T02-T22/r3",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T02",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          34246,
+          42473,
+          39098,
+          33328
+        ],
+        "p2_policy": 7318879871081234750,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T02-T22/r3",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T02",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          34246,
+          42473,
+          39098,
+          33328
+        ],
+        "p2_policy": 7318879871081234750,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T02-T19/r1",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          6325,
+          14005,
+          58497,
+          9458
+        ],
+        "p2_policy": 3364874878866229191,
+        "p1_policy": 8956916960583070234
+      }
+    },
+    {
+      "id": "final_combat/bc/T02-T19/r1",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T02",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          6325,
+          14005,
+          58497,
+          9458
+        ],
+        "p2_policy": 3364874878866229191,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T02-T19/r1",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T02",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          6325,
+          14005,
+          58497,
+          9458
+        ],
+        "p2_policy": 3364874878866229191,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T02-T19/r2",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          54549,
+          57138,
+          50784,
+          34492
+        ],
+        "p2_policy": 7669274267834833586,
+        "p1_policy": 6933949813197021295
+      }
+    },
+    {
+      "id": "final_combat/bc/T02-T19/r2",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T02",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          54549,
+          57138,
+          50784,
+          34492
+        ],
+        "p2_policy": 7669274267834833586,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T02-T19/r2",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T02",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          54549,
+          57138,
+          50784,
+          34492
+        ],
+        "p2_policy": 7669274267834833586,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T02-T19/r3",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          65347,
+          55276,
+          35991,
+          20321
+        ],
+        "p2_policy": 3206002174252985488,
+        "p1_policy": 7673156484219881819
+      }
+    },
+    {
+      "id": "final_combat/bc/T02-T19/r3",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T02",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          65347,
+          55276,
+          35991,
+          20321
+        ],
+        "p2_policy": 3206002174252985488,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T02-T19/r3",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T02",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          65347,
+          55276,
+          35991,
+          20321
+        ],
+        "p2_policy": 3206002174252985488,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T02-T08/r1",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          8917,
+          64918,
+          6108,
+          12427
+        ],
+        "p2_policy": 5798254377696837061,
+        "p1_policy": 2032939095179241982
+      }
+    },
+    {
+      "id": "final_combat/bc/T02-T08/r1",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T02",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          8917,
+          64918,
+          6108,
+          12427
+        ],
+        "p2_policy": 5798254377696837061,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T02-T08/r1",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T02",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          8917,
+          64918,
+          6108,
+          12427
+        ],
+        "p2_policy": 5798254377696837061,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T02-T08/r2",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          47488,
+          60005,
+          9891,
+          21007
+        ],
+        "p2_policy": 6133242943123649601,
+        "p1_policy": 6009515288504924722
+      }
+    },
+    {
+      "id": "final_combat/bc/T02-T08/r2",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T02",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          47488,
+          60005,
+          9891,
+          21007
+        ],
+        "p2_policy": 6133242943123649601,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T02-T08/r2",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T02",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          47488,
+          60005,
+          9891,
+          21007
+        ],
+        "p2_policy": 6133242943123649601,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T02-T08/r3",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          44804,
+          7306,
+          20052,
+          62560
+        ],
+        "p2_policy": 6994349043119915235,
+        "p1_policy": 7018551551984546596
+      }
+    },
+    {
+      "id": "final_combat/bc/T02-T08/r3",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T02",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          44804,
+          7306,
+          20052,
+          62560
+        ],
+        "p2_policy": 6994349043119915235,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T02-T08/r3",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T02",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          44804,
+          7306,
+          20052,
+          62560
+        ],
+        "p2_policy": 6994349043119915235,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T19-T22/r1",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          12400,
+          37551,
+          8577,
+          12670
+        ],
+        "p2_policy": 7222519879831942374,
+        "p1_policy": 432970524416779037
+      }
+    },
+    {
+      "id": "final_combat/bc/T19-T22/r1",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T19",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          12400,
+          37551,
+          8577,
+          12670
+        ],
+        "p2_policy": 7222519879831942374,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T19-T22/r1",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T19",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          12400,
+          37551,
+          8577,
+          12670
+        ],
+        "p2_policy": 7222519879831942374,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T19-T22/r2",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          18263,
+          20419,
+          6025,
+          3121
+        ],
+        "p2_policy": 7428060106445672777,
+        "p1_policy": 1459603269288197730
+      }
+    },
+    {
+      "id": "final_combat/bc/T19-T22/r2",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T19",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          18263,
+          20419,
+          6025,
+          3121
+        ],
+        "p2_policy": 7428060106445672777,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T19-T22/r2",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T19",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          18263,
+          20419,
+          6025,
+          3121
+        ],
+        "p2_policy": 7428060106445672777,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T19-T22/r3",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          46505,
+          42181,
+          10402,
+          40951
+        ],
+        "p2_policy": 1853094277873069535,
+        "p1_policy": 7959899173644640791
+      }
+    },
+    {
+      "id": "final_combat/bc/T19-T22/r3",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T19",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          46505,
+          42181,
+          10402,
+          40951
+        ],
+        "p2_policy": 1853094277873069535,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T19-T22/r3",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T19",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          46505,
+          42181,
+          10402,
+          40951
+        ],
+        "p2_policy": 1853094277873069535,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T19-T02/r1",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          15415,
+          59260,
+          46882,
+          57398
+        ],
+        "p2_policy": 1507185883737274441,
+        "p1_policy": 2904183954634076736
+      }
+    },
+    {
+      "id": "final_combat/bc/T19-T02/r1",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T19",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          15415,
+          59260,
+          46882,
+          57398
+        ],
+        "p2_policy": 1507185883737274441,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T19-T02/r1",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T19",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          15415,
+          59260,
+          46882,
+          57398
+        ],
+        "p2_policy": 1507185883737274441,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T19-T02/r2",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          43249,
+          56994,
+          49982,
+          31669
+        ],
+        "p2_policy": 7386707140562907717,
+        "p1_policy": 1357291558402997137
+      }
+    },
+    {
+      "id": "final_combat/bc/T19-T02/r2",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T19",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          43249,
+          56994,
+          49982,
+          31669
+        ],
+        "p2_policy": 7386707140562907717,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T19-T02/r2",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T19",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          43249,
+          56994,
+          49982,
+          31669
+        ],
+        "p2_policy": 7386707140562907717,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T19-T02/r3",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          29884,
+          26783,
+          60457,
+          8030
+        ],
+        "p2_policy": 7610048108031294399,
+        "p1_policy": 5665661669656521435
+      }
+    },
+    {
+      "id": "final_combat/bc/T19-T02/r3",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T19",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          29884,
+          26783,
+          60457,
+          8030
+        ],
+        "p2_policy": 7610048108031294399,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T19-T02/r3",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T19",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          29884,
+          26783,
+          60457,
+          8030
+        ],
+        "p2_policy": 7610048108031294399,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T19-T08/r1",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          32134,
+          6922,
+          65370,
+          28608
+        ],
+        "p2_policy": 2918776493438237593,
+        "p1_policy": 5039781264575172696
+      }
+    },
+    {
+      "id": "final_combat/bc/T19-T08/r1",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T19",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          32134,
+          6922,
+          65370,
+          28608
+        ],
+        "p2_policy": 2918776493438237593,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T19-T08/r1",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T19",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          32134,
+          6922,
+          65370,
+          28608
+        ],
+        "p2_policy": 2918776493438237593,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T19-T08/r2",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          24000,
+          9686,
+          22015,
+          40507
+        ],
+        "p2_policy": 6694232708908312128,
+        "p1_policy": 2497580766371083277
+      }
+    },
+    {
+      "id": "final_combat/bc/T19-T08/r2",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T19",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          24000,
+          9686,
+          22015,
+          40507
+        ],
+        "p2_policy": 6694232708908312128,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T19-T08/r2",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T19",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          24000,
+          9686,
+          22015,
+          40507
+        ],
+        "p2_policy": 6694232708908312128,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T19-T08/r3",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          61877,
+          53799,
+          21321,
+          45250
+        ],
+        "p2_policy": 7243022451984649235,
+        "p1_policy": 793440969116554224
+      }
+    },
+    {
+      "id": "final_combat/bc/T19-T08/r3",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T19",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          61877,
+          53799,
+          21321,
+          45250
+        ],
+        "p2_policy": 7243022451984649235,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T19-T08/r3",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T19",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          61877,
+          53799,
+          21321,
+          45250
+        ],
+        "p2_policy": 7243022451984649235,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T08-T22/r1",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          15476,
+          48337,
+          33608,
+          4655
+        ],
+        "p2_policy": 3600603344795758244,
+        "p1_policy": 9139764793900240656
+      }
+    },
+    {
+      "id": "final_combat/bc/T08-T22/r1",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T08",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          15476,
+          48337,
+          33608,
+          4655
+        ],
+        "p2_policy": 3600603344795758244,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T08-T22/r1",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T08",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          15476,
+          48337,
+          33608,
+          4655
+        ],
+        "p2_policy": 3600603344795758244,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T08-T22/r2",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          10563,
+          27445,
+          47135,
+          58275
+        ],
+        "p2_policy": 5496645732776135803,
+        "p1_policy": 8967862160030119455
+      }
+    },
+    {
+      "id": "final_combat/bc/T08-T22/r2",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T08",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          10563,
+          27445,
+          47135,
+          58275
+        ],
+        "p2_policy": 5496645732776135803,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T08-T22/r2",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T08",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          10563,
+          27445,
+          47135,
+          58275
+        ],
+        "p2_policy": 5496645732776135803,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T08-T22/r3",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          17333,
+          37348,
+          24560,
+          1253
+        ],
+        "p2_policy": 3410506263217267982,
+        "p1_policy": 854317367636358374
+      }
+    },
+    {
+      "id": "final_combat/bc/T08-T22/r3",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T08",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          17333,
+          37348,
+          24560,
+          1253
+        ],
+        "p2_policy": 3410506263217267982,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T08-T22/r3",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T08",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T22",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          17333,
+          37348,
+          24560,
+          1253
+        ],
+        "p2_policy": 3410506263217267982,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T08-T02/r1",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          49177,
+          5618,
+          63289,
+          27891
+        ],
+        "p2_policy": 1450439620633943751,
+        "p1_policy": 1053822293915455389
+      }
+    },
+    {
+      "id": "final_combat/bc/T08-T02/r1",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T08",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          49177,
+          5618,
+          63289,
+          27891
+        ],
+        "p2_policy": 1450439620633943751,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T08-T02/r1",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T08",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          49177,
+          5618,
+          63289,
+          27891
+        ],
+        "p2_policy": 1450439620633943751,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T08-T02/r2",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          40987,
+          25795,
+          39064,
+          4507
+        ],
+        "p2_policy": 7238641499464168504,
+        "p1_policy": 4203349707695497542
+      }
+    },
+    {
+      "id": "final_combat/bc/T08-T02/r2",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T08",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          40987,
+          25795,
+          39064,
+          4507
+        ],
+        "p2_policy": 7238641499464168504,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T08-T02/r2",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T08",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          40987,
+          25795,
+          39064,
+          4507
+        ],
+        "p2_policy": 7238641499464168504,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T08-T02/r3",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          8859,
+          33142,
+          55027,
+          27859
+        ],
+        "p2_policy": 4351238976068748960,
+        "p1_policy": 4409752483392641198
+      }
+    },
+    {
+      "id": "final_combat/bc/T08-T02/r3",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T08",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          8859,
+          33142,
+          55027,
+          27859
+        ],
+        "p2_policy": 4351238976068748960,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T08-T02/r3",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T08",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T02",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          8859,
+          33142,
+          55027,
+          27859
+        ],
+        "p2_policy": 4351238976068748960,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T08-T19/r1",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          24095,
+          14036,
+          21817,
+          32334
+        ],
+        "p2_policy": 3888767882439552790,
+        "p1_policy": 1858721067865623552
+      }
+    },
+    {
+      "id": "final_combat/bc/T08-T19/r1",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T08",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          24095,
+          14036,
+          21817,
+          32334
+        ],
+        "p2_policy": 3888767882439552790,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T08-T19/r1",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 1,
+      "p1": {
+        "team": "T08",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          24095,
+          14036,
+          21817,
+          32334
+        ],
+        "p2_policy": 3888767882439552790,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T08-T19/r2",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          41179,
+          14327,
+          25763,
+          37610
+        ],
+        "p2_policy": 7775375887619374627,
+        "p1_policy": 7383721304041684977
+      }
+    },
+    {
+      "id": "final_combat/bc/T08-T19/r2",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T08",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          41179,
+          14327,
+          25763,
+          37610
+        ],
+        "p2_policy": 7775375887619374627,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T08-T19/r2",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 2,
+      "p1": {
+        "team": "T08",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          41179,
+          14327,
+          25763,
+          37610
+        ],
+        "p2_policy": 7775375887619374627,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/original/T08-T19/r3",
+      "phase": "final_combat",
+      "evaluation_method": "original",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T08",
+        "policy": "simple_heuristics"
+      },
+      "p2": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": null,
+      "selection": "upstream_original",
+      "seeds": {
+        "engine": [
+          52106,
+          52862,
+          6744,
+          63980
+        ],
+        "p2_policy": 3644927908741745115,
+        "p1_policy": 6260789107762335777
+      }
+    },
+    {
+      "id": "final_combat/bc/T08-T19/r3",
+      "phase": "final_combat",
+      "evaluation_method": "bc",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T08",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "bc-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          52106,
+          52862,
+          6744,
+          63980
+        ],
+        "p2_policy": 3644927908741745115,
+        "p1_policy": null
+      }
+    },
+    {
+      "id": "final_combat/bc_rl/T08-T19/r3",
+      "phase": "final_combat",
+      "evaluation_method": "bc_rl",
+      "cycle": 0,
+      "batch": 0,
+      "repeat": 3,
+      "p1": {
+        "team": "T08",
+        "policy": "candidate_transformer"
+      },
+      "p2": {
+        "team": "T19",
+        "policy": "simple_heuristics"
+      },
+      "collect_sides": [],
+      "checkpoint": "rl-selected",
+      "selection": "argmax",
+      "seeds": {
+        "engine": [
+          52106,
+          52862,
+          6744,
+          63980
+        ],
+        "p2_policy": 3644927908741745115,
+        "p1_policy": null
+      }
+    }
+  ],
+  "note": "conditions only; no final games executed; no extra training lineage generated"
+}

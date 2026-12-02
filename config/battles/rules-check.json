@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "name": "rules-environment-check",
+  "battle": {
+    "format": "gen4ou",
+    "count": 3,
+    "timeout_seconds": 60,
+    "max_turns": 300
+  },
+  "players": {
+    "p1": {
+      "ai": "deterministic_heuristics",
+      "team_file": "../../fixtures/teams/smoke-a.txt"
+    },
+    "p2": {
+      "ai": "max_base_power",
+      "team_file": "../../fixtures/teams/smoke-b.txt"
+    }
+  },
+  "python_seed": 42,
+  "engine_seeds": [[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12]]
+}

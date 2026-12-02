@@ -1,0 +1,475 @@
+{
+  "schema_version": 1,
+  "analysis_date": "2026-11-24",
+  "kind": "READ_ONLY_HISTORICAL_LOG_AGGREGATION",
+  "new_battles_executed": 0,
+  "method": {
+    "inclusion": "summary.status=completed and audit.status=passed",
+    "unit": "one (run_id, battle_id); paired p1/p2 terminal records must agree on turns",
+    "failure_exclusion": "exclude failed runs even if cleanup produced terminal callbacks",
+    "mean": "sum(turns) / number of deduplicated battles",
+    "sample_sd": "unbiased sample standard deviation, denominator n-1",
+    "scope": "work/battles summaries; work/smoke and team-review pilot-summary are not pooled",
+    "policy_identity": "simple_heuristics=upstream SimpleHeuristicsPlayer; deterministic_heuristics=historical project-modified teacher; max_base_power=MaxBasePowerPlayer"
+  },
+  "inventory": {
+    "summary_runs": 25,
+    "included_runs": 20,
+    "excluded_runs": 5,
+    "deduplicated_battles": 50
+  },
+  "groups": {
+    "nov18_candidate_review": {
+      "description": "Four historical candidate teams, both side assignments, three seeds; modified teacher vs max-base-power opponent",
+      "n": 24,
+      "mean": 20.291666666666668,
+      "median": 18,
+      "min": 11,
+      "max": 32,
+      "sample_sd": 6.956255656143123
+    },
+    "upstream_teacher_vs_max_base_power": {
+      "description": "Two smoke-fixture battles with original teacher; not teacher-vs-teacher",
+      "n": 2,
+      "mean": 13,
+      "median": 13,
+      "min": 11,
+      "max": 15,
+      "sample_sd": 2.8284271247461903
+    },
+    "upstream_teacher_selfplay": {
+      "description": "No original-teacher self-play sample in the inspected battle summaries",
+      "n": 0,
+      "mean": null,
+      "median": null,
+      "min": null,
+      "max": null,
+      "sample_sd": null
+    }
+  },
+  "limitations": [
+    "Historical environment/compatibility checks, not formal research performance results",
+    "Candidate review uses a modified teacher and one reference opponent, not the adopted original-teacher pairings over all selected teams",
+    "Repeated fixture/seed checks are not independent samples and are not pooled into a headline teacher average",
+    "No learned-model combat or inference-time benchmark was executed"
+  ],
+  "included_runs": [
+    {
+      "run_id": "20261030-172034-2f80d105",
+      "summary": "work/battles/20261030-172034-2f80d105/summary.json",
+      "summary_sha256": "d6271ba4e5657b9cca04a49f8b2ee6c82a66efd078d0505c8fcac2c06f3f7675",
+      "config": "work/battles/20261030-172034-2f80d105/config.resolved.json",
+      "config_sha256": "845342280fd6b1ebb3f24821607501b52e33d6c3ac487c60bc763771d674fec3",
+      "p1_ai": "deterministic_heuristics",
+      "p2_ai": "max_base_power",
+      "teams": [
+        "Team_Listro/Project Instinct/fixtures/teams/smoke-a.txt",
+        "Team_Listro/Project Instinct/fixtures/teams/smoke-b.txt"
+      ],
+      "battle_count": 3,
+      "turns": [
+        12,
+        10,
+        16
+      ],
+      "elapsed_seconds": 16.39498420000018
+    },
+    {
+      "run_id": "20261030-172157-9101097f",
+      "summary": "work/battles/20261030-172157-9101097f/summary.json",
+      "summary_sha256": "02926ca322e7545a25a3916da25482c22b351105b7301bda39852e282a47ddae",
+      "config": "work/battles/20261030-172157-9101097f/config.resolved.json",
+      "config_sha256": "845342280fd6b1ebb3f24821607501b52e33d6c3ac487c60bc763771d674fec3",
+      "p1_ai": "deterministic_heuristics",
+      "p2_ai": "max_base_power",
+      "teams": [
+        "Team_Listro/Project Instinct/fixtures/teams/smoke-a.txt",
+        "Team_Listro/Project Instinct/fixtures/teams/smoke-b.txt"
+      ],
+      "battle_count": 3,
+      "turns": [
+        12,
+        14,
+        14
+      ],
+      "elapsed_seconds": 5.333963199998834
+    },
+    {
+      "run_id": "20261030-172216-09988311",
+      "summary": "work/battles/20261030-172216-09988311/summary.json",
+      "summary_sha256": "d2584ec99d94ff9a07c8665c29f081b63113541f980756bf2fb16b7e60f11bf7",
+      "config": "work/battles/20261030-172216-09988311/config.resolved.json",
+      "config_sha256": "1b2d879a217eb7824d60824ab46587188b6ad241131955b53a51fc7c9dcf140a",
+      "p1_ai": "simple_heuristics",
+      "p2_ai": "max_base_power",
+      "teams": [
+        "Team_Listro/Project Instinct/fixtures/teams/smoke-a.txt",
+        "Team_Listro/Project Instinct/fixtures/teams/smoke-b.txt"
+      ],
+      "battle_count": 1,
+      "turns": [
+        15
+      ],
+      "elapsed_seconds": 4.658966699993471
+    },
+    {
+      "run_id": "20261030-222423-ed263141",
+      "summary": "work/battles/20261030-222423-ed263141/summary.json",
+      "summary_sha256": "b44310701092657a10b68217c04d23d04a24a4eb9673b0e6b7e38171a6133961",
+      "config": "work/battles/20261030-222423-ed263141/config.resolved.json",
+      "config_sha256": "cc9c8dc448759839720b525f973229d74e0dd78d12b6fdb0d3dfe23231109cb0",
+      "p1_ai": "deterministic_heuristics",
+      "p2_ai": "max_base_power",
+      "teams": [
+        "Team_Listro/Project Instinct/fixtures/teams/smoke-a.txt",
+        "Team_Listro/Project Instinct/fixtures/teams/smoke-b.txt"
+      ],
+      "battle_count": 1,
+      "turns": [
+        11
+      ],
+      "elapsed_seconds": 13.591671099999076
+    },
+    {
+      "run_id": "20261030-222608-d200bf19",
+      "summary": "work/battles/20261030-222608-d200bf19/summary.json",
+      "summary_sha256": "e9691d9b5f2db72bb89e48d1f9ebf750487014a896dafc9a24316e6d9b9c354b",
+      "config": "work/battles/20261030-222608-d200bf19/config.resolved.json",
+      "config_sha256": "cc9c8dc448759839720b525f973229d74e0dd78d12b6fdb0d3dfe23231109cb0",
+      "p1_ai": "deterministic_heuristics",
+      "p2_ai": "max_base_power",
+      "teams": [
+        "Team_Listro/Project Instinct/fixtures/teams/smoke-a.txt",
+        "Team_Listro/Project Instinct/fixtures/teams/smoke-b.txt"
+      ],
+      "battle_count": 1,
+      "turns": [
+        11
+      ],
+      "elapsed_seconds": 3.3373771000005945
+    },
+    {
+      "run_id": "20261030-222649-9de0d7ca",
+      "summary": "work/battles/20261030-222649-9de0d7ca/summary.json",
+      "summary_sha256": "97cb2c62ff100e95bf51a90a906ddc722bf955b06757bfef83ac43324c2125b4",
+      "config": "work/battles/20261030-222649-9de0d7ca/config.resolved.json",
+      "config_sha256": "224870ec6067aa351f54e1cb88afa55390536c2f8bb3fdb92ed9f027154e8701",
+      "p1_ai": "deterministic_heuristics",
+      "p2_ai": "max_base_power",
+      "teams": [
+        "Team_Listro/Project Instinct/fixtures/teams/smoke-a.txt",
+        "Team_Listro/Project Instinct/fixtures/teams/smoke-b.txt"
+      ],
+      "battle_count": 3,
+      "turns": [
+        11,
+        13,
+        15
+      ],
+      "elapsed_seconds": 3.86253189999843
+    },
+    {
+      "run_id": "20261030-222840-c7fc1a87",
+      "summary": "work/battles/20261030-222840-c7fc1a87/summary.json",
+      "summary_sha256": "e40e846cdf88dd7aead16e96f7e0bafd1264f3f6569a3855b701e5bd8578936c",
+      "config": "work/battles/20261030-222840-c7fc1a87/config.resolved.json",
+      "config_sha256": "224870ec6067aa351f54e1cb88afa55390536c2f8bb3fdb92ed9f027154e8701",
+      "p1_ai": "deterministic_heuristics",
+      "p2_ai": "max_base_power",
+      "teams": [
+        "Team_Listro/Project Instinct/fixtures/teams/smoke-a.txt",
+        "Team_Listro/Project Instinct/fixtures/teams/smoke-b.txt"
+      ],
+      "battle_count": 3,
+      "turns": [
+        11,
+        13,
+        15
+      ],
+      "elapsed_seconds": 4.0311743000002025
+    },
+    {
+      "run_id": "20261030-222855-559acb6a",
+      "summary": "work/battles/20261030-222855-559acb6a/summary.json",
+      "summary_sha256": "6d993f19f499bd71954a8afefcf48d211796baf649c2adb3a4452a50791f0edd",
+      "config": "work/battles/20261030-222855-559acb6a/config.resolved.json",
+      "config_sha256": "224870ec6067aa351f54e1cb88afa55390536c2f8bb3fdb92ed9f027154e8701",
+      "p1_ai": "deterministic_heuristics",
+      "p2_ai": "max_base_power",
+      "teams": [
+        "Team_Listro/Project Instinct/fixtures/teams/smoke-a.txt",
+        "Team_Listro/Project Instinct/fixtures/teams/smoke-b.txt"
+      ],
+      "battle_count": 3,
+      "turns": [
+        11,
+        13,
+        15
+      ],
+      "elapsed_seconds": 4.184867200001463
+    },
+    {
+      "run_id": "20261030-223058-3535aa65",
+      "summary": "work/battles/20261030-223058-3535aa65/summary.json",
+      "summary_sha256": "671ba47c6f9e8c44788fc995cd5d886c2ddcbf05a6a071cc28f184ae3bcd76fd",
+      "config": "work/battles/20261030-223058-3535aa65/config.resolved.json",
+      "config_sha256": "224870ec6067aa351f54e1cb88afa55390536c2f8bb3fdb92ed9f027154e8701",
+      "p1_ai": "deterministic_heuristics",
+      "p2_ai": "max_base_power",
+      "teams": [
+        "Team_Listro/Project Instinct/fixtures/teams/smoke-a.txt",
+        "Team_Listro/Project Instinct/fixtures/teams/smoke-b.txt"
+      ],
+      "battle_count": 3,
+      "turns": [
+        11,
+        13,
+        15
+      ],
+      "elapsed_seconds": 3.940578199999436
+    },
+    {
+      "run_id": "20261030-223107-c5ad9b9b",
+      "summary": "work/battles/20261030-223107-c5ad9b9b/summary.json",
+      "summary_sha256": "600e9b38374e45b9a640c4210749b03f890ab290242b854a2802f5129cc7900e",
+      "config": "work/battles/20261030-223107-c5ad9b9b/config.resolved.json",
+      "config_sha256": "224870ec6067aa351f54e1cb88afa55390536c2f8bb3fdb92ed9f027154e8701",
+      "p1_ai": "deterministic_heuristics",
+      "p2_ai": "max_base_power",
+      "teams": [
+        "Team_Listro/Project Instinct/fixtures/teams/smoke-a.txt",
+        "Team_Listro/Project Instinct/fixtures/teams/smoke-b.txt"
+      ],
+      "battle_count": 3,
+      "turns": [
+        11,
+        13,
+        15
+      ],
+      "elapsed_seconds": 3.914231500000824
+    },
+    {
+      "run_id": "20261030-223137-ba21b927",
+      "summary": "work/battles/20261030-223137-ba21b927/summary.json",
+      "summary_sha256": "ef54327336f96fc38cc3ed54fe12f7d2b1b7ea648418cb7a035a06bd90bfe7e6",
+      "config": "work/battles/20261030-223137-ba21b927/config.resolved.json",
+      "config_sha256": "36b47ea3772a4025fc591ee779f582029a12715c8fe2dd3fabd51a71ed020224",
+      "p1_ai": "deterministic_heuristics",
+      "p2_ai": "max_base_power",
+      "teams": [
+        "Team_Listro/Project Instinct/fixtures/teams/smoke-a.txt",
+        "Team_Listro/Project Instinct/fixtures/teams/smoke-b.txt"
+      ],
+      "battle_count": 1,
+      "turns": [
+        11
+      ],
+      "elapsed_seconds": 3.3292985999996745
+    },
+    {
+      "run_id": "20261030-223147-c16dcec5",
+      "summary": "work/battles/20261030-223147-c16dcec5/summary.json",
+      "summary_sha256": "d5af0ff022b8439991a42b7cf797d9c64436f2612239028a15678acf38e23d1a",
+      "config": "work/battles/20261030-223147-c16dcec5/config.resolved.json",
+      "config_sha256": "1b2d879a217eb7824d60824ab46587188b6ad241131955b53a51fc7c9dcf140a",
+      "p1_ai": "simple_heuristics",
+      "p2_ai": "max_base_power",
+      "teams": [
+        "Team_Listro/Project Instinct/fixtures/teams/smoke-a.txt",
+        "Team_Listro/Project Instinct/fixtures/teams/smoke-b.txt"
+      ],
+      "battle_count": 1,
+      "turns": [
+        11
+      ],
+      "elapsed_seconds": 3.326761099999203
+    },
+    {
+      "run_id": "20261118-142543-8660882a",
+      "summary": "work/battles/20261118-142543-8660882a/summary.json",
+      "summary_sha256": "08d93f9c2db33f4db8fc199d1c3f064d7e99ca49cef0f2491016e183ea53c3cc",
+      "config": "work/battles/20261118-142543-8660882a/config.resolved.json",
+      "config_sha256": "9bdd6d7a439b742b216bf00bff7b7e3449fc1fa34272806ab36b6a45afb68a68",
+      "p1_ai": "deterministic_heuristics",
+      "p2_ai": "max_base_power",
+      "teams": [
+        "Project Instinct/work/team-review/2026-11-18/a-original.txt",
+        "Team_Listro/Project Instinct/fixtures/teams/smoke-b.txt"
+      ],
+      "battle_count": 3,
+      "turns": [
+        24,
+        16,
+        17
+      ],
+      "elapsed_seconds": 5.335333799943328
+    },
+    {
+      "run_id": "20261118-142548-6cfdd6e3",
+      "summary": "work/battles/20261118-142548-6cfdd6e3/summary.json",
+      "summary_sha256": "781aad0a62e98e55c498543ac73880ada9ae747323b0bd46b85c2b98999c9fbd",
+      "config": "work/battles/20261118-142548-6cfdd6e3/config.resolved.json",
+      "config_sha256": "defcb5113dc440a2420722d8b8b1472ac64ea13dc1e4876dd1034aecbd3a5cf0",
+      "p1_ai": "max_base_power",
+      "p2_ai": "deterministic_heuristics",
+      "teams": [
+        "Team_Listro/Project Instinct/fixtures/teams/smoke-b.txt",
+        "Project Instinct/work/team-review/2026-11-18/a-original.txt"
+      ],
+      "battle_count": 3,
+      "turns": [
+        24,
+        24,
+        21
+      ],
+      "elapsed_seconds": 5.064191099954769
+    },
+    {
+      "run_id": "20261118-142553-58ca6551",
+      "summary": "work/battles/20261118-142553-58ca6551/summary.json",
+      "summary_sha256": "5e74f1a86656cdd2fff82eb2fe8a8d32fdc19ef46f07b4114c353bce8abac55d",
+      "config": "work/battles/20261118-142553-58ca6551/config.resolved.json",
+      "config_sha256": "93cc01c15cca975f6f2394d83e3bacfa51637c55f9db836d28bb51107f1afc0a",
+      "p1_ai": "deterministic_heuristics",
+      "p2_ai": "max_base_power",
+      "teams": [
+        "Project Instinct/work/team-review/2026-11-18/b-original.txt",
+        "Team_Listro/Project Instinct/fixtures/teams/smoke-b.txt"
+      ],
+      "battle_count": 3,
+      "turns": [
+        19,
+        14,
+        15
+      ],
+      "elapsed_seconds": 4.524102000053972
+    },
+    {
+      "run_id": "20261118-142558-61d0a689",
+      "summary": "work/battles/20261118-142558-61d0a689/summary.json",
+      "summary_sha256": "7c5fda002838068350095eea9488e5a374595b49865fbaec8066b3ffd4237021",
+      "config": "work/battles/20261118-142558-61d0a689/config.resolved.json",
+      "config_sha256": "6ed51d31e0f5b88bc606bd548f7fbad899bc327593de6a55e38e7c9d02ab1151",
+      "p1_ai": "max_base_power",
+      "p2_ai": "deterministic_heuristics",
+      "teams": [
+        "Team_Listro/Project Instinct/fixtures/teams/smoke-b.txt",
+        "Project Instinct/work/team-review/2026-11-18/b-original.txt"
+      ],
+      "battle_count": 3,
+      "turns": [
+        18,
+        16,
+        18
+      ],
+      "elapsed_seconds": 4.689126900047995
+    },
+    {
+      "run_id": "20261118-142603-35d7724c",
+      "summary": "work/battles/20261118-142603-35d7724c/summary.json",
+      "summary_sha256": "a5d0eec5dc382f5e2176ec85d66585bc2f27ce35989336d15754844484d559a7",
+      "config": "work/battles/20261118-142603-35d7724c/config.resolved.json",
+      "config_sha256": "26f9c4bd8e27158c1f5b0b7f7e90b5050ce61e39cbe05799bd7640ed05e5cd7c",
+      "p1_ai": "deterministic_heuristics",
+      "p2_ai": "max_base_power",
+      "teams": [
+        "Project Instinct/work/team-review/2026-11-18/c-original.txt",
+        "Team_Listro/Project Instinct/fixtures/teams/smoke-b.txt"
+      ],
+      "battle_count": 3,
+      "turns": [
+        11,
+        12,
+        15
+      ],
+      "elapsed_seconds": 4.67849349998869
+    },
+    {
+      "run_id": "20261118-142607-857dc759",
+      "summary": "work/battles/20261118-142607-857dc759/summary.json",
+      "summary_sha256": "c42a9a74233800d1682a0ab463ba0613ee54dd5ae6040cc4c812c4f4b926e254",
+      "config": "work/battles/20261118-142607-857dc759/config.resolved.json",
+      "config_sha256": "c4a1c01b5776c9d7cf0f8e93cdecd424187ce84fb064c6292832d28f1a18dd45",
+      "p1_ai": "max_base_power",
+      "p2_ai": "deterministic_heuristics",
+      "teams": [
+        "Team_Listro/Project Instinct/fixtures/teams/smoke-b.txt",
+        "Project Instinct/work/team-review/2026-11-18/c-original.txt"
+      ],
+      "battle_count": 3,
+      "turns": [
+        12,
+        12,
+        17
+      ],
+      "elapsed_seconds": 4.458391699939966
+    },
+    {
+      "run_id": "20261118-142612-2bec8ae4",
+      "summary": "work/battles/20261118-142612-2bec8ae4/summary.json",
+      "summary_sha256": "acda546096c01721e05f05c79474fc54f897fad0948d3aaa9e04f79d5847ff7a",
+      "config": "work/battles/20261118-142612-2bec8ae4/config.resolved.json",
+      "config_sha256": "edd47d96bb93a245fd9de28547c5433865a4d1cff01e667a45d2e86ea20c0a78",
+      "p1_ai": "deterministic_heuristics",
+      "p2_ai": "max_base_power",
+      "teams": [
+        "Project Instinct/work/team-review/2026-11-18/d-original.txt",
+        "Team_Listro/Project Instinct/fixtures/teams/smoke-b.txt"
+      ],
+      "battle_count": 3,
+      "turns": [
+        31,
+        31,
+        30
+      ],
+      "elapsed_seconds": 4.536756700021215
+    },
+    {
+      "run_id": "20261118-142616-d4a37364",
+      "summary": "work/battles/20261118-142616-d4a37364/summary.json",
+      "summary_sha256": "04030b4c0c2d1a31dbfd685800eb9e96c46734101321f5ca6faef5c2c3f9d387",
+      "config": "work/battles/20261118-142616-d4a37364/config.resolved.json",
+      "config_sha256": "a360b32f2844b8ff22f3e77336df161b7be7305d2539d84c0394aef55d76e81e",
+      "p1_ai": "max_base_power",
+      "p2_ai": "deterministic_heuristics",
+      "teams": [
+        "Team_Listro/Project Instinct/fixtures/teams/smoke-b.txt",
+        "Project Instinct/work/team-review/2026-11-18/d-original.txt"
+      ],
+      "battle_count": 3,
+      "turns": [
+        32,
+        29,
+        29
+      ],
+      "elapsed_seconds": 4.5760914999991655
+    }
+  ],
+  "excluded_runs": [
+    {
+      "run_id": "20261030-172226-d5897541",
+      "status": "failed",
+      "error": "turn_limit: 2 > 1"
+    },
+    {
+      "run_id": "20261030-172235-a5100d6b",
+      "status": "failed",
+      "error": "battle_timeout: battle did not finish in time"
+    },
+    {
+      "run_id": "20261030-222538-521bad5d",
+      "status": "failed",
+      "error": "Observation validation failed: ['Own item differs: p1: Lucario']"
+    },
+    {
+      "run_id": "20261030-222555-f1168569",
+      "status": "failed",
+      "error": "Observation validation failed: ['Available move/PP differs: outrage']"
+    },
+    {
+      "run_id": "20261030-223157-78231cc9",
+      "status": "failed",
+      "error": "turn_limit: 2 > 1"
+    }
+  ]
+}
