@@ -76,10 +76,10 @@ BC는 개발 교차 엔트로피로 `bc-selected.pt`를 선택하며, 정해진 
 | 순서 | 적용 범위와 확인 자료 |
 |---|---|
 | 1. 교사 수집·동결 | 동결 `dataset-selection.json`의 실행 명세가 최초의 `public_state.py`와 `observation_input.py`, 당시 수집·학습 실행기 해시를 식별한다. |
-| 2. BC와 RL 시작 | BC·RL 시작 `lineage-manifest.json`에는 보완된 실행기가 기록돼 있다. 공개 상태·입력 어댑터는 당시 교사 수집과 같은 버전에서 시작했다. [BC 중단 복구](../../docs/bc-crash-recovery-2026-11-26.md) |
-| 3. 역린 PP 추적 수정 | RL 도중 `public_state.py`의 역린 반복 처리 개정 및 체크포인트 계보 이주를 수행했다. 검증한 정상 p1 경험 25판단을 한 번 재부착했다. [역린 PP 분석](../../docs/pp-tracking-failure-review-2026-11-26.md) |
-| 4. 흑안개·프레셔 대상 해석 수정 | RL 도중 `public_state.py`를 다시 개정했다. 실패 시도의 경험을 제외하고 이주 후 같은 조건과 시드로 새 시도를 실행했다. 이후의 event 39 서버 종료는 소스 개정 없이 복구했다. [프레셔 분석](../../docs/pressure-failure-review-2026-11-26.md), [서버 복구](../../docs/rl-server-exit-recovery-instructions.md) |
-| 5. 최종 평가의 전송·입력 보정 | 학습 완료 뒤 T19 전송을 수정하고, 이후 `observation_input.py`의 치유의 방울 표지 인식을 수정했다. 최종 추론 스냅샷은 선택 모델 가중치를 유지했다. [T19 전송 복구](../../docs/final-team-delivery-recovery-2026-11-27.md), [치유의 방울 보정](../../docs/healbell-marker-recovery-2026-11-27.md) |
+| 2. BC와 RL 시작 | BC·RL 시작 `lineage-manifest.json`에는 보완된 실행기가 기록돼 있다. 공개 상태·입력 어댑터는 당시 교사 수집과 같은 버전에서 시작했다. [BC 중단 복구](../../docs/history/execution/bc-crash-recovery-2026-11-26.md) |
+| 3. 역린 PP 추적 수정 | RL 도중 `public_state.py`의 역린 반복 처리 개정 및 체크포인트 계보 이주를 수행했다. 검증한 정상 p1 경험 25판단을 한 번 재부착했다. [역린 PP 분석](../../docs/history/execution/pp-tracking-failure-review-2026-11-26.md) |
+| 4. 흑안개·프레셔 대상 해석 수정 | RL 도중 `public_state.py`를 다시 개정했다. 실패 시도의 경험을 제외하고 이주 후 같은 조건과 시드로 새 시도를 실행했다. 이후의 event 39 서버 종료는 소스 개정 없이 복구했다. [프레셔 분석](../../docs/history/execution/pressure-failure-review-2026-11-26.md), [서버 복구](../../docs/history/execution/rl-server-exit-recovery-instructions.md) |
+| 5. 최종 평가의 전송·입력 보정 | 학습 완료 뒤 T19 전송을 수정하고, 이후 `observation_input.py`의 치유의 방울 표지 인식을 수정했다. 최종 추론 스냅샷은 선택 모델 가중치를 유지했다. [T19 전송 복구](../../docs/history/execution/final-team-delivery-recovery-2026-11-27.md), [치유의 방울 보정](../../docs/history/execution/healbell-marker-recovery-2026-11-27.md) |
 
 새 실행은 이미 보정된 소스에서 초기화한다. 당시 과정을 그대로 재연하려면 단계별 명세에 일치하는 전체 소스와 복구 증거를 준비하고, 별도 작업 사본에서 해시 검사를 통과한 버전만 사용해야 한다. 최초 수집 명세의 `research_run.py`는 기대 해시를 확인했으며 일치하는 백업은 확인하지 못했다. 과거 복구 스크립트는 당시 실행 경로의 이력 자료다. 원본 체크포인트 로더의 소스 검사를 유지한다. 최종 추론 모델 두 개를 그대로 평가하는 절차는 [최종 모델 재평가](../evaluation/README.md)에 있다.
 

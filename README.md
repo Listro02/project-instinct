@@ -1,5 +1,7 @@
 # Project Instinct
 
+[English](docs/README.en.md) · [문서 색인](docs/README.md)
+
 포켓몬 4세대 OU 싱글 전투에서 소형 Transformer 행동 선택 모델의 게임 AI 활용 가능성을 검토한 연구 프로젝트다. 같은 규칙 기반 상대를 상대로 원본 규칙 기반 정책, 모방학습 모델, 모방학습 후 강화학습 모델을 비교했다.
 
 ## 논문과 주요 결과
@@ -21,10 +23,29 @@
 
 ## 저장소 구조
 
-- `instinct/`, `config/`, `scripts/`는 실행 코드와 실험 설정을 담는다.
-- `tests/`, `fixtures/`는 검증 코드와 점검 입력을 담는다.
-- `docs/`와 `reproduction/`에는 실험 근거, 팀 출처·난수 시드, 재현 절차가 있다.
-- `output/`에는 최종 논문 PDF가 있다. 새 실행 결과는 로컬 `work/`에 저장한다.
+```text
+project-instinct/
+├── README.md                       # 연구 개요와 주요 결과
+├── pyproject.toml                  # Python 프로젝트 설정
+├── uv.lock                         # Python 의존성 버전 고정
+├── instinct/                       # 전투 연동·행동 선택·학습 코드
+├── config/                         # 실험 조건과 전투 서버 설정
+├── scripts/                        # 자료 수집·평가·검증 스크립트
+├── tests/                          # 코드와 실험 절차 검증
+├── fixtures/                       # 합성 입력과 점검용 팀
+├── docs/                           # 실험 근거와 연구·개발 이력
+│   ├── README.md                   # 핵심 문서와 이력 색인
+│   └── README.en.md                # 루트 README 영문판
+├── reproduction/                   # 논문 실험 재현 자료
+│   ├── README.md                   # 재현 절차·팀 출처·시드 안내
+│   ├── tables/                     # 표 재집계 입력과 스크립트
+│   ├── evaluation/                 # 모델 가중치·점검·재평가
+│   └── training/                   # 학습 재실행 절차와 입력 목록
+└── output/                         # 논문 산출물
+    └── Project_Instinct_paper.pdf  # 최종 논문 PDF
+```
+
+새 실행 결과는 로컬 `work/`에 저장한다.
 
 ## 라이선스
 

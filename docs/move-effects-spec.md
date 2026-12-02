@@ -965,6 +965,6 @@ Protect의 연속 사용에 따른 무작위 판정은 '조건이 알려졌으�
 - `sim/pokemon.ts` getCappedBoost: 단계 범위 −6~+6. `data/mods/gen4/moves.ts` Haze와 Wish: 초기화/Focus Energy 제거, 수혜자 기본 최대 HP 기준의 지연 회복.
 - `sim/battle-actions.ts` 1256행 이후: 일반 heal 분수와 4세대 floor 처리. `sim/battle.ts` heal: TryHeal·회복 한도와 정수 처리.
 - `data/mods/gen4/scripts.ts` 179행 이후: Brave Bird류와 Struggle 반동의 다른 기준. `sim/battle-actions.ts` 579행 부근: 4세대 자기 기절 분기.
-- [기본 속성·전처리 명세](move-preprocessing-spec.md), [관측 설계](observation-design.md), [결정 기록](decisions.md).
+- [기본 속성·전처리 명세](history/design/move-preprocessing-spec.md), [관측 설계](observation-design.md), [결정 기록](decisions.md).
 
 이번 작업은 정적 자료 대조와 논의안 작성이다. 실제 대전·회복/반동 빈도·모델 성능·학습을 실행하거나 측정하지 않았다.

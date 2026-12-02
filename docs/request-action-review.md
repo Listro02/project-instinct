@@ -9,7 +9,7 @@
 - [결정 기록](decisions.md): III절 구성, 정책 역할, 후보 정보 선택, 요청/재시도·오류 처리의 채택 내용.
 - [입력 구조 기준](input-effect-structure.md), [계약 v0.5](input-contract-v0.5.json): 묶음 순서, 참조, 포함/제외, 값 상태, 사전 밖 값의 처리와 미구현 범위.
 - [관측 설계](observation-design.md): 교사 관련 관측과 기술의 수치/범주 표현, 공개 정보 경계.
-- [행동 공간 논의](action-space-discussion.md), [발버둥 명세](struggle-input-spec.md): 요청별 후보·실행 명령·생성 기술의 지원 범위.
+- [행동 공간 논의](history/design/action-space-discussion.md), [발버둥 명세](struggle-input-spec.md): 요청별 후보·실행 명령·생성 기술의 지원 범위.
 - [논문 구성](paper-outline.md): III절의 의미/범위와 IV·V의 모델/실험 설정 구분.
 - 설치한 poke-env0.16.1의 [Battle.valid_orders](../.venv/Lib/site-packages/poke_env/battle/battle.py), [Player._handle_battle_request](../.venv/Lib/site-packages/poke_env/player/player.py), [SingleBattleOrder.message](../.venv/Lib/site-packages/poke_env/player/battle_order.py).
 - 현재 프로젝트의 [교사](../instinct/teacher.py), [제어·기록](../instinct/arena.py), 고정 엔진의 [4세대 반동 처리](../work/pokemon-showdown/data/mods/gen4/scripts.ts).

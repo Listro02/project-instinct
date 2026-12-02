@@ -168,7 +168,7 @@ Transformer 원논문[Sec.3.1~3.5](https://proceedings.neurips.cc/paper/2017/fil
 
 ## 10. 전체 처리 경로 도식
 
-아래는 채택한 전체 흐름의 블록 수준 요약이다. encoder는3층·4헤드·FFN512·Pre-LN이며 [상세 잔차/정규화 도식](encoder-design-proposal.md#6-한-층의-도식)을 따른다. 그림은 실제 전체 모델 구현이나 학습/성능 확인을 뜻하지 않는다.
+아래는 채택한 전체 흐름의 블록 수준 요약이다. encoder는3층·4헤드·FFN512·Pre-LN이며 [상세 잔차/정규화 도식](history/design/encoder-design-proposal.md#6-한-층의-도식)을 따른다. 그림은 실제 전체 모델 구현이나 학습/성능 확인을 뜻하지 않는다.
 
 ```mermaid
 flowchart TB
@@ -190,7 +190,7 @@ flowchart TB
     SM --> CH["행동 하나 선택<br/>최종 선택 규칙은 미정"]
 ```
 
-근거는 [기존 합의 대조와 원논문 검토](input-fields-and-vectors-proposal.md#8-기존-합의-대조문헌-근거능력치-범위-재검토--2026-11-23)에 정리했다. 위 차원 수치가 원논문에서 보장된 값이라는 주장은 하지 않는다.
+근거는 [기존 합의 대조와 원논문 검토](history/design/input-fields-and-vectors-proposal.md#8-기존-합의-대조문헌-근거능력치-범위-재검토--2026-11-23)에 정리했다. 위 차원 수치가 원논문에서 보장된 값이라는 주장은 하지 않는다.
 
 ## 11. 배열 위치 인코딩 생략의 확정과 근거
 

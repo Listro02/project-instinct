@@ -1,6 +1,6 @@
 # 후보 정보 기반 Transformer의 입력·출력 통합 구조 — 논의안
 
-2026-11-23 encoder 채택: 사용자는 [3층·4헤드·FFN512·Pre-LN](encoder-design-proposal.md)을 채택했다. 직전 제안의ReLU/마지막LayerNorm/dropout0.1/초기화 등 상세 시작값은 [설정v1](encoder-config-v1.json)에 명시했다. 기존128차원·위치 생략은 유지한다. [합성CPU/XPU 검사와 검토](encoder-adoption-review.md)에서 연산/마스크 경로를 확인했으나 실제 관계 학습·전투·지연은 미검증이고XPU boolean 인덱싱 불일치는 미해결이다. 아래 이전 ‘encoder 미정’은 이력이다.
+2026-11-23 encoder 채택: 사용자는 [3층·4헤드·FFN512·Pre-LN](history/design/encoder-design-proposal.md)을 채택했다. 직전 제안의ReLU/마지막LayerNorm/dropout0.1/초기화 등 상세 시작값은 [설정v1](encoder-config-v1.json)에 명시했다. 기존128차원·위치 생략은 유지한다. [합성CPU/XPU 검사와 검토](encoder-adoption-review.md)에서 연산/마스크 경로를 확인했으나 실제 관계 학습·전투·지연은 미검증이고XPU boolean 인덱싱 불일치는 미해결이다. 아래 이전 ‘encoder 미정’은 이력이다.
 
 2026-11-23 현재 확정 상태: 사용자는 [벡터화 명세v1.1](record-vectorization-spec.md)에 따라 별도 절대/상대 배열 위치 인코딩을 추가하지 않기로 확정했다. 종류/참조 임베딩·128차원·고정 정렬은 유지한다. 아래 이전 ‘위치 미정/사인·코사인 권고’는 과거 이력이며 현재 입력에는 위치 항이 없다. encoder 블록·용량·선택·학습 설정은 별도다.
 
@@ -51,7 +51,7 @@
 
 ## 3. 레코드 하나를 벡터로 만드는 방법
 
-2026-11-23 1·2번 논의 구체안: [선정 필드와 벡터 구성](input-fields-and-vectors-proposal.md)에 기존 필드 재사용·원자료 대응, 미정 개체 수치 변환과 임베딩 폭/연결/종류별 선형 투영을 제안으로 정리했다. 범주/상태/참조 크기나 전체 런타임 필드의 새 채택은 아니다. 사용자는 현재 모델 의제를 IV-B로 지칭했으며 문서의 이전 C 배치는 이력으로 구별한다.
+2026-11-23 1·2번 논의 구체안: [선정 필드와 벡터 구성](history/design/input-fields-and-vectors-proposal.md)에 기존 필드 재사용·원자료 대응, 미정 개체 수치 변환과 임베딩 폭/연결/종류별 선형 투영을 제안으로 정리했다. 범주/상태/참조 크기나 전체 런타임 필드의 새 채택은 아니다. 사용자는 현재 모델 의제를 IV-B로 지칭했으며 문서의 이전 C 배치는 이력으로 구별한다.
 
 ### 3.1 종류별 규격과 선형 투영
 
@@ -137,7 +137,7 @@ argmax와 표본 선택은 같은 분포를 사용하는 다른 실행 방식이
 
 2026-11-24 알고리즘 후속 채택: 실제 완료 수익 R과 고정 baseline의 차이 R-V_old를 사용하는 PPO-Clip을 선택했다. 기존 행동 선택 경로·전체 actor 갱신·초기 가치 손실 경로 분리는 유지한다. [학습 절차 기록](rl-training-procedure-proposal.md)에 확률비·clipping·예시·TRPO 비교와 선택 근거를 보존했다. 아래 알고리즘/PPO 미정은 이전 검토 이력이며, 가치층의 구체 구조/초기화·epsilon·optimizer·학습률·수집/반복/배치 등은 여전히 후속이다. 새 모델 구현·학습 실행은 없다.
 
-2026-11-24 최신 채택: 판단 모델은 실제 전투 수익 기반 정책경사로 학습하고, 별도 가치층은 실제 수익을 예측하여 정책경사의 baseline을 제공한다. 기존 판단 모델 전체는 정책 손실로 갱신하며 초기에는 가치 손실이 기존 판단 표현을 직접 변경하지 않도록 경로를 분리한다. 표현 detach로 가치층만 회귀 학습하는 방식이 이 경계의 구현안이다. 아래 이전의 가치층 미채택/공유 손실 검토는 과거 이력이다. 128→1 선형 구조·0 초기화·구체 손실/알고리즘·학습량은 별도 미정이다. [baseline 목적·수식·예시와 경로](rl-baseline-discussion.md), [최신 결정](decisions.md), [남은 의제](research-plan.md)를 따른다. 모델 구현·실험은 수행하지 않았다.
+2026-11-24 최신 채택: 판단 모델은 실제 전투 수익 기반 정책경사로 학습하고, 별도 가치층은 실제 수익을 예측하여 정책경사의 baseline을 제공한다. 기존 판단 모델 전체는 정책 손실로 갱신하며 초기에는 가치 손실이 기존 판단 표현을 직접 변경하지 않도록 경로를 분리한다. 표현 detach로 가치층만 회귀 학습하는 방식이 이 경계의 구현안이다. 아래 이전의 가치층 미채택/공유 손실 검토는 과거 이력이다. 128→1 선형 구조·0 초기화·구체 손실/알고리즘·학습량은 별도 미정이다. [baseline 목적·수식·예시와 경로](history/design/rl-baseline-discussion.md), [최신 결정](decisions.md), [남은 의제](research-plan.md)를 따른다. 모델 구현·실험은 수행하지 않았다.
 
 2026-11-24 상태 정리: 모방학습의 모델·손실·최적화·검증과 운영 원칙 논의를 마치고 IV-D를 진행한다. 후속 D-1 동의로 원본 규칙 정책을 고정 상대에 두고 BC 출발 모델 한쪽을 학습하며 학습8팀의56개 역할 범위를 균형 있게 사용하는 방향을 채택했다. 기존 확정/미결정 대조와 순서는 [연구 계획의 D 의제](research-plan.md)를 따른다. 아래 critic·공유·동결·경험 형식은 검토안이며 PPO·보상 수치·학습량은 아직 미정이다.
 
@@ -232,5 +232,5 @@ ENTITY/CONTEXT/ACTION 전체 런타임 필드 배치가 이미 완성됐다는 �
 ## 근거
 
 - [입력 구조 기준](input-effect-structure.md), [최신 정적 계약](input-contract-v0.5.json), [결정 기록](decisions.md)
-- [C 논의](imitation-policy-discussion.md), [공통 클라이언트와 정책 경계](rule-based-policy-review.md)
+- [C 논의](imitation-policy-discussion.md), [공통 클라이언트와 정책 경계](history/design/rule-based-policy-review.md)
 - Transformer의 기본 self-attention·FFN·잔차 연결·정규화 개념은 [II절 참고문헌3](paper-section-2-references.md)을 따른다. 이 문서의 encoder/Pre-LN/행동 및 가치층 제안이 해당 원논문의 게임 정책 실험에서 검증된 것처럼 인용하지 않는다.

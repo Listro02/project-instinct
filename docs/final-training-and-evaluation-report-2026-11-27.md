@@ -55,7 +55,7 @@
 | **개발 검증 (`development`)** | 4팀 | `T04`, `T09`, `T16`, `T29` | BC 검증 자료(30전/1,604판단), RL 주기별 개발 전투(12전/주기) 및 모델 선택, 지연 표본 24상태 추출(repeat1 6전) |
 | **최종 테스트 (`final`)** | 4팀 | `T22` (Forretress/Zapdos/Blissey), `T02` (b-original), `T19` (Dragonite Boom — Magnezone 포함), `T08` (Double Water) | 선택·동결된 모델의 최종 108전 전투 평가 전용 (학습·모델 선택 미사용) |
 
-- **관련 문서**: [로컬 상세 자료 안내](../reproduction/data-availability.md#로컬-보존-자료), [로컬 상세 자료 안내](../reproduction/data-availability.md#로컬-보존-자료), [팀 계보 검토](team-lineage-review.md), [최종 전투 평가 논의](final-combat-evaluation-discussion.md), [축소 평가 계획](reduced-evaluation-plan.md)
+- **관련 문서**: [로컬 상세 자료 안내](../reproduction/data-availability.md#로컬-보존-자료), [로컬 상세 자료 안내](../reproduction/data-availability.md#로컬-보존-자료), [팀 계보 검토](history/design/team-lineage-review.md), [최종 전투 평가 논의](history/design/final-combat-evaluation-discussion.md), [축소 평가 계획](history/design/reduced-evaluation-plan.md)
 
 ### 1.3. 입력 표현 및 모델 구조
 
@@ -81,7 +81,7 @@
 | `value` (RL 가치 선형 헤드) | 129 | 0.01% |
 | **합계** | **1,528,782** | **100.00%** |
 
-- **관련 문서**: [관측 설계](observation-design.md), [입력 명세 통합](input-spec-integration.md), [레코드 벡터화 명세](record-vectorization-spec.md), [인코더 설계 제안](encoder-design-proposal.md), [모델 구조 제안](model-architecture-proposal.md), [행동 선택 제안](action-selection-proposal.md)
+- **관련 문서**: [관측 설계](observation-design.md), [입력 명세 통합](input-spec-integration.md), [레코드 벡터화 명세](record-vectorization-spec.md), [인코더 설계 제안](history/design/encoder-design-proposal.md), [모델 구조 제안](model-architecture-proposal.md), [행동 선택 제안](action-selection-proposal.md)
 
 ---
 
@@ -96,7 +96,7 @@
 
 - **수집 품질**: 170조건 중 기존 검증 완료 4전 재사용 + 신규 166전 수집. 실패·재시도·거절 `0건`.
 - **누적 소요 시간**: **`3,129.061초 / 7,200초`** (약 52분 9초: 재개 전 `1,173.093초` + 잔여 67전 수집 `1,337.328초` + 분할 저장/동결 `618.640초`; 재사용 4전의 과거 시간 16.531초 중복 가산 제외).
-- **관련 문서**: [교사 자료 준비 제안](bc-data-readiness-and-collection-proposal.md), [BC 분할 저장 구현](bc-shards-implementation.md), [A·B 완료 및 C 명세 인계 결과](handoff-ab-c-result-2026-11-26.md)
+- **관련 문서**: [교사 자료 준비 제안](history/design/bc-data-readiness-and-collection-proposal.md), [BC 분할 저장 구현](bc-shards-implementation.md), [A·B 완료 및 C 명세 인계 결과](history/execution/handoff-ab-c-result-2026-11-26.md)
 
 ---
 
@@ -125,7 +125,7 @@
   - 최종 stdout 누적 활성 시간: **`16,761.907초`** (약 4시간 39분 22초 / 한도 6시간; raw checkpoint 저장값 `16,760.391초`, Epoch 2 선택 시점 `4,590.703초`)
   - 프로세스 Peak RSS: **`2.792 GiB`**
   - 중단·복구 이력: Step 990 지점 서버 재시작 후 명시적 복구(미계상 계산 추정 약 `13.86초` 별도 기록), Step 1,400 사용자 협력적 안전 중단 후 영수증 검증 재개.
-- **관련 문서**: [BC→RL 본학습 실행 명세](bc-rl-main-execution-spec.md), [BC 서버 재시작 복구](bc-crash-recovery-2026-11-26.md), [BC 완료·RL 게시 검토](bc-completion-rl-publish-review-2026-11-26.md), [정식 BC→RL 본학습 통합 보고](bc-rl-main-results-2026-11-27.md)
+- **관련 문서**: [BC→RL 본학습 실행 명세](bc-rl-main-execution-spec.md), [BC 서버 재시작 복구](history/execution/bc-crash-recovery-2026-11-26.md), [BC 완료·RL 게시 검토](history/execution/bc-completion-rl-publish-review-2026-11-26.md), [정식 BC→RL 본학습 통합 보고](history/execution/bc-rl-main-results-2026-11-27.md)
 
 ---
 
@@ -170,7 +170,7 @@
   - 과거 `final-completion-verification.json` 표기값: `16,246.957초` (원본 보존 및 불일치 분리 기록; 어느 기준으로도 6시간 이내)
   - 프로세스 Peak RSS: **`3.103 GiB`** / 최소 시스템 가용 RAM: **`4.132 GiB`** (가용 8 GiB 지침 미달 경고 발생)
   - RL 완료 시점 공유 저장량: `14.959 GiB / 35 GiB` (RL 폴더 단독 `6.034 GiB`)
-- **관련 문서**: [정식 BC→RL 본학습 통합 보고](bc-rl-main-results-2026-11-27.md), [구조화 요약 JSON](validation/2026-11-27-bc-rl-main-summary.json), [RL 학습 절차 제안](rl-training-procedure-proposal.md)
+- **관련 문서**: [정식 BC→RL 본학습 통합 보고](history/execution/bc-rl-main-results-2026-11-27.md), [구조화 요약 JSON](validation/2026-11-27-bc-rl-main-summary.json), [RL 학습 절차 제안](rl-training-procedure-proposal.md)
 
 ---
 
@@ -285,7 +285,7 @@
 - **시간·완료 상태의 해석**: 연장 타이머는 import 이후 main에서 시작하고 마지막 집계·저장 전에 끝난다. `13.641초`와 합계 `3,617.453초`는 이 경계의 기록 합계이며 완전한 프로세스/프로젝트 총비용이 아니다. 원래397작업 중 report 작업은 미실행이고, 관측396작업(108전+288호출)을 완료한 뒤 별도 통합 집계를 작성했다. 원장을 사후 수정하지 않는다.
 
 - **공유 저장량 (최종 완료 시점)**: `work/learning-runs` + `work/research-runs` 합산 **`16.188 GiB / 35 GiB`** (`17,382,089,465 bytes`).
-- **미측정 비용 (정량 추정 금지)**: 관측/입력 설계·구현 인시, 7건의 오류 진단·수정·회귀 테스트 개발 시간, 전력/금전 비용, 향후 엔진·규칙 변경 시 유지보수 공수는 별도 계측하지 않았으며 질적 적용 부담으로 기록한다 ([전처리 한계·비용 메모](preprocessing-limitations-and-costs.md)).
+- **미측정 비용 (정량 추정 금지)**: 관측/입력 설계·구현 인시, 7건의 오류 진단·수정·회귀 테스트 개발 시간, 전력/금전 비용, 향후 엔진·규칙 변경 시 유지보수 공수는 별도 계측하지 않았으며 질적 적용 부담으로 기록한다 ([전처리 한계·비용 메모](history/design/preprocessing-limitations-and-costs.md)).
 
 ---
 
@@ -295,13 +295,13 @@
 
 | 발생 시점 / 단계 | 사건 | 원인 계층 | 처리 및 복구 | 검증 범위 / 한계 | 근거 문서 |
 |---|---|---|---|---|---|
-| BC Step 990 | 에이전트 서버 재시작 중단 | 운영 환경 | Step 990 정상 checkpoint 검증·백업 후 명시적 복구 재개 | 원시 종료 코드 미확보; 미계상 약 `13.86초` 추정 분리 | [BC 복구](bc-crash-recovery-2026-11-26.md) |
-| RL Event 0 | `os.link` `WinError 5` 게시 실패 | 실행 하네스 권한 | 승인 환경 최소 게시 probe 통과 후 기존 상태 재개 | 대전/갱신 0건 시점; 모든 환경의 공통 차단으로 일반화 안 함 | [BC 완료·RL 게시 검토](bc-completion-rl-publish-review-2026-11-26.md) |
-| RL Event 1 | 역린(Outrage) + `wait` 요청 PP 불일치 (22 vs 23) | 공개 상태 추적 (`public_state.py`) | PP/lockedmove 추적 수정·이주 후 정상 종료된 4번째 대전 p1 경험 25판단 1회 재부착 | 186전 스캔 중 185전+실패전 p1 입력 차이 0건 (실패전 p2 관측 8건 차이); 전체 규칙 조합 미증명 | [PP 오류 검토](pp-tracking-failure-review-2026-11-26.md) |
-| RL Event 29 | 흑안개(Haze) + 상대 `Pressure` 대상 오인 (47 vs 46) | 공개 상태 추적 (`public_state.py`) | 대상 해석 수정·이주, 미완료 전투 격리 제외 후 동일 조건 재실행 | 422전 스캔 중 비실패 421전 입력 차이 0건 (실패전 오류 관측 1건 차이) | [Pressure 검토](pressure-failure-review-2026-11-26.md) |
-| RL Event 39 | 서버 ready 후 클라이언트 미시작 종료 (`Server exited`) | 로컬 서버 기동 | 미시작 확인 + 단일 기동 probe(`6.359초`) 통과 후 기존 2전 보존·잔여 2이벤트 완주 | 당시 Node 원시 종료 코드 미확보로 직접 원인 미확정 | [서버 종료 검토](rl-server-exit-review-2026-11-26.md) |
-| 최종 평가 10번째 | T19 자포코일 잠재파워 풀 IV 불일치 거절 | 전송 경계 파서 차이 (`poke-env 0.16.1` vs Gen4 엔진) | T19에 엔진 기본 IV(`30 Atk / 30 SpA`) 명시 파생본·전달 어댑터 추가; 정상 9전 인계 | 선정 16팀 실제 packed 대조(학습 8·개발 4팀 통과, T19만 거절); 약 605초 대기·복구 `115.063초` 장부 포함 | [팀 전송 복구](final-team-delivery-recovery-2026-11-27.md) |
-| 최종 평가 21번째 | T22 해피너스 `healbell` 일회성 발동 표지 미등록 | 입력 변환기 (`observation_input.py`) | `healbell`만 일회성 발동 표지로 명시 제외(치료 상태·후보 효과 유지), 동일 가중치 파생 snapshot·정상 20전 인계 | 21시도 2,384관측 효과 스캔, 대표 입력 21건+지연 24상태 해시 일치, 최종 4팀 `-activate` 콜백 정적 점검 | [치유의 방울 복구](healbell-marker-recovery-2026-11-27.md) |
+| BC Step 990 | 에이전트 서버 재시작 중단 | 운영 환경 | Step 990 정상 checkpoint 검증·백업 후 명시적 복구 재개 | 원시 종료 코드 미확보; 미계상 약 `13.86초` 추정 분리 | [BC 복구](history/execution/bc-crash-recovery-2026-11-26.md) |
+| RL Event 0 | `os.link` `WinError 5` 게시 실패 | 실행 하네스 권한 | 승인 환경 최소 게시 probe 통과 후 기존 상태 재개 | 대전/갱신 0건 시점; 모든 환경의 공통 차단으로 일반화 안 함 | [BC 완료·RL 게시 검토](history/execution/bc-completion-rl-publish-review-2026-11-26.md) |
+| RL Event 1 | 역린(Outrage) + `wait` 요청 PP 불일치 (22 vs 23) | 공개 상태 추적 (`public_state.py`) | PP/lockedmove 추적 수정·이주 후 정상 종료된 4번째 대전 p1 경험 25판단 1회 재부착 | 186전 스캔 중 185전+실패전 p1 입력 차이 0건 (실패전 p2 관측 8건 차이); 전체 규칙 조합 미증명 | [PP 오류 검토](history/execution/pp-tracking-failure-review-2026-11-26.md) |
+| RL Event 29 | 흑안개(Haze) + 상대 `Pressure` 대상 오인 (47 vs 46) | 공개 상태 추적 (`public_state.py`) | 대상 해석 수정·이주, 미완료 전투 격리 제외 후 동일 조건 재실행 | 422전 스캔 중 비실패 421전 입력 차이 0건 (실패전 오류 관측 1건 차이) | [Pressure 검토](history/execution/pressure-failure-review-2026-11-26.md) |
+| RL Event 39 | 서버 ready 후 클라이언트 미시작 종료 (`Server exited`) | 로컬 서버 기동 | 미시작 확인 + 단일 기동 probe(`6.359초`) 통과 후 기존 2전 보존·잔여 2이벤트 완주 | 당시 Node 원시 종료 코드 미확보로 직접 원인 미확정 | [서버 종료 검토](history/execution/rl-server-exit-review-2026-11-26.md) |
+| 최종 평가 10번째 | T19 자포코일 잠재파워 풀 IV 불일치 거절 | 전송 경계 파서 차이 (`poke-env 0.16.1` vs Gen4 엔진) | T19에 엔진 기본 IV(`30 Atk / 30 SpA`) 명시 파생본·전달 어댑터 추가; 정상 9전 인계 | 선정 16팀 실제 packed 대조(학습 8·개발 4팀 통과, T19만 거절); 약 605초 대기·복구 `115.063초` 장부 포함 | [팀 전송 복구](history/execution/final-team-delivery-recovery-2026-11-27.md) |
+| 최종 평가 21번째 | T22 해피너스 `healbell` 일회성 발동 표지 미등록 | 입력 변환기 (`observation_input.py`) | `healbell`만 일회성 발동 표지로 명시 제외(치료 상태·후보 효과 유지), 동일 가중치 파생 snapshot·정상 20전 인계 | 21시도 2,384관측 효과 스캔, 대표 입력 21건+지연 24상태 해시 일치, 최종 4팀 `-activate` 콜백 정적 점검 | [치유의 방울 복구](history/execution/healbell-marker-recovery-2026-11-27.md) |
 
 ---
 
@@ -345,24 +345,24 @@
 
 - [결정 기록 (전체 의사결정 이력)](decisions.md)
 - [연구 계획 (단계별 실행·검증 로그)](research-plan.md)
-- [모델 평가 구조 (3대 평가 축 정의)](model-evaluation-framework.md)
+- [모델 평가 구조 (3대 평가 축 정의)](history/design/model-evaluation-framework.md)
 - [최종 보고 및 지연 측정 제안](final-reporting-and-latency-proposal.md)
-- [전처리·상태 추적·전송 오류의 한계와 적용 비용](preprocessing-limitations-and-costs.md)
+- [전처리·상태 추적·전송 오류의 한계와 적용 비용](history/design/preprocessing-limitations-and-costs.md)
 - [개발 환경과 실행 방법](environment-setup.md)
 - [BC→RL 본학습 실행 명세](bc-rl-main-execution-spec.md)
-- [정식 BC→RL 본학습 완료 통합 보고](bc-rl-main-results-2026-11-27.md)
-- [정식 평가 준비 결과](final-evaluation-preparation-results-2026-11-27.md)
-- [정식 평가 실행 지시문](final-evaluation-handoff-instructions.md) 및 [명령 안내](final-evaluation-commands.md)
+- [정식 BC→RL 본학습 완료 통합 보고](history/execution/bc-rl-main-results-2026-11-27.md)
+- [정식 평가 준비 결과](history/execution/final-evaluation-preparation-results-2026-11-27.md)
+- [정식 평가 실행 지시문](history/execution/final-evaluation-handoff-instructions.md) 및 [명령 안내](history/execution/final-evaluation-commands.md)
 
 ### 8.2. 사건·복구 상세 기록
 
-- [BC 서버 재시작 중단 복구](bc-crash-recovery-2026-11-26.md)
-- [BC 완료 및 RL 게시 실패 검토](bc-completion-rl-publish-review-2026-11-26.md)
-- [RL Event 1 역린/wait PP 오류 검토](pp-tracking-failure-review-2026-11-26.md)
-- [RL Event 29 Haze/Pressure 오류 검토](pressure-failure-review-2026-11-26.md)
-- [RL Event 39 서버 시작 종료 검토](rl-server-exit-review-2026-11-26.md)
-- [최종 평가 T19 팀 전송 오류 복구](final-team-delivery-recovery-2026-11-27.md)
-- [최종 평가 치유의 방울 발동 표지 복구](healbell-marker-recovery-2026-11-27.md)
+- [BC 서버 재시작 중단 복구](history/execution/bc-crash-recovery-2026-11-26.md)
+- [BC 완료 및 RL 게시 실패 검토](history/execution/bc-completion-rl-publish-review-2026-11-26.md)
+- [RL Event 1 역린/wait PP 오류 검토](history/execution/pp-tracking-failure-review-2026-11-26.md)
+- [RL Event 29 Haze/Pressure 오류 검토](history/execution/pressure-failure-review-2026-11-26.md)
+- [RL Event 39 서버 시작 종료 검토](history/execution/rl-server-exit-review-2026-11-26.md)
+- [최종 평가 T19 팀 전송 오류 복구](history/execution/final-team-delivery-recovery-2026-11-27.md)
+- [최종 평가 치유의 방울 발동 표지 복구](history/execution/healbell-marker-recovery-2026-11-27.md)
 
 ### 8.3. 공유용 구조화 검증 JSON (`docs/validation/`)
 

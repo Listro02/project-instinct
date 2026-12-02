@@ -4,7 +4,7 @@
 **실행 여부: 이 문서의 학습·초기화·갱신·평가 명령은 단 하나도 실행하지 않았다.**  
 이 문서는 B에서 동결한 140/30 교사 분할 자료를 기반으로, 별도의 본학습 승인 이후 사람이 검토·실행할 새 단일 계보(`root=20261124`)의 BC→BC 선택→RL 실행 절차·명령·중단/재개 기준을 고정한다.
 
-**2026-11-26 운영 개정:** BC·RL의 지속성 있는 안전 중단 연결과 가짜 세션 검증을 완료했다. 아래5절을 개정했으며 현재 운영은 [안전 중단 결과](learning-safe-stop-results-2026-11-26.md)와 [실행 지침](learning-agent-operations.md)을 따른다. 정상 pause 후에는 `--resume-stopped`가 추가로 필요하다. 자료 SHA256·학습 설계는 유지하고 운영 코드/새 manifest 해시는 `work/diagnostics/learning-safe-stop-20261126/revision.json`에 명시한다. 기존의 manifest SHA256은 당시 작성 근거로 보존하며 현재 실행 manifest를 뜻하지 않는다. 이 개정으로 실제 학습 명령을 실행하지 않았다.
+**2026-11-26 운영 개정:** BC·RL의 지속성 있는 안전 중단 연결과 가짜 세션 검증을 완료했다. 아래5절을 개정했으며 현재 운영은 [안전 중단 결과](history/execution/learning-safe-stop-results-2026-11-26.md)와 [실행 지침](history/execution/learning-agent-operations.md)을 따른다. 정상 pause 후에는 `--resume-stopped`가 추가로 필요하다. 자료 SHA256·학습 설계는 유지하고 운영 코드/새 manifest 해시는 `work/diagnostics/learning-safe-stop-20261126/revision.json`에 명시한다. 기존의 manifest SHA256은 당시 작성 근거로 보존하며 현재 실행 manifest를 뜻하지 않는다. 이 개정으로 실제 학습 명령을 실행하지 않았다.
 
 ---
 

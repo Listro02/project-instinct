@@ -51,13 +51,13 @@
 
 | 개정 대상 | 확인 범위와 기록 |
 |---|---|
-| 모방학습 중 에이전트 서버 재시작 | 마지막 완전 저장 체크포인트의 상태와 다음 갱신 위치를 확인한 뒤 재개했다. [모방학습 복구](../docs/bc-crash-recovery-2026-11-26.md) |
-| 강화학습 시작 시 추론 스냅샷 게시 접근 거부 | 실제 실행 환경에서 스냅샷 게시·로드를 확인하고 보존 상태에서 재개했다. [추론 스냅샷 게시 검토](../docs/bc-completion-rl-publish-review-2026-11-26.md) |
-| 역린 반복 시 PP 추적 | 보존 대전 186건을 스캔하고 문제가 발생한 전투의 관측 격차와 모델 측 입력 영향을 확인했다. [오류 분석과 재현 사례](../docs/pp-tracking-failure-review-2026-11-26.md), [개정·검증 요약](../docs/final-training-and-evaluation-report-2026-11-27.md#6-운영-신뢰성사건수정복구-이력-및-입력-영향-감사) |
-| 흑안개와 프레셔의 대상 해석 | 대전 422건을 스캔하고 실패 전투 이외 421건의 비교 입력에서 차이가 없음을 확인했다. [입력 영향과 회귀 검사](../docs/pressure-failure-review-2026-11-26.md) |
-| 강화학습 중 로컬 서버 기동 직후 종료 | 대전이 시작되지 않았음을 확인했다. 별도 기동 점검 후 기존 완료 대전을 보존한 상태에서 재개했다. [서버 종료 검토](../docs/rl-server-exit-review-2026-11-26.md) |
-| 최종 평가 팀 T19의 전송 | 선정 팀 16개의 실제 전송 형식을 대조하고 보정본 적용 뒤 최종 4팀을 검증했다. [전송 변경 및 복구](../docs/final-team-delivery-recovery-2026-11-27.md), [구조화 검사 결과](../docs/validation/public/2026-11-27-final-team-recovery.json) |
-| 치유의 방울 발동 표지 | 보존 시도 21건의 효과 이름을 스캔하고 대표 입력과 동결 지연 표본 24개의 입력 해시를 비교했다. 부모와 파생 모델의 가중치도 대조했다. [입력 비교 범위와 개정 계보](../docs/healbell-marker-recovery-2026-11-27.md), [구조화 검사 결과](../docs/validation/public/2026-11-27-healbell-recovery.json) |
+| 모방학습 중 에이전트 서버 재시작 | 마지막 완전 저장 체크포인트의 상태와 다음 갱신 위치를 확인한 뒤 재개했다. [모방학습 복구](../docs/history/execution/bc-crash-recovery-2026-11-26.md) |
+| 강화학습 시작 시 추론 스냅샷 게시 접근 거부 | 실제 실행 환경에서 스냅샷 게시·로드를 확인하고 보존 상태에서 재개했다. [추론 스냅샷 게시 검토](../docs/history/execution/bc-completion-rl-publish-review-2026-11-26.md) |
+| 역린 반복 시 PP 추적 | 보존 대전 186건을 스캔하고 문제가 발생한 전투의 관측 격차와 모델 측 입력 영향을 확인했다. [오류 분석과 재현 사례](../docs/history/execution/pp-tracking-failure-review-2026-11-26.md), [개정·검증 요약](../docs/final-training-and-evaluation-report-2026-11-27.md#6-운영-신뢰성사건수정복구-이력-및-입력-영향-감사) |
+| 흑안개와 프레셔의 대상 해석 | 대전 422건을 스캔하고 실패 전투 이외 421건의 비교 입력에서 차이가 없음을 확인했다. [입력 영향과 회귀 검사](../docs/history/execution/pressure-failure-review-2026-11-26.md) |
+| 강화학습 중 로컬 서버 기동 직후 종료 | 대전이 시작되지 않았음을 확인했다. 별도 기동 점검 후 기존 완료 대전을 보존한 상태에서 재개했다. [서버 종료 검토](../docs/history/execution/rl-server-exit-review-2026-11-26.md) |
+| 최종 평가 팀 T19의 전송 | 선정 팀 16개의 실제 전송 형식을 대조하고 보정본 적용 뒤 최종 4팀을 검증했다. [전송 변경 및 복구](../docs/history/execution/final-team-delivery-recovery-2026-11-27.md), [구조화 검사 결과](../docs/validation/public/2026-11-27-final-team-recovery.json) |
+| 치유의 방울 발동 표지 | 보존 시도 21건의 효과 이름을 스캔하고 대표 입력과 동결 지연 표본 24개의 입력 해시를 비교했다. 부모와 파생 모델의 가중치도 대조했다. [입력 비교 범위와 개정 계보](../docs/history/execution/healbell-marker-recovery-2026-11-27.md), [구조화 검사 결과](../docs/validation/public/2026-11-27-healbell-recovery.json) |
 
 ## 전달본 준비 상태
 

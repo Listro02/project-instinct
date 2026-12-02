@@ -587,6 +587,6 @@ D2 검토에는 16팀 원문에서 확인한 특성 21종·도구 17종을 사�
 
 ## 10. 근거와 문서 우선순위
 
-확정 사항은 [결정 기록](decisions.md), 계획/미결정은 [연구 계획](research-plan.md), 효과와 생략 의미는 [효과 명세](move-effects-spec.md), 기본 수치/범주 의미는 [전처리 명세](move-preprocessing-spec.md)를 따른다. 이 검토는 과거 미정 문구를 최신 합의와 구분하는 통합 자료다.
+확정 사항은 [결정 기록](decisions.md), 계획/미결정은 [연구 계획](research-plan.md), 효과와 생략 의미는 [효과 명세](move-effects-spec.md), 기본 수치/범주 의미는 [전처리 명세](history/design/move-preprocessing-spec.md)를 따른다. 이 검토는 과거 미정 문구를 최신 합의와 구분하는 통합 자료다.
 
 원자료는 [로컬 상세 자료 안내](../reproduction/data-availability.md#로컬-보존-자료)와 고정 revision의 로컬 소스/해석된 Dex다. 원출처 위치는 각 항목의 source_declarations와 이번 결과 JSON의 additional_source_digests에 고정 revision 링크 및 해시로 보존했다. 예: [4세대 특성 정의](https://github.com/smogon/pokemon-showdown/blob/c0845f33d381402dfcb18ce324c20a94f18af075/data/mods/gen4/abilities.ts), [4세대 도구 정의](https://github.com/smogon/pokemon-showdown/blob/c0845f33d381402dfcb18ce324c20a94f18af075/data/mods/gen4/items.ts), [상태/효과 공통 정의](https://github.com/smogon/pokemon-showdown/blob/c0845f33d381402dfcb18ce324c20a94f18af075/data/conditions.ts).
