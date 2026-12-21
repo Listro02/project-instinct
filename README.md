@@ -1,4 +1,4 @@
-# Project Instinct
+# Project Instinct (소형 Transformer 기반 행동 선택 모델의 게임AI 활용 가능성에 대한 실험적 검토 : 포켓몬 4 세대 OU 싱글 전투를 대상으로 )
 
 [English](docs/README.en.md) · [문서 색인](docs/README.md)
 
